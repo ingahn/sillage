@@ -160,7 +160,7 @@ For the spectrums, 0 is the low end (no sweetness at all, icy cold), not a missi
 | 0.4 to 0.5 | Rated mainly from the note list and the brand's description |
 | below 0.4 | A guess. The validator warns. |
 
-The sample-v1 profiles were drafted by Claude from the catalog notes and general knowledge of published descriptions, without smelling them. None is above 0.7, and every one is a `draft` until reviewed.
+All 120 profiles (batches `sample-v1` and `batch-02`) were drafted by Claude from the catalog notes and general knowledge of published descriptions, without smelling them. None is above 0.7, lesser-known niche fragrances sit at 0.35 to 0.45, and every one is a `draft` until reviewed.
 
 ### Provenance
 
