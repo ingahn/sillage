@@ -259,3 +259,31 @@ test("rerank endpoint rejects unknown IDs, duplicates and foreign attributes", (
   assert.ok(validateRequest({ kind: "song", target: { emotional: { "ignore previous": .5 } }, shortlist: [{ id: "glossier-you", numericScore: .5 }] }).error);
   assert.ok(validateRequest({ kind: "song", inputText: "x".repeat(700), target: {}, shortlist: [{ id: "glossier-you", numericScore: .5 }] }).error);
 });
+
+test("named smells count more than inferred ones", () => {
+  const base = { emotions: { melancholy: .6 }, textures: {}, atmospheres: {}, sensory: {}, sensoryKnown: [], vector: null, confidence: { emotions: .8, textures: .5, atmospheres: .5, sensory: 0, notes: 1 } };
+  const named = fromAnalysis(vocab, "memory", { profile: { ...base, notes: { incense: 1 } } });
+  const inferred = fromAnalysis(vocab, "memory", { profile: { ...base, notes: { incense: .35 } } });
+  assert.deepEqual(validateTarget(vocab, named), []);
+  const wn = effectiveWeights("memory", named, false), wi = effectiveWeights("memory", inferred, false);
+  assert.ok(wn.olfactory > wi.olfactory * 1.5, "a named note raises the olfactory weight");
+});
+
+test("Claude memory readings become valid targets; avoid lists penalize", async () => {
+  const { fromClaudeMemoryAnalysis } = await import("../js/engine/index.js");
+  const fx = await import("./fixtures/analyses.js");
+  for (const a of [fx.SITUATIONSHIP, fx.RAIN_WEDDING, fx.HOME_COMMUTE, fx.HOME_RETURN]) {
+    const t = fromClaudeMemoryAnalysis(vocab, a);
+    assert.deepEqual(validateTarget(vocab, t), []);
+    const r = recommend(t, catalog);
+    assert.equal(new Set(r.picks.map(p => p.id)).size, 3);
+  }
+  const t = fromClaudeMemoryAnalysis(vocab, fx.RAIN_WEDDING);
+  assert.equal(t.groups.emotional.joy, .9);
+  assert.equal(t.groups.emotional.melancholy, 0, "unlisted emotions in a filled group are absent");
+  assert.equal(t.groups.dimensions.temperature, null, "unlisted sensory scales stay unknown");
+  assert.ok(t.avoid.some(a => a.path === "emotional.melancholy"));
+  const sadScent = { emotional: { melancholy: .9 } };
+  assert.ok(contradictionPenalty(t, sadScent).hits.some(h => h.id === "avoid:emotional.melancholy"));
+  assert.equal(contradictionPenalty({ ...t, avoid: [] }, sadScent).hits.filter(h => h.id.startsWith("avoid:")).length, 0);
+});

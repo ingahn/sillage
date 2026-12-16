@@ -15,7 +15,7 @@ import { nullSemantic, normalizeScores } from "./semantic.js";
 import { validateTarget, summarizeTarget } from "./target.js";
 import { buildRerankRequest, validateRerank, combineScores } from "./rerank.js";
 
-export { fromAnalysis, fromSongAnalysis, fromMemoryAnalysis, validateTarget, summarizeTarget } from "./target.js";
+export { fromAnalysis, fromSongAnalysis, fromMemoryAnalysis, fromClaudeMemoryAnalysis, validateTarget, summarizeTarget } from "./target.js";
 export { precomputedSemantic, nullSemantic } from "./semantic.js";
 export { httpReranker } from "./rerank.js";
 
@@ -83,7 +83,7 @@ export function effectiveWeights(kind, target, semanticAvailable, multipliers = 
   for (const [g, w] of Object.entries(base)) {
     const c = g === "semantic" ? (semanticAvailable ? target.confidence?.semantic ?? 0 : 0) : target.confidence?.[g] ?? 0;
     const hasValues = g === "semantic" || Object.values(target.groups[SCORE_GROUPS[g]] || {}).some(v => v != null);
-    raw[g] = c >= SCORING.minGroupConfidence && hasValues ? w * c * (multipliers[g] ?? 1) : 0;
+    raw[g] = c >= SCORING.minGroupConfidence && hasValues ? w * c * (multipliers[g] ?? 1) * (target.emphasis?.[g] ?? 1) : 0;
   }
   const sum = Object.values(raw).reduce((a, b) => a + b, 0);
   return Object.fromEntries(Object.entries(raw).map(([g, w]) => [g, sum ? r3(w / sum) : 0]));

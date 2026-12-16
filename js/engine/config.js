@@ -19,6 +19,11 @@ export const GROUP_WEIGHTS = {
   memory: { emotional: .28, sensory: .10, textural: .10, atmospheric: .16, narrative: .14, olfactory: .10, semantic: .12 },
 };
 
+// When the person names smells outright (the analyzers' weight >= namedThreshold),
+// the olfactory group counts this many times more: a named note is the most direct
+// evidence an input can give about what it should smell like.
+export const NAMED_NOTES = { namedThreshold: .8, olfactoryBoost: 2 };
+
 // Per-attribute importance inside a group (default 1). Lower means the
 // attribute is a weaker signal of character.
 export const ATTRIBUTE_WEIGHTS = {
@@ -63,7 +68,10 @@ export const CONTRADICTIONS = [
   { id: "density", spectrum: "dimensions.density", importance: .5, label: "opposite weight" },
   { id: "intensity", spectrum: "dimensions.intensity", importance: .3, label: "opposite intensity" },
 ];
-export const SPECTRUM_CLASH_MARGIN = .2; // both sides must be at least this far from 0.5, on opposite sides
+export const SPECTRUM_CLASH_MARGIN = .2;
+// Input-specific avoid lists (from a reading that names what would clash): penalty =
+// avoidImportance x severity x fragrance strength (or distance past the clash side).
+export const AVOID = { importance: .5, sideThreshold: .65 }; // both sides must be at least this far from 0.5, on opposite sides
 
 export const RERANK = {
   shortlist: 20,

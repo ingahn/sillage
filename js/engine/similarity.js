@@ -1,7 +1,7 @@
 // Attribute similarity, coverage and contradiction penalties. Pure functions:
 // no DOM, no fetch, deterministic for the same inputs.
 
-import { SCORE_GROUPS, ATTRIBUTE_WEIGHTS, SCORING, CONTRADICTIONS, SPECTRUM_CLASH_MARGIN } from "./config.js";
+import { SCORE_GROUPS, ATTRIBUTE_WEIGHTS, SCORING, CONTRADICTIONS, SPECTRUM_CLASH_MARGIN, AVOID } from "./config.js";
 
 const isNum = x => typeof x === "number" && Number.isFinite(x);
 
@@ -101,6 +101,17 @@ export function contradictionPenalty(target, profile, rules = CONTRADICTIONS) {
     const conf = target.confidence?.[scoreGroup] ?? 0;
     const amount = r.importance * conf * t * f;
     if (amount > 0) hits.push({ id: r.id, label: r.label, amount });
+  }
+  // Things this particular input says would clash
+  for (const av of target.avoid || []) {
+    const f = get(profile, av.path);
+    if (!isNum(f) || !isNum(av.severity)) continue;
+    let strength;
+    if (av.direction === "high") strength = Math.max(0, (f - AVOID.sideThreshold) / (1 - AVOID.sideThreshold));
+    else if (av.direction === "low") strength = Math.max(0, (1 - AVOID.sideThreshold - f) / (1 - AVOID.sideThreshold));
+    else strength = f < .3 ? 0 : f;
+    const amount = AVOID.importance * av.severity * strength;
+    if (amount > 0) hits.push({ id: `avoid:${av.path}`, label: av.label || `avoid ${av.path}`, amount });
   }
   const total = Math.min(SCORING.maxContradictionPenalty, hits.reduce((s, h) => s + h.amount, 0));
   return { total, hits };
