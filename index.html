@@ -4,54 +4,99 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sillage | Find your signature scent</title>
-  <meta name="description" content="Sillage is a fragrance finder. Answer 15 oddly specific questions and get matched with perfumes that fit your notes, mood and moments.">
+  <meta name="description" content="Sillage is a genderless fragrance finder. Answer 16 oddly specific questions about your memories and get matched with perfumes that smell like your life.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <!-- Shared ink filter that gives every sketch a slightly hand-drawn wobble -->
+<body class="is-loading">
+  <!-- Shared SVG filters: ink wobble for note sketches, and two palette tints for photos -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <filter id="ink">
       <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/>
       <feDisplacementMap in="SourceGraphic" scale="2.6"/>
     </filter>
+    <filter id="tint-pink" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.514 0.918 0.973"/>
+        <feFuncG type="table" tableValues="0.176 0.412 0.792"/>
+        <feFuncB type="table" tableValues="0.318 0.576 0.894"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="tint-green" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.267 0.812"/>
+        <feFuncG type="table" tableValues="0.478 0.867"/>
+        <feFuncB type="table" tableValues="0.373 0.616"/>
+      </feComponentTransfer>
+    </filter>
   </svg>
+
+  <div class="loader show" id="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <div class="loader-bottle"></div>
+      <p class="loader-text">Bottling your memories</p>
+    </div>
+  </div>
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <p class="announce">Coming soon: find your perfume through your Spotify or Apple Music taste.</p>
+  <div class="ticker" aria-label="Announcements">
+    <div class="ticker-track"></div>
+  </div>
 
   <header class="site-header">
+    <nav class="nav-left" aria-label="Main">
+      <a href="#/quiz" data-tab="quiz">Find your scent</a>
+      <a href="#/library" data-tab="library">Scent library</a>
+    </nav>
     <a class="logo" href="#/" aria-label="Sillage home">
-      <span class="logo-word">Sillage</span>
+      <span class="logo-mark"></span>
+      <span class="logo-word">sillage</span>
     </a>
-    <nav aria-label="Main">
-      <ul class="tabs">
-        <li><a href="#/" data-tab="home">Home</a></li>
-        <li><a href="#/quiz" data-tab="quiz">Find your scent</a></li>
-        <li><a href="#/library" data-tab="library">Scent library</a></li>
-        <li><a href="#/music" data-tab="music">Music match</a></li>
-        <li><a href="#/about" data-tab="about">About</a></li>
-      </ul>
+    <nav class="nav-right" aria-label="More">
+      <a href="#/music" data-tab="music">Music match</a>
+      <a href="#/about" data-tab="about">About</a>
     </nav>
   </header>
 
   <main id="main" tabindex="-1"></main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="footer-logo">Sillage</p>
-      <p>A fragrance finder made by Nadia Ingah.</p>
-      <p>Quiz format inspired by dd's "queer fragrance quiz" and the BuzzFeed personality quizzes we all grew up on.</p>
-      <p>Sillage isn't affiliated with any perfume brand. Always try a sample on your skin before you buy a full bottle.</p>
+    <div class="footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#/" aria-label="Sillage home">
+          <span class="logo-mark"></span>
+          <span class="logo-word">sillage</span>
+        </a>
+        <p>A genderless fragrance finder built on memories. Made by Nadia Ingah.</p>
+      </div>
+      <div>
+        <p class="footer-head">Explore</p>
+        <ul class="footer-links">
+          <li><a href="#/quiz">Find your scent</a></li>
+          <li><a href="#/library">Scent library</a></li>
+          <li><a href="#/music">Music match</a></li>
+          <li><a href="#/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-head">Credits</p>
+        <p>Quiz format inspired by dd's "queer fragrance quiz" and BuzzFeed quizzes like "Which The Body character are you?"</p>
+        <p>Photos from <a href="https://unsplash.com">Unsplash</a>, tinted in the Sillage palette.</p>
+      </div>
     </div>
+    <p class="footer-fine">Sillage isn't affiliated with any perfume brand. Always try a sample on your skin before you buy a full bottle.</p>
   </footer>
 
   <script src="js/matcher.js"></script>
   <script src="js/sketches.js"></script>
+  <script src="js/brand.js"></script>
   <script src="js/quiz.js"></script>
   <script src="js/app.js"></script>
 </body>

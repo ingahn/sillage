@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#F8CAE4"/><text x="32" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#832D51">S</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="18" fill="#F8CAE4"/>
+  <g fill="#FFF8F6">
+    <path d="M60 62 C49 52 48 36 54 22 C56 17 58 14 60 12 C62 14 64 17 66 22 C72 36 71 52 60 62 Z" transform="rotate(54 60 60)"/>
+    <path d="M60 62 C49 52 48 36 54 22 C56 17 58 14 60 12 C62 14 64 17 66 22 C72 36 71 52 60 62 Z" transform="rotate(174 60 60)"/>
+    <path d="M60 62 C49 52 48 36 54 22 C56 17 58 14 60 12 C62 14 64 17 66 22 C72 36 71 52 60 62 Z" transform="rotate(294 60 60)"/>
+  </g>
+  <g fill="#EA6993">
+    <path d="M60 62 C47 50 45 30 52 14 C55 8 58 5 60 3 C62 5 65 8 68 14 C75 30 73 50 60 62 Z" transform="rotate(-6 60 60)"/>
+    <path d="M60 62 C47 50 45 30 52 14 C55 8 58 5 60 3 C62 5 65 8 68 14 C75 30 73 50 60 62 Z" transform="rotate(114 60 60)"/>
+    <path d="M60 62 C47 50 45 30 52 14 C55 8 58 5 60 3 C62 5 65 8 68 14 C75 30 73 50 60 62 Z" transform="rotate(234 60 60)"/>
+  </g>
+  <circle cx="60" cy="60" r="8" fill="#CFDD9D"/>
+  <circle cx="60" cy="60" r="3" fill="#832D51"/>
+</svg>
