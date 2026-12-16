@@ -346,6 +346,18 @@
     return { url: s.url || `https://www.google.com/search?q=${encodeURIComponent(p.brand + " " + p.name)}`, img: s.img, crop: s.crop };
   }
 
+  // Shops where a perfume can be smelled in person (the "stores" field in perfumes.json).
+  const STORES = {
+    "Ministry of Scent": "Ministry of Scent, 962 Valencia St or 2408 Fillmore St, San Francisco",
+    "ZGO Perfumery": "ZGO Perfumery, 600 Castro St, San Francisco",
+    "Scent Bar": "Scent Bar, 244 Elizabeth St in Nolita or 663 Driggs Ave in Brooklyn",
+  };
+  const SELLERS = { "ministryofscent.com": "Ministry of Scent", "zgoperfumery.com": "ZGO Perfumery", "luckyscent.com": "Luckyscent" };
+  function sellerFor(p) {
+    const host = shopFor(p).url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+    return SELLERS[host] || p.brand;
+  }
+
   function bottleShot(p) {
     const { img, crop } = shopFor(p);
     const zoom = crop ? ` class="zoomed" style="width:${crop[0]}%;left:${crop[1]}%;top:${crop[2]}%"` : "";
@@ -370,7 +382,7 @@
           ${bottleShot(p)}
           <div>
             <p class="rx-brand">${esc(p.brand)}</p>
-            <h3 class="rx-name" id="m-${p.id}"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(p.brand)} (opens in a new tab)</span></a></h3>
+            <h3 class="rx-name" id="m-${p.id}"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(sellerFor(p))} (opens in a new tab)</span></a></h3>
             ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
           </div>
         </div>
@@ -382,10 +394,11 @@
           <div><dt>best for</dt><dd>${esc(bestFor(p))}</dd></div>
           <div><dt>why it's yours</dt><dd>${esc(tidyReason(m.reason))}</dd></div>
           <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.${inBudget(p, shownBudget) ? "" : " A little over your budget, so start with a sample."}</dd></div>
+          ${p.stores && p.stores.length ? `<div><dt>smell it at</dt><dd>${p.stores.map(st => esc(STORES[st] || st)).join("<br>")}</dd></div>` : ""}
         </dl>
         <p class="rx-tip">${esc(m.tip)}</p>
         <footer class="rx-shop">
-          <a class="btn" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">Shop at ${esc(p.brand)}<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="btn" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">Shop at ${esc(sellerFor(p))}<span class="visually-hidden"> (opens in a new tab)</span></a>
         </footer>
       </article>`;
   }

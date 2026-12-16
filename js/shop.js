@@ -324,5 +324,245 @@ const SHOP = {
       -73.0,
       -35.7
     ]
+  },
+  "ia-cape-heartache": {
+    "url": "https://ministryofscent.com/products/cape-heartache",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/CapeHeartache.jpg?width=800",
+    "crop": [
+      101.6,
+      -0.2,
+      -1.4
+    ]
+  },
+  "ia-memoirs-trespasser": {
+    "url": "https://ministryofscent.com/products/memoirs-of-a-trespasser",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Memoirs.jpg?width=800",
+    "crop": [
+      74.0,
+      13.1,
+      -0.2
+    ]
+  },
+  "ia-first-peach": {
+    "url": "https://ministryofscent.com/products/first-peach-of-the-season",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/First_Peach_of_the_Season_50ml_by_Imaginary_Authors.jpg?width=800",
+    "crop": [
+      114.0,
+      -6.6,
+      -6.8
+    ]
+  },
+  "ia-a-little-secret": {
+    "url": "https://ministryofscent.com/products/a-little-secret",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/A_Little_Secret_50ml_by_Imaginary_Authors_bottle_front.jpg?width=800",
+    "crop": [
+      114.8,
+      -7.1,
+      -6.6
+    ]
+  },
+  "dsd-i-dont-know-what": {
+    "url": "https://ministryofscent.com/products/i-dont-know-what",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/IDKW50mlbyD.S._Durga.jpg?width=800",
+    "crop": [
+      104.3,
+      -2.4,
+      -2.8
+    ]
+  },
+  "dsd-debaser": {
+    "url": "https://ministryofscent.com/products/debaser",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Debaser_50ml_by_DS_DURGA.jpg?width=800",
+    "crop": [
+      104.2,
+      -1.8,
+      -4.1
+    ]
+  },
+  "kerosene-unknown-pleasures": {
+    "url": "https://ministryofscent.com/products/kerosene-fragrances-unknown-pleasures",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Unknown_Pleasures_100ml_by_Kerosene.png?width=800",
+    "crop": [
+      106.7,
+      -3.5,
+      -5.1
+    ]
+  },
+  "dannam-white-rice": {
+    "url": "https://ministryofscent.com/products/white-rice",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/White_Rice_50ml_by_dAnnam.jpg?width=800",
+    "crop": [
+      167.2,
+      -33.0,
+      -34.3
+    ]
+  },
+  "cdg-avignon": {
+    "url": "https://ministryofscent.com/products/incense-series-3-avignon",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Incense_Series_3_Avignon_50ml_by_Comme_des_Garcons.jpg?width=800",
+    "crop": [
+      130.2,
+      -14.8,
+      -28.7
+    ]
+  },
+  "liis-celestial-object": {
+    "url": "https://ministryofscent.com/products/celestial-object",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Celestial_Object_50ml_by_Liis_bf7ae829-29cb-42e7-96f6-6ca48581bd21.jpg?width=800",
+    "crop": [
+      96.0,
+      1.4,
+      2.1
+    ]
+  },
+  "regime-tears": {
+    "url": "https://ministryofscent.com/products/tears",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Regime_des_Fleurs-Tears-75ml_Eau_de_Parfum.jpg?width=800",
+    "crop": [
+      111.6,
+      -9.3,
+      -6.1
+    ]
+  },
+  "tahite-vicious-cacao": {
+    "url": "https://ministryofscent.com/products/vicious-cacao",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Vicious_Cacao_100ml_by_Maison_Tahite.jpg?width=800",
+    "crop": [
+      120.3,
+      -10.8,
+      -17.9
+    ]
+  },
+  "fugazzi-angel-dust": {
+    "url": "https://ministryofscent.com/products/angel-dust-extrait-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Angel_Dust_Extrait_100ml_by_Fugazzi.png?width=800",
+    "crop": [
+      111.1,
+      -5.5,
+      -9.5
+    ]
+  },
+  "room1015-love-o-matic": {
+    "url": "https://ministryofscent.com/products/love-o-matic",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/LOVE-O-MATIC-100ML-EDP-ROOM1015.jpg?width=800",
+    "crop": [
+      111.6,
+      -10.7,
+      -10.2
+    ]
+  },
+  "mataha-escapade-gourmande": {
+    "url": "https://ministryofscent.com/products/escapade-gourmande-grand-cru",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Escapade_Gourmande_Grand_Cru_100ml_by_Maison_Mataha.jpg?width=800",
+    "crop": [
+      99.7,
+      1.1,
+      -0.3
+    ]
+  },
+  "giardini-bianco-latte": {
+    "url": "https://ministryofscent.com/products/bianco-latte-giardini-di-toscana",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Bianco_Latte_100ml_by_Giardini_di_Toscana.png?width=800",
+    "crop": [
+      128.8,
+      -11.9,
+      -16.9
+    ]
+  },
+  "ellis-vanilla-salt": {
+    "url": "https://ministryofscent.com/products/vanilla-salt",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Vanilla_Salt_50ml_by_Ellis_Brooklyn.jpg?width=800",
+    "crop": [
+      110.9,
+      -5.9,
+      -5.3
+    ]
+  },
+  "ellis-forever-pistachio": {
+    "url": "https://ministryofscent.com/products/forever-pistachio-perfume-mist",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Forever_Pistachio_90ml_Perfume_Mist_by_Ellis_Brooklyn.jpg?width=800",
+    "crop": [
+      125.3,
+      -12.7,
+      -13.4
+    ]
+  },
+  "dedcool-mochi-milk": {
+    "url": "https://ministryofscent.com/products/mochi-milk",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/MochiMilk50mlbyDedCool.jpg?width=800",
+    "crop": [
+      134.7,
+      -18.3,
+      -19.4
+    ]
+  },
+  "dedcool-mocha-magic": {
+    "url": "https://ministryofscent.com/products/mocha-magic",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Mocha_Magic_50ml_by_DedCool.jpg?width=800",
+    "crop": [
+      155.3,
+      -27.5,
+      -25.0
+    ]
+  },
+  "zappas-marshmallow-muff": {
+    "url": "https://ministryofscent.com/products/marshmallow-muff",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Marshmallow_Muff_50ml_by_Marissa_Zappas_ceea9bed-122d-4fd3-99ca-4635820f2f8c.jpg?width=800",
+    "crop": [
+      109.9,
+      -4.2,
+      -5.4
+    ]
+  },
+  "zoologist-toucan": {
+    "url": "https://ministryofscent.com/products/toucan",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Toucan_60ml_by_Zoologist.jpg?width=800",
+    "crop": [
+      110.6,
+      -5.3,
+      -5.0
+    ]
+  },
+  "bp-203-mure-ebene": {
+    "url": "https://ministryofscent.com/products/203-raspberry-vanilla-blackberry",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/203_Mure_Ebene_100ml_by_Bon_Parfumeur.jpg?width=800",
+    "crop": [
+      152.1,
+      -26.5,
+      -31.3
+    ]
+  },
+  "astier-mantes-la-jolie": {
+    "url": "https://zgoperfumery.com/products/astier-de-villatte-mantes-la-jolie-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Astier_de_Villatte_Mantes-la-Jolie_Parfum_1.jpg?width=800",
+    "crop": [
+      100.1,
+      -0.1,
+      -0.1
+    ]
+  },
+  "nishane-hacivat": {
+    "url": "https://zgoperfumery.com/products/nishane-hacivat-extrait-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/nishane-hacivat-extrait-de-parfum__90764.1681073322.1280.1280.jpg?width=800",
+    "crop": [
+      142.2,
+      -20.7,
+      -23.7
+    ]
+  },
+  "bdk-gris-charnel": {
+    "url": "https://www.luckyscent.com/products/gris-charnel-by-bdk-parfums"
+  },
+  "clue-dandelion-butter": {
+    "url": "https://www.luckyscent.com/products/dandelion-butter-by-clue"
+  },
+  "sorce-in-dreams-vanilla": {
+    "url": "https://www.luckyscent.com/products/in-dreams-and-fairy-tales-vanilla-by-sorce"
+  },
+  "em-molecule-01": {
+    "url": "https://www.luckyscent.com/products/molecule-01-by-escentric-molecules"
+  },
+  "ep-bois-imperial": {
+    "url": "https://ministryofscent.com/products/bois-imperiale"
   }
 };
