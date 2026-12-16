@@ -178,7 +178,9 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 }
 .ticker-track a { color: inherit; text-decoration: none; }
 .ticker-track a:hover, .ticker-track a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
-.ticker-track .lily { width: 22px; height: 22px; }
+.ticker-track .sketch.tick { width: 30px; height: 30px; stroke: currentColor; }
+.ticker-track .sketch.tick .dot { fill: currentColor; }
+.ticker-track .sketch.flip { transform: scaleX(-1); }
 
 /* ---------- Header ---------- */
 
@@ -297,21 +299,6 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2.2rem; }
 .section-head h2 { margin: 0; }
 .section-head p { max-width: 30em; margin: 0; }
-.card-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2.4vw, 1.8rem); }
-.memory-card {
-  display: block;
-  color: var(--ink);
-  text-decoration: none;
-  padding: 12px 12px 1.3rem;
-  transform: rotate(-1.2deg);
-  transition: transform .2s ease;
-}
-.memory-card:nth-child(even) { transform: rotate(1.2deg); }
-.memory-card:hover { transform: translateY(-5px) rotate(0deg); }
-.memory-card .photo { aspect-ratio: 5 / 4; }
-.memory-card h3 { margin: 1rem .4rem .3rem; font-size: 1.85rem; }
-.memory-card p { margin: 0 .4rem; font-size: .98rem; }
-.memory-card .smells { color: var(--viridian); font-weight: 500; margin-top: .6rem; }
 
 /* ---------- Home: name story ---------- */
 
@@ -537,7 +524,6 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 @media (max-width: 980px) {
   .families { grid-template-columns: repeat(3, 1fr); }
   .families .family:nth-child(n+4) { aspect-ratio: 3 / 2; }
-  .card-row { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 860px) {
@@ -562,7 +548,6 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 
 @media (max-width: 560px) {
   body { font-size: 1rem; }
-  .card-row { grid-template-columns: 1fr; }
   .families { grid-template-columns: repeat(2, 1fr); }
   .families .family:nth-child(n+4) { aspect-ratio: 3 / 4; }
   .families .family:last-child { grid-column: span 2; aspect-ratio: 2 / 1; }
@@ -595,4 +580,106 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .visually-hidden {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- Home: describe a memory ---------- */
+
+.memory-form { display: grid; gap: .8rem; max-width: 860px; margin: 0 auto; }
+.memory-form label, .music-form label { font-weight: 500; color: var(--viridian); letter-spacing: .04em; }
+.memory-form textarea, .music-form input {
+  width: 100%; font: inherit; font-size: 1.1rem; color: var(--ink);
+  background: var(--paper); border: 2px solid var(--magenta); padding: .9rem 1rem;
+}
+.memory-form textarea { resize: vertical; min-height: 7.5rem; }
+.memory-form textarea:focus, .music-form input:focus { outline: 3px solid var(--cyclamen); outline-offset: 2px; }
+.memory-form .btn { justify-self: start; }
+.memory-result:not(:empty) { max-width: 860px; margin: 2.4rem auto 0; scroll-margin-top: 1.5rem; }
+.pick-empty { background: var(--tea); padding: 1rem 1.2rem; max-width: 860px; margin: 1.6rem auto 0; }
+.pick-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; margin-top: 1.4rem; }
+.pick-actions audio { width: 100%; max-width: 360px; }
+.pick-card .rx-head { justify-content: flex-start; }
+
+/* ---------- About ---------- */
+
+.about-banner img { display: block; width: 100%; height: clamp(220px, 36vw, 460px); object-fit: cover; }
+.about-page .wrap { grid-template-columns: 1fr; max-width: 780px; }
+
+/* ---------- Music match: the DJ deck ---------- */
+
+.music-page { padding: clamp(3rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); }
+.music-page .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.music-form { display: grid; gap: .6rem; margin-top: 1.6rem; }
+.search-row { display: flex; gap: .8rem; }
+.search-row input { flex: 1; min-width: 0; }
+.music-page .fine { font-size: .95rem; color: var(--viridian); margin-top: 1rem; }
+
+.deck-wrap { display: grid; gap: 1rem; justify-items: center; }
+.deck {
+  position: relative; width: min(100%, 420px); aspect-ratio: 1.18;
+  background: var(--magenta); padding: 7%;
+  box-shadow: 0 14px 0 var(--ink);
+}
+.platter {
+  position: absolute; left: 6%; top: 8%; width: 70%; aspect-ratio: 1;
+  border-radius: 50%; background: var(--ink); display: grid; place-items: center;
+}
+.record {
+  width: 94%; aspect-ratio: 1; border-radius: 50%;
+  background: repeating-radial-gradient(circle, #2b1d23 0 2px, #1a1014 2px 5px);
+  display: grid; place-items: center;
+}
+.record-label {
+  width: 36%; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: var(--fairy); display: grid; place-items: center; position: relative;
+}
+.record-label::after { content: ""; position: absolute; width: 9%; aspect-ratio: 1; border-radius: 50%; background: var(--ink); }
+.record-label img { width: 100%; height: 100%; object-fit: cover; }
+.record-label .lily { width: 70%; height: 70%; }
+.deck.spinning .record { animation: spin 1.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.tonearm { position: absolute; right: 8%; top: 9%; width: 30%; height: 62%; }
+.tonearm::before {
+  content: ""; position: absolute; right: 0; top: 0; width: 34%; aspect-ratio: 1;
+  border-radius: 50%; background: var(--fairy); border: 4px solid var(--ink);
+}
+.tonearm .arm {
+  position: absolute; right: 16%; top: 12%; width: 6px; height: 82%; background: var(--paper);
+  transform-origin: top center; transform: rotate(4deg); transition: transform .8s ease;
+}
+.tonearm .head {
+  position: absolute; right: 16%; top: 12%; width: 18px; height: 82%;
+  transform-origin: top center; transform: rotate(4deg); transition: transform .8s ease;
+}
+.tonearm .head::after { content: ""; position: absolute; bottom: -10px; left: 0; width: 18px; height: 26px; background: var(--tea); border: 3px solid var(--ink); }
+.deck.spinning .tonearm .arm, .deck.spinning .tonearm .head { transform: rotate(26deg); }
+
+.knobs { position: absolute; right: 9%; bottom: 10%; display: flex; gap: 8px; }
+.knobs span { width: 16px; height: 16px; border-radius: 50%; background: var(--tea); border: 3px solid var(--ink); }
+.fader { position: absolute; left: 8%; bottom: 5%; width: 40%; height: 6px; background: var(--ink); }
+.fader span { position: absolute; left: 30%; top: -7px; width: 14px; height: 20px; background: var(--fairy); border: 3px solid var(--ink); }
+.deck.spinning .fader span { animation: fade 2.4s ease-in-out infinite alternate; }
+@keyframes fade { to { left: 70%; } }
+.now-playing { text-align: center; font-size: 1.1rem; margin: .8rem 0 0; max-width: 26em; }
+.now-playing strong { color: var(--magenta); }
+
+.music-results { padding-bottom: clamp(3rem, 6vw, 5rem); }
+.music-results .wrap > div:not(:empty) { max-width: 860px; margin: 0 auto; scroll-margin-top: 1.5rem; }
+.song-head { margin-bottom: 1rem; }
+.song-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+.song {
+  display: flex; align-items: center; gap: 1rem; width: 100%; text-align: left;
+  font: inherit; font-size: 1rem; color: var(--ink); background: var(--fairy);
+  border: 0; padding: .6rem; cursor: pointer;
+}
+.song:hover, .song:focus-visible { background: var(--tea); }
+.song img { width: 56px; height: 56px; flex: none; }
+.song strong { display: block; font-family: var(--serif); font-size: 1.35rem; color: var(--magenta); line-height: 1.1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .deck.spinning .record, .deck.spinning .fader span { animation: none; }
+}
+@media (max-width: 760px) {
+  .music-page .wrap { grid-template-columns: 1fr; }
+  .search-row { flex-direction: column; }
 }

@@ -1,6 +1,6 @@
 // Sillage app: tab routing, quiz flow, results and the bottle loader.
 (function () {
-  const { noteSketch } = window.SKETCH;
+  const { noteSketch, sketch } = window.SKETCH;
   const { lily, bottle } = window.BRAND;
   const main = document.getElementById("main");
   const loader = document.getElementById("loader");
@@ -13,7 +13,8 @@
 
   /* ---------- Shared pieces ---------- */
 
-  const src = (id, w) => `${PHOTO(id)}?w=${w}&q=72&auto=format&fit=crop`;
+  // Unsplash photo ids, or a path to one of the site's own photos in assets/photos
+  const src = (id, w) => id.startsWith("assets/") ? id : `${PHOTO(id)}?w=${w}&q=72&auto=format&fit=crop`;
 
   function img(id, alt, w = 800) {
     return `<img class="photo" src="${src(id, w)}" alt="${esc(alt)}" loading="lazy">`;
@@ -33,7 +34,7 @@
   document.querySelectorAll(".logo-mark").forEach(el => { el.innerHTML = lily(); });
   loader.querySelector(".loader-bottle").innerHTML = bottle();
 
-  document.querySelector(".ticker-track").innerHTML = `${lily("tick")}<a href="#/quiz">Find your sillage</a>${lily("tick")}`;
+  document.querySelector(".ticker-track").innerHTML = `${sketch("flacon", "", "tick")}<a href="#/quiz">Find your sillage</a>${sketch("flacon", "", "tick flip")}`;
 
   // The loader bottle changes color every time it appears
   const LOADER_COLORS = ["cyclamen", "viridian", "magenta"];
@@ -62,17 +63,15 @@
   /* ---------- Home ---------- */
 
   const FAMILIES = [
-    { name: "Fresh", photo: "1590482742964-2c1c0f809b8b", alt: "A close-up of juicy pink grapefruit" },
-    { name: "Floral", photo: "1594004997706-f0ad4fc10f1e", alt: "A row of pink roses against a pale pink wall" },
-    { name: "Sweet", photo: "1612198790700-0ff08cb726e5", alt: "A stack of pastel pink macarons" },
-    { name: "Woody", photo: "1708022772151-26030f4a4ba4", alt: "Soft green moss covering a forest floor" },
-    { name: "Warm & spicy", photo: "1775807554589-72b699e566b1", alt: "Pink peppercorns hanging from a green branch" },
+    { key: "fresh", name: "Fresh", photo: "1590482742964-2c1c0f809b8b", alt: "A close-up of juicy pink grapefruit" },
+    { key: "floral", name: "Floral", photo: "1594004997706-f0ad4fc10f1e", alt: "A row of pink roses against a pale pink wall" },
+    { key: "sweet", name: "Sweet", photo: "1612198790700-0ff08cb726e5", alt: "A stack of pastel pink macarons" },
+    { key: "woody", name: "Woody", photo: "1708022772151-26030f4a4ba4", alt: "Soft green moss covering a forest floor" },
+    { key: "warm-spicy", name: "Warm & spicy", photo: "1775807554589-72b699e566b1", alt: "Pink peppercorns hanging from a green branch" },
   ];
 
   function home() {
-    const showcase = ["bergamot", "jasmine", "rose", "vanilla", "black cherry", "sandalwood", "lavender", "tonka bean", "sea salt", "pear", "incense", "iris", "spun sugar"];
-    const order = ["clean", "cozy", "playful", "elegant", "bold", "sexy"];
-    const tapes = ["tl", "pink tr", "tr", "pink tl", "tl", "pink tr"];
+    const showcase = ["bergamot", "jasmine", "rose", "vanilla", "black cherry", "sandalwood", "lavender", "tonka bean", "sea salt", "pear", "incense", "iris", "caramel"];
     return `
       <section class="hero">
         <div class="wrap">
@@ -86,8 +85,8 @@
             <p class="hero-note">No sign up. About four minutes. Three matches.</p>
           </div>
           <div class="collage">
-            ${stamp("1582794543462-0d7922e50cf5", "Soft pink peonies in full bloom", { tape: "tl" })}
-            ${polaroid("1688894109345-3ea207664503", "A pile of pale pink petals at a flower market", "flower market, saturday", { tape: "pink tr", w: 500 })}
+            ${stamp("assets/photos/flower-market.jpg", "Shelves of pink, white and red peonies wrapped in paper at a flower market", { tape: "tl" })}
+            ${polaroid("assets/photos/miho-cherry-blossoms.jpg", "Weeping cherry trees in full bloom, seen through a round tunnel at the Miho Museum", "cherry blossoms, miho museum", { tape: "pink tr", w: 500 })}
             ${lily("collage-lily")}
           </div>
         </div>
@@ -95,30 +94,19 @@
 
       <div class="stripes" aria-hidden="true"></div>
 
-      <section class="memories dots" aria-labelledby="mem-title">
+      <section class="memories dots" id="describe" aria-labelledby="mem-title">
         <div class="wrap">
           <div class="section-head">
-            <h2 id="mem-title">Which memory are you?</h2>
-            <p>Every result is a moment you can almost smell. Here are the six you could get. Take the quiz to find out which one is yours.</p>
+            <h2 id="mem-title">Describe a memory</h2>
+            <p>Tell us about a moment you love: where you were, what you ate, who was there, what the weather was doing. We'll find the perfume it smells like. Try as many memories as you want.</p>
           </div>
-          <div class="card-row">
-            ${order.map((k, i) => {
-              const m = MEMORIES[k];
-              return `<a class="memory-card polaroid" href="#/quiz">
-                <span class="tape ${tapes[i]}" aria-hidden="true"></span>
-                ${img(m.photo, m.alt, 600)}
-                <h3>${esc(m.title)}</h3>
-                <p>${esc(m.line.split(". ")[0])}.</p>
-                <p class="smells">Smells like ${esc(m.smells)}</p>
-              </a>`;
-            }).join("")}
-          </div>
+          ${memoryForm()}
         </div>
       </section>
 
       <section class="name-block" id="name" aria-labelledby="name-title">
         <div class="wrap">
-          ${stamp("1772430431395-7395009a08b0", "Ripples moving across green water", { tape: "pink tr" })}
+          ${stamp("1771990770592-2fea44c43617", "A pink perfume bottle resting on green and white marble tiles", { tape: "pink tr" })}
           <div>
             <h2 id="name-title">Why Sillage?</h2>
             <p class="say">Say it like this: see-yahzh.</p>
@@ -196,18 +184,48 @@
     list: ["Filter by fresh, floral, sweet, woody and warm and spicy", "A sketch for every note in every bottle", "Price, strength and season at a glance"],
   });
 
-  const music = () => underConstruction({
-    photo: "1766183683881-2d4a706f5588", alt: "Vinyl records hung on a pink brick wall", caption: "on repeat",
-    title: "Find a perfume that sounds like you.",
-    body: "<p class=\"lede\">Music Match will let you connect Spotify or Apple Music. We'll look at your top artists and genres and translate them into notes, so your on-repeat playlist can pick your next bottle.</p>",
-    list: ["Connect Spotify or Apple Music", "Turn your top genres into note families", "Share your scent playlist with friends"],
-  });
+  function music() {
+    return `
+      <section class="music-page" aria-labelledby="music-title">
+        <div class="wrap">
+          <div class="deck-wrap">
+            <div class="deck" id="deck" aria-hidden="true">
+              <div class="platter"><div class="record"><div class="record-label">${lily()}</div></div></div>
+              <div class="tonearm"><span class="arm"></span><span class="head"></span></div>
+              <div class="knobs"><span></span><span></span><span></span></div>
+              <div class="fader"><span></span></div>
+            </div>
+            <p class="now-playing" id="now-playing">Search a song to drop the needle.</p>
+          </div>
+          <div>
+            <h1 id="music-title" tabindex="-1">What does your song smell like?</h1>
+            <p class="lede">Search any song. Sillage listens for its genre, its era and the words in its title, then picks the perfume that song would wear.</p>
+            <form class="music-form" data-form="music" role="search">
+              <label for="song">Song or artist</label>
+              <div class="search-row">
+                <input id="song" type="search" placeholder="Espresso by Sabrina Carpenter" autocomplete="off" required>
+                <button class="btn" type="submit">Spin it</button>
+              </div>
+            </form>
+            <p class="fine">Songs come from Apple Music's public catalog. No account or sign in needed.</p>
+          </div>
+        </div>
+      </section>
+      <section class="music-results">
+        <div class="wrap">
+          <div id="song-list" aria-live="polite"></div>
+          <div id="song-match" aria-live="polite"></div>
+        </div>
+      </section>`;
+  }
 
   function about() {
     return `
-      <section class="page">
+      <section class="about-banner">
+        <img src="${src("1669824428398-0aba1ba03321", 1800)}" alt="Sunlight sparkling across deep blue sea water">
+      </section>
+      <section class="page about-page">
         <div class="wrap">
-          ${stamp("1793085669566-b059b36f99e6", "Light rippling across calm green water", { tape: "pink tl" })}
           <div>
             <h1>About Sillage</h1>
             <p class="lede">Sillage (see-yahzh) started as a French sailing word for the wake behind a boat. In perfume, it means the trail of scent you leave in a room after you're gone.</p>
@@ -215,7 +233,7 @@
             <p>Sillage is a portfolio project by Nadia Ingah, a Business Analytics and International Business student at the University of San Francisco who loves fragrance and the stories brands tell with it.</p>
             <h2>Credits</h2>
             <p>The quiz owes a lot to the internet's nosiest fragrance quizzes, the ones that taught us a question about your group chat can say more about your perfume than any note list, and to the personality quizzes we all took a little too seriously.</p>
-            <p>Photos come from <a href="https://unsplash.com">Unsplash</a>. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
+            <p>Photos come from <a href="https://unsplash.com">Unsplash</a>, except the flower market and the Miho Museum cherry blossoms on the home page, which belong to their photographers. Song search uses Apple Music's public catalog. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
             <a class="btn" href="#/quiz">Take the quiz</a>
           </div>
         </div>
@@ -314,6 +332,203 @@
     if (act.dataset.act === "back") { state.index--; renderQuiz(true); }
     if (act.dataset.act === "retake") { state.index = 0; state.picks = {}; sessionStorage.removeItem("sillage-picks"); location.hash = "#/quiz"; }
   });
+
+  /* ---------- Describe a memory + Music match ---------- */
+
+  function memoryForm() {
+    return `
+          <form class="memory-form" data-form="memory">
+            <label for="memory-text">Your memory</label>
+            <textarea id="memory-text" rows="4" maxlength="600" required
+              placeholder="Rainy afternoons in my grandma's kitchen, cinnamon cookies in the oven and a stack of old books on the table"></textarea>
+            <button class="btn" type="submit">Find its scent</button>
+          </form>
+          <div class="memory-result" id="memory-result" aria-live="polite"></div>`;
+  }
+
+  // One perfume, with a line on why it was picked
+  function pickCard(m, kicker, why) {
+    const p = m.perfume;
+    const prof = PROFILES[p.id] || { nick: "", smells: p.blurb };
+    return `
+      <article class="rx-card pick-card" data-accent="magenta" aria-labelledby="pick-${p.id}">
+        <header class="rx-head"><span>${esc(kicker)}</span></header>
+        <div class="rx-top">
+          ${bottleShot(p)}
+          <div>
+            <p class="rx-brand">${esc(p.brand)}</p>
+            <h3 class="rx-name" id="pick-${p.id}" tabindex="-1"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(sellerFor(p))} (opens in a new tab)</span></a></h3>
+            ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
+          </div>
+        </div>
+        <dl class="rx-rows">
+          <div><dt>why this one</dt><dd>${why}</dd></div>
+          <div><dt>notes of</dt><dd>
+            <ul class="note-row">${p.notes.map(n => `<li>${noteSketch(n)}${esc(n)}</li>`).join("")}</ul>
+          </dd></div>
+          <div><dt>smells like</dt><dd>${esc(prof.smells)}</dd></div>
+          <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.</dd></div>
+          ${p.stores && p.stores.length ? `<div><dt>smell it at</dt><dd>${p.stores.map(st => esc(STORES[st] || st)).join("<br>")}</dd></div>` : ""}
+        </dl>
+        <footer class="rx-shop">
+          <a class="btn" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">Shop at ${esc(sellerFor(p))}<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </footer>
+      </article>`;
+  }
+
+  // "You mentioned rain and books. Thé Noir 29 has fig and black tea, ..."
+  function whyLine(m, hits, opener) {
+    const p = m.perfume;
+    const labels = [...new Set(hits.map(h => h.label))].slice(0, 3);
+    const pairs = [];
+    (m.pairs || []).forEach(x => { if (!pairs.some(y => y.label === x.label)) pairs.push(x); });
+    const tail = pairs.length
+      ? `${esc(p.name)} brings ${esc(list(pairs.slice(0, 3).map(x => `${x.notes[0]} for ${x.label}`)))}.`
+      : `Its ${esc(STYLE_WORDS[p.styles[0]])} notes and ${esc(VIBE_WORDS[p.vibes[0]] || p.vibes[0])} mood fit ${esc(list(labels))}.`;
+    return `${opener} ${tail}`;
+  }
+
+  const PICKS_SHOWN = 8; // "Show me another" cycles through the best few
+  const memoryState = { ranked: [], hits: [], index: 0 };
+  const musicState = { songs: [], song: null, ranked: [], hits: [], index: 0 };
+
+  function drawMemory() {
+    const box = document.getElementById("memory-result");
+    if (!box) return;
+    const { ranked, hits, index } = memoryState;
+    const m = ranked[index];
+    const words = [...new Set(hits.map(h => h.word))].slice(0, 4).map(w => `"${esc(w)}"`);
+    box.innerHTML = `${pickCard(m, `Pick ${index + 1} of ${Math.min(PICKS_SHOWN, ranked.length)}`, whyLine(m, hits, `You mentioned ${list(words)}.`))}
+      <div class="pick-actions">
+        <button class="btn" data-act="memory-next">Show me another</button>
+        <button class="text-link" data-act="memory-new">Describe a different memory</button>
+      </div>`;
+  }
+
+  async function findMemoryScent(text) {
+    const box = document.getElementById("memory-result");
+    const hits = MEMORY.readText(text);
+    if (!hits.length) {
+      box.innerHTML = `<p class="pick-empty">We couldn't smell anything in that one yet. Add a place, a food, the weather or who you were with, like "the beach at sunset", "coffee with my mom" or "my grandma's kitchen".</p>`;
+      return;
+    }
+    let all;
+    try { all = await loadPerfumes(); }
+    catch (err) { box.innerHTML = `<p class="pick-empty">The perfume list didn't load. Check your connection and try again.</p>`; return; }
+    Object.assign(memoryState, { ranked: MEMORY.rankScents(all, hits).slice(0, PICKS_SHOWN), hits, index: 0 });
+    drawMemory();
+    box.querySelector(".rx-name")?.focus({ preventScroll: true });
+    box.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function setDeck({ spinning, art, line }) {
+    const deck = document.getElementById("deck");
+    if (!deck) return;
+    if (spinning !== undefined) deck.classList.toggle("spinning", spinning);
+    if (art !== undefined) {
+      deck.querySelector(".record-label").innerHTML = art ? `<img src="${esc(art)}" alt="">` : lily();
+    }
+    if (line !== undefined) document.getElementById("now-playing").innerHTML = line;
+  }
+
+  async function searchMusic(term) {
+    const listBox = document.getElementById("song-list");
+    document.getElementById("song-match").innerHTML = "";
+    setDeck({ spinning: true, art: "", line: `Digging through the crates for "${esc(term)}"...` });
+    listBox.innerHTML = `<p class="pick-empty">Searching...</p>`;
+    try {
+      const [songs] = await Promise.all([MUSIC.searchSongs(term), wait(900)]);
+      musicState.songs = songs;
+      if (!songs.length) {
+        setDeck({ spinning: false, line: "No songs found. Try the title and the artist." });
+        listBox.innerHTML = `<p class="pick-empty">We couldn't find that song. Try the title and the artist together, like "Espresso Sabrina Carpenter".</p>`;
+        return;
+      }
+      setDeck({ line: "Pick your song to drop the needle." });
+      listBox.innerHTML = `
+        <h2 class="song-head">Which one?</h2>
+        <ul class="song-list">${songs.map((s, i) => `
+          <li><button class="song" data-act="pick-song" data-i="${i}">
+            <img src="${esc(s.thumb)}" alt="" width="56" height="56" loading="lazy">
+            <span><strong>${esc(s.title)}</strong>${esc(s.artist)}${s.genre ? `, ${esc(s.genre)}` : ""}${s.year ? `, ${esc(s.year)}` : ""}</span>
+          </button></li>`).join("")}
+        </ul>`;
+    } catch (err) {
+      setDeck({ spinning: false, line: "The record skipped. Try again in a moment." });
+      listBox.innerHTML = `<p class="pick-empty">Song search didn't respond. Check your connection and try again.</p>`;
+    }
+  }
+
+  function drawSong() {
+    const { song, ranked, hits, index } = musicState;
+    const m = ranked[index];
+    const genre = hits[0];
+    const titleHits = hits.slice(1).filter(h => h.word !== song.year);
+    const extra = titleHits.length ? `, and the title brings ${esc(list([...new Set(titleHits.map(h => h.label))]))} to mind` : "";
+    const opener = `"${esc(song.title)}" sounds like ${esc(genre.label)}${extra}.`;
+    document.getElementById("song-match").innerHTML = `
+      ${pickCard(m, `${song.title}, pick ${index + 1} of ${Math.min(PICKS_SHOWN, ranked.length)}`, whyLine(m, hits.filter(h => h.word !== song.year), opener))}
+      <div class="pick-actions">
+        ${song.preview ? `<audio controls preload="none" src="${esc(song.preview)}" aria-label="30 second preview of ${esc(song.title)}"></audio>` : ""}
+        <button class="btn" data-act="song-next">Another perfume for this song</button>
+        <button class="text-link" data-act="song-new">Search another song</button>
+      </div>`;
+  }
+
+  async function pickSong(i) {
+    const song = musicState.songs[i];
+    if (!song) return;
+    const all = await loadPerfumes();
+    const hits = MUSIC.songClues(song);
+    Object.assign(musicState, { song, hits, ranked: MEMORY.rankScents(all, hits).slice(0, PICKS_SHOWN), index: 0 });
+    setDeck({ spinning: true, art: song.art, line: `Now spinning: <strong>${esc(song.title)}</strong> by ${esc(song.artist)}` });
+    document.getElementById("song-list").innerHTML = "";
+    drawSong();
+    const card = document.getElementById("song-match");
+    card.querySelector(".rx-name")?.focus({ preventScroll: true });
+    card.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  main.addEventListener("submit", e => {
+    const form = e.target.closest("[data-form]");
+    if (!form) return;
+    e.preventDefault();
+    if (form.dataset.form === "memory") findMemoryScent(form.querySelector("textarea").value);
+    if (form.dataset.form === "music") searchMusic(form.querySelector("input").value.trim());
+  });
+
+  main.addEventListener("click", e => {
+    const act = e.target.closest("[data-act]");
+    if (!act) return;
+    const a = act.dataset.act;
+    if (a === "memory-next") {
+      memoryState.index = (memoryState.index + 1) % memoryState.ranked.length;
+      drawMemory();
+      document.querySelector("#memory-result .rx-name")?.focus();
+    }
+    if (a === "memory-new") {
+      document.getElementById("memory-result").innerHTML = "";
+      const t = document.getElementById("memory-text");
+      t.value = "";
+      t.focus();
+    }
+    if (a === "pick-song") pickSong(Number(act.dataset.i));
+    if (a === "song-next") {
+      musicState.index = (musicState.index + 1) % musicState.ranked.length;
+      drawSong();
+      document.querySelector("#song-match .rx-name")?.focus();
+    }
+    if (a === "song-new") {
+      document.getElementById("song-match").innerHTML = "";
+      setDeck({ spinning: false, art: "", line: "Search a song to drop the needle." });
+      const input = document.getElementById("song");
+      input.value = "";
+      input.focus();
+    }
+  });
+
+  // The deck spins while the preview plays, too
+  main.addEventListener("play", e => { if (e.target.tagName === "AUDIO") setDeck({ spinning: true }); }, true);
 
   /* ---------- Results ---------- */
 
@@ -428,20 +643,19 @@
     }
     const top = matches.slice(0, 3);
     const runners = matches.slice(3, 5);
-    const memory = MEMORIES[answers.vibe];
+    const family = FAMILIES.find(f => f.key === answers.styles[0]) || FAMILIES[0];
     const styles = answers.styles.map(s => STYLE_WORDS[s]).join(" and ");
 
     return `
       <section class="result-hero">
         <div class="wrap">
           <div>
-            <p class="kicker">Your scent memory is</p>
-            <h1 tabindex="-1" id="result-title">${esc(memory.title)}</h1>
-            <p class="lede">${esc(memory.line)}</p>
-            <p class="smells">Smells like ${esc(memory.smells)}</p>
+            <p class="kicker">Your scent profile</p>
+            <h1 tabindex="-1" id="result-title">You lean ${styles}.</h1>
+            <p class="lede">${esc(top[0].perfume.name)} by ${esc(top[0].perfume.brand)} is your closest match. Here's what your answers added up to.</p>
             <p class="profile">You lean <strong>${styles}</strong> with a <strong>${VIBE_WORDS[answers.vibe]}</strong> mood. You'll wear it for <strong>${OCCASION_WORDS[answers.occasion]}</strong>, mostly in <strong>${answers.season}</strong>, with a <strong>${STRENGTH_WORDS[answers.strength]}</strong> trail and a budget of <strong>${PRICE_WORDS[answers.budget]}</strong>.</p>
           </div>
-          ${polaroid(memory.photo, memory.alt, memory.title.toLowerCase(), { tape: "pink tl" })}
+          ${polaroid(family.photo, family.alt, family.name.toLowerCase(), { tape: "pink tl" })}
         </div>
       </section>
 
@@ -463,7 +677,7 @@
             <p>Close runners-up. Spray them on a tester strip next time you're near a perfume counter.</p>
             <div class="more-actions">
               <button class="btn light" data-act="retake">Retake the quiz</button>
-              <a class="text-link" href="#/music">Coming soon: match by your music</a>
+              <a class="text-link" href="#/music">Match a song to a scent</a>
             </div>
           </div>
           <ul class="more-list">

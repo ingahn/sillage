@@ -132,6 +132,24 @@
       <path class="thin" d="M44 80 C52 76 62 78 70 74"/>
       ${sparkle(92, 40, 1)}`,
 
+    caramel: () => `
+      <path d="M38 48 C38 40 44 36 52 36 L72 36 C80 36 86 40 86 48 L86 70 C86 78 80 82 72 82 L52 82 C44 82 38 78 38 70 Z"/>
+      <path d="M38 52 L18 40 L22 59 L16 78 L38 66"/>
+      <path d="M86 52 L106 40 L102 59 L108 78 L86 66"/>
+      <path class="thin" d="M24 50 L36 56 M22 68 L36 62 M100 50 L88 56 M102 68 L88 62"/>
+      <path class="thin" d="M48 50 C56 46 66 54 76 48"/>
+      <path class="thin" d="M52 82 C52 90 56 92 56 98 C56 102 52 102 52 98 M68 82 C68 88 71 90 71 94"/>
+      ${dot(62, 106)}${sparkle(98, 24, .9)}`,
+
+    flacon: () => `
+      <path d="M50 22 L70 22 L70 36 L50 36 Z"/>
+      <path d="M54 36 L54 44 M66 36 L66 44"/>
+      <path d="M30 56 C30 48 36 44 44 44 L76 44 C84 44 90 48 90 56 L90 96 C90 104 84 108 76 108 L44 108 C36 108 30 104 30 96 Z"/>
+      <path class="thin" d="M42 64 L78 64 L78 92 L42 92 Z"/>
+      <path class="thin" d="M50 76 C56 70 64 82 70 76"/>
+      <path class="thin" d="M76 26 C84 22 92 24 98 20 M76 30 C86 30 94 32 102 30"/>
+      ${dot(104, 18, 1.2)}${dot(108, 28, 1.2)}`,
+
     sugar: () => `
       <path d="M44 70 C30 68 26 52 38 44 C36 30 54 22 62 30 C70 20 90 26 86 40 C98 44 96 64 82 66 C78 74 62 76 56 70 C52 74 46 74 44 70 Z"/>
       <path class="thin" d="M42 54 C50 47 58 56 66 48 C72 43 80 49 78 56"/>
@@ -448,7 +466,7 @@
     "sage": "herb", "rosemary": "herb", "mint": "herb",
     "vanilla": "vanilla", "bourbon vanilla": "vanilla",
     "tonka bean": "bean", "coffee": "bean", "cocoa": "bean",
-    "praline": "dessert", "salted caramel": "dessert", "brown sugar": "sugar", "spun sugar": "sugar", "cotton candy": "sugar", "whipped cream": "dessert", "marshmallow": "dessert",
+    "praline": "dessert", "caramel": "caramel", "salted caramel": "caramel", "toffee": "caramel", "brown sugar": "sugar", "black sugar": "sugar", "demerara sugar": "sugar", "cotton candy": "sugar", "whipped cream": "dessert", "marshmallow": "dessert",
     "black cherry": "cherry", "cherry liqueur": "cherry",
     "strawberry": "berry", "raspberry": "berry", "blackberry": "berry",
     "pear": "pear", "quince": "pear", "green apple": "apple",

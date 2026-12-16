@@ -263,40 +263,6 @@ function buildAnswers(picks) {
   return { answers, tally };
 }
 
-// Each result is a memory. One per vibe.
-const MEMORIES = {
-  clean: {
-    title: "Laundry Day", photo: "1778355204896-05310e4d51ab", alt: "Floral sheets drying on a clothesline in a green garden",
-    line: "Sheets snapping on a clothesline, a window cracked open, the first cold glass of water in the morning. Your scent is bright, clean and quietly unforgettable.",
-    smells: "bergamot, white musk, fresh air",
-  },
-  cozy: {
-    title: "Rainy Day Reading Nook", photo: "1789326602676-68c26fd4f642", alt: "An open book, a cup of coffee and a leafy plant",
-    line: "A heavy blanket, a mug going cold because the chapter got good, rain tapping on the glass. Your scent should feel like being home.",
-    smells: "tonka bean, cashmere woods, warm milk",
-  },
-  playful: {
-    title: "Ferris Wheel at Dusk", photo: "1658842565438-6d17e4cf8ca4", alt: "A ferris wheel against a pink and lilac sky",
-    line: "Cotton candy, string lights and the ride you begged everyone to get on. Your scent is bright, sweet and a little mischievous.",
-    smells: "pear, strawberry, spun sugar",
-  },
-  elegant: {
-    title: "Grand Hotel Lobby", photo: "1547961547-321889bff29e", alt: "A pink hotel facade framed by palm trees",
-    line: "Fresh flowers in a giant vase, cool marble underfoot and the hush of somewhere expensive. Your scent is polished and timeless.",
-    smells: "iris, jasmine, sandalwood",
-  },
-  bold: {
-    title: "Front Row", photo: "1757987074039-be966fa797e5", alt: "Pink and violet stage lights over a concert crowd",
-    line: "Bass in your chest, lights in your eyes and no voice left by the encore. Your scent should make an entrance and leave a long trail.",
-    smells: "pink pepper, amber, leather",
-  },
-  sexy: {
-    title: "After Midnight", photo: "1564047516960-8700bbf4babd", alt: "A neon sign glowing in a dark bar",
-    line: "A low-lit bar, a velvet booth and a conversation that runs past closing time. Your scent is warm, dark and magnetic.",
-    smells: "vanilla, incense, black cherry",
-  },
-};
-
 const VIBE_WORDS = { clean: "clean", cozy: "cozy", playful: "playful", elegant: "polished", bold: "bold", sexy: "magnetic" };
 
-if (typeof module !== "undefined") module.exports = { QUESTIONS, buildAnswers, MEMORIES };
+if (typeof module !== "undefined") module.exports = { QUESTIONS, buildAnswers };
