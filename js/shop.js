@@ -834,3 +834,5 @@ const SHOP = {
     ]
   }
 };
+
+export { SHOP };

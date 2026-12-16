@@ -122,3 +122,5 @@ const PROFILES = {
   "sabrina-sweet-tooth": { nick: "the candy shop", smells: "a chocolate-dipped marshmallow on a stick" },
   "eilish-no2": { nick: "the gray morning", smells: "palo santo smoke in a quiet room" },
 };
+
+export { PROFILES };

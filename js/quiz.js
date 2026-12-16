@@ -1,10 +1,10 @@
-// Sillage quiz: 16 oddly specific questions about moments, memories and smells.
+// Sillage quiz: 17 oddly specific questions about moments, memories and smells.
 // Every answer nudges the scores matcher.js understands:
 //   styles: fresh, floral, sweet, woody, warm-spicy
 //   vibe: clean, cozy, playful, elegant, bold, sexy (shown to visitors as "magnetic")
 //   occasion: everyday, work, date, event
 //   season: spring, summer, fall, winter
-// The last three questions set strength, budget and dislikes directly.
+// The last four questions set strength, budget, loved notes and dislikes directly.
 
 // Unsplash photo ids (free license), picked for their natural pinks and greens.
 const PHOTO = id => `https://images.unsplash.com/photo-${id}`;
@@ -43,7 +43,8 @@ const QUESTIONS = [
     question: "You walk into a candle shop. Which jar do you pick up first?",
     aside: "Be honest, you smell every single one anyway.",
     options: [
-      { label: "\"Clean Laundry\", the one everyone's parent owns", adds: { fresh: 3, clean: 2 } },
+      { label: "\"Clean Laundry\"", adds: { fresh: 3, clean: 2 } },
+      { label: "\"Grapefruit & Sea Salt\"", adds: { fresh: 2, playful: 2, summer: 1 } },
       { label: "\"Fig Tree in July\"", adds: { fresh: 1, woody: 2, summer: 1 } },
       { label: "\"Peony Market\"", adds: { floral: 3, elegant: 1 } },
       { label: "\"Burnt Sugar Crème Brûlée\"", adds: { sweet: 3, cozy: 1 } },
@@ -202,7 +203,33 @@ const QUESTIONS = [
       { label: "Under $60. I have rent.", value: "budget" },
       { label: "$60 to $130, for the right one", value: "mid" },
       { label: "$130 and up. Treat yourself.", value: "luxury" },
-      { label: "Honestly? It depends how much I love it.", value: "any" },
+      { label: "No limit. If it's the one, it's the one.", value: "any" },
+    ],
+  },
+  {
+    id: "likes", photo: "1541618335035-db88c53d3b3f", caption: "the good stuff", sets: "likes", multi: true,
+    alt: "Pink flowers and green leaves laid out on white paper",
+    question: "Which notes make you lean in for a second sniff?",
+    aside: "Pick as many as you want. We'll look for them first.",
+    options: [
+      { label: "Vanilla", value: "vanilla" },
+      { label: "Rose", value: "rose" },
+      { label: "Citrus", value: "citrus" },
+      { label: "Juicy fruit", value: "fruity" },
+      { label: "Sugary sweets", value: "sugary" },
+      { label: "Coffee", value: "coffee" },
+      { label: "Chocolate", value: "chocolate" },
+      { label: "Coconut", value: "coconut" },
+      { label: "White flowers", value: "whiteflower" },
+      { label: "Lavender", value: "lavender" },
+      { label: "Soft musk", value: "musk" },
+      { label: "Woods", value: "woody" },
+      { label: "Spice", value: "spicy" },
+      { label: "Tea", value: "tea" },
+      { label: "Sea air", value: "sea" },
+      { label: "Smoke and incense", value: "smoky" },
+      { label: "Leather", value: "leather" },
+      { label: "Surprise me", value: "none", exclusive: true },
     ],
   },
   {
@@ -219,8 +246,20 @@ const QUESTIONS = [
       { label: "Lavender", value: "lavender" },
       { label: "Patchouli", value: "patchouli" },
       { label: "Oud", value: "oud" },
-      { label: "Smoke", value: "smoky" },
+      { label: "Smoke and incense", value: "smoky" },
       { label: "Leather", value: "leather" },
+      { label: "Sugary sweets", value: "sugary" },
+      { label: "Coffee", value: "coffee" },
+      { label: "Chocolate", value: "chocolate" },
+      { label: "Fruity", value: "fruity" },
+      { label: "Heady white flowers", value: "whiteflower" },
+      { label: "Powdery", value: "powdery" },
+      { label: "Spice", value: "spicy" },
+      { label: "Tobacco", value: "tobacco" },
+      { label: "Boozy", value: "boozy" },
+      { label: "Milky", value: "milky" },
+      { label: "Green and herbal", value: "green" },
+      { label: "Heavy woods", value: "woody" },
       { label: "None, I love them all", value: "none", exclusive: true },
     ],
   },
@@ -237,13 +276,13 @@ const GROUPS = {
 // picks: { [questionId]: optionIndex | optionIndex[] }
 function buildAnswers(picks) {
   const tally = {};
-  const answers = { strength: "moderate", budget: "mid", dislikes: [] };
+  const answers = { strength: "moderate", budget: "mid", likes: [], dislikes: [] };
 
   QUESTIONS.forEach(q => {
     const pick = picks[q.id];
     if (pick === undefined) return;
-    if (q.sets === "dislikes") {
-      answers.dislikes = pick.map(i => q.options[i].value).filter(v => v !== "none");
+    if (q.multi) {
+      answers[q.sets] = pick.map(i => q.options[i].value).filter(v => v !== "none");
     } else if (q.sets) {
       answers[q.sets] = q.options[pick].value;
     } else {
@@ -265,4 +304,4 @@ function buildAnswers(picks) {
 
 const VIBE_WORDS = { clean: "clean", cozy: "cozy", playful: "playful", elegant: "polished", bold: "bold", sexy: "magnetic" };
 
-if (typeof module !== "undefined") module.exports = { QUESTIONS, buildAnswers };
+export { PHOTO, QUESTIONS, buildAnswers, VIBE_WORDS };

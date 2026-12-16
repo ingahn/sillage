@@ -10,7 +10,7 @@ A signature-scent finder website. Visitors take a short quiz about the moods, no
 
 ## Brand
 - Name: Sillage
-- Nadia has her own logo options and color palette. Put logo files in `assets/logos/` and use her palette rather than inventing one. Ask for the hex codes if they are not in this file yet.
+- Nadia has her own logo options and color palette. Put logo files in `public/assets/logos/` and use her palette rather than inventing one. Ask for the hex codes if they are not in this file yet.
 
 ## Core features (first version)
 1. Landing page that introduces Sillage
@@ -19,8 +19,11 @@ A signature-scent finder website. Visitors take a short quiz about the moods, no
 4. A browsable perfume list with filters by note family
 
 ## Tech
-- Keep it simple: plain HTML, CSS and JavaScript, no build step, so it can be hosted free (GitHub Pages or Netlify).
-- Perfume data lives in `data/perfumes.json`.
+- Plain HTML, CSS and JavaScript (ES modules), built with Vite. `npm run dev` for the dev server, `npm run build` for `dist/`.
+- Hosted free on GitHub Pages: `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
+- Static files referenced by path (logos, photos) live in `public/assets/`.
+- Perfume data lives in `data/perfumes.json`. After changing it, `js/profiles.js` or `js/scent-scales.js`, run `npm run profiles` to rebuild the scent profiles and embeddings, then `npm test`.
+- Describe a memory and Music match run fully in the browser with a small embedding model (Nadia's choice, Dec 16 2026): no server, no API key. See README for the pipeline.
 - Mobile-friendly and accessible.
 
 ## Writing style

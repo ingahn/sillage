@@ -1,0 +1,10 @@
+# Cloudflare Worker that hosts the memory analysis API (the site itself is on GitHub Pages).
+# Secrets are set with `npx wrangler secret put ANTHROPIC_API_KEY`, never in this file.
+name = "sillage-memory"
+main = "server/worker.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGINS = "https://ingahn.github.io"
+MEMORY_DAILY_MAX = "500"

@@ -31,7 +31,7 @@
 ## Where it runs
 
 - **Music match** uses it through `js/engine/app-adapter.js`. The adapter keeps the existing lens picker, result text (`js/compose-result.js`), explanations and on-device log working.
-- **Describe a memory** currently ranks with its own scorer (`pickThree` in `js/memory-scoring.js`) after Claude reads the memory. The engine is ready for it: `fromClaudeMemoryAnalysis` (`target.js`) turns that Claude reading into a target. Listed items keep their weight and confidence, and inferred items count 0.8 as much. The reading's `avoid` lists become penalties for that input only. To switch, call `recommend(fromClaudeMemoryAnalysis(vocab, analysis), catalog)` in place of `pickThree`.
+- **Describe a memory** uses it through `js/memory-match.js` after Claude reads the memory. `fromClaudeMemoryAnalysis` (`target.js`) turns the Claude reading into a target. Listed items keep their weight and confidence, inferred items count 0.8 as much, and items under 0.2 confidence are ignored. The reading's `avoid` lists become penalties for that input only. Pick 2 follows the feeling and pick 3 the setting (atmospheric, sensory and textural).
 - In both features, named smells (weight 0.8 and up) double the olfactory weight.
 
 ## Debugging

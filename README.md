@@ -1,11 +1,12 @@
 # Sillage
 
-A memory-based signature-scent finder. Answer 16 oddly specific questions (the candle you smell first, what's pressed in your old diary, your summer job at sixteen) and get three perfume matches by note family, mood, season and occasion.
+A memory-based signature-scent finder. Answer 17 oddly specific questions (the candle you smell first, what's pressed in your old diary, your summer job at sixteen) and get three perfume matches by note family, mood, season and occasion.
 
 Live site: https://ingahn.github.io/sillage/
 
 ## Files
-- `index.html`: page shell, header tabs and footer
+- `index.html`: page shell, header tabs and footer (Vite's entry page)
+- `vite.config.js`: Vite settings (relative paths so the site works on GitHub Pages)
 - `css/style.css`: styles (Color Palette #48)
 - `js/quiz.js`: quiz questions, photos, result memories and how each answer is scored
 - `js/matcher.js`: matching logic
@@ -16,16 +17,75 @@ Live site: https://ingahn.github.io/sillage/
 - `PHOTOS.md`: the list of site photos to replace, with file names and what to look for
 - `js/app.js`: tabs, quiz flow and results
 - `data/perfumes.json`: perfume data
-- `assets/logos/`: the lily logo at 512, 192 and 64 px (also the favicon)
+- `js/music.js`: song search through Apple's public iTunes Search API
+- `public/assets/logos/`: the lily logo at 512, 192 and 64 px (also the favicon)
+- `public/assets/photos/`: the site's own photos
+- `.github/workflows/deploy.yml`: builds the site and publishes it to GitHub Pages on every push to `main`
 
-## Run locally
-Serve the folder with any static server, for example:
+### Describe a memory
+Claude reads the memory as a whole story, and Sillage's own engine picks the perfumes.
+
+1. **Interpret** (`server/memory-analysis/`). A small server endpoint, `POST /api/analyze-memory`, sends the memory to Claude (`claude-opus-5-5`) with a dedicated system prompt (`prompt.js`) and a strict output schema (`js/memory-analysis-schema.js`). The reading covers the central event and why it matters, the main, secondary and conflicting feelings, before, during and after, the setting, weather, light and other senses, company, intensity, themes, what each detail means in context (central, atmosphere, destination, negated, figurative), what was said versus inferred with a confidence for each inference, and what would clash with the memory. It ends in a target profile in the same vocabulary as the fragrance database. Claude never sees perfume names or ids and never recommends one.
+2. **Validate.** The server and the browser both check the reading against the schema. Unknown fields, out-of-vocabulary terms and bad numbers are dropped, and a reading with no usable target is refused.
+3. **Match** (`js/memory-match.js`, the shared engine in `js/engine/`). The reading becomes an engine target (`fromClaudeMemoryAnalysis`): inferred items count less than stated ones, items under 20% confidence count for nothing, no single item can dominate, and anything not mentioned stays unknown. The engine scores the whole fragrance database and picks the closest match, the feeling and the setting. The optional "Read it for" lens shifts the weights.
+4. **Safety and privacy.** The memory is treated as data, never as instructions. The endpoint checks length and content type, limits requests per visitor and per day, and returns clear errors with a "Try again" button instead of a stand-in perfume. Memories are not stored, and the server logs only status, timing and length buckets.
+
+**Run it locally.** The dev server serves the endpoint. Sign in to the Claude API first:
 
 ```bash
-python3 -m http.server 8000
+ant auth login   # or set ANTHROPIC_API_KEY
 ```
 
-Then open http://localhost:8000.
+**Put it online.** GitHub Pages only serves static files, so the endpoint runs as a Cloudflare Worker (`server/worker.js`, `wrangler.toml`):
+
+```bash
+npx wrangler secret put ANTHROPIC_API_KEY
+```
+
+```bash
+npx wrangler deploy
+```
+
+Then set the repository variable `MEMORY_API_URL` to the Worker's `/api/analyze-memory` address so the deploy workflow builds the site against it.
+
+**Tests.** `npm test` covers the schema and validation, the endpoint (limits, errors, injection attempts, logging) and matching (context, negation, ambiguous feelings, the same word with different meanings). `npm run test:live` sends about 10 test memories to Claude and is billed to your account.
+
+### Music match
+It runs entirely in the visitor's browser. No API key, no server.
+
+1. **Read the input.** For songs, `js/audio-features.js` measures the 30 second preview (tempo, key and mode, energy, brightness, bass, texture, how it moves) and `js/analyze-song.js` turns that and the title into the same kind of profile. Lyrics and vocals are reported as missing, never guessed, and genre counts for 3% at most.
+2. **Score every perfume** (`js/scent-engine.js`): weighted similarity on emotions, sensory scales, textures, atmospheres, named notes and meaning. Weights for missing information move to the rest. Perfumes that sit close to everything are corrected down.
+3. **Keep the top 20, rerank** for secondary feelings and sensory fit, and **penalize contradictions** (a warm, sweet perfume for a cold, sad memory).
+4. **Pick three distinct perfumes**: the closest match, the feeling, and the setting. The same input always gives the same three.
+5. **Explain** (`js/explain.js`) using only each perfume's real notes and profile and the visitor's own words.
+
+**Interpretation lenses** (`js/interpretation.js`). Visitors can optionally choose what counts most. Memories: overall experience (the default), emotional experience, physical surroundings or artistic interpretation. Songs: overall experience, lyrical meaning (read from the title, since there are no lyrics), sonic atmosphere or emotional experience. A lens is a set of weight multipliers plus the two secondary readings to pick, never a list of perfumes. A lens that has nothing to lead with (no preview, a title with no meaning) says so and falls back.
+
+**The result** (`js/compose-result.js`): a title made from the visitor's own words, an interpretation of the whole experience, the best overall perfume and two distinct secondary picks, emotional and sensory tags, and an optional color palette. Each perfume shows three things kept apart: our reading (framed as interpretation), the facts (listed notes, accords and strength from the database) and why we chose it (in words, never as an accuracy score).
+
+**Feedback.** "Did this interpretation capture what you meant?" asks about the feeling, the atmosphere and the story or meaning. Answers stay in this browser. Once an aspect has at least 3 answers, misses raise the matching weights for later runs, by 25% at most. Type `SILLAGE_EVAL()` in the console for capture counts by kind, lens and aspect.
+
+Every run is logged in the browser (`js/match-log.js`; type `SILLAGE_LOG()` in the console), including the 20 candidate scores, missing information, pick frequency and the "Does this capture it?" feedback.
+
+### The fragrance profiles
+- `js/scent-scales.js`: the shared 0 to 1 scales and what each note family brings
+- `scripts/build-scent-profiles.mjs`: builds `data/scent-profiles.json` (facts kept apart from Sillage's editorial reading), `data/scent-embeddings.json` and `data/semantic-anchors.json`. Run `npm run profiles` after changing `data/perfumes.json`, `js/profiles.js` or the scales. Hand corrections go in `data/profile-overrides.json`.
+- `tests/scent-engine.test.mjs`: same-genre songs with opposite moods, memories with the same words and different meanings, ambiguous, instrumental and emotionally complex inputs. Run `npm test`.
+
+## Run locally
+Sillage is built with [Vite](https://vite.dev). Install the tools once:
+
+```bash
+npm install
+```
+
+Start the dev server (it reloads as you edit):
+
+```bash
+npm run dev
+```
+
+Then open http://localhost:5173. To make the production build in `dist/`, run `npm run build`.
 
 ## Credits
 Inspired by the internet's nosiest fragrance quizzes and classic personality quizzes. Photos from Unsplash.

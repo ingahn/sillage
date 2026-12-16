@@ -1,0 +1,695 @@
+{
+  "schemaVersion": "1.0.0",
+  "vocabularyVersion": "2.0.0",
+  "about": "Experiential fragrance profiles, keyed by the stable ids in data/perfumes.json. The official block mirrors data/fragrances.json (facts and their verification status) and is checked by scripts/validate-profiles.mjs. Everything under interpretation is Sillage's subjective reading, scored with data/scent-vocabulary.json. null means unknown or not yet evaluated; 0 means evaluated and absent. Fragrances not listed here are pending.",
+  "batches": {
+    "experiential-01": { "createdAt": "2026-12-16", "description": "First 20 fragrances, chosen as near-twin pairs that the legacy tags and the v1 profiles score as very similar, to test whether the new dimensions separate them.", "ids": ["glossier-you", "phlur-missing-person", "jhag-not-a-perfume", "lelabo-another-13", "ysl-black-opium", "ch-good-girl", "ag-cloud", "dedcool-mochi-milk", "kayali-vanilla-28", "nest-madagascar-vanilla", "dsd-debaser", "diptyque-philosykos", "diptyque-eau-papier", "lelabo-matcha-26", "dior-miss-dior", "pdm-delina", "jm-wood-sage", "armani-adg", "lelabo-santal-33", "tf-oud-wood"] }
+  },
+  "profiles": {
+    "glossier-you": {
+      "id": "glossier-you",
+      "name": "Glossier You",
+      "brand": "Glossier",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Glossier", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Glossier You", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["iris", "pink pepper", "ambrette", "ambrox"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://glossier.com/products/glossier-you", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0, "nostalgia": 0.1, "grief": 0, "vulnerability": 0.1, "intimacy": 0.4, "tenderness": 0.3, "desire": 0.25, "confidence": 0.35, "rebellion": 0, "mystery": 0.15, "detachment": 0.1, "alienation": 0, "comfort": 0.55, "familiarity": 0.6, "serenity": 0.45, "euphoria": 0, "playfulness": 0.15, "innocence": 0.2, "hope": 0.2, "acceptance": 0.3, "introspection": 0.2, "freedom": 0.15, "obsession": 0.05, "unease": 0 },
+        "sensory": { "sweetness": 0.15, "warmth": 0.5, "freshness": 0.25, "woodiness": 0.25, "earthiness": 0, "mineral": 0.1, "metallic": 0.05, "aquatic": 0, "greenness": 0, "smokiness": 0, "powderiness": 0.45, "creaminess": 0.2, "muskiness": 0.8, "florality": 0.15, "fruitiness": 0, "spiciness": 0.25, "saltiness": 0.15, "leatheriness": 0, "resinous": 0.1, "bitterness": 0, "gourmand": 0 },
+        "atmospheric": { "urban": 0.5, "natural": 0, "domestic": 0.35, "industrial": 0, "coastal": 0, "nocturnal": 0, "sunlit": 0.25, "rainy": 0, "overcast": 0.1, "intimate": 0.5, "isolated": 0, "ethereal": 0.15, "dreamlike": 0, "cinematic": 0, "opulent": 0, "minimalist": 0.8, "enclosed": 0.2, "expansive": 0.1 },
+        "texture": { "airy": 0.45, "dense": 0.1, "transparent": 0.65, "sharp": 0.15, "soft": 0.75, "velvety": 0.1, "dusty": 0.35, "crisp": 0.1, "humid": 0.1, "dry": 0.35, "smooth": 0.6, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0, "coming-of-age": 0.35, "unrequited-love": 0, "romantic-intimacy": 0.25, "loss": 0, "reinvention": 0.3, "self-discovery": 0.6, "escape": 0, "freedom": 0.15, "homecoming": 0.15, "alienation": 0, "transience": 0, "closure": 0, "renewal": 0.25, "anticipation": 0.2 },
+        "semantic": { "summary": "Your own skin, edited: a warm musk with a dusting of iris powder and a single prick of pink pepper. It is about being comfortably yourself, not about anyone else.", "emotionalIdentity": "Understated individuality. Self-possessed and present tense, with no backstory and no ache. The confidence of someone who does not need to be noticed but is.", "sensoryTexture": "Soft ambrette and ambrox musk, faintly salty and warm, with a matte iris powder and a quick spark of pepper at the start. Sheer and close, smooth rather than fluffy.", "atmosphere": "Daylight, a clean apartment, a walk to a coffee shop. Minimal rooms with white walls and good light.", "artisticAssociations": "Pale pink minimalist product photography, a no-makeup makeup look, a bare-faced portrait in natural light." },
+        "distinctFrom": [
+          { "id": "phlur-missing-person", "difference": "Both are soft clean musks, but You is about the wearer's own presence (self-discovery 0.6, familiarity 0.6) while Missing Person is about someone absent (longing 0.9, emotional aftermath 0.85). You adds iris powder and pepper; Missing Person is softer, more humid and more enclosed." },
+          { "id": "jhag-not-a-perfume", "difference": "Not a Perfume is a single salty-woody note with almost no warmth or powder; You is warmer, softer and more cosmetic (powderiness 0.45 against 0)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.5, "sensory": 0.6, "atmospheric": 0.5, "texture": 0.55, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "phlur-missing-person": {
+      "id": "phlur-missing-person",
+      "name": "Missing Person",
+      "brand": "Phlur",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Phlur", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Missing Person", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["bergamot", "jasmine", "white musk"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://phlur.com/products/missing-person-50ml", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.55, "longing": 0.9, "nostalgia": 0.65, "grief": 0.35, "vulnerability": 0.6, "intimacy": 0.8, "tenderness": 0.7, "desire": 0.2, "confidence": 0, "rebellion": 0, "mystery": 0.1, "detachment": 0, "alienation": 0.05, "comfort": 0.65, "familiarity": 0.75, "serenity": 0.2, "euphoria": 0, "playfulness": 0, "innocence": 0.15, "hope": 0.1, "acceptance": 0.25, "introspection": 0.45, "freedom": 0, "obsession": 0.35, "unease": 0.05 },
+        "sensory": { "sweetness": 0.15, "warmth": 0.45, "freshness": 0.3, "woodiness": 0.05, "earthiness": 0, "mineral": 0, "metallic": 0, "aquatic": 0.05, "greenness": 0, "smokiness": 0, "powderiness": 0.25, "creaminess": 0.25, "muskiness": 0.9, "florality": 0.25, "fruitiness": 0.05, "spiciness": 0, "saltiness": 0.1, "leatheriness": 0, "resinous": 0, "bitterness": 0, "gourmand": 0 },
+        "atmospheric": { "urban": 0.1, "natural": 0, "domestic": 0.7, "industrial": 0, "coastal": 0, "nocturnal": 0.3, "sunlit": 0.1, "rainy": 0.2, "overcast": 0.35, "intimate": 0.9, "isolated": 0.35, "ethereal": 0.3, "dreamlike": 0.35, "cinematic": 0.3, "opulent": 0, "minimalist": 0.55, "enclosed": 0.5, "expansive": 0 },
+        "texture": { "airy": 0.35, "dense": 0.1, "transparent": 0.55, "sharp": 0, "soft": 0.9, "velvety": 0.2, "dusty": 0.1, "crisp": 0.05, "humid": 0.25, "dry": 0.1, "smooth": 0.7, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0.85, "childhood-nostalgia": 0.05, "coming-of-age": 0.05, "unrequited-love": 0.5, "romantic-intimacy": 0.6, "loss": 0.65, "reinvention": 0, "self-discovery": 0, "escape": 0, "freedom": 0, "homecoming": 0.35, "alienation": 0, "transience": 0.45, "closure": 0.3, "renewal": 0, "anticipation": 0 },
+        "semantic": { "summary": "The smell of someone who is no longer in the room: a warm white musk that reads like skin left behind on a pillow or a borrowed shirt.", "emotionalIdentity": "Lingering intimacy and emotional absence. Tender, exposed and a little stuck, like holding onto something after it has gone.", "sensoryTexture": "A soft, slightly humid white musk with a sheer jasmine glow and a brief bergamot opening. Pillowy, no edges, more skin than perfume.", "atmosphere": "An unmade bed on a gray morning, a closed bedroom door, the inside of a hug remembered later.", "artisticAssociations": "A slow indie ballad played alone, a film scene that holds on an empty side of the bed, a faded photo kept in a wallet." },
+        "distinctFrom": [
+          { "id": "glossier-you", "difference": "You is about the wearer being present and at ease; Missing Person is about someone else being missing. It scores far higher on longing, grief, vulnerability and emotional aftermath, and lower on confidence and self-discovery." },
+          { "id": "lelabo-another-13", "difference": "Another 13 is a cool, urban, magnetic musk (detachment 0.55, mystery 0.6); Missing Person is warm, domestic and openly tender (detachment 0, tenderness 0.7)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.5,
+        "byGroup": { "emotional": 0.55, "sensory": 0.5, "atmospheric": 0.45, "texture": 0.5, "narrative": 0.5 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "jhag-not-a-perfume": {
+      "id": "jhag-not-a-perfume",
+      "name": "Not a Perfume",
+      "brand": "Juliette Has a Gun",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Juliette Has a Gun", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Not a Perfume", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["ambroxan"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://us.juliettehasagun.com/products/not-a-perfume-parfum", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0, "nostalgia": 0, "grief": 0, "vulnerability": 0.05, "intimacy": 0.25, "tenderness": 0.1, "desire": 0.15, "confidence": 0.4, "rebellion": 0.3, "mystery": 0.25, "detachment": 0.55, "alienation": 0.1, "comfort": 0.3, "familiarity": 0.3, "serenity": 0.4, "euphoria": 0, "playfulness": 0.1, "innocence": 0.1, "hope": 0.1, "acceptance": 0.2, "introspection": 0.2, "freedom": 0.4, "obsession": 0.15, "unease": 0 },
+        "sensory": { "sweetness": 0.05, "warmth": 0.35, "freshness": 0.35, "woodiness": 0.45, "earthiness": 0, "mineral": 0.35, "metallic": 0.1, "aquatic": 0.15, "greenness": 0, "smokiness": 0, "powderiness": 0, "creaminess": 0.05, "muskiness": 0.6, "florality": 0, "fruitiness": 0, "spiciness": 0, "saltiness": 0.45, "leatheriness": 0, "resinous": 0.15, "bitterness": 0, "gourmand": 0 },
+        "atmospheric": { "urban": 0.45, "natural": 0.05, "domestic": 0.15, "industrial": 0.25, "coastal": 0.3, "nocturnal": 0, "sunlit": 0.35, "rainy": 0, "overcast": 0.1, "intimate": 0.35, "isolated": 0.2, "ethereal": 0.3, "dreamlike": 0, "cinematic": 0, "opulent": 0, "minimalist": 0.95, "enclosed": 0, "expansive": 0.35 },
+        "texture": { "airy": 0.6, "dense": 0, "transparent": 0.85, "sharp": 0.1, "soft": 0.4, "velvety": 0, "dusty": 0, "crisp": 0.35, "humid": 0, "dry": 0.5, "smooth": 0.65, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0, "coming-of-age": 0.15, "unrequited-love": 0, "romantic-intimacy": 0.15, "loss": 0, "reinvention": 0.45, "self-discovery": 0.45, "escape": 0.1, "freedom": 0.35, "homecoming": 0, "alienation": 0.1, "transience": 0.1, "closure": 0, "renewal": 0.35, "anticipation": 0.1 },
+        "semantic": { "summary": "One salty, woody, skin-warm molecule and nothing else. A deliberate refusal of perfume as decoration.", "emotionalIdentity": "Cool, unbothered and slightly contrarian. Detached in a relaxed way, for someone who wants to smell good without announcing a mood.", "sensoryTexture": "Clear, dry, faintly salty ambroxan that reads as clean wood and sun-warmed skin. Glassy and transparent, with no sweetness, flowers or powder.", "atmosphere": "A white gallery, a concrete loft with big windows, a bright day with sea air somewhere nearby.", "artisticAssociations": "Minimalist sculpture, a single line drawing, Scandinavian design, an album with one word on a white cover." },
+        "distinctFrom": [
+          { "id": "glossier-you", "difference": "You adds iris powder, pepper and warmth around the musk; Not a Perfume is drier, saltier and more transparent, with detachment 0.55 against 0.1." },
+          { "id": "lelabo-another-13", "difference": "Another 13 has a mossy, magnetic, nocturnal pull (desire 0.55, mystery 0.6); Not a Perfume is daylight-bright and emotionally neutral." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.5,
+        "byGroup": { "emotional": 0.45, "sensory": 0.55, "atmospheric": 0.45, "texture": 0.55, "narrative": 0.35 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "lelabo-another-13": {
+      "id": "lelabo-another-13",
+      "name": "Another 13",
+      "brand": "Le Labo",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Le Labo", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Another 13", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["ambrette", "iso e super", "moss", "musk", "ambroxan"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.lelabofragrances.com/another-13.html", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.05, "longing": 0.1, "nostalgia": 0, "grief": 0, "vulnerability": 0.05, "intimacy": 0.5, "tenderness": 0.1, "desire": 0.55, "confidence": 0.6, "rebellion": 0.2, "mystery": 0.6, "detachment": 0.55, "alienation": 0.2, "comfort": 0.2, "familiarity": 0.15, "serenity": 0.2, "euphoria": 0, "playfulness": 0, "innocence": 0, "hope": 0, "acceptance": 0.1, "introspection": 0.3, "freedom": 0.15, "obsession": 0.45, "unease": 0.15 },
+        "sensory": { "sweetness": 0.05, "warmth": 0.4, "freshness": 0.25, "woodiness": 0.45, "earthiness": 0.2, "mineral": 0.3, "metallic": null, "aquatic": 0.05, "greenness": 0.1, "smokiness": 0, "powderiness": 0.05, "creaminess": 0.1, "muskiness": 0.85, "florality": 0, "fruitiness": 0.05, "spiciness": 0, "saltiness": 0.3, "leatheriness": 0.05, "resinous": 0.1, "bitterness": 0.05, "gourmand": 0 },
+        "atmospheric": { "urban": 0.75, "natural": 0.05, "domestic": 0.1, "industrial": 0.45, "coastal": 0.05, "nocturnal": 0.35, "sunlit": 0, "rainy": 0.05, "overcast": 0.2, "intimate": 0.55, "isolated": 0.2, "ethereal": 0.15, "dreamlike": 0.1, "cinematic": 0.3, "opulent": 0, "minimalist": 0.85, "enclosed": 0.25, "expansive": 0.1 },
+        "texture": { "airy": 0.4, "dense": 0.15, "transparent": 0.6, "sharp": 0.2, "soft": 0.35, "velvety": 0.1, "dusty": 0.05, "crisp": 0.2, "humid": 0.1, "dry": 0.4, "smooth": 0.6, "rough": 0.1 },
+        "narrative": { "emotional-aftermath": 0.2, "childhood-nostalgia": 0, "coming-of-age": 0.1, "unrequited-love": 0.15, "romantic-intimacy": 0.45, "loss": 0, "reinvention": 0.4, "self-discovery": 0.35, "escape": 0.05, "freedom": 0.15, "homecoming": 0, "alienation": 0.25, "transience": 0.2, "closure": 0, "renewal": 0.1, "anticipation": 0.3 },
+        "semantic": { "summary": "A cool, magnetic skin musk with a faint mossy shadow. It smells less like perfume than like a stranger you keep standing near.", "emotionalIdentity": "Detached but drawing you in. Confident, private and a little hard to read, with an undertow of desire and fixation.", "sensoryTexture": "Ambroxan, musk and a thread of moss: salty-woody, slightly animal-warm, transparent but persistent. Smooth surface with a faint rasp underneath.", "atmosphere": "Downtown at dusk, a gallery opening, a converted warehouse, a stairwell in a city apartment block.", "artisticAssociations": "Black and white street photography, a monochrome fashion editorial, minimal techno in a small room." },
+        "distinctFrom": [
+          { "id": "jhag-not-a-perfume", "difference": "Both are built around ambroxan, but Another 13 adds moss and a denser musk. It is more nocturnal, more urban and more charged (desire 0.55, obsession 0.45 against 0.15 and 0.15)." },
+          { "id": "phlur-missing-person", "difference": "Missing Person is warm, domestic and openly sad; Another 13 is cool and composed, with mystery and detachment where Missing Person has longing and tenderness." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.5, "sensory": 0.55, "atmospheric": 0.5, "texture": 0.5, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0", "nulls": "metallic left unknown: some wearers describe a cold metallic edge, others do not, and it was not smelled for this rating." },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "ysl-black-opium": {
+      "id": "ysl-black-opium",
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Yves Saint Laurent", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Black Opium", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["coffee", "vanilla", "white flowers"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.1, "nostalgia": 0.05, "grief": 0, "vulnerability": 0.05, "intimacy": 0.3, "tenderness": 0.05, "desire": 0.7, "confidence": 0.75, "rebellion": 0.45, "mystery": 0.35, "detachment": 0, "alienation": 0, "comfort": 0.2, "familiarity": 0.25, "serenity": 0, "euphoria": 0.7, "playfulness": 0.4, "innocence": 0, "hope": 0.1, "acceptance": 0, "introspection": 0, "freedom": 0.35, "obsession": 0.3, "unease": 0.1 },
+        "sensory": { "sweetness": 0.8, "warmth": 0.65, "freshness": 0.1, "woodiness": 0.15, "earthiness": 0.05, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0, "smokiness": 0.05, "powderiness": 0.1, "creaminess": 0.25, "muskiness": 0.2, "florality": 0.3, "fruitiness": 0.1, "spiciness": 0.1, "saltiness": 0, "leatheriness": 0, "resinous": 0.1, "bitterness": 0.45, "gourmand": 0.8 },
+        "atmospheric": { "urban": 0.65, "natural": 0, "domestic": 0, "industrial": 0.1, "coastal": 0, "nocturnal": 0.95, "sunlit": 0, "rainy": 0.05, "overcast": 0, "intimate": 0.3, "isolated": 0, "ethereal": 0, "dreamlike": 0.1, "cinematic": 0.45, "opulent": 0.4, "minimalist": 0, "enclosed": 0.35, "expansive": 0 },
+        "texture": { "airy": 0.05, "dense": 0.7, "transparent": 0.05, "sharp": 0.2, "soft": 0.2, "velvety": 0.45, "dusty": 0, "crisp": 0.05, "humid": 0.2, "dry": 0.1, "smooth": 0.55, "rough": 0.1 },
+        "narrative": { "emotional-aftermath": 0.15, "childhood-nostalgia": 0, "coming-of-age": 0.4, "unrequited-love": 0, "romantic-intimacy": 0.25, "loss": 0, "reinvention": 0.3, "self-discovery": 0.25, "escape": 0.35, "freedom": 0.4, "homecoming": 0, "alienation": 0, "transience": 0.3, "closure": 0, "renewal": 0, "anticipation": 0.65 },
+        "semantic": { "summary": "Sweet black coffee and vanilla with a flash of white flowers, built for the hours after midnight. A rush more than a romance.", "emotionalIdentity": "Euphoric and a little reckless: the high of a great night out with friends, confident and loud, with a rock and roll edge.", "sensoryTexture": "Bitter espresso cut with sugar and vanilla, a brief white-floral sparkle, then a dense, sweet, slightly bitter trail.", "atmosphere": "A crowded bar, a dance floor, a taxi at 2am, city lights through a wet window.", "artisticAssociations": "Glitter on black leather, a music video shot in neon, an espresso martini on a mirrored table." },
+        "distinctFrom": [
+          { "id": "ch-good-girl", "difference": "Both are dark sweet evening scents. Black Opium is the coffee-led rush of a night out (euphoria 0.7, rebellion 0.45, bitterness 0.45); Good Girl is a floral seduction scene (florality 0.65, desire 0.85, cinematic 0.75, velvety 0.75)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.6,
+        "byGroup": { "emotional": 0.55, "sensory": 0.65, "atmospheric": 0.6, "texture": 0.55, "narrative": 0.45 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "ch-good-girl": {
+      "id": "ch-good-girl",
+      "name": "Good Girl",
+      "brand": "Carolina Herrera",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Carolina Herrera", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Good Girl", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["tuberose", "jasmine", "tonka bean", "cocoa", "coffee"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.05, "longing": 0.15, "nostalgia": 0, "grief": 0, "vulnerability": 0, "intimacy": 0.45, "tenderness": 0.05, "desire": 0.85, "confidence": 0.85, "rebellion": 0.25, "mystery": 0.55, "detachment": 0.1, "alienation": 0, "comfort": 0.15, "familiarity": 0.15, "serenity": 0, "euphoria": 0.35, "playfulness": 0.2, "innocence": 0, "hope": 0, "acceptance": 0, "introspection": 0, "freedom": 0.15, "obsession": 0.45, "unease": 0.15 },
+        "sensory": { "sweetness": 0.7, "warmth": 0.7, "freshness": 0.05, "woodiness": 0.15, "earthiness": 0.05, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0, "smokiness": 0.05, "powderiness": 0.15, "creaminess": 0.35, "muskiness": 0.15, "florality": 0.65, "fruitiness": 0, "spiciness": 0.1, "saltiness": 0, "leatheriness": 0, "resinous": 0.15, "bitterness": 0.3, "gourmand": 0.6 },
+        "atmospheric": { "urban": 0.45, "natural": 0, "domestic": 0, "industrial": 0, "coastal": 0, "nocturnal": 0.85, "sunlit": 0, "rainy": 0, "overcast": 0, "intimate": 0.5, "isolated": 0, "ethereal": 0, "dreamlike": 0.1, "cinematic": 0.75, "opulent": 0.65, "minimalist": 0, "enclosed": 0.4, "expansive": 0 },
+        "texture": { "airy": 0, "dense": 0.8, "transparent": 0, "sharp": 0.1, "soft": 0.25, "velvety": 0.75, "dusty": 0.05, "crisp": 0, "humid": 0.3, "dry": 0.05, "smooth": 0.6, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0.1, "childhood-nostalgia": 0, "coming-of-age": 0.2, "unrequited-love": 0.1, "romantic-intimacy": 0.6, "loss": 0, "reinvention": 0.45, "self-discovery": 0.2, "escape": 0.1, "freedom": 0.15, "homecoming": 0, "alienation": 0, "transience": 0.1, "closure": 0, "renewal": 0, "anticipation": 0.6 },
+        "semantic": { "summary": "Heady tuberose and jasmine poured over tonka, cocoa and coffee. A femme fatale entrance, sweet and dark at once.", "emotionalIdentity": "Seductive power with a theatrical streak. Self-assured, deliberate and a little dangerous, more about being looked at than about letting loose.", "sensoryTexture": "Creamy white flowers over a dense, sweet base of tonka and cocoa with a bitter roasted edge. Plush and velvety, heavy in the air.", "atmosphere": "A late dinner, a hotel bar, a red-lit room, the moment someone walks in.", "artisticAssociations": "Film noir glamour, a stiletto silhouette, a velvet dress in a black and gold set." },
+        "distinctFrom": [
+          { "id": "ysl-black-opium", "difference": "Black Opium is a bitter-sweet coffee rush that wants to dance; Good Girl is a floral, velvety seduction that wants to be watched. Good Girl leads on florality, desire and cinematic drama; Black Opium on euphoria, rebellion and bitterness." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.55, "sensory": 0.6, "atmospheric": 0.55, "texture": 0.55, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "ag-cloud": {
+      "id": "ag-cloud",
+      "name": "Cloud",
+      "brand": "Ariana Grande",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Ariana Grande", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Cloud", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["lavender", "pear", "whipped cream", "praline", "coconut", "musk"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://arianagrandefragrances.com/products/cloud", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.3, "grief": 0, "vulnerability": 0.15, "intimacy": 0.15, "tenderness": 0.45, "desire": 0.1, "confidence": 0.15, "rebellion": 0, "mystery": 0, "detachment": 0, "alienation": 0, "comfort": 0.75, "familiarity": 0.45, "serenity": 0.35, "euphoria": 0.35, "playfulness": 0.7, "innocence": 0.7, "hope": 0.45, "acceptance": 0.05, "introspection": 0.05, "freedom": 0.2, "obsession": 0.1, "unease": 0 },
+        "sensory": { "sweetness": 0.8, "warmth": 0.45, "freshness": 0.2, "woodiness": 0.05, "earthiness": 0, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0.05, "smokiness": 0, "powderiness": 0.2, "creaminess": 0.65, "muskiness": 0.45, "florality": 0.15, "fruitiness": 0.2, "spiciness": 0, "saltiness": 0.05, "leatheriness": 0, "resinous": 0, "bitterness": 0, "gourmand": 0.75 },
+        "atmospheric": { "urban": 0.1, "natural": 0, "domestic": 0.5, "industrial": 0, "coastal": 0.05, "nocturnal": 0.05, "sunlit": 0.35, "rainy": 0, "overcast": 0.05, "intimate": 0.3, "isolated": 0, "ethereal": 0.6, "dreamlike": 0.8, "cinematic": 0.1, "opulent": 0.05, "minimalist": 0.1, "enclosed": 0.2, "expansive": 0.25 },
+        "texture": { "airy": 0.6, "dense": 0.35, "transparent": 0.15, "sharp": 0, "soft": 0.9, "velvety": 0.3, "dusty": 0.05, "crisp": 0, "humid": 0.15, "dry": 0.05, "smooth": 0.65, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0.45, "coming-of-age": 0.45, "unrequited-love": 0.05, "romantic-intimacy": 0.1, "loss": 0, "reinvention": 0.05, "self-discovery": 0.2, "escape": 0.4, "freedom": 0.15, "homecoming": 0.15, "alienation": 0, "transience": 0.1, "closure": 0, "renewal": 0.15, "anticipation": 0.25 },
+        "semantic": { "summary": "Whipped cream, praline and a breath of lavender, sweet but strangely weightless. A pastel daydream rather than a dessert.", "emotionalIdentity": "Innocent, hopeful and soft. Comfort with its head in the clouds: teenage bedroom optimism and gentle play.", "sensoryTexture": "Fluffy, creamy sweetness lifted by lavender and pear, with a soft musk that keeps it airy instead of sticky.", "atmosphere": "A sunlit bedroom with pastel walls, a sky full of soft clouds, a slow weekend morning.", "artisticAssociations": "Soft-focus pastel photography, dreamy pop with stacked vocals, a lilac sky at sunset." },
+        "distinctFrom": [
+          { "id": "dedcool-mochi-milk", "difference": "Both are soft milky gourmands. Cloud floats (ethereal 0.6, dreamlike 0.8, airy 0.6, innocence 0.7); Mochi Milk is chewier and more grounded, an everyday city treat (urban 0.55, creaminess 0.75, fruitiness 0.35)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.5, "sensory": 0.6, "atmospheric": 0.5, "texture": 0.55, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "dedcool-mochi-milk": {
+      "id": "dedcool-mochi-milk",
+      "name": "Mochi Milk",
+      "brand": "DedCool",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "DedCool", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Mochi Milk", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["marshmallow", "peach", "rice milk", "vanilla", "sandalwood"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://ministryofscent.com/products/mochi-milk", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0, "nostalgia": 0.35, "grief": 0, "vulnerability": 0.1, "intimacy": 0.1, "tenderness": 0.35, "desire": 0.05, "confidence": 0.1, "rebellion": 0, "mystery": 0, "detachment": 0, "alienation": 0, "comfort": 0.65, "familiarity": 0.55, "serenity": 0.3, "euphoria": 0.25, "playfulness": 0.8, "innocence": 0.55, "hope": 0.3, "acceptance": 0.05, "introspection": 0, "freedom": 0.1, "obsession": 0.1, "unease": 0 },
+        "sensory": { "sweetness": 0.65, "warmth": 0.35, "freshness": 0.15, "woodiness": 0.2, "earthiness": 0, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0, "smokiness": 0, "powderiness": null, "creaminess": 0.75, "muskiness": 0.3, "florality": 0.05, "fruitiness": 0.35, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0, "bitterness": 0, "gourmand": 0.7 },
+        "atmospheric": { "urban": 0.55, "natural": 0, "domestic": 0.35, "industrial": 0, "coastal": 0, "nocturnal": 0, "sunlit": 0.4, "rainy": 0, "overcast": 0, "intimate": 0.15, "isolated": 0, "ethereal": 0.15, "dreamlike": 0.3, "cinematic": 0.1, "opulent": 0, "minimalist": 0.25, "enclosed": 0.15, "expansive": 0.1 },
+        "texture": { "airy": 0.3, "dense": 0.45, "transparent": 0.15, "sharp": 0, "soft": 0.85, "velvety": 0.25, "dusty": 0.1, "crisp": 0, "humid": 0.3, "dry": 0, "smooth": 0.6, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0.55, "coming-of-age": 0.3, "unrequited-love": 0, "romantic-intimacy": 0.05, "loss": 0, "reinvention": 0, "self-discovery": 0.1, "escape": 0.2, "freedom": 0.1, "homecoming": 0.25, "alienation": 0, "transience": 0.15, "closure": 0, "renewal": 0.1, "anticipation": 0.15 },
+        "semantic": { "summary": "Marshmallow, rice milk and a little peach over soft sandalwood. Chewy and sweet, like a pastel mochi bought on the way home.", "emotionalIdentity": "Playful, familiar comfort. A small everyday treat that makes you feel like a kid with pocket money.", "sensoryTexture": "Milky and rounded, with a soft fruit note and a gentle wood base. Thicker and chewier than airy gourmands.", "atmosphere": "A bright corner shop, a boba line on a sunny afternoon, a cozy apartment after errands.", "artisticAssociations": "Kawaii stationery, pastel city snapshots on film, a lo-fi playlist with cartoon cover art." },
+        "distinctFrom": [
+          { "id": "ag-cloud", "difference": "Cloud is dreamy and ethereal, almost weightless; Mochi Milk is a tactile, everyday city treat: more playful (0.8), more urban (0.55 against 0.1), denser and fruitier, much less dreamlike." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.4,
+        "byGroup": { "emotional": 0.4, "sensory": 0.45, "atmospheric": 0.35, "texture": 0.4, "narrative": 0.3 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0", "nulls": "powderiness left unknown: rice notes can read as powdery or as milky, and this one was not smelled." },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "kayali-vanilla-28": {
+      "id": "kayali-vanilla-28",
+      "name": "Vanilla 28",
+      "brand": "Kayali",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Kayali", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Vanilla 28", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["vanilla", "brown sugar", "tonka bean", "amber"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://us.kayali.com/products/vanilla-28", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.15, "nostalgia": 0.35, "grief": 0, "vulnerability": 0.05, "intimacy": 0.5, "tenderness": 0.3, "desire": 0.55, "confidence": 0.45, "rebellion": 0, "mystery": 0.05, "detachment": 0, "alienation": 0, "comfort": 0.9, "familiarity": 0.6, "serenity": 0.25, "euphoria": 0.15, "playfulness": 0.2, "innocence": 0.1, "hope": 0.05, "acceptance": 0.15, "introspection": 0.05, "freedom": 0, "obsession": 0.3, "unease": 0 },
+        "sensory": { "sweetness": 0.9, "warmth": 0.85, "freshness": 0, "woodiness": 0.05, "earthiness": 0, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0, "smokiness": 0, "powderiness": 0.05, "creaminess": 0.35, "muskiness": 0.15, "florality": 0, "fruitiness": 0, "spiciness": 0.05, "saltiness": 0, "leatheriness": 0, "resinous": 0.45, "bitterness": 0, "gourmand": 0.75 },
+        "atmospheric": { "urban": 0.1, "natural": 0, "domestic": 0.75, "industrial": 0, "coastal": 0, "nocturnal": 0.45, "sunlit": 0, "rainy": 0.2, "overcast": 0.35, "intimate": 0.65, "isolated": 0, "ethereal": 0, "dreamlike": 0.1, "cinematic": 0.05, "opulent": 0.35, "minimalist": 0, "enclosed": 0.75, "expansive": 0 },
+        "texture": { "airy": 0, "dense": 0.9, "transparent": 0, "sharp": 0, "soft": 0.6, "velvety": 0.55, "dusty": 0, "crisp": 0, "humid": 0.3, "dry": 0.1, "smooth": 0.6, "rough": 0.05 },
+        "narrative": { "emotional-aftermath": 0.1, "childhood-nostalgia": 0.25, "coming-of-age": 0.05, "unrequited-love": 0, "romantic-intimacy": 0.5, "loss": 0, "reinvention": 0, "self-discovery": 0, "escape": 0.1, "freedom": 0, "homecoming": 0.55, "alienation": 0, "transience": 0, "closure": 0.1, "renewal": 0, "anticipation": 0.15 },
+        "semantic": { "summary": "Sugary vanilla thickened with brown sugar and warm amber. A heavy knit blanket of a scent, sweet and enveloping.", "emotionalIdentity": "Total comfort with a sensual undertone. Indulgent and unapologetic, the warmth of being wrapped up with someone on a cold night.", "sensoryTexture": "Dense brown-sugar vanilla over ambery resins, very little lift. Plush, syrupy and long-lasting.", "atmosphere": "A closed-up bakery at night, a candlelit living room in winter, rain outside and the heating on.", "artisticAssociations": "Warm caramel color grading, slow R&B, a cozy winter film scene by a window." },
+        "distinctFrom": [
+          { "id": "nest-madagascar-vanilla", "difference": "Madagascar Vanilla is a creamy, quieter bean that calms (serenity 0.65, sweetness 0.55, dense 0.5); Vanilla 28 is sugary, amber-heavy and sensual (sweetness 0.9, dense 0.9, desire 0.55, resinous 0.45)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.5, "sensory": 0.6, "atmospheric": 0.5, "texture": 0.55, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "nest-madagascar-vanilla": {
+      "id": "nest-madagascar-vanilla",
+      "name": "Madagascar Vanilla",
+      "brand": "Nest New York",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Nest New York", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Madagascar Vanilla", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["vanilla bean", "vanilla orchid", "coconut"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.3, "grief": 0, "vulnerability": 0.15, "intimacy": 0.35, "tenderness": 0.5, "desire": 0.15, "confidence": 0.05, "rebellion": 0, "mystery": 0.05, "detachment": 0, "alienation": 0, "comfort": 0.85, "familiarity": 0.65, "serenity": 0.65, "euphoria": 0, "playfulness": 0.05, "innocence": 0.3, "hope": 0.1, "acceptance": 0.35, "introspection": 0.2, "freedom": 0, "obsession": 0.05, "unease": 0 },
+        "sensory": { "sweetness": 0.55, "warmth": 0.6, "freshness": 0.05, "woodiness": 0.1, "earthiness": 0, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0, "smokiness": null, "powderiness": 0.1, "creaminess": 0.75, "muskiness": 0.1, "florality": 0.15, "fruitiness": 0, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0.2, "bitterness": 0.05, "gourmand": 0.45 },
+        "atmospheric": { "urban": 0, "natural": 0.05, "domestic": 0.8, "industrial": 0, "coastal": 0.1, "nocturnal": 0.4, "sunlit": 0.05, "rainy": 0.15, "overcast": 0.2, "intimate": 0.55, "isolated": 0.15, "ethereal": 0.1, "dreamlike": 0.3, "cinematic": 0, "opulent": 0.05, "minimalist": 0.5, "enclosed": 0.6, "expansive": 0 },
+        "texture": { "airy": 0.15, "dense": 0.5, "transparent": 0.2, "sharp": 0, "soft": 0.85, "velvety": 0.35, "dusty": 0, "crisp": 0, "humid": 0.45, "dry": 0, "smooth": 0.85, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0.2, "childhood-nostalgia": 0.3, "coming-of-age": 0, "unrequited-love": 0, "romantic-intimacy": 0.2, "loss": 0, "reinvention": 0, "self-discovery": 0.05, "escape": 0.15, "freedom": 0, "homecoming": 0.55, "alienation": 0, "transience": 0, "closure": 0.3, "renewal": 0.25, "anticipation": 0 },
+        "semantic": { "summary": "Vanilla bean and vanilla orchid with a hint of coconut, creamy rather than candied. Closer to the pod than to the cake.", "emotionalIdentity": "Quiet, self-soothing comfort. Gentle and a little tender, the calm of winding down at the end of a hard day.", "sensoryTexture": "Smooth, milky vanilla with a soft floral edge and a touch of coconut warmth. Rounded and humid, never sharp.", "atmosphere": "A warm bath before bed, a dim bedroom lamp, steam on the mirror.", "artisticAssociations": "Candlelit still life, an ambient piano record, cream and beige interiors." },
+        "distinctFrom": [
+          { "id": "kayali-vanilla-28", "difference": "Vanilla 28 is sugary, dense and sensual; Madagascar Vanilla is creamier, smoother and calmer, with serenity 0.65 against 0.25 and much less sweetness, density and resin." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.4,
+        "byGroup": { "emotional": 0.4, "sensory": 0.45, "atmospheric": 0.35, "texture": 0.4, "narrative": 0.3 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0", "nulls": "smokiness left unknown: vanilla bean can carry a smoky facet depending on the material used, and this one was not smelled." },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "dsd-debaser": {
+      "id": "dsd-debaser",
+      "name": "Debaser",
+      "brand": "D.S. & Durga",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "D.S. & Durga", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Debaser", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["fig", "pear", "coconut", "iris", "moss"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://ministryofscent.com/products/debaser", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "releaseYear", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.1, "longing": 0.2, "nostalgia": 0.55, "grief": 0, "vulnerability": 0.15, "intimacy": 0.2, "tenderness": 0.2, "desire": 0.1, "confidence": 0.25, "rebellion": 0.35, "mystery": 0.1, "detachment": 0.1, "alienation": 0.05, "comfort": 0.35, "familiarity": 0.3, "serenity": 0.4, "euphoria": 0.25, "playfulness": 0.55, "innocence": 0.3, "hope": 0.35, "acceptance": 0.2, "introspection": 0.2, "freedom": 0.55, "obsession": 0.05, "unease": 0 },
+        "sensory": { "sweetness": 0.3, "warmth": 0.35, "freshness": 0.5, "woodiness": 0.2, "earthiness": 0.3, "mineral": 0, "metallic": 0, "aquatic": 0.05, "greenness": 0.7, "smokiness": 0, "powderiness": 0.2, "creaminess": 0.55, "muskiness": 0.1, "florality": 0.1, "fruitiness": 0.45, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0, "bitterness": 0.2, "gourmand": 0.1 },
+        "atmospheric": { "urban": 0.1, "natural": 0.75, "domestic": 0.05, "industrial": 0, "coastal": 0, "nocturnal": 0, "sunlit": 0.65, "rainy": 0.05, "overcast": 0.1, "intimate": 0.2, "isolated": 0.1, "ethereal": 0.1, "dreamlike": 0.3, "cinematic": 0.35, "opulent": 0, "minimalist": 0.15, "enclosed": 0, "expansive": 0.55 },
+        "texture": { "airy": 0.45, "dense": 0.25, "transparent": 0.3, "sharp": 0.15, "soft": 0.45, "velvety": 0.1, "dusty": 0.1, "crisp": 0.4, "humid": 0.35, "dry": 0.1, "smooth": 0.35, "rough": 0.25 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0.3, "coming-of-age": 0.6, "unrequited-love": 0.1, "romantic-intimacy": 0.15, "loss": 0, "reinvention": 0.2, "self-discovery": 0.45, "escape": 0.45, "freedom": 0.55, "homecoming": 0.1, "alienation": 0.1, "transience": 0.45, "closure": 0, "renewal": 0.3, "anticipation": 0.2 },
+        "semantic": { "summary": "Green fig and pear on coconut milk and moss, with a little iris. A summer afternoon in tall grass with a slightly scuffed, indie spirit.", "emotionalIdentity": "Youthful freedom with a wink. Nostalgic but not sad, a little rebellious, the summer you started becoming yourself.", "sensoryTexture": "Crushed fig leaves and juicy pear over a creamy coconut base, with mossy earth and a faint powder. Fresh and milky at once, slightly rough at the edges.", "atmosphere": "An overgrown park in full sun, a picnic blanket, a bike ride out of town.", "artisticAssociations": "Sun-faded film photos, a garage band rehearsal heard from the yard, 90s college rock." },
+        "distinctFrom": [
+          { "id": "diptyque-philosykos", "difference": "Both are fig scents, and the legacy tags are identical. Philosykos is a serene, woody Mediterranean escape (serenity 0.8, woodiness 0.5, escape 0.75); Debaser is a playful, creamier coming-of-age summer (playfulness 0.55, coming of age 0.6, rebellion 0.35, fruitiness 0.45)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.45,
+        "byGroup": { "emotional": 0.4, "sensory": 0.5, "atmospheric": 0.45, "texture": 0.4, "narrative": 0.35 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "diptyque-philosykos": {
+      "id": "diptyque-philosykos",
+      "name": "Philosykos",
+      "brand": "Diptyque",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Diptyque", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Philosykos", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["fig leaf", "fig", "coconut", "cedarwood"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.1, "longing": 0.25, "nostalgia": 0.5, "grief": 0, "vulnerability": 0.05, "intimacy": 0.15, "tenderness": 0.2, "desire": 0.1, "confidence": 0.3, "rebellion": 0, "mystery": 0.1, "detachment": 0.15, "alienation": 0, "comfort": 0.4, "familiarity": 0.35, "serenity": 0.8, "euphoria": 0.05, "playfulness": 0.1, "innocence": 0.15, "hope": 0.2, "acceptance": 0.45, "introspection": 0.4, "freedom": 0.35, "obsession": 0, "unease": 0 },
+        "sensory": { "sweetness": 0.15, "warmth": 0.45, "freshness": 0.45, "woodiness": 0.5, "earthiness": 0.2, "mineral": 0.1, "metallic": 0, "aquatic": 0, "greenness": 0.8, "smokiness": 0, "powderiness": 0, "creaminess": 0.5, "muskiness": 0.05, "florality": 0, "fruitiness": 0.3, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0.05, "bitterness": 0.3, "gourmand": 0.05 },
+        "atmospheric": { "urban": 0, "natural": 0.85, "domestic": 0.1, "industrial": 0, "coastal": 0.3, "nocturnal": 0, "sunlit": 0.75, "rainy": 0, "overcast": 0, "intimate": 0.15, "isolated": 0.4, "ethereal": 0.05, "dreamlike": 0.25, "cinematic": 0.3, "opulent": 0, "minimalist": 0.4, "enclosed": 0.1, "expansive": 0.45 },
+        "texture": { "airy": 0.35, "dense": 0.3, "transparent": 0.25, "sharp": 0.15, "soft": 0.35, "velvety": 0.05, "dusty": 0.15, "crisp": 0.25, "humid": 0.3, "dry": 0.4, "smooth": 0.4, "rough": 0.35 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0.2, "coming-of-age": 0.1, "unrequited-love": 0, "romantic-intimacy": 0.05, "loss": 0, "reinvention": 0.1, "self-discovery": 0.2, "escape": 0.75, "freedom": 0.3, "homecoming": 0.3, "alienation": 0, "transience": 0.3, "closure": 0.1, "renewal": 0.25, "anticipation": 0 },
+        "semantic": { "summary": "The whole fig tree in summer heat: green leaves, milky sap, creamy fruit and sun-warmed bark. Quiet and transporting.", "emotionalIdentity": "Serene, unhurried escape. Content to be alone for an afternoon, reflective and at peace with the day.", "sensoryTexture": "Bitter green leaf and milky sap over dry, warm wood, with only a little fruit. Shaded and textured, more tree than dessert.", "atmosphere": "Shade under a fig tree on a dry hillside, cicadas, the sea glimpsed in the distance.", "artisticAssociations": "A Mediterranean travel diary, whitewashed walls and blue shutters, a slow European summer film." },
+        "distinctFrom": [
+          { "id": "dsd-debaser", "difference": "Debaser is playful, creamy and youthful; Philosykos is calmer, woodier and more solitary. Philosykos leads on serenity, woodiness, natural and escape; Debaser on playfulness, fruitiness, coming of age and rebellion." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.6,
+        "byGroup": { "emotional": 0.55, "sensory": 0.65, "atmospheric": 0.6, "texture": 0.5, "narrative": 0.45 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "diptyque-eau-papier": {
+      "id": "diptyque-eau-papier",
+      "name": "L'Eau Papier",
+      "brand": "Diptyque",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Diptyque", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "L'Eau Papier", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["white musk", "mimosa", "rice steam", "blonde woods", "sesame"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.15, "longing": 0.1, "nostalgia": 0.3, "grief": 0, "vulnerability": 0.3, "intimacy": 0.2, "tenderness": 0.3, "desire": 0, "confidence": 0.05, "rebellion": 0, "mystery": 0.1, "detachment": 0.25, "alienation": 0.05, "comfort": 0.4, "familiarity": 0.35, "serenity": 0.65, "euphoria": 0, "playfulness": 0.05, "innocence": 0.35, "hope": 0.45, "acceptance": 0.3, "introspection": 0.8, "freedom": 0.1, "obsession": 0, "unease": 0 },
+        "sensory": { "sweetness": 0.15, "warmth": 0.3, "freshness": 0.3, "woodiness": 0.3, "earthiness": 0, "mineral": 0.2, "metallic": 0, "aquatic": 0, "greenness": 0.05, "smokiness": 0, "powderiness": 0.35, "creaminess": 0.2, "muskiness": 0.6, "florality": 0.15, "fruitiness": 0, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0, "bitterness": 0.05, "gourmand": 0.15 },
+        "atmospheric": { "urban": 0.3, "natural": 0, "domestic": 0.5, "industrial": 0, "coastal": 0, "nocturnal": 0, "sunlit": 0.35, "rainy": 0.15, "overcast": 0.35, "intimate": 0.4, "isolated": 0.45, "ethereal": 0.4, "dreamlike": 0.25, "cinematic": 0.1, "opulent": 0, "minimalist": 0.9, "enclosed": 0.4, "expansive": 0.1 },
+        "texture": { "airy": 0.55, "dense": 0, "transparent": 0.7, "sharp": 0, "soft": 0.65, "velvety": 0, "dusty": 0.55, "crisp": 0.3, "humid": 0.25, "dry": 0.55, "smooth": 0.35, "rough": 0.15 },
+        "narrative": { "emotional-aftermath": 0.15, "childhood-nostalgia": 0.2, "coming-of-age": 0.2, "unrequited-love": 0, "romantic-intimacy": 0, "loss": 0, "reinvention": 0.45, "self-discovery": 0.65, "escape": 0, "freedom": 0.05, "homecoming": 0.1, "alienation": 0.05, "transience": 0.15, "closure": 0.2, "renewal": 0.6, "anticipation": 0.55 },
+        "semantic": { "summary": "Blank paper, a wisp of steamed rice and sesame over soft musk. The quiet moment before writing the first line.", "emotionalIdentity": "Introspective and hopeful. Alone but not lonely, open to a new chapter, slightly exposed in its softness.", "sensoryTexture": "Dry, matte paper and pale woods with a soft musk and a faint steamy, nutty warmth. Sheer and slightly dusty.", "atmosphere": "A desk by a window on an overcast morning, a quiet studio, an empty notebook on a clean table.", "artisticAssociations": "Japanese stationery, a sumi ink sketch, a page of white space in a design book, a quiet piano etude." },
+        "distinctFrom": [
+          { "id": "lelabo-matcha-26", "difference": "Both are quiet, minimalist skin scents with the same legacy tags. Eau Papier is soft, musky and anticipatory (anticipation 0.55, muskiness 0.6, vulnerability 0.3); Matcha 26 is greener, more bitter and ritual-calm (greenness 0.7, bitterness 0.55, acceptance 0.45)." },
+          { "id": "glossier-you", "difference": "Both are minimalist musks, but You is warm and socially present, while Eau Papier is solitary and reflective (introspection 0.8 against 0.2) with a dusty paper dryness." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.45,
+        "byGroup": { "emotional": 0.45, "sensory": 0.5, "atmospheric": 0.45, "texture": 0.45, "narrative": 0.35 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "lelabo-matcha-26": {
+      "id": "lelabo-matcha-26",
+      "name": "Thé Matcha 26",
+      "brand": "Le Labo",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Le Labo", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Thé Matcha 26", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["matcha", "fig", "bitter orange", "vetiver", "cedarwood"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.lelabofragrances.com/th-matcha-26.html", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.05, "longing": 0.05, "nostalgia": 0.15, "grief": 0, "vulnerability": 0.05, "intimacy": 0.1, "tenderness": 0.1, "desire": 0.05, "confidence": 0.35, "rebellion": 0, "mystery": 0.15, "detachment": 0.4, "alienation": 0, "comfort": 0.3, "familiarity": 0.3, "serenity": 0.8, "euphoria": 0, "playfulness": 0, "innocence": 0.05, "hope": 0.2, "acceptance": 0.45, "introspection": 0.6, "freedom": 0.1, "obsession": 0, "unease": 0 },
+        "sensory": { "sweetness": 0.1, "warmth": 0.3, "freshness": 0.45, "woodiness": 0.5, "earthiness": 0.35, "mineral": 0.15, "metallic": 0, "aquatic": 0, "greenness": 0.7, "smokiness": 0.05, "powderiness": 0.15, "creaminess": 0.2, "muskiness": 0.1, "florality": 0, "fruitiness": 0.2, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0, "bitterness": 0.55, "gourmand": 0.05 },
+        "atmospheric": { "urban": 0.3, "natural": 0.35, "domestic": 0.4, "industrial": 0, "coastal": 0, "nocturnal": 0, "sunlit": 0.4, "rainy": 0.2, "overcast": 0.2, "intimate": 0.25, "isolated": 0.35, "ethereal": 0.1, "dreamlike": 0.05, "cinematic": 0.15, "opulent": 0, "minimalist": 0.85, "enclosed": 0.35, "expansive": 0.15 },
+        "texture": { "airy": 0.35, "dense": 0.15, "transparent": 0.5, "sharp": 0.15, "soft": 0.35, "velvety": 0, "dusty": 0.35, "crisp": 0.4, "humid": 0.15, "dry": 0.6, "smooth": 0.3, "rough": 0.25 },
+        "narrative": { "emotional-aftermath": 0.1, "childhood-nostalgia": 0, "coming-of-age": 0, "unrequited-love": 0, "romantic-intimacy": 0, "loss": 0, "reinvention": 0.25, "self-discovery": 0.45, "escape": 0.15, "freedom": 0.05, "homecoming": 0.1, "alienation": 0, "transience": 0.2, "closure": 0.3, "renewal": 0.5, "anticipation": 0.1 },
+        "semantic": { "summary": "Whisked matcha over soft fig and dry vetiver. A slow morning ritual in a sparse, sunlit room.", "emotionalIdentity": "Composed calm. Grounded, a little reserved, focused on the present moment rather than on anyone else.", "sensoryTexture": "Bitter green tea powder, a hint of bitter orange and fig, then dry vetiver and cedar. Clean and slightly earthy, dry to the touch.", "atmosphere": "A wooden table, morning light through paper screens, a quiet kitchen before the day starts.", "artisticAssociations": "Wabi-sabi ceramics, a tea ceremony, raw linen and unfinished wood, an ambient field recording." },
+        "distinctFrom": [
+          { "id": "diptyque-eau-papier", "difference": "Eau Papier is soft, musky and looking forward; Matcha 26 is greener, earthier and more bitter, with calm acceptance instead of anticipation." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.45,
+        "byGroup": { "emotional": 0.45, "sensory": 0.5, "atmospheric": 0.45, "texture": 0.45, "narrative": 0.35 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "dior-miss-dior": {
+      "id": "dior-miss-dior",
+      "name": "Miss Dior Eau de Parfum",
+      "brand": "Dior",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Dior", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Miss Dior Eau de Parfum", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": "Eau de Parfum", "status": "derived", "sources": ["legacy-catalog"], "note": "Read from the product title." },
+        "notes": { "value": ["rose", "peony", "lily of the valley", "musk"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["releaseYear", "perfumers", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.15, "nostalgia": 0.15, "grief": 0, "vulnerability": 0.25, "intimacy": 0.35, "tenderness": 0.75, "desire": 0.3, "confidence": 0.4, "rebellion": 0, "mystery": 0, "detachment": 0, "alienation": 0, "comfort": 0.3, "familiarity": 0.35, "serenity": 0.2, "euphoria": 0.45, "playfulness": 0.4, "innocence": 0.55, "hope": 0.75, "acceptance": 0.05, "introspection": 0, "freedom": 0.2, "obsession": 0.05, "unease": 0 },
+        "sensory": { "sweetness": 0.4, "warmth": 0.25, "freshness": 0.55, "woodiness": 0.05, "earthiness": 0.05, "mineral": 0, "metallic": 0, "aquatic": 0.05, "greenness": 0.25, "smokiness": 0, "powderiness": 0.15, "creaminess": 0.05, "muskiness": 0.45, "florality": 0.85, "fruitiness": 0.15, "spiciness": 0.05, "saltiness": 0, "leatheriness": 0, "resinous": 0, "bitterness": 0, "gourmand": 0 },
+        "atmospheric": { "urban": 0.4, "natural": 0.15, "domestic": 0.05, "industrial": 0, "coastal": 0, "nocturnal": 0.05, "sunlit": 0.65, "rainy": 0, "overcast": 0, "intimate": 0.35, "isolated": 0, "ethereal": 0.35, "dreamlike": 0.3, "cinematic": 0.4, "opulent": 0.2, "minimalist": 0.2, "enclosed": 0, "expansive": 0.35 },
+        "texture": { "airy": 0.55, "dense": 0.15, "transparent": 0.45, "sharp": 0.1, "soft": 0.6, "velvety": 0.25, "dusty": 0.05, "crisp": 0.4, "humid": 0.1, "dry": 0.05, "smooth": 0.55, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0, "coming-of-age": 0.45, "unrequited-love": 0.1, "romantic-intimacy": 0.55, "loss": 0, "reinvention": 0.15, "self-discovery": 0.15, "escape": 0.1, "freedom": 0.15, "homecoming": 0, "alienation": 0, "transience": 0.1, "closure": 0, "renewal": 0.45, "anticipation": 0.8 },
+        "semantic": { "summary": "A bright bouquet of rose and peony tied with a clean musk ribbon. Optimistic, polished romance.", "emotionalIdentity": "Hopeful tenderness. The nervous happiness of a first date that is going well, sincere rather than seductive.", "sensoryTexture": "Fresh pink petals with a green lily of the valley lift and a clean musk underneath. Airy and crisp, lightly sweet.", "atmosphere": "A sunny city street in spring, a flower stall, a café terrace in the afternoon.", "artisticAssociations": "A romantic comedy montage, pastel Parisian postcards, a hand-tied bouquet in tissue paper." },
+        "distinctFrom": [
+          { "id": "pdm-delina", "difference": "Both are pink rose florals that score almost identically in v1. Miss Dior is sincere, airy and hopeful (tenderness 0.75, hope 0.75, airy 0.55); Delina is glossy, opulent and performed (opulent 0.85, confidence 0.75, fruitiness 0.55, dense 0.6)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.5, "sensory": 0.6, "atmospheric": 0.5, "texture": 0.5, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "pdm-delina": {
+      "id": "pdm-delina",
+      "name": "Delina",
+      "brand": "Parfums de Marly",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Parfums de Marly", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Delina", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["lychee", "rhubarb", "rose", "peony", "vanilla"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://ministryofscent.com/products/delina", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.05, "grief": 0, "vulnerability": 0.05, "intimacy": 0.25, "tenderness": 0.35, "desire": 0.45, "confidence": 0.75, "rebellion": 0, "mystery": 0.05, "detachment": 0.05, "alienation": 0, "comfort": 0.2, "familiarity": 0.1, "serenity": 0.05, "euphoria": 0.55, "playfulness": 0.5, "innocence": 0.25, "hope": 0.35, "acceptance": 0, "introspection": 0, "freedom": 0.1, "obsession": 0.3, "unease": 0 },
+        "sensory": { "sweetness": 0.6, "warmth": 0.35, "freshness": 0.4, "woodiness": 0.05, "earthiness": 0.05, "mineral": 0, "metallic": 0.05, "aquatic": 0.05, "greenness": 0.25, "smokiness": 0, "powderiness": 0.2, "creaminess": 0.15, "muskiness": 0.4, "florality": 0.85, "fruitiness": 0.55, "spiciness": 0, "saltiness": 0, "leatheriness": 0, "resinous": 0.05, "bitterness": 0.05, "gourmand": 0.15 },
+        "atmospheric": { "urban": 0.45, "natural": 0.05, "domestic": 0, "industrial": 0, "coastal": 0, "nocturnal": 0.3, "sunlit": 0.45, "rainy": 0, "overcast": 0, "intimate": 0.2, "isolated": 0, "ethereal": 0.2, "dreamlike": 0.35, "cinematic": 0.55, "opulent": 0.85, "minimalist": 0, "enclosed": 0.2, "expansive": 0.2 },
+        "texture": { "airy": 0.2, "dense": 0.6, "transparent": 0.1, "sharp": 0.35, "soft": 0.45, "velvety": 0.55, "dusty": 0.05, "crisp": 0.35, "humid": 0.2, "dry": 0, "smooth": 0.65, "rough": 0 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0.05, "coming-of-age": 0.25, "unrequited-love": 0, "romantic-intimacy": 0.35, "loss": 0, "reinvention": 0.4, "self-discovery": 0.15, "escape": 0.15, "freedom": 0.05, "homecoming": 0, "alienation": 0, "transience": 0.05, "closure": 0, "renewal": 0.15, "anticipation": 0.7 },
+        "semantic": { "summary": "A glossy pink rose with juicy lychee and a tart snap of rhubarb on a soft vanilla musk. Feminine on purpose, made to be noticed.", "emotionalIdentity": "Confident, celebratory glamour. Playful and a little extra, the joy of dressing up for an occasion and enjoying the attention.", "sensoryTexture": "Lush rose and peony with sharp, sparkling fruit at the top and a creamy, sweet musk below. Dense and polished.", "atmosphere": "A garden party with champagne, a pink ballroom, a hotel suite before an event.", "artisticAssociations": "Rococo pastels, a ribbon-wrapped gift box, a glossy fashion campaign shot in a palace." },
+        "distinctFrom": [
+          { "id": "dior-miss-dior", "difference": "Miss Dior is tender and hopeful with an airy, sincere bouquet; Delina is opulent, fruitier and more performed, with confidence and opulence replacing Miss Dior's tenderness and hope." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.55,
+        "byGroup": { "emotional": 0.5, "sensory": 0.6, "atmospheric": 0.55, "texture": 0.5, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "jm-wood-sage": {
+      "id": "jm-wood-sage",
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Jo Malone London", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Wood Sage & Sea Salt", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["ambrette", "sea salt", "sage"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.35, "longing": 0.3, "nostalgia": 0.3, "grief": 0.05, "vulnerability": 0.15, "intimacy": 0.05, "tenderness": 0.1, "desire": 0, "confidence": 0.2, "rebellion": 0, "mystery": 0.15, "detachment": 0.35, "alienation": 0.1, "comfort": 0.25, "familiarity": 0.2, "serenity": 0.6, "euphoria": 0, "playfulness": 0, "innocence": 0.05, "hope": 0.2, "acceptance": 0.5, "introspection": 0.7, "freedom": 0.55, "obsession": 0, "unease": 0.05 },
+        "sensory": { "sweetness": 0.05, "warmth": 0.15, "freshness": 0.6, "woodiness": 0.3, "earthiness": 0.15, "mineral": 0.7, "metallic": 0.05, "aquatic": 0.35, "greenness": 0.35, "smokiness": 0, "powderiness": 0, "creaminess": 0, "muskiness": 0.35, "florality": 0.05, "fruitiness": 0.05, "spiciness": 0, "saltiness": 0.75, "leatheriness": 0, "resinous": 0, "bitterness": 0.15, "gourmand": 0 },
+        "atmospheric": { "urban": 0, "natural": 0.7, "domestic": 0.05, "industrial": 0, "coastal": 0.9, "nocturnal": 0, "sunlit": 0.15, "rainy": 0.25, "overcast": 0.75, "intimate": 0.05, "isolated": 0.7, "ethereal": 0.15, "dreamlike": 0.1, "cinematic": 0.45, "opulent": 0, "minimalist": 0.55, "enclosed": 0, "expansive": 0.85 },
+        "texture": { "airy": 0.65, "dense": 0.05, "transparent": 0.5, "sharp": 0.2, "soft": 0.2, "velvety": 0, "dusty": 0.1, "crisp": 0.45, "humid": 0.2, "dry": 0.35, "smooth": 0.05, "rough": 0.6 },
+        "narrative": { "emotional-aftermath": 0.45, "childhood-nostalgia": 0.15, "coming-of-age": 0.05, "unrequited-love": 0.1, "romantic-intimacy": 0, "loss": 0.25, "reinvention": 0.3, "self-discovery": 0.4, "escape": 0.55, "freedom": 0.4, "homecoming": 0.3, "alienation": 0.15, "transience": 0.3, "closure": 0.5, "renewal": 0.4, "anticipation": 0 },
+        "semantic": { "summary": "Sea salt, grey driftwood and soft herbal sage on a windy cliff path. Mineral, quiet and a little wistful.", "emotionalIdentity": "Solitary reflection. A long walk to clear your head after something has ended, melancholy turning into acceptance.", "sensoryTexture": "Salty, stony air with dry herbs and a pale musky wood. Rough and wind-scrubbed rather than smooth, with almost no sweetness.", "atmosphere": "A cold, overcast coastline, wet pebbles, wind in long grass on the cliffs, nobody else around.", "artisticAssociations": "Moody British seaside photography, a folk song on an acoustic guitar, a gray-blue watercolor." },
+        "distinctFrom": [
+          { "id": "armani-adg", "difference": "Both read as fresh and sea-air in the legacy tags. Acqua di Gio is a sunny, sporty swim (sunlit 0.9, euphoria 0.4, aquatic 0.85); Wood Sage & Sea Salt is a cold, overcast, mineral walk alone (overcast 0.75, isolated 0.7, mineral 0.7, melancholy 0.35)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.6,
+        "byGroup": { "emotional": 0.55, "sensory": 0.65, "atmospheric": 0.65, "texture": 0.55, "narrative": 0.45 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "armani-adg": {
+      "id": "armani-adg",
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Giorgio Armani", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Acqua di Gio", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["sea notes", "bergamot", "rosemary"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.4, "grief": 0, "vulnerability": 0, "intimacy": 0.05, "tenderness": 0.05, "desire": 0.15, "confidence": 0.55, "rebellion": 0, "mystery": 0, "detachment": 0.15, "alienation": 0, "comfort": 0.25, "familiarity": 0.75, "serenity": 0.35, "euphoria": 0.4, "playfulness": 0.25, "innocence": 0.15, "hope": 0.35, "acceptance": 0.05, "introspection": 0, "freedom": 0.7, "obsession": 0, "unease": 0 },
+        "sensory": { "sweetness": 0.05, "warmth": 0.15, "freshness": 0.9, "woodiness": 0.15, "earthiness": 0, "mineral": 0.2, "metallic": 0.1, "aquatic": 0.85, "greenness": 0.25, "smokiness": 0, "powderiness": 0, "creaminess": 0, "muskiness": 0.2, "florality": 0.1, "fruitiness": 0.15, "spiciness": 0.05, "saltiness": 0.4, "leatheriness": 0, "resinous": 0, "bitterness": 0.1, "gourmand": 0 },
+        "atmospheric": { "urban": 0.2, "natural": 0.35, "domestic": 0, "industrial": 0, "coastal": 0.95, "nocturnal": 0, "sunlit": 0.9, "rainy": 0, "overcast": 0, "intimate": 0, "isolated": 0.05, "ethereal": 0.1, "dreamlike": 0, "cinematic": 0.2, "opulent": 0, "minimalist": 0.35, "enclosed": 0, "expansive": 0.85 },
+        "texture": { "airy": 0.75, "dense": 0, "transparent": 0.55, "sharp": 0.35, "soft": 0.05, "velvety": 0, "dusty": 0, "crisp": 0.8, "humid": 0.15, "dry": 0, "smooth": 0.35, "rough": 0.05 },
+        "narrative": { "emotional-aftermath": 0, "childhood-nostalgia": 0.15, "coming-of-age": 0.35, "unrequited-love": 0, "romantic-intimacy": 0.05, "loss": 0, "reinvention": 0.1, "self-discovery": 0.1, "escape": 0.7, "freedom": 0.6, "homecoming": 0.1, "alienation": 0, "transience": 0.3, "closure": 0, "renewal": 0.45, "anticipation": 0.2 },
+        "semantic": { "summary": "Salt water, citrus and sun-warmed rosemary on rocks by the sea. A classic marine freshness that still smells like a swim.", "emotionalIdentity": "Easy, sunlit freedom. Confident and familiar, a holiday mood that a whole generation recognizes.", "sensoryTexture": "Bright citrus and cool sea notes with a green herbal edge and a clean musky trail. Crisp and airy, no weight at all.", "atmosphere": "A sunny dock, cold blue water, hot rocks and a wide horizon at midday.", "artisticAssociations": "Black and white summer beach photography, sailing, a sunny road trip playlist." },
+        "distinctFrom": [
+          { "id": "jm-wood-sage", "difference": "Wood Sage & Sea Salt is overcast, mineral and introspective; Acqua di Gio is sunlit, aquatic and outgoing, with freedom and euphoria where Wood Sage has melancholy and solitude." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.65,
+        "byGroup": { "emotional": 0.6, "sensory": 0.7, "atmospheric": 0.65, "texture": 0.6, "narrative": 0.5 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "lelabo-santal-33": {
+      "id": "lelabo-santal-33",
+      "name": "Santal 33",
+      "brand": "Le Labo",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Le Labo", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Santal 33", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["sandalwood", "cardamom", "iris", "leather", "violet"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.lelabofragrances.com/santal-33-147.html", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.1, "longing": 0.15, "nostalgia": 0.2, "grief": 0, "vulnerability": 0, "intimacy": 0.25, "tenderness": 0.05, "desire": 0.35, "confidence": 0.7, "rebellion": 0.3, "mystery": 0.3, "detachment": 0.35, "alienation": 0.1, "comfort": 0.35, "familiarity": 0.5, "serenity": 0.2, "euphoria": 0, "playfulness": 0, "innocence": 0, "hope": 0, "acceptance": 0.1, "introspection": 0.3, "freedom": 0.35, "obsession": 0.25, "unease": 0.05 },
+        "sensory": { "sweetness": 0.05, "warmth": 0.5, "freshness": 0.1, "woodiness": 0.9, "earthiness": 0.15, "mineral": 0.05, "metallic": 0.05, "aquatic": 0, "greenness": 0, "smokiness": 0.1, "powderiness": 0.25, "creaminess": 0.25, "muskiness": 0.15, "florality": 0.1, "fruitiness": 0, "spiciness": 0.4, "saltiness": 0.05, "leatheriness": 0.45, "resinous": 0.05, "bitterness": 0.2, "gourmand": 0 },
+        "atmospheric": { "urban": 0.85, "natural": 0.15, "domestic": 0.2, "industrial": 0.3, "coastal": 0, "nocturnal": 0.2, "sunlit": 0.1, "rainy": 0.05, "overcast": 0.2, "intimate": 0.3, "isolated": 0.1, "ethereal": 0, "dreamlike": 0, "cinematic": 0.4, "opulent": 0, "minimalist": 0.55, "enclosed": 0.3, "expansive": 0.2 },
+        "texture": { "airy": 0.15, "dense": 0.45, "transparent": 0.15, "sharp": 0.25, "soft": 0.25, "velvety": 0.2, "dusty": 0.4, "crisp": 0.1, "humid": 0, "dry": 0.8, "smooth": 0.35, "rough": 0.45 },
+        "narrative": { "emotional-aftermath": 0.1, "childhood-nostalgia": 0, "coming-of-age": 0.25, "unrequited-love": 0, "romantic-intimacy": 0.25, "loss": 0, "reinvention": 0.55, "self-discovery": 0.45, "escape": 0.25, "freedom": 0.35, "homecoming": 0.1, "alienation": 0.15, "transience": 0.1, "closure": 0, "renewal": 0.1, "anticipation": 0.1 },
+        "semantic": { "summary": "Dry sandalwood with a tangy cardamom edge and a thread of leather and violet. Shorthand for a certain kind of downtown cool.", "emotionalIdentity": "Self-made confidence with a slightly rebellious, unisex streak. Reserved, a little aloof, comfortable in its own reputation.", "sensoryTexture": "Dry, almost dusty wood with spice, a suede-like leather and a faint powdery violet. Rough-grained rather than creamy.", "atmosphere": "A city coffee shop with exposed brick, a creative studio, a worn leather chair in a loft.", "artisticAssociations": "A dog-eared notebook, vintage denim and boots, an Americana record playing in a design store." },
+        "distinctFrom": [
+          { "id": "tf-oud-wood", "difference": "Both are refined woody scents. Santal 33 is dry, rough and urban, about reinvention and a creative identity (dry 0.8, urban 0.85, rebellion 0.3); Oud Wood is smoother, darker and enclosed, about quiet luxury (smooth 0.8, velvety 0.65, enclosed 0.75, opulent 0.6)." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.65,
+        "byGroup": { "emotional": 0.6, "sensory": 0.7, "atmospheric": 0.65, "texture": 0.6, "narrative": 0.45 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    },
+    "tf-oud-wood": {
+      "id": "tf-oud-wood",
+      "name": "Oud Wood",
+      "brand": "Tom Ford",
+      "status": "draft",
+      "official": {
+        "source": "data/fragrances.json",
+        "verification": "unverified",
+        "brand": { "value": "Tom Ford", "status": "unverified", "sources": ["legacy-catalog"] },
+        "name": { "value": "Oud Wood", "status": "unverified", "sources": ["legacy-catalog"] },
+        "concentration": { "value": null, "status": "unknown", "sources": [] },
+        "notes": { "value": ["oud", "sandalwood", "vetiver", "cardamom"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
+        "productUrl": { "value": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum", "status": "unverified", "sources": ["legacy-catalog"] },
+        "verifiedFacts": [],
+        "unknownFacts": ["concentration", "accords", "officialDescription"]
+      },
+      "interpretation": {
+        "emotional": { "melancholy": 0.1, "longing": 0.05, "nostalgia": 0.2, "grief": 0, "vulnerability": 0, "intimacy": 0.35, "tenderness": 0.05, "desire": 0.35, "confidence": 0.75, "rebellion": 0, "mystery": 0.55, "detachment": 0.35, "alienation": 0, "comfort": 0.4, "familiarity": 0.15, "serenity": 0.45, "euphoria": 0, "playfulness": 0, "innocence": 0, "hope": 0, "acceptance": 0.2, "introspection": 0.45, "freedom": 0, "obsession": 0.15, "unease": 0.05 },
+        "sensory": { "sweetness": 0.15, "warmth": 0.65, "freshness": 0.05, "woodiness": 0.9, "earthiness": 0.3, "mineral": 0, "metallic": 0, "aquatic": 0, "greenness": 0, "smokiness": 0.2, "powderiness": 0.05, "creaminess": 0.35, "muskiness": 0.1, "florality": 0, "fruitiness": 0, "spiciness": 0.35, "saltiness": 0, "leatheriness": 0.15, "resinous": 0.35, "bitterness": 0.1, "gourmand": 0 },
+        "atmospheric": { "urban": 0.35, "natural": 0.05, "domestic": 0.25, "industrial": 0, "coastal": 0, "nocturnal": 0.55, "sunlit": 0, "rainy": 0.15, "overcast": 0.2, "intimate": 0.4, "isolated": 0.2, "ethereal": 0, "dreamlike": 0.05, "cinematic": 0.45, "opulent": 0.6, "minimalist": 0.3, "enclosed": 0.75, "expansive": 0 },
+        "texture": { "airy": 0, "dense": 0.6, "transparent": 0.05, "sharp": 0.05, "soft": 0.45, "velvety": 0.65, "dusty": 0.15, "crisp": 0, "humid": 0.05, "dry": 0.5, "smooth": 0.8, "rough": 0.1 },
+        "narrative": { "emotional-aftermath": 0.15, "childhood-nostalgia": 0, "coming-of-age": 0, "unrequited-love": 0, "romantic-intimacy": 0.35, "loss": 0, "reinvention": 0.2, "self-discovery": 0.2, "escape": 0.2, "freedom": 0, "homecoming": 0.2, "alienation": 0, "transience": 0, "closure": 0.3, "renewal": 0, "anticipation": 0.1 },
+        "semantic": { "summary": "A polished, wearable oud: smooth and creamy rather than animalic, softened by sandalwood and lifted by cardamom. Expensive in a quiet, tailored way.", "emotionalIdentity": "Composed authority. Private, mysterious and at ease, the calm of someone who does not need to raise their voice.", "sensoryTexture": "Dark, smooth woods with a creamy sandalwood glow, dry vetiver, a little smoke and a warm spice. Velvety and seamless.", "atmosphere": "A wood-paneled lounge in the evening, a private library, rain outside a members' club window.", "artisticAssociations": "A tailored dark suit, low jazz in a hotel bar, a chiaroscuro portrait." },
+        "distinctFrom": [
+          { "id": "lelabo-santal-33", "difference": "Santal 33 is dry, rough-grained and urban; Oud Wood is smoother, more resinous and enclosed, with quiet opulence and mystery instead of downtown rebellion." }
+        ]
+      },
+      "confidence": {
+        "overall": 0.6,
+        "byGroup": { "emotional": 0.55, "sensory": 0.65, "atmospheric": 0.6, "texture": 0.55, "narrative": 0.4 }
+      },
+      "provenance": { "method": "editorial-inference", "author": "Claude (AI draft for Nadia Ingah to review)", "batch": "experiential-01", "createdAt": "2026-12-16", "smelled": false, "basis": ["catalog note list in data/perfumes.json (unverified)", "v1 profile in data/fragrances.json", "general knowledge of how the fragrance is commonly described; no official source was checked for this rating"], "vocabularyVersion": "2.0.0" },
+      "review": { "reviewedBy": null, "reviewedAt": null, "comments": null }
+    }
+  }
+}

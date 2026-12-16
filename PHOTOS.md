@@ -3,7 +3,7 @@
 36 photos replace the Unsplash ones on the site now. Each line says where the photo shows up, what the current one is, and an idea for the new one.
 
 ## How to save them
-- Put them all in `assets/photos/` using the file name in the first column.
+- Put them all in `public/assets/photos/` using the file name in the first column.
 - Save as `.jpg`, at least 1200 px on the long side.
 - Shape: **portrait** means 4:5 (like 1200 x 1500), **square** means 1:1, **wide** means 3:2.
 - Keep to the palette: soft pinks, magenta, sage and deeper greens, with cream or white. Daylight works better than flash.
