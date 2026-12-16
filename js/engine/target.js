@@ -139,21 +139,13 @@ export function fromMemoryAnalysis(vocab, analysis) {
 
 // Claude memory reading (js/memory-analysis-schema.js) -> target profile.
 // Listed items carry their own weight and confidence; inferred items count a little
-// less than explicit ones. Unlisted attributes in a group the reading filled are
-// evaluated absent (0); a group it left empty stays unknown. The "avoid" lists
-// become input-specific contradictions.
-const STORY_WORDS = [
-  [/funeral|passed away|died|death|grave|memorial|lost (my|our|her|his)/i, { farewell: .9, heartbreak: .4, ritual: .4 }],
-  [/broke up|break-?up|divorce|ended things|left me/i, { heartbreak: .9, farewell: .5 }],
-  [/wedding|married|engage/i, { celebration: .8, ritual: .6, "first-love": .3 }],
-  [/first kiss|fell for|falling for|first date|crush/i, { "first-love": .9, seduction: .3 }],
-  [/came home|coming home|homecoming|back home|returned home/i, { homecoming: .9, sanctuary: .4 }],
-  [/child|kid|grandm|grandp|summer camp/i, { childhood: .7, daydream: .3 }],
-  [/trip|travel|abroad|road trip|vacation|holiday/i, { escape: .7, adventure: .6 }],
-  [/graduat|birthday|party|celebrat|won /i, { celebration: .8 }],
-  [/moved away|leaving|goodbye|last day/i, { farewell: .7, "coming-of-age": .3 }],
-  [/hospital|sick|recover/i, { sanctuary: .6 }],
-];
+// less than explicit ones, and items below MIN_ITEM_CONFIDENCE are ignored. Anything
+// not listed stays unknown (null): the reading says what it wants absent through its
+// "avoid" lists, which become input-specific penalties. No single item may carry more
+// than max(25%, 1.5 / n) of its group. The schema has no narrative field, so the
+// narrative group stays unknown rather than being guessed from keywords.
+export const MIN_ITEM_CONFIDENCE = .2;
+const shareLimit = n => Math.max(.25, 1.5 / n);
 const BASIS_DISCOUNT = { explicit: 1, inferred: .8 };
 
 export function fromClaudeMemoryAnalysis(vocab, a) {
@@ -162,44 +154,41 @@ export function fromClaudeMemoryAnalysis(vocab, a) {
   const conf = {};
   const itemConf = it => r3(clamp01((it.confidence ?? .5) * (BASIS_DISCOUNT[it.basis] ?? .8)));
   const fill = (group, items, place) => {
-    if (!items?.length) return;
+    const kept = (items || []).filter(it => (it.confidence ?? 0) >= MIN_ITEM_CONFIDENCE && place(it)[0] && place(it)[1] in groups[place(it)[0]]);
+    if (!kept.length) return;
     const acc = conf[group] ||= { w: 0, c: 0 };
-    for (const it of items) {
+    // Influence of each item = weight x confidence; cap any single share
+    const total = kept.reduce((s, it) => s + clamp01(it.weight) * itemConf(it), 0) || 1;
+    const cap = shareLimit(kept.length);
+    for (const it of kept) {
       const [g, k] = place(it);
-      if (!g || !(k in groups[g])) continue;
-      if (groups[g][k] == null || it.weight > groups[g][k]) { groups[g][k] = clamp01(it.weight); attributes[`${g}.${k}`] = itemConf(it); }
+      const share = (clamp01(it.weight) * itemConf(it)) / total;
+      const c = r3(itemConf(it) * (share > cap ? cap / share : 1));
+      if (groups[g][k] == null || it.weight > groups[g][k]) { groups[g][k] = clamp01(it.weight); attributes[`${g}.${k}`] = c; }
       acc.w += it.weight; acc.c += it.weight * itemConf(it);
-    }
-    for (const g of new Set(items.map(it => place(it)[0]).filter(Boolean))) {
-      if (g === "dimensions") continue;
-      for (const k of Object.keys(groups[g])) if (groups[g][k] == null) groups[g][k] = 0;
     }
   };
   const t = a.target || {};
   fill("emotional", t.emotions, it => ["emotional", it.dimension]);
   fill("atmospheric", t.atmospheres, it => ["atmospheric", it.dimension]);
   fill("textural", t.textures, it => TEXTURE_HOME[it.dimension] || ["textural", it.dimension]);
-  fill("olfactory", t.accords, it => (ACCORD_FAMILY[it.accord] ? ["olfactory", ACCORD_FAMILY[it.accord]] : [null]));
+  fill("olfactory", (t.accords || []).filter(it => it.accord !== "powdery"), it => (ACCORD_FAMILY[it.accord] ? ["olfactory", ACCORD_FAMILY[it.accord]] : [null]));
+  // Powdery is a texture in the fragrance vocabulary, not an olfactory family
+  fill("textural", (t.accords || []).filter(it => it.accord === "powdery"), () => ["textural", "powdery"]);
   for (const s of t.sensory || []) {
-    if (!(s.dimension in groups.dimensions)) continue;
+    if (!(s.dimension in groups.dimensions) || (s.confidence ?? 0) < MIN_ITEM_CONFIDENCE) continue;
     groups.dimensions[s.dimension] = clamp01(s.value);
     attributes[`dimensions.${s.dimension}`] = itemConf(s);
     (conf.sensory ||= { w: 0, c: 0 }); conf.sensory.w += 1; conf.sensory.c += itemConf(s);
   }
-  // Textures listed for textural also mark the texture-derived olfactory families as evaluated
-  // only through what was listed; the rest of olfactory stays as the accords left it.
-  const story = `${a.central_event?.summary || ""} ${(a.themes || []).map(x => `${x.theme} ${x.description}`).join(" ")}`;
-  const narrative = {};
-  for (const [re, vals] of STORY_WORDS) if (re.test(story)) for (const [k, v] of Object.entries(vals)) narrative[k] = Math.max(narrative[k] ?? 0, v);
-  if (Object.keys(narrative).length) for (const k of Object.keys(groups.narrative)) groups.narrative[k] = narrative[k] ?? 0;
-
   const mean = g => (conf[g] && conf[g].w ? r3(conf[g].c / conf[g].w) : 0);
   const avoid = [];
   const av = a.avoid || {};
   for (const it of av.emotions || []) avoid.push({ path: `emotional.${it.dimension}`, severity: it.severity, label: it.reason });
   for (const it of av.atmospheres || []) avoid.push({ path: `atmospheric.${it.dimension}`, severity: it.severity, label: it.reason });
   for (const it of av.textures || []) { const [g, k] = TEXTURE_HOME[it.dimension] || ["textural", it.dimension]; avoid.push({ path: `${g}.${k}`, severity: it.severity, label: it.reason }); }
-  for (const it of av.accords || []) if (ACCORD_FAMILY[it.accord]) avoid.push({ path: `olfactory.${ACCORD_FAMILY[it.accord]}`, severity: it.severity, label: it.reason });
+  for (const it of av.accords || []) if (it.accord === "powdery") avoid.push({ path: "textural.powdery", severity: it.severity, label: it.reason });
+  else if (ACCORD_FAMILY[it.accord]) avoid.push({ path: `olfactory.${ACCORD_FAMILY[it.accord]}`, severity: it.severity, label: it.reason });
   for (const it of av.sensory || []) if (it.dimension in groups.dimensions) avoid.push({ path: `dimensions.${it.dimension}`, direction: it.direction, severity: it.severity, label: it.reason });
 
   const named = (t.accords || []).some(it => it.basis === "explicit" && it.weight >= NAMED_NOTES.namedThreshold);
@@ -208,7 +197,7 @@ export function fromClaudeMemoryAnalysis(vocab, a) {
     confidence: {
       emotional: mean("emotional"), atmospheric: mean("atmospheric"), textural: mean("textural"),
       olfactory: mean("olfactory"), sensory: mean("sensory"),
-      narrative: Object.keys(narrative).length ? r3(.6 * (a.central_event?.confidence ?? .7)) : 0,
+      narrative: 0,
       semantic: 0, attributes,
     },
     emphasis: named ? { olfactory: NAMED_NOTES.olfactoryBoost } : {},

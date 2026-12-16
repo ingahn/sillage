@@ -280,7 +280,14 @@ test("Claude memory readings become valid targets; avoid lists penalize", async 
   }
   const t = fromClaudeMemoryAnalysis(vocab, fx.RAIN_WEDDING);
   assert.equal(t.groups.emotional.joy, .9);
-  assert.equal(t.groups.emotional.melancholy, 0, "unlisted emotions in a filled group are absent");
+  assert.equal(t.groups.emotional.melancholy, null, "unlisted means not mentioned, not wanted absent");
+  assert.ok(Object.values(t.groups.narrative).every(v => v === null), "no keyword guessing for narrative");
+  // Low-confidence items are ignored; one dominant item is capped
+  const low = fromClaudeMemoryAnalysis(vocab, { ...fx.RAIN_WEDDING, target: { ...fx.RAIN_WEDDING.target, emotions: [{ dimension: "mystery", weight: .9, basis: "inferred", confidence: .1 }, { dimension: "joy", weight: .9, basis: "explicit", confidence: .9 }] } });
+  assert.equal(low.groups.emotional.mystery, null);
+  const dom = fromClaudeMemoryAnalysis(vocab, { ...fx.RAIN_WEDDING, target: { ...fx.RAIN_WEDDING.target, accords: [{ accord: "citrus", weight: 1, basis: "explicit", confidence: 1 }, { accord: "woody", weight: .1, basis: "explicit", confidence: 1 }, { accord: "powdery", weight: .5, basis: "explicit", confidence: 1 }] } });
+  assert.ok(dom.confidence.attributes["olfactory.citrus"] < 1, "a dominant item is capped");
+  assert.equal(dom.groups.textural.powdery, .5, "powdery lands in texture");
   assert.equal(t.groups.dimensions.temperature, null, "unlisted sensory scales stay unknown");
   assert.ok(t.avoid.some(a => a.path === "emotional.melancholy"));
   const sadScent = { emotional: { melancholy: .9 } };
