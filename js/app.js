@@ -33,9 +33,7 @@
   document.querySelectorAll(".logo-mark").forEach(el => { el.innerHTML = lily(); });
   loader.querySelector(".loader-bottle").innerHTML = bottle();
 
-  const tickerItems = ["Every scent starts as a memory", `${QUESTIONS.length} questions, 3 matches`, "Music Match is coming soon", "Find your sillage", "Try a sample before the full bottle"];
-  const tickerRun = tickerItems.map(t => `<span>${esc(t)}${lily("tick")}</span>`).join("");
-  document.querySelector(".ticker-track").innerHTML = tickerRun + tickerRun;
+  document.querySelector(".ticker-track").innerHTML = `${lily("tick")}<a href="#/quiz">Find your sillage</a>${lily("tick")}`;
 
   // The loader bottle changes color every time it appears
   const LOADER_COLORS = ["cyclamen", "viridian", "magenta"];
@@ -257,7 +255,6 @@
                   <li><button class="option" data-opt="${i}" aria-pressed="${selected(i)}">${esc(o.label)}</button></li>`).join("")}
               </ul>
               ${q.multi ? `<button class="btn q-next" data-act="next" ${pick && pick.length ? "" : "disabled"}>${state.index === total - 1 ? "See my matches" : "Next"}</button>` : ""}
-              ${q.multi ? "" : `<button class="text-link q-skip" data-act="skip">${q.sets ? "Not sure, skip this one" : "None of these are me, skip"}</button>`}
             </div>
           </div>
         </div>
@@ -313,7 +310,6 @@
     const act = e.target.closest("[data-act]");
     if (!act) return;
     if (act.dataset.act === "next") next();
-    if (act.dataset.act === "skip") { delete state.picks[QUESTIONS[state.index].id]; next(); }
     if (act.dataset.act === "reload") location.reload();
     if (act.dataset.act === "back") { state.index--; renderQuiz(true); }
     if (act.dataset.act === "retake") { state.index = 0; state.picks = {}; sessionStorage.removeItem("sillage-picks"); location.hash = "#/quiz"; }
@@ -323,7 +319,10 @@
 
   const STYLE_WORDS = { fresh: "fresh", floral: "floral", sweet: "sweet", woody: "woody", "warm-spicy": "warm and spicy" };
   const OCCASION_WORDS = { everyday: "everyday wear", work: "work and class", date: "date night", event: "big events" };
-  const PRICE_WORDS = { budget: "under $60", mid: "$60 to $130", luxury: "$130 and up" };
+  const PRICE_WORDS = { budget: "under $60", mid: "$60 to $130", luxury: "$130 and up", any: "whatever it takes for the right one" };
+  const PRICE_STEP = { budget: 0, mid: 1, luxury: 2, any: 2 };
+  const inBudget = (p, budget) => PRICE_STEP[p.price] <= PRICE_STEP[budget];
+  let shownBudget = "any"; // the budget of the results being drawn
   const STRENGTH_WORDS = { light: "close to the skin", moderate: "noticeable up close", strong: "room-filling" };
   const ACCENTS = ["cyclamen", "viridian", "magenta"];
   const RANKS = ["Your top match", "Your second match", "Your third match"];
@@ -344,14 +343,15 @@
   // fails to load, falls back to the drawn bottle.
   function shopFor(p) {
     const s = (typeof SHOP !== "undefined" && SHOP[p.id]) || {};
-    return { url: s.url || `https://www.google.com/search?q=${encodeURIComponent(p.brand + " " + p.name)}`, img: s.img };
+    return { url: s.url || `https://www.google.com/search?q=${encodeURIComponent(p.brand + " " + p.name)}`, img: s.img, crop: s.crop };
   }
 
   function bottleShot(p) {
-    const { img } = shopFor(p);
+    const { img, crop } = shopFor(p);
+    const zoom = crop ? ` class="zoomed" style="width:${crop[0]}%;left:${crop[1]}%;top:${crop[2]}%"` : "";
     if (!img) return `<div class="rx-bottle">${bottle("still")}</div>`;
     return `<div class="rx-bottle has-img">
-            <img src="${esc(img)}" alt="A bottle of ${esc(p.brand)} ${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer"
+            <img${zoom} src="${esc(img)}" alt="A bottle of ${esc(p.brand)} ${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer"
               onerror="this.parentNode.classList.remove('has-img')">
             ${bottle("still")}
           </div>`;
@@ -370,7 +370,7 @@
           ${bottleShot(p)}
           <div>
             <p class="rx-brand">${esc(p.brand)}</p>
-            <h3 class="rx-name" id="m-${p.id}">${esc(p.name)}</h3>
+            <h3 class="rx-name" id="m-${p.id}"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(p.brand)} (opens in a new tab)</span></a></h3>
             ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
           </div>
         </div>
@@ -381,7 +381,7 @@
           <div><dt>smells like</dt><dd>${esc(prof.smells)}</dd></div>
           <div><dt>best for</dt><dd>${esc(bestFor(p))}</dd></div>
           <div><dt>why it's yours</dt><dd>${esc(tidyReason(m.reason))}</dd></div>
-          <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.</dd></div>
+          <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.${inBudget(p, shownBudget) ? "" : " A little over your budget, so start with a sample."}</dd></div>
         </dl>
         <p class="rx-tip">${esc(m.tip)}</p>
         <footer class="rx-shop">
@@ -398,9 +398,18 @@
     try { all = await loadPerfumes(); }
     catch (err) { return loadError(); }
 
-    let matches = findMatches(all, answers, 5);
+    // Budget is a firm rule: rank everything, then show bottles in budget first.
+    // Only when fewer than five fit does anything over budget appear.
+    shownBudget = answers.budget;
+    const scoring = answers.budget === "any" ? { ...answers, budget: "luxury" } : answers;
+    const rank = a => {
+      const all3 = findMatches(all, a, all.length);
+      return all3.filter(m => inBudget(m.perfume, answers.budget))
+        .concat(all3.filter(m => !inBudget(m.perfume, answers.budget)));
+    };
+    let matches = rank(scoring).slice(0, 5);
     if (matches.length < 3) {
-      const extra = findMatches(all, { ...answers, dislikes: [] }, 5)
+      const extra = rank({ ...scoring, dislikes: [] })
         .filter(m => !matches.some(x => x.perfume.id === m.perfume.id));
       matches = matches.concat(extra).slice(0, 5);
     }
@@ -445,7 +454,7 @@
             </div>
           </div>
           <ul class="more-list">
-            ${runners.map(m => `<li><strong>${esc(m.perfume.name)}</strong>${esc(m.perfume.brand)}, ${m.score}% match</li>`).join("")}
+            ${runners.map(m => `<li><strong>${esc(m.perfume.name)}</strong>${esc(m.perfume.brand)}, ${m.score}% match${inBudget(m.perfume, shownBudget) ? "" : ", a little over budget"}</li>`).join("")}
           </ul>
         </div>
       </section>`;

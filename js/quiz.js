@@ -80,9 +80,9 @@ const QUESTIONS = [
     ],
   },
   {
-    id: "job", photo: "1621693129587-48dd0d0aa740", caption: "the summer job",
+    id: "job", photo: "1621693129587-48dd0d0aa740", caption: "first paycheck",
     alt: "A hand holding a cup of pink ice cream against a pink wall",
-    question: "Pick your summer job at sixteen.",
+    question: "Pick your high school job.",
     options: [
       { label: "Scooping ice cream at the stand by the pier", adds: { sweet: 2, playful: 1, summer: 1 } },
       { label: "Lifeguarding at the town pool", adds: { fresh: 3, bold: 1 } },
@@ -116,7 +116,8 @@ const QUESTIONS = [
       { label: "Strawberry shortcake from a bakery case", adds: { sweet: 2, playful: 1 } },
       { label: "Dark chocolate with flaky sea salt", adds: { woody: 1, "warm-spicy": 1, sexy: 1 } },
       { label: "Pistachio gelato from a tiny place on vacation", adds: { sweet: 2, cozy: 1 } },
-      { label: "Nothing sweet. Give me fries.", adds: { fresh: 1, woody: 1, sweet: -2 } },
+      { label: "Strawberry bingsu, a mountain of shaved milk ice", adds: { sweet: 2, fresh: 1, playful: 1, summer: 1 } },
+      { label: "Dessert isn't really my thing. I'll steal a bite of yours.", adds: { fresh: 1, woody: 1, sweet: -2 } },
     ],
   },
   {
@@ -131,19 +132,21 @@ const QUESTIONS = [
       { label: "Kyoto during cherry blossom season", adds: { floral: 2, clean: 1, spring: 2 } },
       { label: "The spice markets of Marrakech", adds: { "warm-spicy": 3, bold: 1, fall: 1 } },
       { label: "New York in December, roasted nuts on every corner", adds: { "warm-spicy": 1, sweet: 1, elegant: 1, winter: 2 } },
+      { label: "A cottage in the English countryside, roses climbing the door", adds: { floral: 2, cozy: 1, woody: 1, spring: 1 } },
     ],
   },
   {
     id: "room", photo: "1664347761197-b04b93f3feba", caption: "my little world",
     alt: "A soft pink bedroom with a tufted headboard and white bedding",
-    question: "You're redecorating your room. Which detail matters most?",
+    question: "You're redecorating your room. What do you add first?",
     options: [
-      { label: "Crisp white sheets that smell like they just left the dryer", adds: { clean: 2, fresh: 1 } },
-      { label: "A reading corner with a heavy blanket and a good lamp", adds: { cozy: 2, woody: 1 } },
-      { label: "Fresh flowers on the nightstand, always", adds: { floral: 2, elegant: 1 } },
-      { label: "Low lighting and a candle that's always lit at night", adds: { sexy: 2, "warm-spicy": 1 } },
-      { label: "A wall of mismatched posters and fairy lights", adds: { playful: 2, sweet: 1 } },
-      { label: "One vintage mirror and one very good leather chair", adds: { elegant: 1, woody: 1, bold: 1 } },
+      { label: "Linen spray on the pillows and the windows wide open", adds: { clean: 2, fresh: 1 } },
+      { label: "A wool throw and a stack of library books by the bed", adds: { cozy: 2, woody: 1 } },
+      { label: "A vase of peonies on the nightstand, swapped every week", adds: { floral: 2, elegant: 1 } },
+      { label: "A dimmer switch and a candle that's always burning", adds: { sexy: 2, "warm-spicy": 1 } },
+      { label: "A candy jar on the desk and stickers on everything", adds: { playful: 2, sweet: 1 } },
+      { label: "So many plants it's basically a greenhouse", adds: { fresh: 1, woody: 1, clean: 1, spring: 1 } },
+      { label: "A cedar bookshelf and one perfect vintage armchair", adds: { woody: 2, elegant: 1 } },
     ],
   },
   {
@@ -156,7 +159,7 @@ const QUESTIONS = [
       { label: "\"...the first day of summer vacation\"", adds: { playful: 2, fresh: 1 } },
       { label: "\"...somewhere very expensive\"", adds: { elegant: 2, floral: 1 } },
       { label: "\"...trouble, but the fun kind\"", adds: { sexy: 2, sweet: 1 } },
-      { label: "\"...you walked in and changed the room\"", adds: { bold: 2, "warm-spicy": 1 } },
+      { label: "\"...wait, what is that? I need to know.\"", adds: { bold: 2, "warm-spicy": 1 } },
     ],
   },
   {
@@ -199,6 +202,7 @@ const QUESTIONS = [
       { label: "Under $60. I have rent.", value: "budget" },
       { label: "$60 to $130, for the right one", value: "mid" },
       { label: "$130 and up. Treat yourself.", value: "luxury" },
+      { label: "Honestly? It depends how much I love it.", value: "any" },
     ],
   },
   {
