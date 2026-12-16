@@ -12,6 +12,8 @@ Live site: https://ingahn.github.io/sillage/
 - `js/sketches.js`: black ink line sketches for perfume notes
 - `js/brand.js`: the lily logo and the vintage perfume bottle loader
 - `js/profiles.js`: a nickname and "smells like" line for each perfume on the results cards
+- `js/shop.js`: each perfume's official product page and product photo (perfumes without a photo show the drawn bottle)
+- `PHOTOS.md`: the list of site photos to replace, with file names and what to look for
 - `js/app.js`: tabs, quiz flow and results
 - `data/perfumes.json`: perfume data
 - `assets/logos/`: the lily logo at 512, 192 and 64 px (also the favicon)

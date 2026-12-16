@@ -132,6 +132,16 @@
       <path class="thin" d="M44 80 C52 76 62 78 70 74"/>
       ${sparkle(92, 40, 1)}`,
 
+    sugar: () => `
+      <path d="M44 70 C30 68 26 52 38 44 C36 30 54 22 62 30 C70 20 90 26 86 40 C98 44 96 64 82 66 C78 74 62 76 56 70 C52 74 46 74 44 70 Z"/>
+      <path class="thin" d="M42 54 C50 47 58 56 66 48 C72 43 80 49 78 56"/>
+      <path class="thin" d="M50 40 C56 36 62 40 66 36"/>
+      <path d="M52 72 L60 112 L68 72"/>
+      <path class="thin" d="M55 82 L65 80 M57 92 L63 91"/>
+      <path d="M82 92 L98 88 L102 102 L86 106 Z"/>
+      <path class="thin" d="M82 92 L86 86 L102 82 L98 88 M102 82 L106 96 L102 102"/>
+      ${sparkle(28, 30, 1)}${dot(96, 74)}${dot(24, 58)}`,
+
     cherry: () => `
       <path d="M38 70 C24 70 20 92 32 100 C42 106 56 100 56 86 C56 74 48 68 38 70"/>
       <path d="M80 76 C68 76 64 96 74 104 C84 110 98 104 98 90 C98 80 90 74 80 76"/>
@@ -438,7 +448,7 @@
     "sage": "herb", "rosemary": "herb", "mint": "herb",
     "vanilla": "vanilla", "bourbon vanilla": "vanilla",
     "tonka bean": "bean", "coffee": "bean", "cocoa": "bean",
-    "praline": "dessert", "salted caramel": "dessert", "brown sugar": "dessert", "whipped cream": "dessert", "marshmallow": "dessert",
+    "praline": "dessert", "salted caramel": "dessert", "brown sugar": "sugar", "spun sugar": "sugar", "cotton candy": "sugar", "whipped cream": "dessert", "marshmallow": "dessert",
     "black cherry": "cherry", "cherry liqueur": "cherry",
     "strawberry": "berry", "raspberry": "berry", "blackberry": "berry",
     "pear": "pear", "quince": "pear", "green apple": "apple",

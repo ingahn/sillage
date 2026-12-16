@@ -13,7 +13,7 @@ const QUESTIONS = [
   {
     id: "afternoon", photo: "1627773185401-e6294a7f3aea", caption: "4:07pm, somewhere green",
     alt: "A pink wildflower in a grassy meadow at golden hour",
-    question: "It's a Tuesday afternoon and you're fourteen. Where are we finding you?",
+    question: "Think back to being fourteen. School just let out. Where are you headed?",
     options: [
       { label: "Lying in the backyard grass, still in my school socks", adds: { fresh: 2, clean: 1, summer: 1 } },
       { label: "In the kitchen making boxed brownies and eating half the batter", adds: { sweet: 3, cozy: 1 } },

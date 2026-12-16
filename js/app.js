@@ -72,7 +72,7 @@
   ];
 
   function home() {
-    const showcase = ["bergamot", "jasmine", "rose", "vanilla", "black cherry", "sandalwood", "lavender", "tonka bean", "sea salt", "pear", "incense", "iris"];
+    const showcase = ["bergamot", "jasmine", "rose", "vanilla", "black cherry", "sandalwood", "lavender", "tonka bean", "sea salt", "pear", "incense", "iris", "spun sugar"];
     const order = ["clean", "cozy", "playful", "elegant", "bold", "sexy"];
     const tapes = ["tl", "pink tr", "tr", "pink tl", "tl", "pink tr"];
     return `
@@ -257,6 +257,7 @@
                   <li><button class="option" data-opt="${i}" aria-pressed="${selected(i)}">${esc(o.label)}</button></li>`).join("")}
               </ul>
               ${q.multi ? `<button class="btn q-next" data-act="next" ${pick && pick.length ? "" : "disabled"}>${state.index === total - 1 ? "See my matches" : "Next"}</button>` : ""}
+              ${q.multi ? "" : `<button class="text-link q-skip" data-act="skip">${q.sets ? "Not sure, skip this one" : "None of these are me, skip"}</button>`}
             </div>
           </div>
         </div>
@@ -312,6 +313,7 @@
     const act = e.target.closest("[data-act]");
     if (!act) return;
     if (act.dataset.act === "next") next();
+    if (act.dataset.act === "skip") { delete state.picks[QUESTIONS[state.index].id]; next(); }
     if (act.dataset.act === "reload") location.reload();
     if (act.dataset.act === "back") { state.index--; renderQuiz(true); }
     if (act.dataset.act === "retake") { state.index = 0; state.picks = {}; sessionStorage.removeItem("sillage-picks"); location.hash = "#/quiz"; }
@@ -338,6 +340,23 @@
     return p.seasons.length === 4 ? `${where}, all year round` : `${where} in ${list(p.seasons)}`;
   }
 
+  // Official product page and photo, from js/shop.js. No photo, or a photo that
+  // fails to load, falls back to the drawn bottle.
+  function shopFor(p) {
+    const s = (typeof SHOP !== "undefined" && SHOP[p.id]) || {};
+    return { url: s.url || `https://www.google.com/search?q=${encodeURIComponent(p.brand + " " + p.name)}`, img: s.img };
+  }
+
+  function bottleShot(p) {
+    const { img } = shopFor(p);
+    if (!img) return `<div class="rx-bottle">${bottle("still")}</div>`;
+    return `<div class="rx-bottle has-img">
+            <img src="${esc(img)}" alt="A bottle of ${esc(p.brand)} ${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer"
+              onerror="this.parentNode.classList.remove('has-img')">
+            ${bottle("still")}
+          </div>`;
+  }
+
   function resultCard(m, i) {
     const p = m.perfume;
     const prof = PROFILES[p.id] || { nick: "", smells: p.blurb };
@@ -348,7 +367,7 @@
           <span>${m.score}% match</span>
         </header>
         <div class="rx-top">
-          <div class="rx-bottle">${bottle("still")}</div>
+          ${bottleShot(p)}
           <div>
             <p class="rx-brand">${esc(p.brand)}</p>
             <h3 class="rx-name" id="m-${p.id}">${esc(p.name)}</h3>
@@ -365,9 +384,8 @@
           <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.</dd></div>
         </dl>
         <p class="rx-tip">${esc(m.tip)}</p>
-        <footer class="rx-sign">
-          <span class="rx-x" aria-hidden="true">x</span>
-          <span class="rx-signature">${lily()}sillage</span>
+        <footer class="rx-shop">
+          <a class="btn" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">Shop at ${esc(p.brand)}<span class="visually-hidden"> (opens in a new tab)</span></a>
         </footer>
       </article>`;
   }
