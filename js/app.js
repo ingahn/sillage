@@ -13,23 +13,40 @@
 
   /* ---------- Shared pieces ---------- */
 
-  function img(id, alt, tint = "pink", w = 800) {
-    return `<img class="photo tint-${tint}" src="${PHOTO(id)}?w=${w}&q=70&auto=format&fit=crop" alt="${esc(alt)}" loading="lazy">`;
+  const src = (id, w) => `${PHOTO(id)}?w=${w}&q=72&auto=format&fit=crop`;
+
+  function img(id, alt, w = 800) {
+    return `<img class="photo" src="${src(id, w)}" alt="${esc(alt)}" loading="lazy">`;
   }
 
-  function stamp(id, alt, { tint = "pink", shape = "", tape = "", w = 800 } = {}) {
-    return `<div class="stamp-wrap">${tape ? `<span class="tape ${tape}" aria-hidden="true"></span>` : ""}<div class="stamp ${shape}">${img(id, alt, tint, w)}</div></div>`;
+  // A photo framed like a postage stamp, with optional washi tape
+  function stamp(id, alt, { shape = "", tape = "", w = 800 } = {}) {
+    return `<div class="stamp-wrap">${tape ? `<span class="tape ${tape}" aria-hidden="true"></span>` : ""}<div class="stamp ${shape}">${img(id, alt, w)}</div></div>`;
+  }
+
+  // A photo framed like a polaroid, with a handwritten caption
+  function polaroid(id, alt, caption, { tape = "", w = 700 } = {}) {
+    return `<figure class="polaroid">${tape ? `<span class="tape ${tape}" aria-hidden="true"></span>` : ""}${img(id, alt, w)}<figcaption>${esc(caption)}</figcaption></figure>`;
   }
 
   // Brand marks in the header, footer and loader
   document.querySelectorAll(".logo-mark").forEach(el => { el.innerHTML = lily(); });
   loader.querySelector(".loader-bottle").innerHTML = bottle();
 
-  const tickerItems = ["No \"for him.\" No \"for her.\"", "Every scent starts as a memory", `${QUESTIONS.length} questions, 3 matches`, "Music Match is coming soon", "Find your sillage"];
-  const tickerRun = tickerItems.map(t => `<span>${esc(t)}${lily()}</span>`).join("");
+  const tickerItems = ["Every scent starts as a memory", `${QUESTIONS.length} questions, 3 matches`, "Music Match is coming soon", "Find your sillage", "Try a sample before the full bottle"];
+  const tickerRun = tickerItems.map(t => `<span>${esc(t)}${lily("tick")}</span>`).join("");
   document.querySelector(".ticker-track").innerHTML = tickerRun + tickerRun;
 
+  // The loader bottle changes color every time it appears
+  const LOADER_COLORS = ["cyclamen", "viridian", "magenta"];
+  function nextLoaderColor() {
+    const n = (Number(localStorage.getItem("sillage-loader")) + 1) || 0;
+    localStorage.setItem("sillage-loader", n);
+    loader.dataset.color = LOADER_COLORS[n % LOADER_COLORS.length];
+  }
+
   async function showLoader(text, ms) {
+    nextLoaderColor();
     loaderText.textContent = text;
     loader.classList.add("show");
     document.body.classList.add("is-loading");
@@ -47,22 +64,23 @@
   /* ---------- Home ---------- */
 
   const FAMILIES = [
-    { name: "Fresh", photo: "1577234286642-fc512a5f8f11", alt: "Sliced grapefruit", tint: "pink" },
-    { name: "Floral", photo: "1589832331026-62c755f29214", alt: "Peonies in bloom", tint: "green" },
-    { name: "Sweet", photo: "1682482198446-4cbf92f85a4b", alt: "A bundle of vanilla pods", tint: "pink" },
-    { name: "Woody", photo: "1515446134809-993c501ca304", alt: "Rings of a cut tree trunk", tint: "green" },
-    { name: "Warm & spicy", photo: "1765117849007-10692cb39068", alt: "Cinnamon sticks and star anise", tint: "pink" },
+    { name: "Fresh", photo: "1590482742964-2c1c0f809b8b", alt: "A close-up of juicy pink grapefruit" },
+    { name: "Floral", photo: "1594004997706-f0ad4fc10f1e", alt: "A row of pink roses against a pale pink wall" },
+    { name: "Sweet", photo: "1612198790700-0ff08cb726e5", alt: "A stack of pastel pink macarons" },
+    { name: "Woody", photo: "1708022772151-26030f4a4ba4", alt: "Soft green moss covering a forest floor" },
+    { name: "Warm & spicy", photo: "1775807554589-72b699e566b1", alt: "Pink peppercorns hanging from a green branch" },
   ];
 
   function home() {
     const showcase = ["bergamot", "jasmine", "rose", "vanilla", "black cherry", "sandalwood", "lavender", "tonka bean", "sea salt", "pear", "incense", "iris"];
     const order = ["clean", "cozy", "playful", "elegant", "bold", "sexy"];
+    const tapes = ["tl", "pink tr", "tr", "pink tl", "tl", "pink tr"];
     return `
       <section class="hero">
         <div class="wrap">
           <div>
             <h1>Every scent starts as a memory.</h1>
-            <p class="lede">Sillage finds your perfume the way you remember things. Not by gender, not by what's trending, but by moments: sheets drying in the sun, the last night of summer, the bookstore you hid in when it rained. Answer ${QUESTIONS.length} oddly specific questions and we'll match you with fragrances that smell like your life.</p>
+            <p class="lede">Sillage finds your perfume the way you remember things: through moments. Sheets drying in the sun, the last night of summer, the bookstore you hid in when it rained. Answer ${QUESTIONS.length} oddly specific questions and we'll match you with fragrances that smell like your life.</p>
             <div class="hero-actions">
               <a class="btn" href="#/quiz">Take the quiz</a>
               <a href="#name">What does sillage mean?</a>
@@ -70,26 +88,27 @@
             <p class="hero-note">No sign up. About four minutes. Three matches.</p>
           </div>
           <div class="collage">
-            ${stamp("1608721279136-cd41b752fa41", "A glass perfume bottle glowing in soft light", { tape: "tl" })}
-            ${stamp("1565695951564-007d8f297e48", "Bouquets at a flower market", { tint: "green", shape: "square", tape: "pink tr", w: 500 })}
-            ${lily()}
+            ${stamp("1582794543462-0d7922e50cf5", "Soft pink peonies in full bloom", { tape: "tl" })}
+            ${polaroid("1688894109345-3ea207664503", "A pile of pale pink petals at a flower market", "flower market, saturday", { tape: "pink tr", w: 500 })}
+            ${lily("collage-lily")}
           </div>
         </div>
       </section>
 
-      <div class="gingham" aria-hidden="true"></div>
+      <div class="stripes" aria-hidden="true"></div>
 
       <section class="memories dots" aria-labelledby="mem-title">
         <div class="wrap">
           <div class="section-head">
             <h2 id="mem-title">Which memory are you?</h2>
-            <p>Every quiz result is a moment, not a gender. Here are the six you could get. Take the quiz to find out which one smells like you.</p>
+            <p>Every result is a moment you can almost smell. Here are the six you could get. Take the quiz to find out which one is yours.</p>
           </div>
           <div class="card-row">
             ${order.map((k, i) => {
               const m = MEMORIES[k];
-              return `<a class="memory-card" href="#/quiz">
-                ${img(m.photo, m.alt, i % 2 ? "green" : "pink", 600)}
+              return `<a class="memory-card polaroid" href="#/quiz">
+                <span class="tape ${tapes[i]}" aria-hidden="true"></span>
+                ${img(m.photo, m.alt, 600)}
                 <h3>${esc(m.title)}</h3>
                 <p>${esc(m.line.split(". ")[0])}.</p>
                 <p class="smells">Smells like ${esc(m.smells)}</p>
@@ -101,7 +120,7 @@
 
       <section class="name-block" id="name" aria-labelledby="name-title">
         <div class="wrap">
-          ${stamp("1527066236128-2ff79f7b9705", "Ripples spreading across still water", { tint: "green", tape: "pink tr" })}
+          ${stamp("1772430431395-7395009a08b0", "Ripples moving across green water", { tape: "pink tr" })}
           <div>
             <h2 id="name-title">Why Sillage?</h2>
             <p class="say">Say it like this: see-yahzh.</p>
@@ -115,12 +134,12 @@
         <div class="wrap">
           <div class="section-head">
             <h2 id="how-title">How it works</h2>
-            <p>Think BuzzFeed quiz, but the prize is a perfume you'll actually wear.</p>
+            <p>A personality quiz, except the prize is a perfume you'll actually wear.</p>
           </div>
           <div class="how-row">
-            <div class="how-step">${img("1455390582262-044cdead277a", "A fountain pen writing on paper", "green", 600)}<h3>Spill a little</h3><p>${QUESTIONS.length} nosy questions about burned CDs, flea market finds, dream trips and how long you want your scent to linger.</p></div>
-            <div class="how-step">${img("1643122966676-29e8597257f7", "A row of lit candles", "pink", 600)}<h3>We read the room</h3><p>Every answer leans you toward a note family, a mood, a season and the moments you'll wear it.</p></div>
-            <div class="how-step">${img("1594125311687-3b1b3eafa9f4", "A glass perfume bottle", "green", 600)}<h3>Meet your matches</h3><p>Get three perfumes, the notes inside each one and exactly why they fit you.</p></div>
+            <div class="how-step">${img("1579542770124-a68cb26f2262", "A blank card between two pink rose stems", 600)}<h3>Spill a little</h3><p>${QUESTIONS.length} nosy questions about candle shops, old diaries, summer jobs and how long you want your scent to linger.</p></div>
+            <div class="how-step">${img("1780498802979-3d75e2b87ff2", "Pink peonies gathered in a bunch", 600)}<h3>We read the room</h3><p>Every answer leans you toward a note family, a mood, a season and the moments you'll wear it.</p></div>
+            <div class="how-step">${img("1541618335035-db88c53d3b3f", "Pink flowers and green leaves laid out on white paper", 600)}<h3>Meet your matches</h3><p>Get three perfumes, the notes inside each one and exactly why they fit you.</p></div>
           </div>
         </div>
       </section>
@@ -137,16 +156,16 @@
 
       <section aria-label="Note families">
         <div class="families">
-          ${FAMILIES.map(f => `<a class="family" href="#/library">${img(f.photo, f.alt, f.tint, 600)}<span>${esc(f.name)}</span></a>`).join("")}
+          ${FAMILIES.map(f => `<a class="family" href="#/library">${img(f.photo, f.alt, 600)}<span>${esc(f.name)}</span></a>`).join("")}
         </div>
       </section>
 
       <section class="cta-block">
         <div class="wrap">
           <div class="cta-card">
-            ${lily()}
+            ${lily("cta-lily")}
             <h2>Ready to find yours?</h2>
-            <p>About four minutes. No sign up, no email, no "for him" or "for her."</p>
+            <p>About four minutes, no sign up and no email. Just you and a few very specific memories.</p>
             <a class="btn light" href="#/quiz">Start the quiz</a>
           </div>
         </div>
@@ -155,11 +174,11 @@
 
   /* ---------- Under construction + About ---------- */
 
-  function underConstruction({ photo, alt, title, body, list }) {
+  function underConstruction({ photo, alt, caption, title, body, list }) {
     return `
       <section class="page">
         <div class="wrap">
-          ${stamp(photo, alt, { tape: "tl" })}
+          ${polaroid(photo, alt, caption, { tape: "tl" })}
           <div>
             <p class="construction">${lily()}<span><strong>Under construction.</strong> This tab is still being built.</span></p>
             <h1>${title}</h1>
@@ -169,18 +188,18 @@
           </div>
         </div>
       </section>
-      <div class="gingham pink" aria-hidden="true"></div>`;
+      <div class="stripes pink" aria-hidden="true"></div>`;
   }
 
   const library = () => underConstruction({
-    photo: "1775807175033-91fb7d61be65", alt: "Rows of perfume bottles on shelves",
+    photo: "1621484450554-972a6b9db513", alt: "Rows of pale pink roses at a flower market", caption: "coming soon",
     title: "The scent library is still blooming.",
     body: "<p class=\"lede\">Soon you'll be able to browse every perfume on Sillage and filter by note family, season and the memory it smells like.</p>",
     list: ["Filter by fresh, floral, sweet, woody and warm and spicy", "A sketch for every note in every bottle", "Price, strength and season at a glance"],
   });
 
   const music = () => underConstruction({
-    photo: "1616714109948-c74fe5029a4d", alt: "A vinyl record spinning on a turntable",
+    photo: "1766183683881-2d4a706f5588", alt: "Vinyl records hung on a pink brick wall", caption: "on repeat",
     title: "Find a perfume that sounds like you.",
     body: "<p class=\"lede\">Music Match will let you connect Spotify or Apple Music. We'll look at your top artists and genres and translate them into notes, so your on-repeat playlist can pick your next bottle.</p>",
     list: ["Connect Spotify or Apple Music", "Turn your top genres into note families", "Share your scent playlist with friends"],
@@ -190,15 +209,15 @@
     return `
       <section class="page">
         <div class="wrap">
-          ${stamp("1527066236128-2ff79f7b9705", "Ripples spreading across still water", { tint: "green", tape: "pink tl" })}
+          ${stamp("1793085669566-b059b36f99e6", "Light rippling across calm green water", { tape: "pink tl" })}
           <div>
             <h1>About Sillage</h1>
             <p class="lede">Sillage (see-yahzh) started as a French sailing word for the wake behind a boat. In perfume, it means the trail of scent you leave in a room after you're gone.</p>
-            <p>Most perfume shopping still sorts scents into "for him" and "for her." Sillage doesn't. Like the best fragrance houses, it treats every scent as a memory: a place, a season, a feeling. Anyone can wear any of them.</p>
-            <p>Sillage is a portfolio project by Nadia Ingah, a Business Analytics and International Business student at the University of South Florida who loves fragrance and the stories brands tell with it.</p>
+            <p>Like the best fragrance houses, Sillage treats every scent as a memory: a place, a season, a feeling. The quiz asks about the moments you love instead of who a perfume is "for", because anyone can wear any of them.</p>
+            <p>Sillage is a portfolio project by Nadia Ingah, a Business Analytics and International Business student at the University of San Francisco who loves fragrance and the stories brands tell with it.</p>
             <h2>Credits</h2>
-            <p>The quiz format was inspired by dd's "queer fragrance quiz", which proved that the nosiest questions give the best perfume advice, and by BuzzFeed quizzes like "Which The Body character are you?" that make you think about a burned CD for a little too long.</p>
-            <p>Photos come from <a href="https://unsplash.com">Unsplash</a> and are tinted in the Sillage palette. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
+            <p>The quiz owes a lot to the internet's nosiest fragrance quizzes, the ones that taught us a question about your group chat can say more about your perfume than any note list, and to the personality quizzes we all took a little too seriously.</p>
+            <p>Photos come from <a href="https://unsplash.com">Unsplash</a>. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
             <a class="btn" href="#/quiz">Take the quiz</a>
           </div>
         </div>
@@ -213,8 +232,10 @@
     const pick = state.picks[q.id];
     const selected = i => q.multi ? (pick || []).includes(i) : pick === i;
     const short = q.options.every(o => o.label.length < 14);
-    const tint = state.index % 2 ? "green" : "pink";
     const tape = ["tl", "pink tr", "br"][state.index % 3];
+    const frame = state.index % 2
+      ? polaroid(q.photo, q.alt, q.caption, { tape })
+      : stamp(q.photo, q.alt, { tape, w: 700 });
 
     return `
       <section class="quiz">
@@ -227,7 +248,7 @@
             ${state.index > 0 ? `<button class="text-link" data-act="back">Back</button>` : ""}
           </div>
           <div class="q-layout fade-in">
-            ${stamp(q.photo, q.alt, { tint, tape, w: 700 })}
+            ${frame}
             <div class="q-text">
               <h2 id="q-title" tabindex="-1">${esc(q.question)}</h2>
               ${q.aside ? `<p class="q-aside">${esc(q.aside)}</p>` : ""}
@@ -245,7 +266,7 @@
   // Warm the browser cache with the next question's photo
   function preloadNext() {
     const n = QUESTIONS[state.index + 1];
-    if (n) new Image().src = `${PHOTO(n.photo)}?w=700&q=70&auto=format&fit=crop`;
+    if (n) new Image().src = src(n.photo, 700);
   }
 
   function renderQuiz(focusQuestion) {
@@ -280,7 +301,7 @@
       window.scrollTo({ top: 0 });
     } else {
       sessionStorage.setItem("sillage-picks", JSON.stringify(state.picks));
-      await showLoader("Bottling your memories", 1500);
+      await showLoader("Bottling your memories...", 1600);
       location.hash = "#/results";
     }
   }
@@ -302,22 +323,66 @@
   const OCCASION_WORDS = { everyday: "everyday wear", work: "work and class", date: "date night", event: "big events" };
   const PRICE_WORDS = { budget: "under $60", mid: "$60 to $130", luxury: "$130 and up" };
   const STRENGTH_WORDS = { light: "close to the skin", moderate: "noticeable up close", strong: "room-filling" };
+  const ACCENTS = ["cyclamen", "viridian", "magenta"];
+  const RANKS = ["Your top match", "Your second match", "Your third match"];
 
   // matcher.js says "sexy vibe" and "elegant vibe": show the Sillage words instead
   const tidyReason = r => r.replace(/\bsexy vibe/i, m => m[0] === "S" ? "Magnetic vibe" : "magnetic vibe")
                            .replace(/\belegant vibe/i, m => m[0] === "E" ? "Polished vibe" : "polished vibe");
 
+  const list = words => words.length < 2 ? words.join("") : `${words.slice(0, -1).join(", ")} and ${words[words.length - 1]}`;
+
+  const WEAR_WORDS = { everyday: "everyday", work: "work or class", date: "dates", event: "big nights out" };
+  function bestFor(p) {
+    const where = cap(list(p.occasions.map(o => WEAR_WORDS[o])));
+    return p.seasons.length === 4 ? `${where}, all year round` : `${where} in ${list(p.seasons)}`;
+  }
+
+  function resultCard(m, i) {
+    const p = m.perfume;
+    const prof = PROFILES[p.id] || { nick: "", smells: p.blurb };
+    return `
+      <article class="rx-card" data-accent="${ACCENTS[i]}" aria-labelledby="m-${p.id}">
+        <header class="rx-head">
+          <span>${RANKS[i]}</span>
+          <span>${m.score}% match</span>
+        </header>
+        <div class="rx-top">
+          <div class="rx-bottle">${bottle("still")}</div>
+          <div>
+            <p class="rx-brand">${esc(p.brand)}</p>
+            <h3 class="rx-name" id="m-${p.id}">${esc(p.name)}</h3>
+            ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
+          </div>
+        </div>
+        <dl class="rx-rows">
+          <div><dt>notes of</dt><dd>
+            <ul class="note-row">${p.notes.map(n => `<li>${noteSketch(n)}${esc(n)}</li>`).join("")}</ul>
+          </dd></div>
+          <div><dt>smells like</dt><dd>${esc(prof.smells)}</dd></div>
+          <div><dt>best for</dt><dd>${esc(bestFor(p))}</dd></div>
+          <div><dt>why it's yours</dt><dd>${esc(tidyReason(m.reason))}</dd></div>
+          <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.</dd></div>
+        </dl>
+        <p class="rx-tip">${esc(m.tip)}</p>
+        <footer class="rx-sign">
+          <span class="rx-x" aria-hidden="true">x</span>
+          <span class="rx-signature">${lily()}sillage</span>
+        </footer>
+      </article>`;
+  }
+
   async function results() {
     const saved = sessionStorage.getItem("sillage-picks");
     if (!saved) { location.hash = "#/quiz"; return null; }
     const { answers } = buildAnswers(JSON.parse(saved));
-    let list;
-    try { list = await loadPerfumes(); }
+    let all;
+    try { all = await loadPerfumes(); }
     catch (err) { return loadError(); }
 
-    let matches = findMatches(list, answers, 5);
+    let matches = findMatches(all, answers, 5);
     if (matches.length < 3) {
-      const extra = findMatches(list, { ...answers, dislikes: [] }, 5)
+      const extra = findMatches(all, { ...answers, dislikes: [] }, 5)
         .filter(m => !matches.some(x => x.perfume.id === m.perfume.id));
       matches = matches.concat(extra).slice(0, 5);
     }
@@ -325,7 +390,6 @@
     const runners = matches.slice(3, 5);
     const memory = MEMORIES[answers.vibe];
     const styles = answers.styles.map(s => STYLE_WORDS[s]).join(" and ");
-    const ranks = ["Your top match", "Also made for you", "Also made for you"];
 
     return `
       <section class="result-hero">
@@ -337,33 +401,17 @@
             <p class="smells">Smells like ${esc(memory.smells)}</p>
             <p class="profile">You lean <strong>${styles}</strong> with a <strong>${VIBE_WORDS[answers.vibe]}</strong> mood. You'll wear it for <strong>${OCCASION_WORDS[answers.occasion]}</strong>, mostly in <strong>${answers.season}</strong>, with a <strong>${STRENGTH_WORDS[answers.strength]}</strong> trail and a budget of <strong>${PRICE_WORDS[answers.budget]}</strong>.</p>
           </div>
-          ${stamp(memory.photo, memory.alt, { tape: "pink tl" })}
+          ${polaroid(memory.photo, memory.alt, memory.title.toLowerCase(), { tape: "pink tl" })}
         </div>
       </section>
 
-      <div class="gingham" aria-hidden="true"></div>
+      <div class="stripes" aria-hidden="true"></div>
 
       <section class="matches" aria-labelledby="matches-title">
         <div class="wrap">
           <h2 id="matches-title">Your three matches</h2>
-          <div class="match-grid">
-            ${top.map((m, i) => {
-              const p = m.perfume;
-              return `
-              <article class="match-card" aria-labelledby="m-${p.id}">
-                <p class="match-rank">${ranks[i]}</p>
-                <h3 id="m-${p.id}">${esc(p.name)}</h3>
-                <p class="brand">by ${esc(p.brand)}</p>
-                <p class="match-meta"><strong>${m.score}% match</strong><span>Full bottle: ${PRICE_WORDS[p.price]}</span></p>
-                <p>${esc(p.blurb)}</p>
-                <p class="why"><strong>Why it fits you:</strong> ${esc(tidyReason(m.reason))}</p>
-                <p class="notes-label">What's inside</p>
-                <ul class="note-row">
-                  ${p.notes.map(n => `<li>${noteSketch(n)}${esc(n)}</li>`).join("")}
-                </ul>
-                <p class="tip">${esc(m.tip)}</p>
-              </article>`;
-            }).join("")}
+          <div class="rx-list">
+            ${top.map(resultCard).join("")}
           </div>
         </div>
       </section>
@@ -443,6 +491,7 @@
   window.addEventListener("hashchange", route);
 
   // First visit: show the bottle while fonts and the first photos load
+  nextLoaderColor();
   loader.classList.add("show");
   const minShow = wait(1100);
   route();

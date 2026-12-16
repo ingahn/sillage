@@ -1,55 +1,40 @@
-// Sillage brand marks: the pink lily logo and the perfume bottle loader.
+// Sillage brand marks: Nadia's pink lily and the vintage perfume bottle loader.
 (function () {
-  // One lily petal pointing straight up from the center (60, 60)
-  const PETAL_LONG = "M60 62 C47 50 45 30 52 14 C55 8 58 5 60 3 C62 5 65 8 68 14 C75 30 73 50 60 62 Z";
-  const PETAL_SHORT = "M60 62 C49 52 48 36 54 22 C56 17 58 14 60 12 C62 14 64 17 66 22 C72 36 71 52 60 62 Z";
+  const LILY = "assets/logos/lily-192.png";
 
-  function petals(path, angles, cls) {
-    return angles.map(a => `<path class="${cls}" d="${path}" transform="rotate(${a} 60 60)"/>`).join("");
+  // The lily logo, as an image (decorative: the link around it carries the name)
+  function lily(cls = "") {
+    return `<img class="lily ${cls}" src="${LILY}" alt="" width="96" height="96">`;
   }
 
-  function speckles(angles) {
-    return angles.map(a => `<g transform="rotate(${a} 60 60)">
-      <ellipse class="lily-dot" cx="57" cy="40" rx="1.1" ry="2"/>
-      <ellipse class="lily-dot" cx="63" cy="34" rx="1" ry="1.8"/>
-      <ellipse class="lily-dot" cx="58.5" cy="29" rx=".9" ry="1.6"/>
-    </g>`).join("");
-  }
-
-  function stamens() {
-    return [20, 75, 140, 200, 255, 320].map(a => `<g transform="rotate(${a} 60 60)">
-      <path class="lily-filament" d="M60 60 C61 50 59 42 61 33"/>
-      <ellipse class="lily-anther" cx="61" cy="31" rx="2.2" ry="3.6" transform="rotate(12 61 31)"/>
-    </g>`).join("");
-  }
-
-  const outer = [-6, 114, 234];
-  const inner = [54, 174, 294];
-
-  const lilyInner = `
-    ${petals(PETAL_SHORT, inner, "lily-petal back")}
-    ${petals(PETAL_LONG, outer, "lily-petal")}
-    ${[...outer, ...inner].map(a => `<path class="lily-rib" d="M60 58 C60 44 60 30 60 16" transform="rotate(${a} 60 60)"/>`).join("")}
-    ${speckles([...outer, ...inner])}
-    <circle class="lily-throat" cx="60" cy="60" r="7"/>
-    ${stamens()}`;
-
-  function lily(cls = "", label = "") {
-    const a11y = label ? `role="img" aria-label="${label}"` : `aria-hidden="true"`;
-    return `<svg class="lily ${cls}" viewBox="0 0 120 120" ${a11y} focusable="false">${lilyInner}</svg>`;
-  }
-
-  // Perfume bottle that fills up while things load
+  // A vintage bottle with a shell stopper, a ribbon and a framed label.
+  // Everything is drawn in one color (currentColor) so the loader can change color.
+  let uid = 0;
   function bottle(cls = "") {
-    return `<svg class="bottle ${cls}" viewBox="0 0 120 160" aria-hidden="true" focusable="false">
+    const id = `b${++uid}`;
+    const body = "M34 74 L46 62 L94 62 L106 74 L106 166 L94 178 L46 178 L34 166 Z";
+    return `<svg class="bottle ${cls}" viewBox="0 0 140 190" aria-hidden="true" focusable="false">
       <defs>
-        <clipPath id="bottle-glass"><path d="M22 66 C22 56 30 52 40 52 L80 52 C90 52 98 56 98 66 L98 136 C98 146 90 150 80 150 L40 150 C30 150 22 146 22 136 Z"/></clipPath>
+        <clipPath id="${id}-glass"><path d="${body}"/></clipPath>
+        <filter id="${id}-mono" color-interpolation-filters="sRGB">
+          <feFlood class="mono-flood" result="ink"/>
+          <feComposite in="ink" in2="SourceAlpha" operator="in"/>
+        </filter>
       </defs>
-      <rect class="bottle-cap" x="44" y="10" width="32" height="26"/>
-      <rect class="bottle-neck" x="50" y="36" width="20" height="16"/>
-      <path class="bottle-glass" d="M22 66 C22 56 30 52 40 52 L80 52 C90 52 98 56 98 66 L98 136 C98 146 90 150 80 150 L40 150 C30 150 22 146 22 136 Z"/>
-      <g clip-path="url(#bottle-glass)"><rect class="bottle-liquid" x="0" y="52" width="120" height="100"/></g>
-      <g transform="translate(36 76) scale(.4)">${lilyInner}</g>
+      <path class="b-solid" d="M52 44 C45 31 51 17 63 12 C67 8 73 8 77 12 C89 17 95 31 88 44 Z"/>
+      <path class="b-rib" d="M70 44 L57 21 M70 44 L63 14 M70 44 L70 11 M70 44 L77 14 M70 44 L83 21"/>
+      <rect class="b-solid" x="59" y="43" width="22" height="7" rx="2"/>
+      <rect class="b-glass" x="62" y="50" width="16" height="12"/>
+      <path class="b-line" d="M62 55 C54 50 48 54 52 59 C55 62 60 58 62 56 M78 55 C86 50 92 54 88 59 C85 62 80 58 78 56 M64 57 L57 70 M76 57 L83 70"/>
+      <path class="b-glass" d="${body}"/>
+      <g clip-path="url(#${id}-glass)"><rect class="bottle-liquid" x="30" y="60" width="80" height="122"/></g>
+      <path class="b-outline" d="${body}"/>
+      <path class="b-line" d="M40 78 L40 162 M100 78 L100 162"/>
+      <rect class="b-label" x="47" y="88" width="46" height="66" rx="5"/>
+      <rect class="b-line thin" x="51" y="92" width="38" height="58" rx="3"/>
+      <circle class="b-solid" cx="70" cy="88" r="3"/><circle class="b-solid" cx="70" cy="154" r="3"/>
+      <image href="${LILY}" x="54" y="95" width="32" height="32" filter="url(#${id}-mono)"/>
+      <text class="b-word" x="70" y="141" text-anchor="middle">sillage</text>
     </svg>`;
   }
 

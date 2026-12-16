@@ -4,43 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sillage | Find your signature scent</title>
-  <meta name="description" content="Sillage is a genderless fragrance finder. Answer 16 oddly specific questions about your memories and get matched with perfumes that smell like your life.">
+  <meta name="description" content="Sillage is a fragrance finder built on memories. Answer 16 oddly specific questions and get matched with perfumes that smell like your life.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logos/lily-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logos/lily-192.png">
 </head>
 <body class="is-loading">
-  <!-- Shared SVG filters: ink wobble for note sketches, and two palette tints for photos -->
+  <!-- Shared SVG filter: ink wobble for note sketches -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <filter id="ink">
       <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/>
       <feDisplacementMap in="SourceGraphic" scale="2.6"/>
-    </filter>
-    <filter id="tint-pink" color-interpolation-filters="sRGB">
-      <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
-      <feComponentTransfer>
-        <feFuncR type="table" tableValues="0.514 0.918 0.973"/>
-        <feFuncG type="table" tableValues="0.176 0.412 0.792"/>
-        <feFuncB type="table" tableValues="0.318 0.576 0.894"/>
-      </feComponentTransfer>
-    </filter>
-    <filter id="tint-green" color-interpolation-filters="sRGB">
-      <feColorMatrix type="matrix" values=".33 .33 .33 0 0  .33 .33 .33 0 0  .33 .33 .33 0 0  0 0 0 1 0"/>
-      <feComponentTransfer>
-        <feFuncR type="table" tableValues="0.267 0.812"/>
-        <feFuncG type="table" tableValues="0.478 0.867"/>
-        <feFuncB type="table" tableValues="0.373 0.616"/>
-      </feComponentTransfer>
     </filter>
   </svg>
 
   <div class="loader show" id="loader" role="status" aria-live="polite">
     <div class="loader-inner">
       <div class="loader-bottle"></div>
-      <p class="loader-text">Bottling your memories</p>
+      <p class="loader-text">Bottling your memories...</p>
     </div>
   </div>
 
@@ -74,7 +59,7 @@
           <span class="logo-mark"></span>
           <span class="logo-word">sillage</span>
         </a>
-        <p>A genderless fragrance finder built on memories. Made by Nadia Ingah.</p>
+        <p>A fragrance finder built on memories. Made by Nadia Ingah.</p>
       </div>
       <div>
         <p class="footer-head">Explore</p>
@@ -87,8 +72,8 @@
       </div>
       <div>
         <p class="footer-head">Credits</p>
-        <p>Quiz format inspired by dd's "queer fragrance quiz" and BuzzFeed quizzes like "Which The Body character are you?"</p>
-        <p>Photos from <a href="https://unsplash.com">Unsplash</a>, tinted in the Sillage palette.</p>
+        <p>Inspired by the internet's nosiest fragrance quizzes and every personality quiz we took a little too seriously.</p>
+        <p>Photos from <a href="https://unsplash.com">Unsplash</a>.</p>
       </div>
     </div>
     <p class="footer-fine">Sillage isn't affiliated with any perfume brand. Always try a sample on your skin before you buy a full bottle.</p>
@@ -98,6 +83,7 @@
   <script src="js/sketches.js"></script>
   <script src="js/brand.js"></script>
   <script src="js/quiz.js"></script>
+  <script src="js/profiles.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
