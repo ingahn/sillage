@@ -377,13 +377,13 @@
   }
 
   // "You mentioned rain and books. Thé Noir 29 has fig and black tea, ..."
-  function whyLine(m, hits, opener) {
+  function whyLine(m, hits, opener, link = "for") {
     const p = m.perfume;
     const labels = [...new Set(hits.map(h => h.label))].slice(0, 3);
     const pairs = [];
     (m.pairs || []).forEach(x => { if (!pairs.some(y => y.label === x.label)) pairs.push(x); });
     const tail = pairs.length
-      ? `${esc(p.name)} brings ${esc(list(pairs.slice(0, 3).map(x => `${x.notes[0]} for ${x.label}`)))}.`
+      ? `${esc(p.name)} brings ${esc(list(pairs.slice(0, 3).map(x => `${x.notes[0]} ${/^(the|a|an|your|something|being|feeling) /.test(x.label) ? link.replace(/ the$/, "") : link} ${x.label}`)))}.`
       : `Its ${esc(STYLE_WORDS[p.styles[0]])} notes and ${esc(VIBE_WORDS[p.vibes[0]] || p.vibes[0])} mood fit ${esc(list(labels))}.`;
     return `${opener} ${tail}`;
   }
@@ -467,7 +467,7 @@
     const extra = titleHits.length ? `, and the title brings ${esc(list([...new Set(titleHits.map(h => h.label))]))} to mind` : "";
     const opener = `"${esc(song.title)}" sounds like ${esc(genre.label)}${extra}.`;
     document.getElementById("song-match").innerHTML = `
-      ${pickCard(m, `${song.title}, pick ${index + 1} of ${Math.min(PICKS_SHOWN, ranked.length)}`, whyLine(m, hits.filter(h => h.word !== song.year), opener))}
+      ${pickCard(m, `${song.title}, pick ${index + 1} of ${Math.min(PICKS_SHOWN, ranked.length)}`, whyLine(m, hits.filter(h => h.word !== song.year), opener, "to match the"))}
       <div class="pick-actions">
         ${song.preview ? `<audio controls preload="none" src="${esc(song.preview)}" aria-label="30 second preview of ${esc(song.title)}"></audio>` : ""}
         <button class="btn" data-act="song-next">Another perfume for this song</button>
