@@ -49,8 +49,8 @@ const COLORS = {
 };
 
 const GROUP_WORDS = {
-  memory: { emotions: "the feeling", sensory: "its temperature and weight", textures: "texture", atmospheres: "the sense of place", semantic: "the memory read as a whole", notes: "the smells you named", genre: "genre" },
-  song: { emotions: "the mood", sensory: "the warmth, brightness and weight of the sound", textures: "texture", atmospheres: "the sense of space in the sound", semantic: "what the title means", notes: "smells named in the title", genre: "genre" },
+  memory: { emotions: "the feeling", sensory: "its temperature and weight", textures: "texture", atmospheres: "the sense of place", semantic: "the memory read as a whole", notes: "the smells you named", narrative: "the story at its center", genre: "genre" },
+  song: { emotions: "the mood", sensory: "the warmth, brightness and weight of the sound", textures: "texture", atmospheres: "the sense of space in the sound", semantic: "what the title means", notes: "smells named in the title", narrative: "the story", genre: "genre" },
 };
 const ROLE_NAMES = {
   memory: { overall: "Best overall", emotional: "The feeling", atmospheric: "The setting", semantic: "The artistic reading" },

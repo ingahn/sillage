@@ -7,7 +7,7 @@
 // title, and anything outside the preview. It never fills those in.
 import { EMOTIONS, TEXTURES, ATMOSPHERES, zeros, clamp, round, top } from "./scent-scales.js";
 import { embed } from "./embedder.js";
-import { semanticScores, readNarrative } from "./analyze-memory.js";
+import { semanticScores, readNarrative } from "./narrative-reader.js";
 
 const lerp = (x, lo, hi) => clamp((x - lo) / (hi - lo));
 

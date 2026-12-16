@@ -95,12 +95,12 @@ test("matching is deterministic and only returns perfumes from the database", ()
   const one = rankMemory(catalog, a);
   assert.deepEqual(one, rankMemory(catalog, a));
   assert.ok(one.length >= 10 && one.every(id => catalog.byId.has(id)));
-  assert.deepEqual(matchMemory(catalog, a).map(p => p.id), matchMemory(catalog, a).map(p => p.id));
+  assert.deepEqual(matchMemory(catalog, a).picks.map(p => p.id), matchMemory(catalog, a).picks.map(p => p.id));
 });
 
 test("three distinct picks: closest overall, the feeling and the setting, with reasons from the perfume itself", () => {
   const a = valid(SITUATIONSHIP);
-  const picks = matchMemory(catalog, a);
+  const { picks } = matchMemory(catalog, a);
   assert.equal(picks.length, 3);
   assert.equal(new Set(picks.map(p => p.id)).size, 3);
   assert.deepEqual(picks.map(p => p.role), ["overall", "emotional", "atmospheric"]);
@@ -119,7 +119,7 @@ test("an interpretation lens shifts the balance without breaking the reading", (
   const a = valid(RAIN_WEDDING);
   assert.notDeepEqual(top(RAIN_WEDDING, 5, place), top(RAIN_WEDDING, 5, feeling));
   for (const lens of [place, feeling]) {
-    const picks = matchMemory(catalog, a, { lens });
+    const { picks } = matchMemory(catalog, a, { lens });
     assert.equal(new Set(picks.map(p => p.id)).size, 3);
     for (const p of picks) assert.ok(P(p.id).emotional.melancholy < 0.5, "the avoid list still applies under any lens");
   }

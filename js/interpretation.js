@@ -1,9 +1,9 @@
 // Interpretation lenses: which part of a memory or song should count the most.
 // Each lens is configuration, not a list of perfumes. It multiplies the engine's base
-// weights (js/scent-engine.js BASE_WEIGHTS) and says which readings the two secondary
+// group weights (js/engine/, through js/engine/app-adapter.js) and says which readings the two secondary
 // picks should follow. "overall" changes nothing, so it reproduces the default ranking.
 //
-// Facets the engine knows how to pick for (see FACET_VALUE in scent-engine.js):
+// Facets the engine knows how to pick for (see FACET_ROLE in js/engine/app-adapter.js):
 //   emotional    the feeling
 //   atmospheric  the setting, felt through place, texture and air
 //   sonic        the sound itself (songs): sensory scales and texture

@@ -13,14 +13,17 @@ export function debugEnabled() {
 
 const COLS = ["emotional", "atmospheric", "sensory", "textural", "narrative", "olfactory", "semantic"];
 
+// Reads the engine's own group names. Results from js/engine/app-adapter.js also carry the
+// older scent-scales names in sims/weights, with the engine's kept in engineSims/engineWeights.
 export function renderBreakdown(result, names = {}) {
+  const simsOf = c => c.engineSims || c.sims;
   const pickOf = new Map(result.picks.map(p => [p.id, `${p.role}${p.lens !== p.role ? ` (${p.lens})` : ""}`]));
   const rows = result.candidates.map(c => `<tr>
       <td>${c.rank}</td><td>${c.numericRank}</td><td>${esc(names[c.id] || c.id)}${pickOf.has(c.id) ? ` <strong>[${esc(pickOf.get(c.id))}]</strong>` : ""}</td>
-      ${COLS.map(k => `<td>${f(c.sims[k])}</td>`).join("")}
+      ${COLS.map(k => `<td>${f(simsOf(c)[k])}</td>`).join("")}
       <td>${f(c.coverage)}</td><td>${c.penalty ? `−${f(c.penalty)}` : "0"}</td><td>${f(c.initial)}</td><td>${f(c.contextual)}</td><td>${f(c.final)}</td>
       <td>${esc(c.notes.join("; "))}</td></tr>`).join("");
-  const w = Object.entries(result.weights).filter(([, v]) => v > 0).map(([k, v]) => `${k} ${v.toFixed(2)}`).join(", ");
+  const w = Object.entries(result.engineWeights || result.weights).filter(([, v]) => v > 0).map(([k, v]) => `${k} ${v.toFixed(2)}`).join(", ");
   const rr = result.rerank?.used ? `reranked by ${esc(result.rerank.by)} (${result.rerank.returned} scored, ${result.rerank.dropped.length} dropped)` : `numeric only: ${esc(result.rerank?.reason || "")}`;
   return `
     <details class="behind engine-debug" open>

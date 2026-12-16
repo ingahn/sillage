@@ -389,27 +389,28 @@ function pickCard(p, kicker, why, accent = "magenta", feedback = "") {
     </article>`;
 }
 
-/* ---------- Scent engine: loads on first use ---------- */
+/* ---------- Music match: the song reader and the shared engine, loaded on first use ---------- */
+// Every experiential match runs on the shared engine (js/engine/) and the one catalog in
+// js/catalog.js. The traditional quiz keeps its own matcher (js/matcher.js).
 
-let engine = null;
-function loadEngine() {
-  if (!engine) {
-    engine = Promise.all([
-      loadPerfumes(),
-      import("../data/scent-profiles.json"), import("../data/scent-embeddings.json"), import("../data/semantic-anchors.json"),
-      import("./scent-engine.js"), import("./analyze-memory.js"), import("./analyze-song.js"), import("./audio-features.js"), import("./explain.js"), import("./match-log.js"), import("./compose-result.js"),
-      import("../data/fragrances.json"), import("../data/vocabulary.v1.json"), import("./engine/app-adapter.js"), import("./engine/rerank.js"), import("./engine/debug.js"),
-    ]).then(([perfumes, prof, emb, anch, eng, mem, song, audio, explain, log, compose, frag, vocab, adapter, rr, debug]) => ({
-      db: eng.buildScentDb(perfumes, prof.default, emb.default), anchors: anch.default.anchors, eng, mem, song, audio, explain, log, compose, debug,
-      // Shared recommendation engine (js/engine/). The Claude reranker is used only when
-      // VITE_RERANK_URL points at server/rerank; otherwise ranking is numeric only.
+let songEngine = null;
+function loadSongEngine() {
+  if (!songEngine) {
+    songEngine = Promise.all([
+      Promise.all([loadPerfumes(), import("./catalog.js")]).then(([p, c]) => c.loadCatalog(p, { embeddings: true })), import("../data/semantic-anchors.json"),
+      import("./analyze-song.js"), import("./audio-features.js"), import("./explain.js"), import("./match-log.js"), import("./compose-result.js"),
+      import("./engine/app-adapter.js"), import("./engine/rerank.js"), import("./engine/debug.js"),
+    ]).then(([{ catalog, fragrancesDoc }, anch, song, audio, explain, log, compose, adapter, rr, debug]) => ({
+      anchors: anch.default.anchors, song, audio, explain, log, compose, debug,
+      // The contextual reranker is used only when VITE_RERANK_URL points at server/rerank;
+      // otherwise ranking is numeric only.
       shared: adapter.createAppEngine({
-        perfumes, fragrancesDoc: frag.default, vocab: vocab.default, embeddings: emb.default,
+        catalog, fragrancesDoc,
         reranker: import.meta.env.VITE_RERANK_URL ? rr.httpReranker(import.meta.env.VITE_RERANK_URL) : null,
       }),
-    })).catch(err => { engine = null; throw err; });
+    })).catch(err => { songEngine = null; throw err; });
   }
-  return engine;
+  return songEngine;
 }
 const modelWarm = { done: false };
 async function warmModel(box) {
@@ -487,33 +488,19 @@ function interpretationPanel(kind, c, runId) {
     </section>`;
 }
 
-// The top 20 candidates and their scores, for the curious
-function behindTheMatch(result, facts, kind) {
-  const tuned = Object.entries(result.multipliers || {}).filter(([, m]) => Math.abs(m - 1) > .01);
-  return `
-    <details class="behind">
-      <summary>Behind the match: the 20 closest perfumes</summary>
-      <p class="fine">These are Sillage's internal ranking scores, built from editorial scent profiles. They put the candidates in order; they are not a measure of accuracy.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th>#</th><th>Perfume</th><th>Start</th><th>Bonus</th><th>Penalty</th><th>Final</th><th>Notes</th></tr></thead>
-        <tbody>${result.candidates.map(c => `<tr><td>${c.rank}</td><td>${esc(facts[c.id].name)}</td><td>${c.initial}</td><td>+${c.bonus}</td><td>−${c.penalty}</td><td>${c.final}</td><td>${esc(c.notes.join("; "))}</td></tr>`).join("")}</tbody>
-      </table></div>
-      <p class="fine">Reading: ${esc(LENSES[kind].find(l => l.id === result.lens)?.label || "Overall experience")}${result.lensLimited ? " (not enough information for it to lead)" : ""}. Weights after the reading and missing information: ${esc(Object.entries(result.weights).filter(([, w]) => w > 0).map(([k, w]) => `${k} ${Math.round(w * 100)}%`).join(", "))}${result.useGenre ? ", then genre at most 3%" : ""}.${tuned.length ? ` Earlier "Did this capture it?" answers on this device raised ${esc(list(tuned.map(([k]) => k)))} a little.` : ""}</p>
-    </details>`;
-}
+// Development-only scoring table (js/engine/debug.js), the same for every feature
+const engineBreakdown = (debug, result, catalog) =>
+  debug.debugEnabled() ? debug.renderBreakdown(result, Object.fromEntries(catalog.items.map(it => [it.id, it.name]))) : "";
 
 // Last analysis per kind, so a different reading reranks without reading the input again
 const lastMatch = {};
 
-// Which features run on the shared engine through renderMatch. Describe a memory also
-// uses the shared engine, but with Claude's reading (findMemoryScent, js/memory-match.js).
-const SHARED_ENGINE = new Set(["song"]);
-
+// Music match results. Describe a memory renders in findMemoryScent; both run on the
+// shared engine and get the same result object back from it.
 async function renderMatch(box, kind, analysis, E, lensId = DEFAULT_LENS) {
   lastMatch[kind] = { box, analysis, E };
   const opts = { lens: lensId, tuning: E.log.feedbackTuning(kind) };
-  const shared = SHARED_ENGINE.has(kind);
-  const result = shared ? await E.shared.recommendAsync(kind, analysis, opts) : E.eng.recommend(kind, analysis, E.db, opts);
+  const result = await E.shared.recommendAsync(kind, analysis, opts);
   const c = E.compose.composeResult(kind, analysis, result);
   const ex = E.explain.explainAll(result, analysis, kind);
   const runId = E.log.logRun(kind, analysis, result);
@@ -524,7 +511,7 @@ async function renderMatch(box, kind, analysis, E, lensId = DEFAULT_LENS) {
       ${result.picks.map((pk, i) => pickCard(pk.perfume, c.picks[i].kicker, c.picks[i], accents[i], feedbackBox(runId, pk.id))).join("")}
     </div>
     ${readingPanel(kind, analysis, ex.context, result)}
-    ${E.debug.debugEnabled() ? (shared ? E.debug.renderBreakdown(result, Object.fromEntries(Object.entries(E.shared.facts).map(([id, p]) => [id, p.name]))) : behindTheMatch(result, E.db.facts, kind)) : ""}`;
+    ${engineBreakdown(E.debug, result, E.shared.catalog)}`;
   return result;
 }
 
@@ -657,11 +644,9 @@ function setMemoryBusy(busy) {
 
 let memoryMatcher = null;
 function loadMemoryMatcher() {
-  memoryMatcher ||= Promise.all([loadPerfumes(), import("../data/fragrances.json"), import("../data/vocabulary.v1.json"), import("./memory-match.js")])
-    .then(([perfumes, frag, vocab, mm]) => {
-      const catalog = mm.createMemoryCatalog({ fragrancesDoc: frag.default, vocab: vocab.default, perfumes });
-      return (analysis, lens) => mm.matchMemory(catalog, analysis, { lens });
-    })
+  // Same catalog as Music match, without the description embeddings a Claude reading can't use
+  memoryMatcher ||= Promise.all([Promise.all([loadPerfumes(), import("./catalog.js")]).then(([p, c]) => c.loadCatalog(p)), import("./memory-match.js"), import("./engine/debug.js")])
+    .then(([{ catalog }, mm, debug]) => ({ catalog, debug, match: (analysis, lens) => mm.matchMemory(catalog, analysis, { lens }) }))
     .catch(err => { memoryMatcher = null; throw err; });
   return memoryMatcher;
 }
@@ -678,7 +663,7 @@ async function findMemoryScent(text) {
   setMemoryBusy(true);
   memoryMessage("Reading your memory as a whole story, not word by word. This takes a few seconds.");
   try {
-    const [analysis, match] = await Promise.all([requestAnalysis(memory), loadMemoryMatcher()]);
+    const [analysis, matcher] = await Promise.all([requestAnalysis(memory), loadMemoryMatcher()]);
     if (analysis.status !== "analyzed") {
       memoryState.text = "";
       memoryMessage(analysis.status === "too_vague"
@@ -687,7 +672,8 @@ async function findMemoryScent(text) {
       return;
     }
     const lens = LENSES.memory.find(l => l.id === chosenLens("memory")) || LENSES.memory[0];
-    const picks = match(analysis, lens.weights);
+    const result = matcher.match(analysis, lens.weights);
+    const picks = result.picks;
     if (!picks.length) { memoryMessage("We read your memory but couldn't match it to a scent. Try adding a little more detail.", { retry: true }); return; }
     memoryState.text = "";
     box.innerHTML = `
@@ -697,7 +683,8 @@ async function findMemoryScent(text) {
       </div>
       <div class="pick-actions">
         <button class="text-link" data-act="memory-new">Describe a different memory</button>
-      </div>`;
+      </div>
+      ${engineBreakdown(matcher.debug, result, matcher.catalog)}`;
     box.querySelector(".reading h3")?.setAttribute("tabindex", "-1");
     box.querySelector(".reading h3")?.focus({ preventScroll: true });
     box.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -757,7 +744,7 @@ async function pickSong(i) {
   document.getElementById("song-list").innerHTML = "";
   setDeck({ spinning: true, art: song.art, line: `Now spinning: <strong>${esc(song.title)}</strong> by ${esc(song.artist)}` });
   let E;
-  try { E = await loadEngine(); }
+  try { E = await loadSongEngine(); }
   catch (err) { box.innerHTML = `<p class="pick-empty">The perfume list didn't load. Check your connection and try again.</p>`; return; }
   await warmModel(box);
   box.innerHTML = `<p class="pick-empty">Listening to the preview of "${esc(song.title)}"...</p>`;

@@ -11,6 +11,8 @@ import { getLens } from "../interpretation.js";
 // scent-scales group name -> engine score group
 const TO_ENGINE = { emotions: "emotional", atmospheres: "atmospheric", sensory: "sensory", textures: "textural", notes: "olfactory", semantic: "semantic" };
 const TO_APP = Object.fromEntries(Object.entries(TO_ENGINE).map(([a, e]) => [e, a]));
+// The group names lenses and feedback tuning may weight (js/interpretation.js)
+export const APP_GROUPS = Object.keys(TO_ENGINE);
 
 // A lens's secondary readings -> engine pick roles
 const FACET_ROLE = {
@@ -53,13 +55,13 @@ function positiveNotes(analysis, item) {
 
 const renameKeys = (obj, map) => Object.fromEntries(Object.entries(obj || {}).filter(([k]) => map[k]).map(([k, v]) => [map[k], v]));
 
-// perfumes: the live list; fragrancesDoc: data/fragrances.json; vocab: data/vocabulary.v1.json;
-// embeddings: precomputed description vectors (data/scent-embeddings.json) or null.
-export function createAppEngine({ perfumes, fragrancesDoc, vocab, embeddings = null, reranker = null }) {
-  const catalog = buildCatalog(fragrancesDoc, vocab, { perfumes, semantic: embeddings ? precomputedSemantic(embeddings) : nullSemantic });
+// catalog: the shared catalog from js/catalog.js (the site passes this), or build one from
+// perfumes (the live list), fragrancesDoc (data/fragrances.json), vocab (data/vocabulary.v1.json)
+// and embeddings (data/scent-embeddings.json, or null).
+export function createAppEngine({ catalog = null, perfumes, fragrancesDoc, vocab, embeddings = null, reranker = null }) {
+  catalog ||= buildCatalog(fragrancesDoc, vocab, { perfumes, semantic: embeddings ? precomputedSemantic(embeddings) : nullSemantic });
   // The facts compose-result.js reads (accords come from the listed notes, as elsewhere on the site)
   const factsOf = new Map(catalog.items.map(it => [it.id, { accords: accordsFor(it.perfume.notes || []), notes: it.perfume.notes || [] }]));
-  for (const f of fragrancesDoc.fragrances) if (f.catalog?.card?.nick && catalog.byId.has(f.id)) catalog.byId.get(f.id).editorial.nickname = f.catalog.card.nick;
 
   function options(kind, analysis, opts) {
     const lens = getLens(kind, opts.lens);
@@ -86,6 +88,8 @@ export function createAppEngine({ perfumes, fragrancesDoc, vocab, embeddings = n
       return out;
     };
     const weights = renameKeys(ew, TO_APP);
+    // The story group has no older scent-scales name, but it still carries weight (on-device memory readings)
+    if (ew.narrative) weights.narrative = ew.narrative;
     if (!named) { weights.textures = (weights.textures || 0) + (weights.notes || 0); delete weights.notes; }
     const sims = s => fold(s, ew);
     return {

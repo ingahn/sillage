@@ -10,7 +10,7 @@ import { pipeline } from "@huggingface/transformers";
 import { EMOTIONS, SENSORY, TEXTURES, ATMOSPHERES, NOTE_LEXICON, WORDS, accordsFor, zeros, clamp, round, top } from "../js/scent-scales.js";
 import { ANCHORS } from "../js/semantic-anchors.js";
 import { PROFILES } from "../js/profiles.js";
-import { semanticScores } from "../js/analyze-memory.js";
+import { semanticScores } from "../js/narrative-reader.js";
 
 export const MODEL = "Xenova/all-MiniLM-L6-v2";
 const perfumes = JSON.parse(fs.readFileSync("data/perfumes.json", "utf8"));

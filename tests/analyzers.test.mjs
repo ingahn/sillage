@@ -1,25 +1,28 @@
-// Tests for the memory and song matchers, run against the real perfume data and the
-// real embedding model (downloaded on first run).   npm test
+// Tests for the on-device memory and song analyzers, scored by the shared engine
+// (js/engine/ through js/engine/app-adapter.js, as on the site), run against the real
+// perfume data and the real embedding model (downloaded on first run).   npm test
+// Until Phase C of the Dec 16 2026 reconciliation these ran on the retired js/scent-engine.js.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { analyzeMemory } from "../js/analyze-memory.js";
 import { analyzeSong } from "../js/analyze-song.js";
 import { extractFeatures } from "../js/audio-features.js";
-import { recommend, buildScentDb, GENRE_MAX } from "../js/scent-engine.js";
+import { createAppEngine } from "../js/engine/app-adapter.js";
 import { explainAll } from "../js/explain.js";
 
 const J = f => JSON.parse(fs.readFileSync(new URL(`../data/${f}`, import.meta.url), "utf8"));
 const perfumes = J("perfumes.json");
 const { anchors } = J("semantic-anchors.json");
-const db = buildScentDb(perfumes, J("scent-profiles.json"), J("scent-embeddings.json"));
+// The shared engine on the canonical catalog, built as the site builds it (js/catalog.js)
+const eng = createAppEngine({ perfumes, fragrancesDoc: J("fragrances.json"), vocab: J("vocabulary.v1.json"), embeddings: J("scent-embeddings.json") });
 const allNotes = [...new Set(perfumes.flatMap(p => p.notes.map(n => n.toLowerCase())))];
 
 const memo = {};
 async function runMemory(text) {
   if (!memo[text]) {
     const a = await analyzeMemory(text, anchors);
-    const r = recommend("memory", a, db);
+    const r = eng.recommend("memory", a);
     memo[text] = { a, r, ids: r.picks.map(p => p.id), ex: explainAll(r, a, "memory") };
   }
   return memo[text];
@@ -41,6 +44,7 @@ function synth({ bpm, chord, kick = .8, noise = 0 }) {
   return extractFeatures(x, sr);
 }
 const C_MAJOR = [261.6, 329.6, 392.0], A_MINOR = [220.0, 261.6, 329.6];
+const GENRE_MAX = .03; // the most genre may ever move a song's score
 
 /* ---------- Memories: same words, different meaning ---------- */
 
@@ -99,15 +103,16 @@ test("two songs in the same genre with opposite moods get different profiles and
   assert.ok(up.reading.valence > down.reading.valence && up.reading.arousal > down.reading.arousal);
   assert.ok(up.profile.emotions.joy > down.profile.emotions.joy);
   assert.ok(down.profile.emotions.melancholy > up.profile.emotions.melancholy);
-  const ru = recommend("song", up, db).picks.map(p => p.id), rd = recommend("song", down, db).picks.map(p => p.id);
+  const ru = eng.recommend("song", up).picks.map(p => p.id), rd = eng.recommend("song", down).picks.map(p => p.id);
   assert.ok(shared(ru, rd) <= 1, `picks should differ: ${ru} / ${rd}`);
 });
 
 test("genre never moves a score by more than 3%", { timeout: 120000 }, async () => {
   const f = synth({ bpm: 100, chord: C_MAJOR });
-  const withGenre = recommend("song", await analyzeSong(song("Untitled C", "Hip-Hop/Rap"), f, anchors), db);
-  const without = recommend("song", await analyzeSong(song("Untitled C", ""), f, anchors), db);
+  const withGenre = eng.recommend("song", await analyzeSong(song("Untitled C", "Hip-Hop/Rap"), f, anchors));
+  const without = eng.recommend("song", await analyzeSong(song("Untitled C", ""), f, anchors));
   const before = Object.fromEntries(without.candidates.map(c => [c.id, c.initial]));
+  assert.equal(withGenre.useGenre, false, "the shared engine does not rank on genre at all");
   withGenre.candidates.filter(c => before[c.id] !== undefined).forEach(c => assert.ok(Math.abs(c.initial - before[c.id]) <= GENRE_MAX + 1e-9));
 });
 
@@ -116,15 +121,16 @@ test("an instrumental track says what it can't know and still matches", { timeou
   assert.ok(a.instrumentalHint);
   assert.ok(a.missing.some(m => m.startsWith("lyrics")), "lyrics are reported missing, not invented");
   assert.equal(a.profile.confidence.semantic, 0, "a placeholder title carries no meaning");
-  assert.equal(recommend("song", a, db).picks.length, 3);
+  assert.equal(eng.recommend("song", a).picks.length, 3);
 });
 
 test("a song with no preview redistributes its weights instead of guessing", { timeout: 120000 }, async () => {
   const a = await analyzeSong(song("Midnight Rain"), null, anchors);
   assert.ok(a.missing.some(m => m.startsWith("the audio preview")));
-  const r = recommend("song", a, db);
+  const r = eng.recommend("song", a);
   assert.equal(r.weights.sensory, 0);
-  assert.ok(Math.abs(Object.values(r.weights).reduce((x, y) => x + y, 0) - 1) < 1e-9);
+  // The engine rounds each group weight to 3 decimals, so the sum may be off by a few thousandths
+  assert.ok(Math.abs(Object.values(r.weights).reduce((x, y) => x + y, 0) - 1) < .005);
   assert.equal(r.picks.length, 3);
 });
 
@@ -132,11 +138,11 @@ test("a song with no preview redistributes its weights instead of guessing", { t
 
 test("the same input always gives the same three, from the database, all distinct", { timeout: 120000 }, async () => {
   const text = "Walking alone through the city at midnight after the party, still buzzing.";
-  const one = recommend("memory", await analyzeMemory(text, anchors), db).picks.map(p => p.id);
-  const two = recommend("memory", await analyzeMemory(text, anchors), db).picks.map(p => p.id);
+  const one = eng.recommend("memory", await analyzeMemory(text, anchors)).picks.map(p => p.id);
+  const two = eng.recommend("memory", await analyzeMemory(text, anchors)).picks.map(p => p.id);
   assert.deepEqual(one, two);
   assert.equal(new Set(one).size, 3);
-  one.forEach(id => assert.ok(db.facts[id], `${id} is in the database`));
+  one.forEach(id => assert.ok(eng.facts[id], `${id} is in the database`));
 });
 
 test("the candidate list is the top 20 and the roles are the three promised", { timeout: 120000 }, async () => {

@@ -65,7 +65,7 @@ export function buildCatalog(fragrancesDoc, vocab, { perfumes = null, semantic =
       status: f.profile?.status ?? "pending",
       confidence: f.profile?.confidence ?? 0,
       profile: f.profile || {},
-      editorial: editorialView(f.profile || {}),
+      editorial: { ...editorialView(f.profile || {}), ...(f.catalog?.card?.nick ? { nickname: f.catalog.card.nick } : {}) },
       description: f.profile?.semanticDescription ?? perfume.blurb ?? "",
       perfume,
       hash: stableHash(f.id),

@@ -65,15 +65,18 @@ export function rankMemory(catalog, analysis, { lens = {} } = {}) {
   return recommend(target, catalog, { multipliers: lensMultipliers(lens), roles: MEMORY_ROLES }).candidates.map(c => c.id);
 }
 
-// Three distinct picks for a validated analysis: [{ role, id, perfume, score, reasons }]
-// in the order overall, emotional, atmospheric. Deterministic.
+// The shared engine's result for a validated analysis: the same object Music match gets
+// (engine "sillage-engine/1": weights, candidates, picks...). Each of the three distinct picks,
+// in the order overall, emotional, atmospheric, also carries score (its final score) and
+// reasons (what it answers in the reading). Deterministic.
 export function matchMemory(catalog, analysis, { lens = {} } = {}) {
   const target = fromClaudeMemoryAnalysis(catalog.vocab, analysis);
   const errors = validateTarget(catalog.vocab, target);
   if (errors.length) throw new Error(`memory target is invalid: ${errors.join("; ")}`);
   const result = recommend(target, catalog, { multipliers: lensMultipliers(lens), roles: MEMORY_ROLES });
-  return result.picks.map(p => {
-    const item = catalog.byId.get(p.id);
-    return { role: p.role, id: p.id, perfume: item.perfume, score: p.final, reasons: reasonsFor(analysis, item) };
-  });
+  return {
+    ...result,
+    reader: "claude",
+    picks: result.picks.map(p => ({ ...p, score: p.final, reasons: reasonsFor(analysis, catalog.byId.get(p.id)) })),
+  };
 }
