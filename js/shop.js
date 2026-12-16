@@ -564,5 +564,273 @@ const SHOP = {
   },
   "ep-bois-imperial": {
     "url": "https://ministryofscent.com/products/bois-imperiale"
+  },
+  "aesop-virere": {
+    "url": "https://www.aesop.com/us/p/fragrance/fresh/vir-re-eau-de-parfum/"
+  },
+  "diptyque-eau-capitale": {
+    "url": "https://zgoperfumery.com/products/diptyque-eau-capitale-eau-de-parfum-75ml",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/diptyque-eau-capitale-eau-de-parfum-75ml__34512.1681074764.1280.1280.jpg?width=800",
+    "crop": [
+      106.0,
+      -1.6,
+      -4.2
+    ]
+  },
+  "diptyque-eau-papier": {
+    "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100",
+    "img": "https://cdn.shopify.com/s/files/1/0991/4784/1850/files/diptyque-l-eau-papier-eau-de-toilette-PAPIER100_front.webp?width=800",
+    "crop": [
+      104.3,
+      -0.3,
+      -26.7
+    ]
+  },
+  "diptyque-orpheon": {
+    "url": "https://zgoperfumery.com/products/diptyque-orpheon-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/diptyque-orpheon-eau-de-parfum__77818.1681074417.1280.1280.jpg?width=800",
+    "crop": [
+      102.9,
+      -1.4,
+      -4.4
+    ]
+  },
+  "diptyque-philosykos": {
+    "url": "https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/diptyque-philosykos-eau-de-parfum-75ml__81233.1691108273.1280.1280.jpg?width=800",
+    "crop": [
+      67.6,
+      15.9,
+      0.2
+    ]
+  },
+  "disco-lola": {
+    "url": "https://www.luckyscent.com/products/lola-at-coat-check-by-discotheque"
+  },
+  "ep-divine-vanille": {
+    "url": "https://ministryofscent.com/products/divine-vanille",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Divine_Vanille_100ml_by_Essential_Parfums.jpg?width=800",
+    "crop": [
+      130.4,
+      -16.3,
+      -26.8
+    ]
+  },
+  "eldo-ghost-shell": {
+    "url": "https://ministryofscent.com/products/the-ghost-in-the-shell",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/The_Ghost_In_The_Shell_by_Etat_Libre_d_Orange-100ml_Eau_de_Parfum_91bd7672-1669-4f8f-8206-be282ea248e9.jpg?width=800",
+    "crop": [
+      115.9,
+      -12.5,
+      -19.6
+    ]
+  },
+  "exnihilo-blue-talisman": {
+    "url": "https://zgoperfumery.com/products/ex-nihilo-blue-talisman-extrait-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Ex_Nihilo_Blue_Talisman_Extrait_de_Parfum_1.jpg?width=800",
+    "crop": [
+      135.9,
+      -18.1,
+      -12.6
+    ]
+  },
+  "malle-musc-ravageur": {
+    "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-musc-ravageur-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Musc_Ravageur_Eau_de_Parfum_100ml.jpg?width=800",
+    "crop": [
+      116.8,
+      -8.9,
+      -14.3
+    ]
+  },
+  "malle-portrait-lady": {
+    "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-portrait-of-a-lady-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Portrait_Of_A_Lady_Eau_de_Parfum_2_c1d21703-cd9d-4edd-a204-4cff65cd69ef.jpg?width=800",
+    "crop": [
+      116.8,
+      -8.9,
+      -14.3
+    ]
+  },
+  "boss-alive": {
+    "url": "https://www.hugoboss.com/boss-alive-eau-de-parfum-80ml/hbeu58087617_999.html",
+    "img": "https://images.hugoboss.com/is/image/boss/hbeu58087617_999_200?$social_sharing$",
+    "crop": [
+      87.0,
+      6.6,
+      -15.9
+    ]
+  },
+  "jpg-scandal-absolu": {
+    "url": "https://www.jeanpaulgaultier.com/us/en/p/range-scandal-pour-homme/scandal-pour-homme-absolu-parfum-concentre-000000000065189840"
+  },
+  "kayali-eden-apple": {
+    "url": "https://us.kayali.com/products/eden-juicy-apple-01",
+    "img": "https://cdn.shopify.com/s/files/1/0749/7272/5468/files/Eden_Juicy_Apple_01_100_55b03c8b-f643-44cb-a4fe-b9f5524ce947.png?width=800",
+    "crop": [
+      130.2,
+      -15.3,
+      -15.5
+    ]
+  },
+  "lelabo-rose-31": {
+    "url": "https://www.lelabofragrances.com/rose-31.html",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/content/14_LARGE_IMAGE_01_17684_-799383507.jpg"
+  },
+  "lelabo-matcha-26": {
+    "url": "https://www.lelabofragrances.com/th-matcha-26.html",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/content/642_LARGE_IMAGE_01_17683_-990854668.jpg"
+  },
+  "lelabo-another-13": {
+    "url": "https://www.lelabofragrances.com/another-13.html",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/content/185_LARGE_IMAGE_01_17673_1781183072.jpg"
+  },
+  "lelabo-the-noir-29": {
+    "url": "https://www.lelabofragrances.com/th-noir-29.html",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/content/45_LARGE_IMAGE_01_17680_64888621.jpg"
+  },
+  "lush-american-cream": {
+    "url": "https://www.lush.com/us/en_us/p/american-cream-perfume"
+  },
+  "mfk-gentle-fluidity": {
+    "url": "https://zgoperfumery.com/products/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum__03349.1683149158.1280.1280.jpg?width=800",
+    "crop": [
+      124.7,
+      -7.4,
+      -27.2
+    ]
+  },
+  "mp-parisian-musc": {
+    "url": "https://ministryofscent.com/products/parisian-musc",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Matiere_Premiere_Parisian_Musc_100ml_Eau_de_Parfum_5f610dd5-1f60-4235-8a78-68eeb68a84f5.jpg?width=800",
+    "crop": [
+      130.4,
+      -15.1,
+      -20.9
+    ]
+  },
+  "noyz-unmute": {
+    "url": "https://noyz.com/products/unmute-vanilla-perfume-fragrance",
+    "img": "https://cdn.shopify.com/s/files/1/0792/5160/3739/files/Unmute_50ml_1CapAlt_Shadow_-N001_00009_1_2acb8200-c1af-49b5-867f-9ab91324deb6.png?width=800",
+    "crop": [
+      109.9,
+      -9.1,
+      -6.7
+    ]
+  },
+  "pdm-delina": {
+    "url": "https://ministryofscent.com/products/delina",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Delina_75ml-Parfums_de_Marly_60e2736b-cfac-4a37-8f90-ab2396c82809.jpg?width=800",
+    "crop": [
+      120.4,
+      -8.8,
+      -12.1
+    ]
+  },
+  "pdm-valaya": {
+    "url": "https://ministryofscent.com/products/valaya",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Valaya_75ml-Parfums_de_Marly_55ec5b84-4df9-43f3-944f-6cf89f037f4e.jpg?width=800",
+    "crop": [
+      125.1,
+      -13.6,
+      -11.3
+    ]
+  },
+  "phlur-father-figure": {
+    "url": "https://phlur.com/products/father-figure-100ml"
+  },
+  "tf-ombre-leather": {
+    "url": "https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T83701_2000x2000_0_3cff2d14-572f-4106-8846-113c656b1d64.png?width=800",
+    "crop": [
+      115.6,
+      -7.9,
+      -7.6
+    ]
+  },
+  "tf-fabulous": {
+    "url": "https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T7KC01_2000x2000_0_bd479bcb-e654-438d-80ae-96527538700d.png?width=800",
+    "crop": [
+      115.7,
+      -7.8,
+      -7.7
+    ]
+  },
+  "byredo-ronml": {
+    "url": "https://zgoperfumery.com/products/byredo-rose-of-no-mans-land-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Byredo_Rose_Of_No_Man_s_Land_Eau_de_Parfum_1.jpg?width=800",
+    "crop": [
+      138.2,
+      -19.7,
+      -20.0
+    ]
+  },
+  "byredo-bal-dafrique": {
+    "url": "https://zgoperfumery.com/products/byredo-bal-dafrique-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Byredo_Bal_D_Afrique_Eau_de_Parfum_1.jpg?width=800",
+    "crop": [
+      145.5,
+      -23.4,
+      -22.9
+    ]
+  },
+  "acne-malle": {
+    "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-acne-studios-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Acne_Studios_Eau_de_Parfum_100ml.jpg?width=800",
+    "crop": [
+      116.7,
+      -9.0,
+      -14.1
+    ]
+  },
+  "boysmells-coco-cream": {
+    "url": "https://boysmells.com/products/coco-cream-perfume-50ml",
+    "img": "https://cdn.shopify.com/s/files/1/0068/9494/4323/files/BS_PDP_Fragrance_Bottle_Scent_Name_Lowered_-_Coco_Cream_copy.png?width=800",
+    "crop": [
+      121.6,
+      -10.7,
+      -10.6
+    ]
+  },
+  "commodity-milk-orchid": {
+    "url": "https://commodityfragrances.com/products/milk-orchid-expressive",
+    "img": "https://cdn.shopify.com/s/files/1/0253/4293/5121/files/PPage_72dpi_Scent_Space_100ml_V2_Milk_Orchid_Expressive.jpg?width=800",
+    "crop": [
+      120.8,
+      -16.6,
+      -10.0
+    ]
+  },
+  "mlm-bois-balincourt": {
+    "url": "https://maisonlouismarie.com/products/no-04-bois-de-balincourt-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0203/7348/files/AS_MLM_PPage-Refresh_Bottles_EDP_No04_Bois_de_Balincourt_4x5_v2_81f0b7e7-53ab-4df0-b054-538dce561ecb.jpg?width=800",
+    "crop": [
+      87.7,
+      6.2,
+      -10.3
+    ]
+  },
+  "nest-madagascar-vanilla": {
+    "url": "https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_MAV_EDP_50ML-1_white-background.jpg?width=800",
+    "crop": [
+      143.8,
+      -21.8,
+      -10.9
+    ]
+  },
+  "sabrina-sweet-tooth": {
+    "url": "https://sabrinacarpenterfragrances.com/products/sweet-tooth-eau-de-parfum"
+  },
+  "eilish-no2": {
+    "url": "https://store.billieeilish.com/products/eilish-no-2-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/2171/7009/files/EilishNo2_1.png?width=800",
+    "crop": [
+      92.6,
+      3.7,
+      0.5
+    ]
   }
 };
