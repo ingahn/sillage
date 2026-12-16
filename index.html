@@ -3,9 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sillage</title>
+  <title>Sillage | Find your signature scent</title>
+  <meta name="description" content="Sillage is a fragrance finder. Answer 15 oddly specific questions and get matched with perfumes that fit your notes, mood and moments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <h1>hello nora waz here</h1>
+  <!-- Shared ink filter that gives every sketch a slightly hand-drawn wobble -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="ink">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/>
+      <feDisplacementMap in="SourceGraphic" scale="2.6"/>
+    </filter>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <p class="announce">Coming soon: find your perfume through your Spotify or Apple Music taste.</p>
+
+  <header class="site-header">
+    <a class="logo" href="#/" aria-label="Sillage home">
+      <span class="logo-word">Sillage</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="tabs">
+        <li><a href="#/" data-tab="home">Home</a></li>
+        <li><a href="#/quiz" data-tab="quiz">Find your scent</a></li>
+        <li><a href="#/library" data-tab="library">Scent library</a></li>
+        <li><a href="#/music" data-tab="music">Music match</a></li>
+        <li><a href="#/about" data-tab="about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-logo">Sillage</p>
+      <p>A fragrance finder made by Nadia Ingah.</p>
+      <p>Quiz format inspired by dd's "queer fragrance quiz" and the BuzzFeed personality quizzes we all grew up on.</p>
+      <p>Sillage isn't affiliated with any perfume brand. Always try a sample on your skin before you buy a full bottle.</p>
+    </div>
+  </footer>
+
+  <script src="js/matcher.js"></script>
+  <script src="js/sketches.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
