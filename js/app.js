@@ -291,6 +291,7 @@
     const act = e.target.closest("[data-act]");
     if (!act) return;
     if (act.dataset.act === "next") next();
+    if (act.dataset.act === "reload") location.reload();
     if (act.dataset.act === "back") { state.index--; renderQuiz(true); }
     if (act.dataset.act === "retake") { state.index = 0; state.picks = {}; sessionStorage.removeItem("sillage-picks"); location.hash = "#/quiz"; }
   });
@@ -310,7 +311,9 @@
     const saved = sessionStorage.getItem("sillage-picks");
     if (!saved) { location.hash = "#/quiz"; return null; }
     const { answers } = buildAnswers(JSON.parse(saved));
-    const list = await loadPerfumes();
+    let list;
+    try { list = await loadPerfumes(); }
+    catch (err) { return loadError(); }
 
     let matches = findMatches(list, answers, 5);
     if (matches.length < 3) {
@@ -378,6 +381,27 @@
           <ul class="more-list">
             ${runners.map(m => `<li><strong>${esc(m.perfume.name)}</strong>${esc(m.perfume.brand)}, ${m.score}% match</li>`).join("")}
           </ul>
+        </div>
+      </section>`;
+  }
+
+  // Browsers block the perfume list when index.html is opened as a file
+  function loadError() {
+    const asFile = location.protocol === "file:" || location.protocol === "data:";
+    return `
+      <section class="page">
+        <div class="wrap">
+          <div>
+            <p class="construction">${lily()}<span><strong>Your answers are saved.</strong> We just couldn't open the perfume list.</span></p>
+            <h1 tabindex="-1" id="result-title">Your matches didn't load.</h1>
+            ${asFile
+              ? `<p class="lede">This page was opened straight from a file, and browsers block it from reading the perfume list. Open Sillage from its web address instead, either the live site or a local server, and your results will show up.</p>`
+              : `<p class="lede">Check your connection and try again. Your quiz answers are still saved.</p>`}
+            <div class="hero-actions">
+              <button class="btn" data-act="reload">Try again</button>
+              <a class="text-link" href="https://ingahn.github.io/sillage/">Open the live site</a>
+            </div>
+          </div>
         </div>
       </section>`;
   }
