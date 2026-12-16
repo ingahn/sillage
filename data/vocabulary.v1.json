@@ -1,0 +1,200 @@
+{
+  "vocabularyVersion": "1.0.0",
+  "scale": {
+    "min": 0,
+    "max": 1,
+    "precision": 2,
+    "zero": "Evaluated and absent: the rater considered this attribute and found none of it.",
+    "null": "Unknown or not yet evaluated. Never treat null as 0.",
+    "anchors": {
+      "0": "absent",
+      "0.1-0.2": "a faint trace, only noticed when looking for it",
+      "0.3-0.4": "clearly present but secondary",
+      "0.5-0.6": "a main part of the character",
+      "0.7-0.8": "one of the defining traits",
+      "0.9-1": "the whole point of the fragrance"
+    }
+  },
+  "groups": {
+    "dimensions": {
+      "label": "Sensory dimensions",
+      "kind": "spectrum",
+      "description": "Five required spectrums plus three supporting ones. For these, 0 is the low pole of the spectrum (for example no sweetness at all), never a missing value.",
+      "attributes": {
+        "temperature": { "label": "Temperature", "low": "icy, cold air, metal", "high": "hot skin, embers, heavy warmth", "required": true },
+        "sweetness": { "label": "Sweetness", "low": "dry, bitter or salty, no sugar", "high": "sugary, candied, dessert-like", "required": true },
+        "density": { "label": "Density", "low": "sheer, see-through, a veil", "high": "thick, plush, syrupy", "required": true },
+        "intensity": { "label": "Intensity", "low": "quiet, soft-spoken, gentle character", "high": "loud, vivid, forceful character", "required": true, "note": "How loud the character feels, not how far it projects. A sheer scent can still be intense in character." },
+        "airiness": { "label": "Airiness", "low": "still, close, enclosed", "high": "open, breezy, full of space", "required": true },
+        "brightness": { "label": "Brightness", "low": "dark, shadowed, dim", "high": "sparkling, luminous, lit up" },
+        "freshness": { "label": "Freshness", "low": "heavy, stale, still", "high": "crisp, clean, just-washed" },
+        "wetness": { "label": "Wetness", "low": "bone dry, dusty", "high": "dewy, watery, damp" }
+      }
+    },
+    "emotional": {
+      "label": "Emotional attributes",
+      "kind": "intensity",
+      "description": "Feelings the fragrance evokes. Same twelve keys as the song and memory analyzers.",
+      "attributes": {
+        "joy": { "label": "Joy", "meaning": "lightness, happiness, good news" },
+        "melancholy": { "label": "Melancholy", "meaning": "a quiet sadness that lingers" },
+        "nostalgia": { "label": "Nostalgia", "meaning": "the past, remembered fondly" },
+        "romance": { "label": "Romance", "meaning": "tender love, courtship, flowers given" },
+        "sensuality": { "label": "Sensuality", "meaning": "skin, closeness, desire" },
+        "calm": { "label": "Calm", "meaning": "stillness, ease, being able to breathe" },
+        "confidence": { "label": "Confidence", "meaning": "poise, power, owning the room" },
+        "mystery": { "label": "Mystery", "meaning": "the hidden, secret or unexplained" },
+        "playfulness": { "label": "Playfulness", "meaning": "fun, flirtation, mischief" },
+        "longing": { "label": "Longing", "meaning": "missing someone or something out of reach" },
+        "comfort": { "label": "Comfort", "meaning": "safety, warmth, being held" },
+        "solitude": { "label": "Solitude", "meaning": "being alone, apart, inward" }
+      }
+    },
+    "olfactory": {
+      "label": "Olfactory attributes",
+      "kind": "intensity",
+      "description": "How strongly the fragrance reads as each smell family on skin. This is Sillage's interpretation, separate from the official note list.",
+      "attributes": {
+        "citrus": { "label": "Citrus", "meaning": "lemon, bergamot, orange, grapefruit, yuzu" },
+        "green": { "label": "Green", "meaning": "leaves, stems, crushed herbs, galbanum, tea" },
+        "aromatic": { "label": "Aromatic", "meaning": "lavender, sage, rosemary, mint, the barbershop herbs" },
+        "aquatic": { "label": "Aquatic", "meaning": "sea air, salt, ozone, water" },
+        "fruity": { "label": "Fruity", "meaning": "berries, stone fruit, apple, pear, tropical fruit" },
+        "floral": { "label": "Floral", "meaning": "flowers in general: peony, freesia, lily, violet, iris" },
+        "white-floral": { "label": "White floral", "meaning": "jasmine, tuberose, gardenia, orange blossom, ylang" },
+        "rose": { "label": "Rose", "meaning": "rose specifically, in any style" },
+        "aldehydic": { "label": "Aldehydic", "meaning": "the fizzy, soapy, waxy sparkle of aldehydes" },
+        "gourmand": { "label": "Gourmand", "meaning": "edible sweets: caramel, praline, chocolate, pastry" },
+        "vanilla": { "label": "Vanilla", "meaning": "vanilla and tonka" },
+        "spicy": { "label": "Spicy", "meaning": "pepper, cardamom, cinnamon, clove, saffron, cumin" },
+        "boozy": { "label": "Boozy", "meaning": "rum, cognac, liqueur, wine" },
+        "woody": { "label": "Woody", "meaning": "cedar, sandalwood, guaiac, oak, blonde woods" },
+        "earthy": { "label": "Earthy", "meaning": "vetiver, patchouli, moss, soil, truffle" },
+        "resinous": { "label": "Resinous", "meaning": "incense, myrrh, labdanum, benzoin, pine resin" },
+        "smoky": { "label": "Smoky", "meaning": "smoke, burnt wood, birch tar, ash" },
+        "amber": { "label": "Amber", "meaning": "warm ambery accords, ambergris and ambroxan" },
+        "musky": { "label": "Musky", "meaning": "clean musks, skin musks, ambrette" },
+        "leather": { "label": "Leather", "meaning": "leather and suede" },
+        "animalic": { "label": "Animalic", "meaning": "warm, dirty, bodily facets: civet, castoreum, honeyed skin" }
+      }
+    },
+    "atmospheric": {
+      "label": "Atmospheric attributes",
+      "kind": "intensity",
+      "description": "Places, weather and times the fragrance puts you in. Same ten keys as the song and memory analyzers.",
+      "attributes": {
+        "urban": { "label": "Urban", "meaning": "city streets, concrete, transit" },
+        "nature": { "label": "Nature", "meaning": "forests, fields, mountains, the wild" },
+        "seaside": { "label": "Seaside", "meaning": "beach, waves, salty air" },
+        "domestic": { "label": "Domestic", "meaning": "home, kitchen, bedroom, laundry" },
+        "garden": { "label": "Garden", "meaning": "cultivated flowers, greenhouses, flower markets" },
+        "sunlit": { "label": "Sunlit", "meaning": "bright daylight, heat, golden hour" },
+        "rainy": { "label": "Rainy", "meaning": "rain, wet pavement, gray skies" },
+        "night": { "label": "Night", "meaning": "darkness, late hours, moonlight" },
+        "nightlife": { "label": "Nightlife", "meaning": "bars, clubs, parties, crowds" },
+        "wintry": { "label": "Wintry", "meaning": "snow, frost, cold air, fireside" }
+      }
+    },
+    "textural": {
+      "label": "Physical and textural attributes",
+      "kind": "intensity",
+      "description": "What the fragrance would feel like to the touch.",
+      "attributes": {
+        "watery": { "label": "Watery", "meaning": "liquid, dewy, dripping" },
+        "mineral": { "label": "Mineral", "meaning": "stone, chalk, glass, wet pavement" },
+        "powdery": { "label": "Powdery", "meaning": "soft, dry, matte powder, talc, lipstick" },
+        "creamy": { "label": "Creamy", "meaning": "milk, lotion, smooth and rounded" },
+        "crisp": { "label": "Crisp", "meaning": "sharp, snappy, cold and clean edges" },
+        "velvety": { "label": "Velvety", "meaning": "plush, deep, soft pile fabric" },
+        "silky": { "label": "Silky", "meaning": "smooth, fluid, slippery and fine" },
+        "sparkling": { "label": "Sparkling", "meaning": "fizzy, effervescent, glittering" }
+      }
+    },
+    "narrative": {
+      "label": "Narrative associations",
+      "kind": "intensity",
+      "description": "Story moments the fragrance could soundtrack.",
+      "attributes": {
+        "first-love": { "label": "First love", "meaning": "new, giddy, innocent love" },
+        "heartbreak": { "label": "Heartbreak", "meaning": "loss, endings, missing someone" },
+        "homecoming": { "label": "Homecoming", "meaning": "returning to people and places you belong to" },
+        "childhood": { "label": "Childhood", "meaning": "being small, treats, summers without end" },
+        "coming-of-age": { "label": "Coming of age", "meaning": "growing up, firsts, becoming yourself" },
+        "reinvention": { "label": "Reinvention", "meaning": "a new chapter, a new city, a new you" },
+        "escape": { "label": "Escape", "meaning": "travel, getting away, somewhere else" },
+        "celebration": { "label": "Celebration", "meaning": "parties, milestones, toasts" },
+        "seduction": { "label": "Seduction", "meaning": "attraction, pursuit, the slow burn" },
+        "ritual": { "label": "Ritual", "meaning": "ceremony, prayer, repeated daily care" },
+        "secret": { "label": "Secret", "meaning": "something hidden or forbidden" },
+        "farewell": { "label": "Farewell", "meaning": "goodbyes, last days, leaving" },
+        "adventure": { "label": "Adventure", "meaning": "exploring, the open road, risk" },
+        "sanctuary": { "label": "Sanctuary", "meaning": "a safe retreat, rest, recovery" },
+        "rebellion": { "label": "Rebellion", "meaning": "breaking rules, defiance, edge" },
+        "daydream": { "label": "Daydream", "meaning": "fantasy, reverie, imagined places" }
+      }
+    },
+    "aesthetic": {
+      "label": "Aesthetic associations",
+      "kind": "intensity",
+      "description": "Visual styles and worlds the fragrance belongs to.",
+      "attributes": {
+        "minimalist": { "label": "Minimalist", "meaning": "spare, clean lines, white space" },
+        "romantic": { "label": "Romantic", "meaning": "soft florals, lace, candlelight" },
+        "vintage": { "label": "Vintage", "meaning": "old photographs, heirlooms, a past era" },
+        "gothic": { "label": "Gothic", "meaning": "dark velvet, candle wax, shadows, drama" },
+        "glamorous": { "label": "Glamorous", "meaning": "red carpet, gold, polish and shine" },
+        "coquette": { "label": "Coquette", "meaning": "bows, pink, sugar, flirtation" },
+        "quiet-luxury": { "label": "Quiet luxury", "meaning": "understated, expensive, no logos" },
+        "bohemian": { "label": "Bohemian", "meaning": "free-spirited, earthy, travel textiles" },
+        "grunge": { "label": "Grunge", "meaning": "worn-in, smoky, undone, a bit dirty" },
+        "avant-garde": { "label": "Avant-garde", "meaning": "conceptual, strange, art-world" },
+        "cottagecore": { "label": "Cottagecore", "meaning": "country gardens, baking, linen" },
+        "dark-academia": { "label": "Dark academia", "meaning": "libraries, tweed, old wood, ink" },
+        "pop-kitsch": { "label": "Pop kitsch", "meaning": "bright, candy-colored, tongue in cheek" },
+        "coastal": { "label": "Coastal", "meaning": "linen, sea glass, sun-bleached wood" },
+        "opulent": { "label": "Opulent", "meaning": "rich, layered, jewels and brocade" },
+        "sporty": { "label": "Sporty", "meaning": "active, fresh air, after the gym" }
+      }
+    }
+  },
+  "requiredGroups": ["dimensions", "emotional", "olfactory", "atmospheric", "textural", "narrative", "aesthetic"],
+  "factStatus": {
+    "verified": "Checked against at least one listed source (an official brand page or the brand's own press material).",
+    "derived": "Worked out from other catalog data, such as a concentration named in the product title. Not independently checked.",
+    "unverified": "Recorded from the legacy catalog or editor recall. Plausible but not yet checked against a source.",
+    "unknown": "No value recorded yet. The value must be null."
+  },
+  "profileStatus": {
+    "pending": "Not yet profiled. Every attribute is null.",
+    "draft": "Profiled by an editor, waiting for review.",
+    "reviewed": "Checked by a second person, who may have adjusted values.",
+    "approved": "Signed off for use in recommendations."
+  },
+  "crosswalk": {
+    "description": "How these groups map onto the scales used by js/scent-scales.js (song and memory analyzers).",
+    "scentScales": {
+      "EMOTIONS": "emotional (identical keys)",
+      "ATMOSPHERES": "atmospheric (identical keys)",
+      "SENSORY.temperature": "dimensions.temperature",
+      "SENSORY.sweetness": "dimensions.sweetness",
+      "SENSORY.freshness": "dimensions.freshness",
+      "SENSORY.brightness": "dimensions.brightness",
+      "SENSORY.density": "dimensions.density",
+      "SENSORY.wetness": "dimensions.wetness",
+      "SENSORY.intensity": "dimensions.intensity",
+      "SENSORY.projection": "catalog.strength (light 0.25, moderate 0.55, strong 0.85); performance, not character",
+      "TEXTURES.watery": "textural.watery",
+      "TEXTURES.mineral": "textural.mineral",
+      "TEXTURES.powdery": "textural.powdery",
+      "TEXTURES.creamy": "textural.creamy",
+      "TEXTURES.crisp": "textural.crisp",
+      "TEXTURES.velvety": "textural.velvety",
+      "TEXTURES.airy": "dimensions.airiness",
+      "TEXTURES.smoky": "olfactory.smoky",
+      "TEXTURES.resinous": "olfactory.resinous",
+      "TEXTURES.gourmand": "olfactory.gourmand",
+      "TEXTURES.green": "olfactory.green",
+      "TEXTURES.earthy": "olfactory.earthy"
+    }
+  }
+}

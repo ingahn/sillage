@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sillage/fragrance.v1.schema.json",
+  "title": "Sillage fragrance record, schema v1.0.0",
+  "description": "One fragrance in data/fragrances.json. Attribute keys inside each profile group come from data/vocabulary.v1.json; scripts/validate-fragrances.mjs checks them.",
+  "type": "object",
+  "required": ["schemaVersion", "id", "facts", "sources", "verification", "catalog", "profile"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Stable id. Never change it: the website, shop links and results cards use it." },
+    "facts": {
+      "type": "object",
+      "required": ["brand", "name", "concentration", "releaseYear", "perfumers", "notes", "accords", "officialDescription", "productImage", "productUrl"],
+      "additionalProperties": false,
+      "properties": {
+        "brand": { "$ref": "#/$defs/fact" },
+        "name": { "$ref": "#/$defs/fact" },
+        "concentration": { "$ref": "#/$defs/fact" },
+        "releaseYear": { "$ref": "#/$defs/fact" },
+        "perfumers": { "$ref": "#/$defs/fact" },
+        "notes": { "$ref": "#/$defs/fact", "description": "A list of notes, or { top, heart, base } once the official pyramid is confirmed." },
+        "accords": { "$ref": "#/$defs/fact" },
+        "officialDescription": { "$ref": "#/$defs/fact" },
+        "productImage": { "$ref": "#/$defs/fact" },
+        "productUrl": { "$ref": "#/$defs/fact" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "url", "title", "accessed"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "enum": ["legacy-catalog", "official-product-page", "brand-press", "retailer-page", "editor-recall", "other"] },
+          "url": { "type": ["string", "null"], "pattern": "^https://" },
+          "title": { "type": ["string", "null"] },
+          "accessed": { "type": ["string", "null"], "format": "date" }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": ["status", "verifiedFacts", "unverifiedFacts", "unknownFacts"],
+      "properties": {
+        "status": { "enum": ["verified", "partial", "unverified"] },
+        "verifiedFacts": { "type": "array", "items": { "type": "string" } },
+        "unverifiedFacts": { "type": "array", "items": { "type": "string" } },
+        "unknownFacts": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "catalog": {
+      "type": "object",
+      "description": "The legacy records, copied unchanged so nothing the website reads is lost.",
+      "required": ["perfume", "shop", "card"],
+      "properties": {
+        "perfume": { "type": "object", "description": "This fragrance's object from data/perfumes.json, verbatim." },
+        "shop": { "type": ["object", "null"], "description": "This fragrance's entry in js/shop.js." },
+        "card": { "type": ["object", "null"], "description": "This fragrance's entry in js/profiles.js." }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "required": ["status", "confidence", "dimensions", "emotional", "olfactory", "atmospheric", "textural", "narrative", "aesthetic", "semanticDescription", "palette", "provenance"],
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["pending", "draft", "reviewed", "approved"] },
+        "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "dimensions": { "$ref": "#/$defs/scores" },
+        "emotional": { "$ref": "#/$defs/scores" },
+        "olfactory": { "$ref": "#/$defs/scores" },
+        "atmospheric": { "$ref": "#/$defs/scores" },
+        "textural": { "$ref": "#/$defs/scores" },
+        "narrative": { "$ref": "#/$defs/scores" },
+        "aesthetic": { "$ref": "#/$defs/scores" },
+        "semanticDescription": { "type": ["string", "null"] },
+        "palette": { "type": ["array", "null"], "maxItems": 6, "items": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" } },
+        "provenance": {
+          "type": ["object", "null"],
+          "required": ["method", "author", "batch", "createdAt", "basis", "reviewedBy", "reviewedAt", "vocabularyVersion"],
+          "properties": {
+            "method": { "enum": ["editorial-inference", "panel-evaluation", "wear-test", "imported"] },
+            "author": { "type": "string" },
+            "batch": { "type": "string" },
+            "createdAt": { "type": "string", "format": "date" },
+            "basis": { "type": "array", "items": { "type": "string" } },
+            "reviewedBy": { "type": ["string", "null"] },
+            "reviewedAt": { "type": ["string", "null"], "format": "date" },
+            "vocabularyVersion": { "type": "string" }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "required": ["value", "status", "sources"],
+      "properties": {
+        "value": {},
+        "status": { "enum": ["verified", "derived", "unverified", "unknown"] },
+        "sources": { "type": "array", "items": { "type": "string" }, "description": "Ids from the record's sources list." },
+        "note": { "type": "string" }
+      }
+    },
+    "scores": {
+      "type": "object",
+      "description": "Every attribute of the vocabulary group, each a number from 0 to 1 (2 decimals) or null.",
+      "additionalProperties": { "type": ["number", "null"], "minimum": 0, "maximum": 1, "multipleOf": 0.01 }
+    }
+  }
+}

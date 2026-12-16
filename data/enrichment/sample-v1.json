@@ -1,0 +1,726 @@
+{
+  "enrichmentVersion": "1.0.0",
+  "vocabularyVersion": "1.0.0",
+  "batch": "sample-v1",
+  "method": "editorial-inference",
+  "author": "Claude (AI draft for Nadia Ingah to review)",
+  "createdAt": "2026-12-16",
+  "basis": ["catalog note list (unverified)", "editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+  "sources": {
+    "editor-recall": { "kind": "editor-recall", "url": null, "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified." }
+  },
+  "fragrances": {
+    "lelabo-rose-31": {
+      "facts": {
+        "releaseYear": { "value": 2006, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Daphné Bugey"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.1, "density": 0.55, "intensity": 0.65, "airiness": 0.35, "brightness": 0.35, "freshness": 0.3, "wetness": 0.1 },
+        "emotional": { "confidence": 0.7, "mystery": 0.5, "sensuality": 0.5, "solitude": 0.4, "romance": 0.3 },
+        "olfactory": { "rose": 0.6, "spicy": 0.7, "woody": 0.7, "earthy": 0.4, "animalic": 0.3, "amber": 0.2 },
+        "atmospheric": { "urban": 0.6, "night": 0.3, "sunlit": 0.2, "nature": 0.2 },
+        "textural": { "velvety": 0.3, "powdery": 0.2, "crisp": 0.2, "mineral": 0.2 },
+        "narrative": { "reinvention": 0.5, "rebellion": 0.4, "adventure": 0.4, "secret": 0.3 },
+        "aesthetic": { "minimalist": 0.5, "avant-garde": 0.5, "bohemian": 0.4, "grunge": 0.2 },
+        "semanticDescription": "A rose stripped of its sweetness: dry cumin and cedar give it a sun-baked, slightly sweaty edge. Less a bouquet than a leather jacket left on a hot terrace, it reads unisex, confident and a little feral.",
+        "palette": ["#8c3b2f", "#c48a5a", "#5a4636", "#d9c2a7"]
+      }
+    },
+    "byredo-ronml": {
+      "facts": {
+        "releaseYear": { "value": 2015, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Jérôme Epinette"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.35, "sweetness": 0.3, "density": 0.25, "intensity": 0.35, "airiness": 0.75, "brightness": 0.7, "freshness": 0.7, "wetness": 0.3 },
+        "emotional": { "calm": 0.6, "romance": 0.5, "solitude": 0.4, "longing": 0.4, "melancholy": 0.35, "joy": 0.2 },
+        "olfactory": { "rose": 0.7, "spicy": 0.3, "floral": 0.3, "fruity": 0.2, "woody": 0.3, "musky": 0.3, "amber": 0.2 },
+        "atmospheric": { "garden": 0.4, "urban": 0.3, "rainy": 0.3, "sunlit": 0.3, "wintry": 0.1 },
+        "textural": { "silky": 0.5, "crisp": 0.4, "powdery": 0.3, "sparkling": 0.3, "watery": 0.1 },
+        "narrative": { "daydream": 0.5, "sanctuary": 0.4, "farewell": 0.3, "reinvention": 0.3 },
+        "aesthetic": { "minimalist": 0.8, "quiet-luxury": 0.6, "romantic": 0.4 },
+        "semanticDescription": "A pale, airy rose with pink pepper fizz and a papery dryness. Clean and almost transparent, it feels like a petal pressed in a white notebook: tender, composed and a little distant.",
+        "palette": ["#f3d6d4", "#e8e4df", "#c9a3a8", "#b9b3aa"]
+      }
+    },
+    "lutens-fille-berlin": {
+      "profile": {
+        "confidence": 0.55,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.45, "density": 0.7, "intensity": 0.8, "airiness": 0.2, "brightness": 0.25, "freshness": 0.2, "wetness": 0.3 },
+        "emotional": { "mystery": 0.8, "sensuality": 0.7, "confidence": 0.7, "melancholy": 0.4, "longing": 0.4, "romance": 0.4 },
+        "olfactory": { "rose": 0.9, "spicy": 0.5, "earthy": 0.4, "animalic": 0.3, "fruity": 0.2, "floral": 0.2, "woody": 0.1, "amber": 0.1 },
+        "atmospheric": { "night": 0.9, "urban": 0.5, "nightlife": 0.4, "wintry": 0.3 },
+        "textural": { "velvety": 0.9, "silky": 0.2 },
+        "narrative": { "seduction": 0.7, "secret": 0.6, "heartbreak": 0.5, "rebellion": 0.5 },
+        "aesthetic": { "gothic": 0.9, "opulent": 0.5, "vintage": 0.4, "avant-garde": 0.3, "romantic": 0.3 },
+        "semanticDescription": "A blood-red rose sharpened with black pepper and a jammy, honeyed darkness. Velvety and dramatic, it belongs to candlelit rooms and black coats in winter: romantic, but with teeth.",
+        "palette": ["#5b0f1f", "#1c1416", "#8e1b2c", "#3b2a2e"]
+      }
+    },
+    "malle-portrait-lady": {
+      "facts": {
+        "releaseYear": { "value": 2010, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Dominique Ropion"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.7, "sweetness": 0.35, "density": 0.9, "intensity": 0.9, "airiness": 0.15, "brightness": 0.3, "freshness": 0.15, "wetness": 0.15 },
+        "emotional": { "confidence": 0.9, "mystery": 0.7, "sensuality": 0.6, "romance": 0.4, "solitude": 0.3 },
+        "olfactory": { "rose": 0.9, "earthy": 0.8, "resinous": 0.6, "spicy": 0.4, "woody": 0.4, "fruity": 0.3, "amber": 0.3, "musky": 0.2, "smoky": 0.2 },
+        "atmospheric": { "night": 0.7, "wintry": 0.5, "urban": 0.4, "nightlife": 0.3 },
+        "textural": { "velvety": 0.9, "powdery": 0.2 },
+        "narrative": { "seduction": 0.5, "ritual": 0.5, "secret": 0.4, "celebration": 0.3 },
+        "aesthetic": { "opulent": 0.9, "gothic": 0.6, "glamorous": 0.6, "vintage": 0.3, "dark-academia": 0.3 },
+        "semanticDescription": "A huge, baroque rose wrapped in patchouli and incense smoke, with a glint of raspberry. It fills a room the way a velvet gown fills a doorway: imposing, dark and unapologetically grand.",
+        "palette": ["#6d1a2a", "#3a2420", "#b5832e", "#20141a"]
+      }
+    },
+    "penhaligons-elisabethan-rose": {
+      "profile": {
+        "confidence": 0.5,
+        "dimensions": { "temperature": 0.45, "sweetness": 0.25, "density": 0.45, "intensity": 0.45, "airiness": 0.5, "brightness": 0.5, "freshness": 0.55, "wetness": 0.45 },
+        "emotional": { "nostalgia": 0.8, "romance": 0.6, "calm": 0.5, "melancholy": 0.3, "comfort": 0.3 },
+        "olfactory": { "rose": 0.8, "green": 0.6, "earthy": 0.3, "woody": 0.3, "floral": 0.2, "musky": 0.1 },
+        "atmospheric": { "garden": 0.9, "rainy": 0.4, "nature": 0.4, "domestic": 0.2 },
+        "textural": { "velvety": 0.4, "powdery": 0.4, "watery": 0.2, "crisp": 0.2 },
+        "narrative": { "homecoming": 0.4, "daydream": 0.4, "childhood": 0.3, "ritual": 0.2, "farewell": 0.2 },
+        "aesthetic": { "vintage": 0.8, "cottagecore": 0.7, "romantic": 0.7, "dark-academia": 0.3, "quiet-luxury": 0.3 },
+        "semanticDescription": "An English garden rose with its leaves and stems still attached, cooled by green hazelnut leaf and rooted in vetiver. Nostalgic and well-mannered, like a rose cut from a grandmother's garden after rain.",
+        "palette": ["#c97b84", "#7f8f5a", "#e9d6c5", "#5d6b3b"]
+      }
+    },
+    "dior-miss-dior": {
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.5, "sweetness": 0.45, "density": 0.4, "intensity": 0.5, "airiness": 0.6, "brightness": 0.75, "freshness": 0.6, "wetness": 0.35 },
+        "emotional": { "romance": 0.9, "joy": 0.6, "playfulness": 0.4, "confidence": 0.3, "nostalgia": 0.2 },
+        "olfactory": { "rose": 0.7, "floral": 0.7, "musky": 0.4, "woody": 0.2, "fruity": 0.1, "citrus": 0.1 },
+        "atmospheric": { "garden": 0.8, "sunlit": 0.6, "urban": 0.2 },
+        "textural": { "silky": 0.5, "powdery": 0.3, "sparkling": 0.3 },
+        "narrative": { "first-love": 0.8, "celebration": 0.5, "coming-of-age": 0.4 },
+        "aesthetic": { "romantic": 0.9, "coquette": 0.6, "glamorous": 0.4 },
+        "semanticDescription": "A bright, pink bouquet of rose and peony tied with a clean musk ribbon. Optimistic and polished, it smells like being handed flowers on a first date and actually liking them.",
+        "palette": ["#f4b6c2", "#fbe3e8", "#d9667f", "#ffffff"]
+      }
+    },
+    "pdm-delina": {
+      "facts": {
+        "releaseYear": { "value": 2017, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Quentin Bisch"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.55, "sweetness": 0.7, "density": 0.55, "intensity": 0.7, "airiness": 0.45, "brightness": 0.7, "freshness": 0.45, "wetness": 0.35 },
+        "emotional": { "romance": 0.8, "playfulness": 0.6, "joy": 0.5, "confidence": 0.5, "sensuality": 0.3 },
+        "olfactory": { "rose": 0.8, "fruity": 0.6, "floral": 0.4, "vanilla": 0.4, "musky": 0.4, "green": 0.2, "gourmand": 0.2 },
+        "atmospheric": { "garden": 0.5, "urban": 0.4, "nightlife": 0.3, "sunlit": 0.3 },
+        "textural": { "sparkling": 0.5, "silky": 0.4, "creamy": 0.3, "powdery": 0.2 },
+        "narrative": { "celebration": 0.6, "first-love": 0.5, "seduction": 0.3 },
+        "aesthetic": { "coquette": 0.8, "glamorous": 0.7, "romantic": 0.7, "pop-kitsch": 0.2 },
+        "semanticDescription": "A glossy pink rose sweetened with lychee and given a tart snap of rhubarb, set on a soft vanilla musk. Feminine in the most deliberate way: a ribbon-wrapped box that is meant to be noticed.",
+        "palette": ["#f2a7c3", "#e4607f", "#f8dfe8", "#c9a7e0"]
+      }
+    },
+    "kayali-vanilla-28": {
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.85, "sweetness": 0.9, "density": 0.8, "intensity": 0.7, "airiness": 0.15, "brightness": 0.35, "freshness": 0.05, "wetness": 0.1 },
+        "emotional": { "comfort": 0.9, "sensuality": 0.6, "nostalgia": 0.4, "playfulness": 0.3, "romance": 0.3 },
+        "olfactory": { "vanilla": 0.95, "gourmand": 0.7, "amber": 0.6, "musky": 0.2, "woody": 0.1 },
+        "atmospheric": { "domestic": 0.7, "wintry": 0.6, "night": 0.3 },
+        "textural": { "creamy": 0.7, "velvety": 0.6 },
+        "narrative": { "homecoming": 0.5, "sanctuary": 0.5, "seduction": 0.4 },
+        "aesthetic": { "coquette": 0.4, "glamorous": 0.4, "opulent": 0.3, "pop-kitsch": 0.2 },
+        "semanticDescription": "Straightforward, sugary vanilla thickened with brown sugar and warm amber. Dense and enveloping, it's the scent equivalent of a heavy knit blanket and a sweet drink on a cold night.",
+        "palette": ["#c98a4b", "#f1d9b5", "#8a5a2b", "#e7c08f"]
+      }
+    },
+    "ia-memoirs-trespasser": {
+      "facts": {
+        "perfumers": { "value": ["Josh Meyer"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.5,
+        "dimensions": { "temperature": 0.75, "sweetness": 0.5, "density": 0.7, "intensity": 0.55, "airiness": 0.25, "brightness": 0.2, "freshness": 0.1, "wetness": 0.05 },
+        "emotional": { "nostalgia": 0.7, "comfort": 0.7, "mystery": 0.5, "solitude": 0.5, "calm": 0.4, "melancholy": 0.3 },
+        "olfactory": { "vanilla": 0.8, "resinous": 0.7, "woody": 0.6, "smoky": 0.5, "amber": 0.3 },
+        "atmospheric": { "wintry": 0.6, "domestic": 0.5, "night": 0.5, "nature": 0.2 },
+        "textural": { "velvety": 0.5, "creamy": 0.3 },
+        "narrative": { "secret": 0.6, "sanctuary": 0.5, "adventure": 0.3, "ritual": 0.3 },
+        "aesthetic": { "dark-academia": 0.7, "vintage": 0.6, "grunge": 0.3, "bohemian": 0.3 },
+        "semanticDescription": "Vanilla seen through woodsmoke: resinous myrrh and benzoin over dry guaiac wood, like a vanilla pod left in an old oak drawer. Warm but shadowy, more library at night than bakery.",
+        "palette": ["#6b4a2f", "#a87b4f", "#2e2520", "#d8b98a"]
+      }
+    },
+    "ellis-vanilla-salt": {
+      "profile": {
+        "confidence": 0.5,
+        "dimensions": { "temperature": 0.55, "sweetness": 0.55, "density": 0.4, "intensity": 0.4, "airiness": 0.55, "brightness": 0.6, "freshness": 0.55, "wetness": 0.5 },
+        "emotional": { "comfort": 0.6, "calm": 0.6, "joy": 0.4, "sensuality": 0.4, "nostalgia": 0.4 },
+        "olfactory": { "vanilla": 0.7, "aquatic": 0.5, "musky": 0.5, "white-floral": 0.3, "gourmand": 0.3 },
+        "atmospheric": { "seaside": 0.8, "sunlit": 0.6, "domestic": 0.3 },
+        "textural": { "creamy": 0.6, "mineral": 0.4, "watery": 0.3, "silky": 0.3 },
+        "narrative": { "escape": 0.5, "daydream": 0.4, "sanctuary": 0.3, "homecoming": 0.2 },
+        "aesthetic": { "coastal": 0.9, "minimalist": 0.5, "quiet-luxury": 0.3 },
+        "semanticDescription": "Vanilla with salt on its skin: soft whipped cream and jasmine brightened by a mineral, sea-spray edge. A warm-weather vanilla that smells like summer skin rather than dessert.",
+        "palette": ["#f5ead7", "#cfe3e8", "#e6cfa7", "#9fc3cf"]
+      }
+    },
+    "ep-divine-vanille": {
+      "facts": {
+        "perfumers": { "value": ["Calice Becker"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.5,
+        "dimensions": { "temperature": 0.8, "sweetness": 0.6, "density": 0.7, "intensity": 0.65, "airiness": 0.25, "brightness": 0.3, "freshness": 0.1, "wetness": 0.05 },
+        "emotional": { "sensuality": 0.7, "confidence": 0.6, "comfort": 0.6, "mystery": 0.4, "nostalgia": 0.3 },
+        "olfactory": { "vanilla": 0.9, "spicy": 0.6, "amber": 0.3, "woody": 0.3, "gourmand": 0.3, "smoky": 0.2, "boozy": 0.1 },
+        "atmospheric": { "wintry": 0.6, "night": 0.5, "domestic": 0.4, "nightlife": 0.3 },
+        "textural": { "velvety": 0.6, "creamy": 0.4 },
+        "narrative": { "seduction": 0.6, "sanctuary": 0.3, "secret": 0.3, "ritual": 0.2 },
+        "aesthetic": { "opulent": 0.4, "bohemian": 0.4, "dark-academia": 0.3, "glamorous": 0.3 },
+        "semanticDescription": "A grown-up, spiced vanilla where cinnamon and black pepper crackle over dark tobacco. Less sugar, more smoke and skin: a vanilla for evenings rather than afternoons.",
+        "palette": ["#5a3a24", "#b8742f", "#d9a35f", "#2b1d14"]
+      }
+    },
+    "lelabo-santal-33": {
+      "facts": {
+        "releaseYear": { "value": 2011, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Frank Voelkl"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.7,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.15, "density": 0.55, "intensity": 0.7, "airiness": 0.4, "brightness": 0.4, "freshness": 0.3, "wetness": 0.05 },
+        "emotional": { "confidence": 0.8, "solitude": 0.5, "calm": 0.4, "sensuality": 0.4, "mystery": 0.3 },
+        "olfactory": { "woody": 0.9, "leather": 0.5, "spicy": 0.4, "musky": 0.2, "amber": 0.2, "floral": 0.2, "smoky": 0.1 },
+        "atmospheric": { "urban": 0.8, "nature": 0.2, "sunlit": 0.2 },
+        "textural": { "powdery": 0.3, "creamy": 0.3, "velvety": 0.2, "crisp": 0.2 },
+        "narrative": { "reinvention": 0.6, "adventure": 0.4, "rebellion": 0.3 },
+        "aesthetic": { "minimalist": 0.7, "quiet-luxury": 0.6, "grunge": 0.3, "avant-garde": 0.3, "bohemian": 0.2 },
+        "semanticDescription": "Dry sandalwood with a tangy cardamom edge and a thread of leather and violet. It became shorthand for a certain downtown cool: woody, unisex and instantly recognizable across a room.",
+        "palette": ["#d8c3a5", "#9b7b5b", "#5c4b3c", "#efe7da"]
+      }
+    },
+    "lelabo-another-13": {
+      "facts": {
+        "releaseYear": { "value": 2010, "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.45, "sweetness": 0.1, "density": 0.25, "intensity": 0.35, "airiness": 0.75, "brightness": 0.55, "freshness": 0.55, "wetness": 0.1 },
+        "emotional": { "sensuality": 0.6, "calm": 0.5, "confidence": 0.5, "mystery": 0.5, "solitude": 0.5 },
+        "olfactory": { "musky": 0.8, "amber": 0.7, "woody": 0.5, "earthy": 0.2 },
+        "atmospheric": { "urban": 0.8, "night": 0.2 },
+        "textural": { "mineral": 0.5, "silky": 0.5, "crisp": 0.3 },
+        "narrative": { "secret": 0.4, "reinvention": 0.3, "seduction": 0.3 },
+        "aesthetic": { "minimalist": 0.9, "avant-garde": 0.6, "quiet-luxury": 0.5 },
+        "semanticDescription": "A near-abstract skin scent of ambroxan, musk and a faint mossy shadow. It smells less like perfume than like a stranger's clean, warm skin in a gallery: minimal, magnetic and hard to place.",
+        "palette": ["#eae6df", "#c7c2ba", "#8f8a84", "#ffffff"]
+      }
+    },
+    "lelabo-matcha-26": {
+      "profile": {
+        "confidence": 0.5,
+        "dimensions": { "temperature": 0.4, "sweetness": 0.15, "density": 0.35, "intensity": 0.35, "airiness": 0.55, "brightness": 0.5, "freshness": 0.6, "wetness": 0.3 },
+        "emotional": { "calm": 0.8, "solitude": 0.5, "comfort": 0.4, "nostalgia": 0.2, "melancholy": 0.1 },
+        "olfactory": { "green": 0.7, "woody": 0.5, "earthy": 0.4, "citrus": 0.3, "fruity": 0.2 },
+        "atmospheric": { "domestic": 0.4, "rainy": 0.4, "nature": 0.4, "urban": 0.3 },
+        "textural": { "powdery": 0.3, "creamy": 0.3, "crisp": 0.2 },
+        "narrative": { "ritual": 0.7, "sanctuary": 0.7 },
+        "aesthetic": { "minimalist": 0.8, "quiet-luxury": 0.4 },
+        "semanticDescription": "Whisked matcha powder over soft fig and dry vetiver. Quiet and meditative, it smells like a slow morning tea ritual in a sparse, sunlit room.",
+        "palette": ["#9bb37a", "#cfd8b0", "#6e7d4a", "#efe9d9"]
+      }
+    },
+    "tf-black-orchid": {
+      "facts": {
+        "releaseYear": { "value": 2006, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["David Apel", "Pierre Negrin"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.7, "sweetness": 0.5, "density": 0.9, "intensity": 0.9, "airiness": 0.1, "brightness": 0.1, "freshness": 0.05, "wetness": 0.2 },
+        "emotional": { "mystery": 0.95, "sensuality": 0.8, "confidence": 0.8, "solitude": 0.2, "melancholy": 0.2 },
+        "olfactory": { "earthy": 0.8, "gourmand": 0.5, "resinous": 0.5, "floral": 0.4, "spicy": 0.3, "amber": 0.3, "animalic": 0.3, "fruity": 0.2, "white-floral": 0.2 },
+        "atmospheric": { "night": 0.95, "nightlife": 0.5, "urban": 0.3 },
+        "textural": { "velvety": 0.9, "creamy": 0.2 },
+        "narrative": { "seduction": 0.8, "secret": 0.8, "rebellion": 0.3 },
+        "aesthetic": { "gothic": 0.9, "opulent": 0.8, "glamorous": 0.6 },
+        "semanticDescription": "An inky, earthy dark floral: black truffle and patchouli under a bitter chocolate and incense haze. Deliberately unsettling and glamorous, it is perfume as a black velvet dress.",
+        "palette": ["#1a0f1f", "#3d1a40", "#5c3b2e", "#0d0b0c"]
+      }
+    },
+    "tf-lost-cherry": {
+      "facts": {
+        "releaseYear": { "value": 2018, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Louise Turner"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.7, "sweetness": 0.8, "density": 0.7, "intensity": 0.8, "airiness": 0.25, "brightness": 0.4, "freshness": 0.15, "wetness": 0.4 },
+        "emotional": { "sensuality": 0.8, "playfulness": 0.6, "confidence": 0.6, "mystery": 0.4, "romance": 0.4 },
+        "olfactory": { "fruity": 0.9, "gourmand": 0.6, "boozy": 0.6, "vanilla": 0.5, "woody": 0.2, "amber": 0.2, "floral": 0.1 },
+        "atmospheric": { "nightlife": 0.8, "night": 0.6, "urban": 0.3 },
+        "textural": { "velvety": 0.6, "silky": 0.4, "creamy": 0.3 },
+        "narrative": { "seduction": 0.9, "celebration": 0.4, "secret": 0.4, "rebellion": 0.3 },
+        "aesthetic": { "glamorous": 0.7, "coquette": 0.5, "opulent": 0.5, "gothic": 0.3, "pop-kitsch": 0.2 },
+        "semanticDescription": "Glossy black cherry soaked in liqueur and bitter almond, like a candied cherry from the bottom of a cocktail glass. Sweet, boozy and knowingly flirtatious.",
+        "palette": ["#7a0b1e", "#b0172f", "#3b0a12", "#f0d1c3"]
+      }
+    },
+    "tf-oud-wood": {
+      "facts": {
+        "releaseYear": { "value": 2007, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Richard Herpin"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.15, "density": 0.6, "intensity": 0.55, "airiness": 0.35, "brightness": 0.3, "freshness": 0.2, "wetness": 0.05 },
+        "emotional": { "confidence": 0.8, "mystery": 0.6, "calm": 0.5, "solitude": 0.4, "sensuality": 0.4 },
+        "olfactory": { "woody": 0.9, "resinous": 0.4, "spicy": 0.4, "earthy": 0.4, "smoky": 0.3, "amber": 0.3 },
+        "atmospheric": { "urban": 0.5, "night": 0.5, "domestic": 0.2 },
+        "textural": { "velvety": 0.5, "creamy": 0.4, "powdery": 0.1 },
+        "narrative": { "ritual": 0.5, "sanctuary": 0.3, "secret": 0.3 },
+        "aesthetic": { "quiet-luxury": 0.9, "dark-academia": 0.5, "minimalist": 0.4, "opulent": 0.3 },
+        "semanticDescription": "A polished, wearable oud: smooth and creamy rather than animalic, softened by sandalwood and lifted by cardamom. It smells expensive in a quiet, tailored way, like a dark wood-panelled lounge.",
+        "palette": ["#4a3426", "#8a6a4f", "#c9a982", "#2c241e"]
+      }
+    },
+    "tf-ombre-leather": {
+      "facts": {
+        "releaseYear": { "value": 2018, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Sonia Constant"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.65, "sweetness": 0.2, "density": 0.7, "intensity": 0.75, "airiness": 0.25, "brightness": 0.25, "freshness": 0.15, "wetness": 0.05 },
+        "emotional": { "confidence": 0.9, "sensuality": 0.6, "mystery": 0.4, "solitude": 0.4 },
+        "olfactory": { "leather": 0.9, "spicy": 0.4, "earthy": 0.4, "amber": 0.4, "white-floral": 0.3, "smoky": 0.2, "animalic": 0.2 },
+        "atmospheric": { "urban": 0.6, "nature": 0.4, "night": 0.4, "nightlife": 0.3, "sunlit": 0.2 },
+        "textural": { "velvety": 0.6, "crisp": 0.1 },
+        "narrative": { "adventure": 0.7, "rebellion": 0.7, "seduction": 0.5, "escape": 0.4 },
+        "aesthetic": { "grunge": 0.6, "bohemian": 0.4, "glamorous": 0.3, "sporty": 0.1 },
+        "semanticDescription": "Soft black leather warmed by cardamom and a hint of jasmine, with a dusty, desert-road dryness. Swaggering but smooth: a well-worn leather jacket rather than a saddle.",
+        "palette": ["#3b2a22", "#7d5639", "#c6a27a", "#1f1713"]
+      }
+    },
+    "ysl-libre": {
+      "facts": {
+        "releaseYear": { "value": 2019, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Anne Flipo", "Carlos Benaïm"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.55, "density": 0.6, "intensity": 0.75, "airiness": 0.4, "brightness": 0.6, "freshness": 0.45, "wetness": 0.15 },
+        "emotional": { "confidence": 0.9, "sensuality": 0.5, "romance": 0.4, "joy": 0.4, "playfulness": 0.2 },
+        "olfactory": { "aromatic": 0.7, "white-floral": 0.7, "vanilla": 0.6, "musky": 0.4, "amber": 0.3, "citrus": 0.2 },
+        "atmospheric": { "urban": 0.8, "nightlife": 0.4, "sunlit": 0.3 },
+        "textural": { "silky": 0.4, "creamy": 0.4, "crisp": 0.3 },
+        "narrative": { "reinvention": 0.7, "rebellion": 0.4, "celebration": 0.4 },
+        "aesthetic": { "glamorous": 0.8, "quiet-luxury": 0.4, "minimalist": 0.2 },
+        "semanticDescription": "Barbershop lavender buttoned up against lush orange blossom and warm vanilla. Sharp-shouldered and confident, it's a power suit with a soft lining.",
+        "palette": ["#1a1a1a", "#d4af37", "#f3e3c3", "#a38bb5"]
+      }
+    },
+    "ysl-black-opium": {
+      "facts": {
+        "releaseYear": { "value": 2014, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Nathalie Lorson", "Marie Salamagne", "Olivier Cresp", "Honorine Blanc"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.75, "sweetness": 0.8, "density": 0.75, "intensity": 0.85, "airiness": 0.2, "brightness": 0.3, "freshness": 0.1, "wetness": 0.15 },
+        "emotional": { "confidence": 0.8, "sensuality": 0.7, "playfulness": 0.6, "mystery": 0.4 },
+        "olfactory": { "gourmand": 0.8, "vanilla": 0.8, "white-floral": 0.4, "fruity": 0.2, "woody": 0.2, "amber": 0.2 },
+        "atmospheric": { "nightlife": 0.95, "night": 0.8, "urban": 0.5 },
+        "textural": { "creamy": 0.5, "velvety": 0.5, "sparkling": 0.3 },
+        "narrative": { "celebration": 0.7, "seduction": 0.6, "rebellion": 0.5, "coming-of-age": 0.4 },
+        "aesthetic": { "glamorous": 0.7, "pop-kitsch": 0.3, "gothic": 0.3, "coquette": 0.2 },
+        "semanticDescription": "Sweet black coffee and vanilla with a fizz of white flowers, built for the hours after midnight. Loud, sugary and a little rock and roll, like glitter on a black dress.",
+        "palette": ["#0d0d0d", "#c51f7a", "#5a3825", "#e6c39a"]
+      }
+    },
+    "chanel-coco-mademoiselle": {
+      "facts": {
+        "releaseYear": { "value": 2001, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Jacques Polge"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.7,
+        "dimensions": { "temperature": 0.55, "sweetness": 0.45, "density": 0.6, "intensity": 0.7, "airiness": 0.45, "brightness": 0.65, "freshness": 0.5, "wetness": 0.15 },
+        "emotional": { "confidence": 0.8, "romance": 0.5, "joy": 0.4, "sensuality": 0.4, "playfulness": 0.3 },
+        "olfactory": { "citrus": 0.6, "earthy": 0.6, "rose": 0.5, "white-floral": 0.4, "vanilla": 0.3, "musky": 0.3, "woody": 0.3 },
+        "atmospheric": { "urban": 0.8, "sunlit": 0.3, "nightlife": 0.3 },
+        "textural": { "silky": 0.5, "crisp": 0.3, "powdery": 0.2 },
+        "narrative": { "coming-of-age": 0.5, "reinvention": 0.4, "celebration": 0.4 },
+        "aesthetic": { "glamorous": 0.7, "quiet-luxury": 0.6, "romantic": 0.3 },
+        "semanticDescription": "Sparkling orange and rose laid over clean, modern patchouli. Polished but lively, it suggests someone in a tailored jacket who is very good at their job and knows it.",
+        "palette": ["#f2c6a0", "#b3313a", "#e9dccb", "#3a2e2a"]
+      }
+    },
+    "chanel-chance-tendre": {
+      "facts": {
+        "releaseYear": { "value": 2010, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Jacques Polge"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.45, "sweetness": 0.45, "density": 0.25, "intensity": 0.35, "airiness": 0.8, "brightness": 0.85, "freshness": 0.8, "wetness": 0.35 },
+        "emotional": { "joy": 0.8, "playfulness": 0.5, "calm": 0.4, "romance": 0.3 },
+        "olfactory": { "citrus": 0.6, "fruity": 0.5, "musky": 0.5, "floral": 0.4, "white-floral": 0.3 },
+        "atmospheric": { "sunlit": 0.8, "garden": 0.5, "urban": 0.2 },
+        "textural": { "sparkling": 0.6, "crisp": 0.5, "silky": 0.3, "watery": 0.2 },
+        "narrative": { "daydream": 0.5, "first-love": 0.4, "coming-of-age": 0.3 },
+        "aesthetic": { "romantic": 0.4, "coquette": 0.4, "minimalist": 0.3, "coastal": 0.2 },
+        "semanticDescription": "Grapefruit and soft quince float over a sheer, clean musk. Easygoing and sunny, it's a pastel cardigan of a perfume: pretty, light and hard to dislike.",
+        "palette": ["#f7c6cf", "#fde2c8", "#ffffff", "#f39cae"]
+      }
+    },
+    "replica-lazy-sunday": {
+      "facts": {
+        "releaseYear": { "value": 2013, "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.4, "sweetness": 0.3, "density": 0.2, "intensity": 0.2, "airiness": 0.7, "brightness": 0.6, "freshness": 0.75, "wetness": 0.3 },
+        "emotional": { "calm": 0.9, "comfort": 0.8, "joy": 0.3, "nostalgia": 0.3, "solitude": 0.3 },
+        "olfactory": { "musky": 0.9, "floral": 0.5, "aldehydic": 0.3, "fruity": 0.2 },
+        "atmospheric": { "domestic": 0.95, "sunlit": 0.5 },
+        "textural": { "powdery": 0.5, "silky": 0.5, "creamy": 0.2 },
+        "narrative": { "sanctuary": 0.8, "homecoming": 0.4, "daydream": 0.3 },
+        "aesthetic": { "minimalist": 0.7, "cottagecore": 0.3, "coastal": 0.2 },
+        "semanticDescription": "Clean white sheets in morning light: soft musk, a breath of lily of the valley and a slice of pear. Weightless and comforting, it smells like having nowhere to be.",
+        "palette": ["#ffffff", "#f1ede6", "#d9e2e6", "#e8dcc8"]
+      }
+    },
+    "replica-fireplace": {
+      "facts": {
+        "releaseYear": { "value": 2015, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Marie Salamagne"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.85, "sweetness": 0.55, "density": 0.65, "intensity": 0.55, "airiness": 0.25, "brightness": 0.3, "freshness": 0.1, "wetness": 0.05 },
+        "emotional": { "comfort": 0.9, "nostalgia": 0.8, "calm": 0.5, "romance": 0.2 },
+        "olfactory": { "smoky": 0.7, "woody": 0.6, "vanilla": 0.5, "gourmand": 0.5, "spicy": 0.4 },
+        "atmospheric": { "wintry": 0.9, "domestic": 0.8, "night": 0.4, "nature": 0.2 },
+        "textural": { "velvety": 0.4, "creamy": 0.3 },
+        "narrative": { "homecoming": 0.8, "sanctuary": 0.7, "childhood": 0.4 },
+        "aesthetic": { "cottagecore": 0.5, "dark-academia": 0.4, "vintage": 0.3 },
+        "semanticDescription": "Roasting chestnuts, clove and vanilla curling into woodsmoke. Cozy and literal in the best way, it smells like warming your hands by a fire after coming in from the cold.",
+        "palette": ["#7a3b1d", "#c56a2b", "#3b2a20", "#f2c38b"]
+      }
+    },
+    "replica-jazz-club": {
+      "facts": {
+        "releaseYear": { "value": 2013, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Alienor Massenet"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.75, "sweetness": 0.55, "density": 0.6, "intensity": 0.55, "airiness": 0.3, "brightness": 0.3, "freshness": 0.15, "wetness": 0.25 },
+        "emotional": { "nostalgia": 0.6, "sensuality": 0.6, "confidence": 0.5, "calm": 0.4, "mystery": 0.4, "comfort": 0.4 },
+        "olfactory": { "boozy": 0.7, "vanilla": 0.5, "spicy": 0.3, "smoky": 0.3, "woody": 0.3, "earthy": 0.2, "gourmand": 0.2 },
+        "atmospheric": { "nightlife": 0.8, "night": 0.7, "urban": 0.5 },
+        "textural": { "velvety": 0.6, "creamy": 0.2 },
+        "narrative": { "seduction": 0.5, "secret": 0.4, "celebration": 0.3 },
+        "aesthetic": { "vintage": 0.7, "dark-academia": 0.5, "glamorous": 0.3 },
+        "semanticDescription": "Rum and sweet tobacco leaf in a low-lit bar, with a shake of pink pepper. Relaxed rather than rowdy: a leather armchair, a drink in hand and a saxophone in the next room.",
+        "palette": ["#5a2e1a", "#a5662e", "#1e1a1a", "#d9b27c"]
+      }
+    },
+    "diptyque-philosykos": {
+      "facts": {
+        "releaseYear": { "value": 1996, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Olivia Giacobetti"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.5, "sweetness": 0.3, "density": 0.4, "intensity": 0.45, "airiness": 0.55, "brightness": 0.55, "freshness": 0.55, "wetness": 0.3 },
+        "emotional": { "calm": 0.6, "nostalgia": 0.6, "joy": 0.4, "solitude": 0.3, "sensuality": 0.3 },
+        "olfactory": { "green": 0.8, "woody": 0.6, "fruity": 0.4, "gourmand": 0.1 },
+        "atmospheric": { "sunlit": 0.8, "nature": 0.7, "garden": 0.5, "seaside": 0.3 },
+        "textural": { "creamy": 0.5, "crisp": 0.3 },
+        "narrative": { "escape": 0.7, "daydream": 0.5, "childhood": 0.3 },
+        "aesthetic": { "bohemian": 0.6, "coastal": 0.4, "minimalist": 0.3, "cottagecore": 0.3 },
+        "semanticDescription": "The whole fig tree in Mediterranean heat: milky green leaves, creamy fruit and sun-warmed bark. Green, quiet and transporting, like an afternoon nap in the shade on a Greek island.",
+        "palette": ["#6f8a4b", "#a9c08a", "#efe5cf", "#6b4f3a"]
+      }
+    },
+    "diptyque-eau-papier": {
+      "facts": {
+        "releaseYear": { "value": 2020, "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.5,
+        "dimensions": { "temperature": 0.5, "sweetness": 0.25, "density": 0.3, "intensity": 0.25, "airiness": 0.65, "brightness": 0.5, "freshness": 0.45, "wetness": 0.2 },
+        "emotional": { "calm": 0.8, "comfort": 0.6, "solitude": 0.5, "nostalgia": 0.4, "melancholy": 0.2 },
+        "olfactory": { "musky": 0.8, "woody": 0.4, "floral": 0.2, "gourmand": 0.1 },
+        "atmospheric": { "domestic": 0.6, "urban": 0.3, "rainy": 0.2 },
+        "textural": { "powdery": 0.5, "creamy": 0.3, "mineral": 0.3, "silky": 0.2 },
+        "narrative": { "sanctuary": 0.5, "ritual": 0.4, "daydream": 0.4 },
+        "aesthetic": { "minimalist": 0.9, "quiet-luxury": 0.4, "dark-academia": 0.3 },
+        "semanticDescription": "Blank paper, ink and a wisp of steamed rice over soft musk. Quiet and contemplative, it smells like the moment before writing in a brand-new notebook.",
+        "palette": ["#f4efe6", "#d8d2c4", "#2f2f2f", "#e7d9a8"]
+      }
+    },
+    "ia-cape-heartache": {
+      "facts": {
+        "perfumers": { "value": ["Josh Meyer"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.55,
+        "dimensions": { "temperature": 0.35, "sweetness": 0.35, "density": 0.4, "intensity": 0.5, "airiness": 0.5, "brightness": 0.4, "freshness": 0.7, "wetness": 0.5 },
+        "emotional": { "longing": 0.8, "nostalgia": 0.7, "solitude": 0.7, "melancholy": 0.6, "calm": 0.3 },
+        "olfactory": { "resinous": 0.6, "woody": 0.6, "green": 0.5, "fruity": 0.4, "vanilla": 0.2, "smoky": 0.2 },
+        "atmospheric": { "nature": 0.9, "rainy": 0.7, "wintry": 0.4, "seaside": 0.3 },
+        "textural": { "crisp": 0.4, "watery": 0.3 },
+        "narrative": { "heartbreak": 0.7, "farewell": 0.5, "adventure": 0.4, "escape": 0.4 },
+        "aesthetic": { "grunge": 0.4, "bohemian": 0.3, "dark-academia": 0.3, "cottagecore": 0.3 },
+        "semanticDescription": "Fog rolling through Douglas firs, sticky pine resin and a single wild strawberry. Melancholy and outdoorsy, it smells like the walk you take to get over someone.",
+        "palette": ["#2f4a3a", "#6d8a7a", "#b04a5a", "#c9d3cf"]
+      }
+    },
+    "glossier-you": {
+      "facts": {
+        "releaseYear": { "value": 2017, "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.55, "sweetness": 0.2, "density": 0.2, "intensity": 0.2, "airiness": 0.6, "brightness": 0.5, "freshness": 0.5, "wetness": 0.1 },
+        "emotional": { "comfort": 0.7, "calm": 0.6, "sensuality": 0.5, "confidence": 0.3 },
+        "olfactory": { "musky": 0.8, "amber": 0.6, "spicy": 0.2, "floral": 0.2 },
+        "atmospheric": { "domestic": 0.5, "urban": 0.5 },
+        "textural": { "silky": 0.6, "powdery": 0.4, "creamy": 0.2 },
+        "narrative": { "sanctuary": 0.3, "coming-of-age": 0.3, "reinvention": 0.2 },
+        "aesthetic": { "minimalist": 0.8, "coquette": 0.2, "quiet-luxury": 0.2 },
+        "semanticDescription": "Barely-there warm skin: ambrette musk and ambrox with a soft iris haze and a prick of pink pepper. It sits so close it reads as your own skin, just cleaner and warmer.",
+        "palette": ["#f6d3cf", "#ff4a2a", "#f5ede6", "#d9b8a6"]
+      }
+    },
+    "ag-cloud": {
+      "facts": {
+        "releaseYear": { "value": 2018, "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.6,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.85, "density": 0.5, "intensity": 0.55, "airiness": 0.55, "brightness": 0.65, "freshness": 0.3, "wetness": 0.15 },
+        "emotional": { "playfulness": 0.8, "comfort": 0.7, "joy": 0.6, "calm": 0.3 },
+        "olfactory": { "gourmand": 0.8, "vanilla": 0.5, "musky": 0.4, "aromatic": 0.3, "fruity": 0.3 },
+        "atmospheric": { "domestic": 0.5, "sunlit": 0.4 },
+        "textural": { "creamy": 0.8, "powdery": 0.2, "sparkling": 0.2 },
+        "narrative": { "daydream": 0.8, "childhood": 0.5, "first-love": 0.3 },
+        "aesthetic": { "coquette": 0.8, "pop-kitsch": 0.7 },
+        "semanticDescription": "Whipped cream, praline and a touch of lavender, light enough to feel airy despite the sugar. A soft-focus pastel gourmand: dreamy, playful and very easy to like.",
+        "palette": ["#cfd6f5", "#f3e8f8", "#b8c8ee", "#ffffff"]
+      }
+    },
+    "mfk-br540": {
+      "facts": {
+        "releaseYear": { "value": 2015, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Francis Kurkdjian"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.7,
+        "dimensions": { "temperature": 0.6, "sweetness": 0.55, "density": 0.55, "intensity": 0.85, "airiness": 0.55, "brightness": 0.7, "freshness": 0.3, "wetness": 0.05 },
+        "emotional": { "confidence": 0.8, "sensuality": 0.5, "mystery": 0.5, "joy": 0.2 },
+        "olfactory": { "amber": 0.9, "woody": 0.6, "spicy": 0.4, "white-floral": 0.3, "gourmand": 0.3, "resinous": 0.2 },
+        "atmospheric": { "urban": 0.7, "nightlife": 0.6, "night": 0.3 },
+        "textural": { "sparkling": 0.5, "mineral": 0.5, "crisp": 0.3, "silky": 0.3 },
+        "narrative": { "celebration": 0.6, "seduction": 0.4, "reinvention": 0.3 },
+        "aesthetic": { "glamorous": 0.9, "opulent": 0.6, "quiet-luxury": 0.3 },
+        "semanticDescription": "Burnt-sugar ambergris and saffron with a glassy, almost metallic radiance that hangs in the air. Crystalline and unmistakable, it's luxury that wants to be recognized from across the room.",
+        "palette": ["#b11d2a", "#f2c9b2", "#e7e0d8", "#d4a65a"]
+      }
+    },
+    "dg-light-blue": {
+      "facts": {
+        "releaseYear": { "value": 2001, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Olivier Cresp"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.7,
+        "dimensions": { "temperature": 0.35, "sweetness": 0.3, "density": 0.2, "intensity": 0.5, "airiness": 0.8, "brightness": 0.9, "freshness": 0.9, "wetness": 0.45 },
+        "emotional": { "joy": 0.9, "playfulness": 0.6, "calm": 0.3, "nostalgia": 0.3 },
+        "olfactory": { "citrus": 0.9, "fruity": 0.5, "woody": 0.4, "green": 0.3, "musky": 0.3 },
+        "atmospheric": { "sunlit": 0.95, "seaside": 0.8, "nature": 0.2 },
+        "textural": { "crisp": 0.8, "sparkling": 0.6, "watery": 0.3 },
+        "narrative": { "escape": 0.8, "celebration": 0.3, "adventure": 0.3 },
+        "aesthetic": { "coastal": 0.8, "sporty": 0.4, "glamorous": 0.3 },
+        "semanticDescription": "Sicilian lemon and crisp green apple on sun-bleached cedar. Pure holiday optimism, like the first jump into the Mediterranean on a cloudless day.",
+        "palette": ["#7fb8e6", "#f6f1a8", "#ffffff", "#c9e3f2"]
+      }
+    },
+    "dior-sauvage": {
+      "facts": {
+        "releaseYear": { "value": 2015, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["François Demachy"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.7,
+        "dimensions": { "temperature": 0.5, "sweetness": 0.2, "density": 0.45, "intensity": 0.9, "airiness": 0.6, "brightness": 0.75, "freshness": 0.7, "wetness": 0.1 },
+        "emotional": { "confidence": 0.95, "sensuality": 0.4, "playfulness": 0.3, "joy": 0.3 },
+        "olfactory": { "amber": 0.8, "citrus": 0.7, "spicy": 0.6, "aromatic": 0.3, "woody": 0.3 },
+        "atmospheric": { "urban": 0.5, "sunlit": 0.5, "nature": 0.4, "nightlife": 0.4 },
+        "textural": { "crisp": 0.7, "mineral": 0.4, "sparkling": 0.3 },
+        "narrative": { "adventure": 0.6, "rebellion": 0.4, "seduction": 0.4 },
+        "aesthetic": { "sporty": 0.6, "glamorous": 0.4 },
+        "semanticDescription": "Juicy bergamot and peppery spice slammed onto a huge, radiant ambroxan base. Loud, clean and magnetic, it's built to project confidence in a single spray.",
+        "palette": ["#1f3a5f", "#87a9c7", "#d8dde3", "#2b2b2b"]
+      }
+    },
+    "armani-adg": {
+      "facts": {
+        "releaseYear": { "value": 1996, "status": "unverified", "sources": ["editor-recall"], "note": "Year of the original Acqua di Giò pour homme." },
+        "perfumers": { "value": ["Alberto Morillas"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.7,
+        "dimensions": { "temperature": 0.3, "sweetness": 0.15, "density": 0.25, "intensity": 0.5, "airiness": 0.8, "brightness": 0.7, "freshness": 0.9, "wetness": 0.8 },
+        "emotional": { "calm": 0.6, "joy": 0.5, "confidence": 0.5, "nostalgia": 0.4 },
+        "olfactory": { "aquatic": 0.9, "citrus": 0.6, "aromatic": 0.5, "woody": 0.2, "musky": 0.2 },
+        "atmospheric": { "seaside": 0.95, "sunlit": 0.6, "nature": 0.3 },
+        "textural": { "watery": 0.9, "mineral": 0.5, "crisp": 0.5 },
+        "narrative": { "escape": 0.7, "coming-of-age": 0.3, "adventure": 0.3 },
+        "aesthetic": { "coastal": 0.8, "sporty": 0.6, "minimalist": 0.3 },
+        "semanticDescription": "Salt water, citrus and sun-warmed rosemary on rocks by the sea. A clean, classic marine freshness that defined a generation of summers and still smells like a swim.",
+        "palette": ["#2a7ab0", "#a8d4e6", "#f1f5f7", "#5f8f6b"]
+      }
+    },
+    "cdg-avignon": {
+      "facts": {
+        "releaseYear": { "value": 2002, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Bertrand Duchaufour"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.45, "sweetness": 0.1, "density": 0.6, "intensity": 0.7, "airiness": 0.45, "brightness": 0.3, "freshness": 0.3, "wetness": 0.05 },
+        "emotional": { "solitude": 0.8, "calm": 0.7, "mystery": 0.7, "melancholy": 0.5 },
+        "olfactory": { "resinous": 0.95, "smoky": 0.7, "woody": 0.5, "earthy": 0.2, "amber": 0.2 },
+        "atmospheric": { "wintry": 0.6, "night": 0.4, "urban": 0.2, "nature": 0.1 },
+        "textural": { "mineral": 0.7, "powdery": 0.3, "crisp": 0.3 },
+        "narrative": { "ritual": 0.95, "sanctuary": 0.7, "secret": 0.3 },
+        "aesthetic": { "avant-garde": 0.7, "gothic": 0.6, "minimalist": 0.5, "dark-academia": 0.5 },
+        "semanticDescription": "Cold church incense, stone walls and snuffed candles. Austere and meditative, it's less a perfume than an atmosphere: the hush of an empty cathedral in winter.",
+        "palette": ["#bdb7ad", "#6e6a66", "#2f2c2a", "#e8e3da"]
+      }
+    },
+    "guerlain-shalimar": {
+      "facts": {
+        "releaseYear": { "value": 1925, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Jacques Guerlain"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.75, "sweetness": 0.6, "density": 0.75, "intensity": 0.8, "airiness": 0.3, "brightness": 0.45, "freshness": 0.25, "wetness": 0.1 },
+        "emotional": { "sensuality": 0.8, "nostalgia": 0.7, "romance": 0.6, "confidence": 0.6, "mystery": 0.5 },
+        "olfactory": { "vanilla": 0.8, "amber": 0.6, "citrus": 0.5, "resinous": 0.5, "smoky": 0.3, "animalic": 0.3, "leather": 0.2, "floral": 0.2 },
+        "atmospheric": { "night": 0.6, "nightlife": 0.3, "wintry": 0.3, "urban": 0.3 },
+        "textural": { "powdery": 0.7, "velvety": 0.6, "creamy": 0.4 },
+        "narrative": { "seduction": 0.7, "ritual": 0.3, "secret": 0.3, "farewell": 0.2 },
+        "aesthetic": { "vintage": 0.9, "opulent": 0.7, "glamorous": 0.7, "romantic": 0.5 },
+        "semanticDescription": "Bright bergamot sinking into smoky, powdery vanilla and resins. A 1920s legend that still feels plush and a little indecent, like old Hollywood glamour seen through cigarette smoke.",
+        "palette": ["#1d3a6b", "#c9a35b", "#f2e1c2", "#6b4a2e"]
+      }
+    },
+    "jm-wood-sage": {
+      "facts": {
+        "releaseYear": { "value": 2014, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Christine Nagel"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.4, "sweetness": 0.1, "density": 0.2, "intensity": 0.3, "airiness": 0.8, "brightness": 0.55, "freshness": 0.75, "wetness": 0.5 },
+        "emotional": { "calm": 0.8, "solitude": 0.6, "nostalgia": 0.4, "joy": 0.3, "melancholy": 0.2 },
+        "olfactory": { "aquatic": 0.6, "aromatic": 0.6, "musky": 0.5, "woody": 0.4, "earthy": 0.2 },
+        "atmospheric": { "seaside": 0.9, "nature": 0.6, "rainy": 0.3 },
+        "textural": { "mineral": 0.8, "crisp": 0.4, "watery": 0.3 },
+        "narrative": { "escape": 0.6, "sanctuary": 0.5, "farewell": 0.2 },
+        "aesthetic": { "coastal": 0.9, "minimalist": 0.6, "quiet-luxury": 0.3 },
+        "semanticDescription": "Windswept cliffs, sea salt and grey driftwood with a soft herbal sage. Mineral and quiet, it smells like a solitary walk along a cold British coastline.",
+        "palette": ["#8c9a94", "#d7d2c4", "#55615c", "#eef0ec"]
+      }
+    },
+    "kilian-angels-share": {
+      "facts": {
+        "releaseYear": { "value": 2020, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Benoist Lapouza"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.85, "sweetness": 0.7, "density": 0.75, "intensity": 0.75, "airiness": 0.2, "brightness": 0.35, "freshness": 0.05, "wetness": 0.2 },
+        "emotional": { "comfort": 0.7, "sensuality": 0.7, "confidence": 0.5, "playfulness": 0.4, "nostalgia": 0.4 },
+        "olfactory": { "boozy": 0.9, "gourmand": 0.6, "vanilla": 0.5, "spicy": 0.5, "woody": 0.4 },
+        "atmospheric": { "wintry": 0.8, "nightlife": 0.5, "night": 0.5, "domestic": 0.4 },
+        "textural": { "velvety": 0.7, "creamy": 0.3 },
+        "narrative": { "celebration": 0.7, "seduction": 0.5, "homecoming": 0.3 },
+        "aesthetic": { "opulent": 0.8, "glamorous": 0.6, "vintage": 0.4, "dark-academia": 0.3 },
+        "semanticDescription": "Cognac poured over cinnamon-dusted praline and toasted oak. Rich and indulgent, like a holiday dessert served with a nightcap in a velvet armchair.",
+        "palette": ["#7a3f14", "#c27b2a", "#3a2010", "#e8b36b"]
+      }
+    },
+    "zoologist-toucan": {
+      "profile": {
+        "confidence": 0.45,
+        "dimensions": { "temperature": 0.7, "sweetness": 0.7, "density": 0.6, "intensity": 0.8, "airiness": 0.35, "brightness": 0.85, "freshness": 0.4, "wetness": 0.4 },
+        "emotional": { "joy": 0.9, "playfulness": 0.9, "confidence": 0.5, "sensuality": 0.4 },
+        "olfactory": { "fruity": 0.9, "white-floral": 0.6, "gourmand": 0.4, "vanilla": 0.4 },
+        "atmospheric": { "sunlit": 0.9, "seaside": 0.5, "nature": 0.5, "garden": 0.3 },
+        "textural": { "creamy": 0.6, "sparkling": 0.4, "watery": 0.2 },
+        "narrative": { "escape": 0.8, "celebration": 0.6, "adventure": 0.5 },
+        "aesthetic": { "pop-kitsch": 0.8, "bohemian": 0.4, "coastal": 0.3 },
+        "semanticDescription": "A riot of ripe papaya, coconut and heady tropical flowers. Loud, colorful and cheerful, it's a vacation shirt in perfume form.",
+        "palette": ["#ff7a1a", "#ffd23f", "#1fa36b", "#111111"]
+      }
+    },
+    "dannam-white-rice": {
+      "profile": {
+        "confidence": 0.45,
+        "dimensions": { "temperature": 0.5, "sweetness": 0.35, "density": 0.35, "intensity": 0.25, "airiness": 0.55, "brightness": 0.55, "freshness": 0.45, "wetness": 0.35 },
+        "emotional": { "comfort": 0.8, "calm": 0.8, "nostalgia": 0.7, "joy": 0.2 },
+        "olfactory": { "musky": 0.6, "green": 0.4, "gourmand": 0.3, "floral": 0.3, "white-floral": 0.2 },
+        "atmospheric": { "domestic": 0.9, "rainy": 0.2 },
+        "textural": { "creamy": 0.6, "powdery": 0.5, "silky": 0.3 },
+        "narrative": { "homecoming": 0.9, "childhood": 0.6, "sanctuary": 0.5, "ritual": 0.4 },
+        "aesthetic": { "minimalist": 0.6, "cottagecore": 0.3 },
+        "semanticDescription": "Steamed white rice and grassy-sweet pandan softened with powdery orris and musk. Gentle and nourishing, it smells like a family kitchen and the comfort of being fed.",
+        "palette": ["#f6f2e8", "#b9d39b", "#e9e1cf", "#d6c8e3"]
+      }
+    },
+    "eldo-ghost-shell": {
+      "profile": {
+        "confidence": 0.45,
+        "dimensions": { "temperature": 0.3, "sweetness": 0.15, "density": 0.3, "intensity": 0.55, "airiness": 0.6, "brightness": 0.5, "freshness": 0.7, "wetness": 0.45 },
+        "emotional": { "solitude": 0.7, "mystery": 0.6, "melancholy": 0.4, "calm": 0.4, "confidence": 0.3 },
+        "olfactory": { "citrus": 0.6, "aquatic": 0.5, "musky": 0.5, "white-floral": 0.3, "earthy": 0.3 },
+        "atmospheric": { "urban": 0.9, "night": 0.5, "rainy": 0.5, "seaside": 0.2 },
+        "textural": { "mineral": 0.7, "crisp": 0.5, "watery": 0.3, "silky": 0.2 },
+        "narrative": { "daydream": 0.4, "reinvention": 0.4, "secret": 0.4, "adventure": 0.3 },
+        "aesthetic": { "avant-garde": 0.8, "minimalist": 0.5, "sporty": 0.1 },
+        "semanticDescription": "Sharp yuzu and a synthetic, milky-skin note over mossy sea air. Futuristic and slightly cold, it evokes a neon city in the rain and the blurry line between human and machine.",
+        "palette": ["#9fb7c9", "#e7eef2", "#3c4a56", "#c6e04a"]
+      }
+    },
+    "ck-one": {
+      "facts": {
+        "releaseYear": { "value": 1994, "status": "unverified", "sources": ["editor-recall"] },
+        "perfumers": { "value": ["Alberto Morillas", "Harry Fremont"], "status": "unverified", "sources": ["editor-recall"] }
+      },
+      "profile": {
+        "confidence": 0.65,
+        "dimensions": { "temperature": 0.4, "sweetness": 0.2, "density": 0.2, "intensity": 0.35, "airiness": 0.8, "brightness": 0.7, "freshness": 0.9, "wetness": 0.3 },
+        "emotional": { "nostalgia": 0.6, "calm": 0.5, "joy": 0.5, "playfulness": 0.4 },
+        "olfactory": { "citrus": 0.8, "green": 0.5, "musky": 0.5, "aromatic": 0.3, "fruity": 0.2, "aldehydic": 0.2, "floral": 0.2 },
+        "atmospheric": { "urban": 0.6, "sunlit": 0.4, "domestic": 0.3 },
+        "textural": { "crisp": 0.7, "sparkling": 0.3, "silky": 0.2 },
+        "narrative": { "coming-of-age": 0.8, "first-love": 0.3, "rebellion": 0.3 },
+        "aesthetic": { "minimalist": 0.8, "grunge": 0.4, "sporty": 0.4 },
+        "semanticDescription": "Clean citrus and green tea over soft musk, shared by everyone in the 1990s. Easy and unisex, it smells like freshly showered youth in a white T-shirt.",
+        "palette": ["#e4e4dc", "#b7c7b0", "#9a9a92", "#ffffff"]
+      }
+    }
+  }
+}
