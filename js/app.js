@@ -10,6 +10,7 @@ import { SHOP } from "./shop.js";
 import * as MUSIC from "./music.js";
 import { LENSES, DEFAULT_LENS } from "./interpretation.js";
 import { requestAnalysis } from "./memory-client.js";
+import { canFallBack, localReaderSupported, judgeLocalReading } from "./memory-fallback.js";
 
 const main = document.getElementById("main");
 const loader = document.getElementById("loader");
@@ -393,23 +394,33 @@ function pickCard(p, kicker, why, accent = "magenta", feedback = "") {
 // Every experiential match runs on the shared engine (js/engine/) and the one catalog in
 // js/catalog.js. The traditional quiz keeps its own matcher (js/matcher.js).
 
-let songEngine = null;
-function loadSongEngine() {
-  if (!songEngine) {
-    songEngine = Promise.all([
+let localEngine = null;
+// The on-device side of the experiential matches: the catalog with description
+// embeddings, the result layer and the shared engine. Music match always uses it; Describe
+// a memory loads it only when the Claude reader can't answer, so it never slows that path.
+function loadLocalEngine() {
+  if (!localEngine) {
+    localEngine = Promise.all([
       Promise.all([loadPerfumes(), import("./catalog.js")]).then(([p, c]) => c.loadCatalog(p, { embeddings: true })), import("../data/semantic-anchors.json"),
-      import("./analyze-song.js"), import("./audio-features.js"), import("./explain.js"), import("./match-log.js"), import("./compose-result.js"),
+      import("./explain.js"), import("./match-log.js"), import("./compose-result.js"),
       import("./engine/app-adapter.js"), import("./engine/rerank.js"), import("./engine/debug.js"),
-    ]).then(([{ catalog, fragrancesDoc }, anch, song, audio, explain, log, compose, adapter, rr, debug]) => ({
-      anchors: anch.default.anchors, song, audio, explain, log, compose, debug,
+    ]).then(([{ catalog, fragrancesDoc }, anch, explain, log, compose, adapter, rr, debug]) => ({
+      anchors: anch.default.anchors, explain, log, compose, debug,
       // The contextual reranker is used only when VITE_RERANK_URL points at server/rerank;
       // otherwise ranking is numeric only.
       shared: adapter.createAppEngine({
         catalog, fragrancesDoc,
         reranker: import.meta.env.VITE_RERANK_URL ? rr.httpReranker(import.meta.env.VITE_RERANK_URL) : null,
       }),
-    })).catch(err => { songEngine = null; throw err; });
+    })).catch(err => { localEngine = null; throw err; });
   }
+  return localEngine;
+}
+let songEngine = null;
+function loadSongEngine() {
+  songEngine ||= Promise.all([loadLocalEngine(), import("./analyze-song.js"), import("./audio-features.js")])
+    .then(([E, song, audio]) => ({ ...E, song, audio }))
+    .catch(err => { songEngine = null; throw err; });
   return songEngine;
 }
 const modelWarm = { done: false };
@@ -492,6 +503,9 @@ function interpretationPanel(kind, c, runId) {
 const engineBreakdown = (debug, result, catalog) =>
   debug.debugEnabled() ? debug.renderBreakdown(result, Object.fromEntries(catalog.items.map(it => [it.id, it.name]))) : "";
 
+// Shown above a memory reading made on the device because the Claude reader didn't answer
+const LOCAL_NOTE = `<p class="reader-note" role="note">Read on your device, because our online reader wasn't available just now. This reading is simpler. Send the memory again later for the full one.</p>`;
+
 // Last analysis per kind, so a different reading reranks without reading the input again
 const lastMatch = {};
 
@@ -506,6 +520,7 @@ async function renderMatch(box, kind, analysis, E, lensId = DEFAULT_LENS) {
   const runId = E.log.logRun(kind, analysis, result);
   const accents = ["magenta", "cyclamen", "viridian"];
   box.innerHTML = `
+    ${analysis.reader === "local" ? LOCAL_NOTE : ""}
     ${interpretationPanel(kind, c, runId)}
     <div class="pick-trio">
       ${result.picks.map((pk, i) => pickCard(pk.perfume, c.picks[i].kicker, c.picks[i], accents[i], feedbackBox(runId, pk.id))).join("")}
@@ -663,7 +678,22 @@ async function findMemoryScent(text) {
   setMemoryBusy(true);
   memoryMessage("Reading your memory as a whole story, not word by word. This takes a few seconds.");
   try {
-    const [analysis, matcher] = await Promise.all([requestAnalysis(memory), loadMemoryMatcher()]);
+    // The matcher loads while Claude reads; nothing for the on-device reader loads yet
+    const matcherReady = loadMemoryMatcher();
+    matcherReady.catch(() => {});
+    let analysis;
+    try { analysis = await requestAnalysis(memory); }
+    catch (err) {
+      if (!canFallBack(err)) {
+        const retry = err?.retryable !== false;
+        if (!retry) memoryState.text = "";
+        memoryMessage(`${err?.message || "Something went wrong reading that memory."}${retry ? " Your memory is still in the box, so you can try again." : ""}`, { retry });
+        return;
+      }
+      await readMemoryLocally(memory, box);
+      return;
+    }
+    const matcher = await matcherReady;
     if (analysis.status !== "analyzed") {
       memoryState.text = "";
       memoryMessage(analysis.status === "too_vague"
@@ -689,12 +719,43 @@ async function findMemoryScent(text) {
     box.querySelector(".reading h3")?.focus({ preventScroll: true });
     box.scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (err) {
-    const retry = err?.retryable !== false;
-    if (!retry) memoryState.text = "";
-    memoryMessage(`${err?.message || "Something went wrong reading that memory."}${retry ? " Your memory is still in the box, so you can try again." : ""}`, { retry });
+    memoryMessage("The perfume list didn't load. Check your connection and try again. Your memory is still in the box.", { retry: true });
   } finally {
     setMemoryBusy(false);
   }
+}
+
+// The Claude reader didn't answer. Read the memory on this device with the same shared
+// engine, and only show a match when the reading is good enough (js/memory-fallback.js).
+async function readMemoryLocally(memory, box) {
+  const bothFailed = "We couldn't read your memory right now: our online reader isn't answering and this device couldn't read it either. Your memory is still in the box, so you can try again in a moment.";
+  if (!localReaderSupported()) { memoryMessage(bothFailed, { retry: true }); return; }
+  memoryMessage("Our online reader isn't answering, so we're reading this one on your device instead.");
+  let E, reader;
+  try { [E, reader] = await Promise.all([loadLocalEngine(), import("./analyze-memory.js")]); }
+  catch (err) { memoryMessage(bothFailed, { retry: true }); return; }
+  await warmModel(box);
+  if (!modelWarm.done) { memoryMessage(bothFailed, { retry: true }); return; }
+  let analysis;
+  try { analysis = await reader.analyzeMemory(memory, E.anchors); }
+  catch (err) { memoryMessage(bothFailed, { retry: true }); return; }
+  const verdict = judgeLocalReading(analysis);
+  if (!verdict.ok) {
+    if (verdict.reason === "too_vague") {
+      memoryState.text = "";
+      memoryMessage("We need a little more to go on. Add where you were, who was there, the weather or how it felt.");
+    } else memoryMessage(bothFailed, { retry: true });
+    return;
+  }
+  analysis.reader = "local";
+  memoryState.text = "";
+  await renderMatch(box, "memory", analysis, E, chosenLens("memory"));
+  box.insertAdjacentHTML("beforeend", `
+    <div class="pick-actions">
+      <button class="text-link" data-act="memory-new">Describe a different memory</button>
+    </div>`);
+  box.querySelector(".interpretation h3")?.focus({ preventScroll: true });
+  box.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function setDeck({ spinning, art, line }) {

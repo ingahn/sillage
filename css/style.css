@@ -596,6 +596,7 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .memory-form .btn { justify-self: start; }
 .memory-result:not(:empty) { max-width: 860px; margin: 2.4rem auto 0; scroll-margin-top: 1.5rem; }
 .pick-empty { background: var(--tea); padding: 1rem 1.2rem; max-width: 860px; margin: 1.6rem auto 0; }
+.reader-note { font-size: .9rem; font-style: italic; opacity: .8; margin: 0 0 1rem; }
 .pick-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; margin-top: 1.4rem; }
 .pick-actions audio { width: 100%; max-width: 360px; }
 .pick-card .rx-head { justify-content: flex-start; }

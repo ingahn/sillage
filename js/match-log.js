@@ -1,8 +1,11 @@
 // Quality log for the memory and music matchers. Kept in this browser only
 // (localStorage), never sent anywhere. Open the console and run SILLAGE_LOG() to read it.
+// A memory's own words are never stored or logged: only what was read from it.
 import { tuningFrom, FEEDBACK_ASPECTS } from "./interpretation.js";
 
 const RUNS = "sillage-match-log", FREQ = "sillage-pick-frequency", ANSWERS = "sillage-reading-feedback", MAX_RUNS = 40, MAX_ANSWERS = 500;
+
+const DEV = !!import.meta.env?.DEV;
 
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage full or blocked */ } };
@@ -11,7 +14,7 @@ export function logRun(kind, analysis, result) {
   const id = `${kind}-${Date.now().toString(36)}`;
   const entry = {
     id, kind, at: new Date().toISOString(),
-    input: analysis.input,
+    input: kind === "memory" ? null : analysis.input,
     profile: { primary: analysis.primaryEmotions, secondary: analysis.secondaryEmotions, contradictions: analysis.contradictions, intensity: analysis.intensity ?? analysis.profile.sensory.intensity },
     missing: analysis.missing,
     lens: result.lens || "overall",
@@ -29,9 +32,10 @@ export function logRun(kind, analysis, result) {
   result.picks.forEach(p => { freq[p.id] = (freq[p.id] || 0) + 1; });
   write(FREQ, freq);
 
-  if (typeof console !== "undefined" && console.groupCollapsed) {
-    console.groupCollapsed(`Sillage ${kind} match: ${analysis.input}`);
-    console.log("analysis", analysis);
+  // Console detail only on the dev server, and never a memory's words
+  if (DEV && typeof console !== "undefined" && console.groupCollapsed) {
+    console.groupCollapsed(`Sillage ${kind} match${kind === "memory" ? "" : `: ${analysis.input}`}`);
+    console.log("analysis", kind === "memory" ? { ...analysis, input: undefined } : analysis);
     console.log("weights after missing info", result.weights);
     console.table(result.candidates.map(c => ({ rank: c.rank, id: c.id, initial: c.initial, bonus: c.bonus, penalty: c.penalty, final: c.final, ...c.sims, why: c.notes.join("; ") })));
     console.log("picks", entry.picks, "missing", analysis.missing);
@@ -47,6 +51,12 @@ export function logFeedback(runId, perfumeId, verdict, aspect = null) {
   if (!run) return;
   run.feedback = run.feedback.filter(f => f.perfumeId !== perfumeId).concat({ perfumeId, verdict, aspect, at: new Date().toISOString() });
   write(RUNS, runs);
+}
+
+// Earlier versions stored the memory text with each run. Remove it from this browser.
+if (typeof localStorage !== "undefined") {
+  const runs = read(RUNS, []);
+  if (runs.some(r => r.kind === "memory" && r.input)) write(RUNS, runs.map(r => r.kind === "memory" ? { ...r, input: null } : r));
 }
 
 export function readLog() { return { runs: read(RUNS, []), frequency: read(FREQ, {}) }; }

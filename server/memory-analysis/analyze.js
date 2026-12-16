@@ -17,8 +17,10 @@ export class AnalysisError extends Error {
 }
 
 export function makeClient(env = {}) {
-  // Timeout and retries are kept short because a visitor is waiting on the page.
-  const options = { timeout: 60_000, maxRetries: 1 };
+  // Timeout and retries are kept short because a visitor is waiting on the page. Two
+  // attempts of 40 s stay inside the browser's 90 s limit (js/memory-client.js), so the
+  // page hears the server's answer instead of giving up first.
+  const options = { timeout: 40_000, maxRetries: 1 };
   return env.ANTHROPIC_API_KEY ? new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, ...options }) : new Anthropic(options);
 }
 
