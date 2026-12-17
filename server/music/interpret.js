@@ -2,11 +2,12 @@
 // reading. Reuses the memory reader's client, model, error codes and fallback settings
 // (server/memory-analysis/analyze.js), so there is one Claude backend.
 import Anthropic from "@anthropic-ai/sdk";
-import { MODEL, AnalysisError } from "../memory-analysis/analyze.js";
+import { MODEL, AnalysisError, replyFormat, parseJsonReply } from "../memory-analysis/analyze.js";
 import { SONG_SYSTEM_PROMPT, songMessage } from "./prompt.js";
 import { songJsonSchema, validateSongReading } from "../../js/song-interpretation-schema.js";
 
-const SCHEMA = songJsonSchema();
+// The schema goes in the instructions; see replyFormat in server/memory-analysis/analyze.js.
+const FORMAT = replyFormat(songJsonSchema());
 
 export async function interpretSong(recording, { client }) {
   let response;
@@ -16,8 +17,8 @@ export async function interpretSong(recording, { client }) {
       max_tokens: 12000,
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
-      output_config: { effort: "medium", format: { type: "json_schema", schema: SCHEMA } },
-      system: [{ type: "text", text: SONG_SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
+      output_config: { effort: "medium" },
+      system: [{ type: "text", text: `${SONG_SYSTEM_PROMPT}\n\n${FORMAT}`, cache_control: { type: "ephemeral" } }],
       messages: [{ role: "user", content: songMessage(recording) }],
     });
   } catch (err) {
@@ -33,7 +34,7 @@ export async function interpretSong(recording, { client }) {
   const textBlock = response.content.find(b => b.type === "text");
   if (!textBlock) throw new AnalysisError("analysis_failed", "The song reader returned nothing.");
   let raw;
-  try { raw = JSON.parse(textBlock.text); } catch { throw new AnalysisError("invalid_output", "The song reader returned something unreadable."); }
+  try { raw = parseJsonReply(textBlock.text); } catch { throw new AnalysisError("invalid_output", "The song reader returned something unreadable."); }
   const result = validateSongReading(raw);
   if (!result.ok) throw new AnalysisError("invalid_output", "The song reader returned an incomplete reading.");
   return { reading: result.value, warnings: result.warnings, model: response.model };

@@ -11,7 +11,16 @@ import { createMemoryCatalog, rankMemory } from "../../js/memory-match.js";
 const client = makeClient(process.env);
 const data = p => JSON.parse(fs.readFileSync(new URL(`../../data/${p}`, import.meta.url), "utf8"));
 const catalog = createMemoryCatalog({ fragrancesDoc: data("fragrances.json"), vocab: data("vocabulary.v1.json") });
-const read = async text => (await analyzeMemory(text, { client })).analysis;
+// SILLAGE_LIVE_PRINT=1 prints each reading and its top three perfumes, for a person to judge.
+const read = async text => {
+  const a = (await analyzeMemory(text, { client })).analysis;
+  if (process.env.SILLAGE_LIVE_PRINT && a.status === "analyzed") {
+    const top = rankMemory(catalog, a).slice(0, 3).map(id => catalog.byId.get(id).name);
+    const emo = [a.primary_emotion, ...a.secondary_emotions].map(e => `${e.emotion}${e.relation ? ` (${e.relation})` : ""}`).join(", ");
+    console.log(JSON.stringify({ memory: text.slice(0, 120), event: a.central_event.summary, feelings: emo, top }, null, 1));
+  }
+  return a;
+};
 const weight = (list, key) => list.filter(x => (x.dimension || x.accord) === key).reduce((s, x) => s + x.weight * x.confidence, 0);
 const emotionWeight = (a, e) => weight(a.target.emotions, e);
 const detailFor = (a, re) => a.details.find(d => re.test(d.phrase));

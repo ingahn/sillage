@@ -37,7 +37,9 @@ test("a valid memory returns a validated analysis", async () => {
   assert.equal(body.analysis.central_event.summary, SITUATIONSHIP.central_event.summary);
   const params = client.calls[0];
   assert.equal(params.model, "claude-opus-5-5");
-  assert.equal(params.output_config.format.type, "json_schema");
+  // The schema travels in the instructions: as a format it is over the API's grammar limit
+  assert.equal(params.output_config.format, undefined);
+  assert.match(params.system[0].text, /Reply with exactly one JSON object[\s\S]*"central_event"/);
   assert.match(params.messages[0].content, /<memory>\n.*situationship/s);
 });
 
@@ -142,4 +144,11 @@ test("the browser client validates responses and surfaces retryable errors", asy
 
   const declined = async () => new Response(JSON.stringify({ error: { code: "declined", message: "Try describing it differently.", retryable: false } }), { status: 422 });
   await assert.rejects(requestAnalysis(MEMORY, { fetchImpl: declined }), e => e.code === "declined" && !e.retryable && /differently/.test(e.message));
+});
+
+test("a reply wrapped in a code fence is still read", async () => {
+  const { parseJsonReply } = await import("../server/memory-analysis/analyze.js");
+  assert.deepEqual(parseJsonReply('```json\n{"a":1}\n```'), { a: 1 });
+  assert.deepEqual(parseJsonReply('Here it is:\n{"a":{"b":2}}'), { a: { b: 2 } });
+  assert.throws(() => parseJsonReply("no json here"));
 });

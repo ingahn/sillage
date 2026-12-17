@@ -55,7 +55,20 @@ Still a limit: the on-device reader only knows the events in its list. "After my
 
 ### The three bus memories, Claude reader (primary path)
 
-Only the situationship memory has a recorded Claude reading (`tests/fixtures/analyses.js`). It finds the breakup as the center with rain and the bus as atmosphere, and gives The Ghost in the Shell, Cape Heartache and Eilish No. 2. The love and job memories have not been read by Claude in this verification, because that is a billed call. `npm run test:live` now checks all three bus memories (the love and job checks were added in Phase I), about 12 billed calls in all.
+The situationship memory has a recorded Claude reading (`tests/fixtures/analyses.js`): the breakup is the center, rain and the bus are atmosphere, and the picks are The Ghost in the Shell, Cape Heartache and Eilish No. 2.
+
+**Live run, Dec 16, 2026** (the two new checks, 2 billed calls, `SILLAGE_LIVE_PRINT=1` to see the readings):
+
+The first attempt failed before Claude read anything: the API rejected every request with "The compiled grammar is too large". The memory and song schemas, sent as `output_config.format`, are over the API's unpublished grammar size limit, so **the live Claude readers could not have worked**. Fixed by sending each schema in the instructions instead and validating every reply as before (`replyFormat` and `parseJsonReply` in `server/memory-analysis/analyze.js`, used by both readers).
+
+| Memory | Claude's reading | Top three | Check |
+|---|---|---|---|
+| ...finally telling someone I loved them | the confession is the center; romance, longing, with solitude in contrast | Tears, Rose of No Man's Land, Cape Heartache | passes |
+| ...leaving a job that made me miserable | leaving the job is the center; solitude, melancholy, with calm in contrast | The Ghost in the Shell, Cape Heartache, Eilish No. 2 | fails: melancholy outweighs relief |
+
+Judgement: Claude finds the right event in both. The love reading is wistful rather than joyful, and its picks lean melancholy. The job reading treats the ride as heavy, with calm only as a contrast, so its picks are the same rainy, melancholy set as the breakup. That is a defensible reading of an ambiguous memory, but not the one the check expects. Whether relief should lead is a product decision; the check has been left as written until it's made.
+
+`npm run test:live` runs every live check, about 12 billed calls.
 
 ### Songs in the library
 

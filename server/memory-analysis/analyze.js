@@ -5,7 +5,26 @@ import { SYSTEM_PROMPT, memoryMessage } from "./prompt.js";
 import { toJsonSchema, validateAnalysis } from "../../js/memory-analysis-schema.js";
 
 export const MODEL = "claude-opus-5-5";
-const SCHEMA = toJsonSchema();
+
+// The reading's JSON Schema goes to Claude as instructions, not as output_config.format.
+// The API compiles a format schema into a grammar with an unpublished size limit, and the
+// memory and song schemas are both over it (400 "The compiled grammar is too large"), so
+// every request failed. Claude follows the schema from the instructions, and the strict
+// validator checks every reply; anything that doesn't fit is invalid_output, which the page
+// retries or answers with the on-device fallback.
+export function replyFormat(schema) {
+  return `Reply with exactly one JSON object and nothing else: no code fences, no commentary before or after it. The object must match this JSON Schema exactly. Every field is required, no other fields are allowed, every "enum" field takes one of its listed values, and numbers are between 0 and 1.\n\n${JSON.stringify(schema)}`;
+}
+
+// Reads the JSON object out of a reply, tolerating code fences or a stray line around it.
+export function parseJsonReply(text) {
+  const t = String(text || "").trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "");
+  const start = t.indexOf("{"), end = t.lastIndexOf("}");
+  if (start < 0 || end < start) throw new SyntaxError("no JSON object in the reply");
+  return JSON.parse(t.slice(start, end + 1));
+}
+
+const FORMAT = replyFormat(toJsonSchema());
 
 export class AnalysisError extends Error {
   constructor(code, message, { retryable = true, status = 502 } = {}) {
@@ -33,8 +52,8 @@ export async function analyzeMemory(text, { client }) {
       // If a safety classifier declines, the API reruns the request on its recommended fallback model.
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
-      output_config: { effort: "medium", format: { type: "json_schema", schema: SCHEMA } },
-      system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
+      output_config: { effort: "medium" },
+      system: [{ type: "text", text: `${SYSTEM_PROMPT}\n\n${FORMAT}`, cache_control: { type: "ephemeral" } }],
       messages: [{ role: "user", content: memoryMessage(text) }],
     });
   } catch (err) {
@@ -56,7 +75,7 @@ export async function analyzeMemory(text, { client }) {
   const textBlock = response.content.find(b => b.type === "text");
   if (!textBlock) throw new AnalysisError("analysis_failed", "The memory reader returned nothing.");
   let raw;
-  try { raw = JSON.parse(textBlock.text); }
+  try { raw = parseJsonReply(textBlock.text); }
   catch { throw new AnalysisError("invalid_output", "The memory reader returned something unreadable."); }
 
   const result = validateAnalysis(raw);
