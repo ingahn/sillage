@@ -55,7 +55,7 @@ npx wrangler deploy
 
 Then set the repository variables `MEMORY_API_URL` (the Worker's `/api/analyze-memory` address) and `MUSIC_API_URL` (its `/api/music` address) so the deploy workflow builds the site against them.
 
-**Tests.** `npm test` covers the schema and validation, the endpoint (limits, errors, injection attempts, logging), the on-device fallback and matching (context, negation, ambiguous feelings, the same word with different meanings). It never calls Claude: `tests/setup/no-paid-calls.mjs` blocks the API and the tests use fake clients. `npm run test:live` sends about 10 test memories to Claude and is billed to your account.
+**Tests.** `npm test` covers the schema and validation, the endpoint (limits, errors, injection attempts, logging), the on-device fallback and matching (context, negation, ambiguous feelings, the same word with different meanings). It never calls Claude: `tests/setup/no-paid-calls.mjs` blocks the API and the tests use fake clients. `npm run test:live` sends about 12 test memories to Claude, including the three bus memories, and is billed to your account. `docs/VERIFICATION.md` has the full checklist.
 
 ### Music match
 A visitor searches for a song, picks the exact recording, and gets three perfumes. Full details in `docs/MUSIC.md`.

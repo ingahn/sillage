@@ -1,4 +1,4 @@
-// Live checks of how Claude reads memories. These call the real API (about 10
+// Live checks of how Claude reads memories. These call the real API (about 12
 // requests, billed to your Anthropic account), so they are not part of `npm test`.
 //   npm run test:live
 // Needs ANTHROPIC_API_KEY or an `ant auth login` sign-in.
@@ -37,6 +37,22 @@ test("situationship: the breakup is central, rain and the bus are atmosphere, ho
   assert.ok(a.open_interpretations.length > 0, "possible readings like regret or relief should be listed as open");
   const best = rankMemory(catalog, a).slice(0, 5).map(id => catalog.byId.get(id).profile);
   assert.ok(best.every(p => p.olfactory.gourmand < 0.3), "sugary gourmands contradict the memory");
+});
+
+test("same bus ride, a confession of love: the confession is central and it is not read as sad", opts, async () => {
+  const a = await read("The ride back home on the bus on a rainy day after finally telling someone I loved them.");
+  assert.equal(a.status, "analyzed");
+  assert.match(`${a.central_event.summary} ${a.central_event.significance}`, /tell|told|love|confess/i);
+  assert.ok(["joy", "romance", "longing", "confidence"].includes(a.primary_emotion.emotion), a.primary_emotion.emotion);
+  assert.ok(emotionWeight(a, "melancholy") < emotionWeight(a, "romance") + emotionWeight(a, "joy"));
+});
+
+test("same bus ride, leaving a miserable job: relief leads, the misery is what was left behind", opts, async () => {
+  const a = await read("The ride back home on the bus on a rainy day after leaving a job that made me miserable.");
+  assert.equal(a.status, "analyzed");
+  assert.match(`${a.central_event.summary} ${a.central_event.significance}`, /leav|left|quit|job|work/i);
+  assert.notEqual(a.primary_emotion.emotion, "melancholy", "the misery belongs to the job, not the ride home");
+  assert.ok(emotionWeight(a, "calm") + emotionWeight(a, "joy") + emotionWeight(a, "confidence") + emotionWeight(a, "comfort") > emotionWeight(a, "melancholy"));
 });
 
 test("negation: things that did not happen stay out of the target", opts, async () => {
