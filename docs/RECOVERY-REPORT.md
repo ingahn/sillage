@@ -123,7 +123,7 @@ Commits on the branch:
 | `node scripts/migrate-fragrances.mjs --check` | up to date, 120 fragrances |
 | `node experimental/v2/scripts/validate-profiles.mjs` | 0 errors, 0 warnings |
 | `node --test archive/audio-analysis/tests/` | 4 of 4 pass |
-| `npm run test:live` (billed) | the two bus-memory checks only: 1 passes, 1 fails (see `docs/VERIFICATION.md`). The first attempt found that the live Claude readers could not work (schema over the API's grammar limit); fixed after this report |
+| `npm run test:live` (billed) | the three bus-memory checks: all pass after two fixes made after this report (the live Claude readers could not work, schema over the API's grammar limit; and a prompt rule so relief leads for the job memory). See `docs/VERIFICATION.md` |
 
 ## 6. Clean-checkout build results
 
@@ -191,8 +191,8 @@ My judgement:
 **Memory fallback**
 - **Unknown events:** the on-device reader only knows the events in its list. Memories that turn on anything else ("after my sister's surprise visit") get Try again instead of a match.
 - **Short object memories:** a memory like "my dad's old leather jacket that still smells like him" is turned away as too vague.
-- **Claude's reading of the job memory:** it finds the event but reads the ride as melancholy, with relief only as a contrast. Whether relief should lead is a product decision.
-- **Live checks run once:** only 2 of the roughly 12 live checks have run, and Claude song readings haven't run live at all since the schema fix.
+- **Love and job picks overlap:** Claude reads them differently now, but they share two of three perfumes, and the love set's top pick (a fresh herbal) suits calm more than romance.
+- **Live checks run once:** only the 3 bus-memory live checks of about 12 have run, and Claude song readings haven't run live at all since the schema fix.
 
 **Songs**
 - **Unreviewed library:** all nine library readings are drafts. No song or fragrance profile is reviewed by a person yet.

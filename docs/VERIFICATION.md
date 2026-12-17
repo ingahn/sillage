@@ -61,12 +61,29 @@ The situationship memory has a recorded Claude reading (`tests/fixtures/analyses
 
 The first attempt failed before Claude read anything: the API rejected every request with "The compiled grammar is too large". The memory and song schemas, sent as `output_config.format`, are over the API's unpublished grammar size limit, so **the live Claude readers could not have worked**. Fixed by sending each schema in the instructions instead and validating every reply as before (`replyFormat` and `parseJsonReply` in `server/memory-analysis/analyze.js`, used by both readers).
 
+First run, before the prompt was tuned:
+
 | Memory | Claude's reading | Top three | Check |
 |---|---|---|---|
 | ...finally telling someone I loved them | the confession is the center; romance, longing, with solitude in contrast | Tears, Rose of No Man's Land, Cape Heartache | passes |
 | ...leaving a job that made me miserable | leaving the job is the center; solitude, melancholy, with calm in contrast | The Ghost in the Shell, Cape Heartache, Eilish No. 2 | fails: melancholy outweighs relief |
 
-Judgement: Claude finds the right event in both. The love reading is wistful rather than joyful, and its picks lean melancholy. The job reading treats the ride as heavy, with calm only as a contrast, so its picks are the same rainy, melancholy set as the breakup. That is a defensible reading of an ambiguous memory, but not the one the check expects. Whether relief should lead is a product decision; the check has been left as written until it's made.
+The job memory was read as heavy, with the misery of the job setting the mood of the ride home. Nadia decided relief should lead. Two rules were added to `server/memory-analysis/prompt.js`: a feeling attached to something that has ended belongs to the before phase, not the moment; and the weather sets the air, not the emotion, so a tender event on a rainy day stays tender.
+
+Second run, after tuning (3 billed calls, the situationship check included to catch a regression):
+
+| Memory | Claude's reading | Top three | Check |
+|---|---|---|---|
+| ...ended it with your situationship | the breakup is the center; melancholy, solitude, with calm in contrast | The Ghost in the Shell, Cape Heartache, Eilish No. 2 | passes, unchanged |
+| ...finally telling someone I loved them | the confession is the center; romance, longing, joy, calm | Mantes-la-Jolie, The Ghost in the Shell, Rose of No Man's Land | passes |
+| ...leaving a job that made me miserable | leaving the job is the center; calm, joy, confidence, with solitude | Mantes-la-Jolie, The Ghost in the Shell, Virēre | passes |
+
+Judgement:
+
+- **Situationship: good, and unchanged.** The new rules did not turn the breakup into relief.
+- **Job: good.** The reading is now relief and lightness, and two green, airy picks (Mantes-la-Jolie: mint, basil, lemon, fig; Virēre: bergamot, galbanum, green tea) suit a weight lifting.
+- **Love: the reading is right, the picks are mixed.** Rose of No Man's Land fits a tender confession. Mantes-la-Jolie at the top is a fresh herbal that suits calm more than romance.
+- The love and job sets now share two of three perfumes. The rainy bus ride still supplies The Ghost in the Shell to all three, which is fair, but love and job differ less than their readings do. That points at the engine's weighting, not the reader.
 
 `npm run test:live` runs every live check, about 12 billed calls.
 
