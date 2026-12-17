@@ -39,9 +39,15 @@ const EVENTS = [
     e: { melancholy: .9, longing: .75, nostalgia: .55, solitude: .35 }, intensity: .85, temp: -.15, significance: 1 },
   { label: "falling for someone", re: /\b(first kiss|kissed|fell in love|first date|our first|proposed|proposal|said i love you)\b/,
     e: { romance: .95, joy: .6, sensuality: .35, playfulness: .25 }, intensity: .7, temp: .2, significance: .95 },
+  // Telling someone you love them: tender and exposed, not sad, even on a gray day
+  { label: "telling someone you love them", re: /\b(tell(ing)?|told|say(ing)?|said|admit(ting|ted)?|confess(ing|ed)?)\s+(to\s+)?(him|her|them|someone|somebody|my \w+|\w+)?\s*(that\s+)?i\s+(love|loved|was in love with|had feelings for)\b|\bconfess(ed|ing)? (my )?(feelings|love)\b/,
+    e: { romance: .9, joy: .6, longing: .35, confidence: .45 }, intensity: .75, temp: .2, significance: .95 },
   { label: "a wedding", re: /\b(wedding|got married|our vows)\b/, e: { romance: .8, joy: .8, confidence: .3, nostalgia: .2 }, intensity: .75, temp: .15, significance: .9 },
   { label: "a big win", re: /\b(graduat\w*|got into|got accepted|accepted into|got the job|got the offer|won|promotion|finished my|passed my)\b/,
     e: { joy: .85, confidence: .85, playfulness: .2 }, intensity: .7, temp: .15, significance: .85 },
+  // Leaving a job or a situation that was wearing you down: relief and freedom lead
+  { label: "leaving a job", re: /\b(quit|quitting|left|leaving|resigned|resigning|walked out of|walking out of|handed in my notice|put in my (two weeks|notice))\b[^.;!?]{0,25}\b(job|work|workplace|office|boss|company|position|role)\b/,
+    e: { calm: .65, confidence: .75, joy: .5, melancholy: .1 }, intensity: .65, temp: .05, significance: .9 },
   { label: "leaving", re: /\b(moved away|moving away|moving out|moved out|left home|leaving for|last day|said goodbye|saying goodbye|farewell)\b/,
     e: { longing: .7, nostalgia: .65, melancholy: .5, confidence: .2 }, intensity: .6, temp: -.05, significance: .85 },
   { label: "a homecoming", re: /\b(came back home|coming home after|reunited|reunion|saw (her|him|them) again|flew home|back home for)\b/,
@@ -99,6 +105,11 @@ const SMELL_WORDS = [
   [/wood|cedar|sawdust/, ["cedarwood", "sandalwood"]], [/figs?/, ["fig"]], [/apples?/, ["green apple", "red apple"]], [/rum|whiskey|wine|cognac/, ["rum", "cognac"]],
 ];
 
+// "a job that made me miserable": the feeling belongs to what the clause describes (often
+// what was left behind), so it counts for much less than a feeling about the moment.
+const DESCRIBES_THING = /\b(that|which|who|where)\s+(made|left|kept|had)\s+(me|us)(\s+(feel|so|really|completely))*\s*$|\b(that|which|who)\s+i\s+(hated|dreaded|couldn'?t stand)\s*$/;
+const DESCRIBED_WEIGHT = .2;
+
 const NEGATION = /\b(not|never|no|didn'?t|don'?t|wasn'?t|weren'?t|isn'?t|couldn'?t|can'?t|hardly|without|stopped being)\b/;
 const CONTRAST = /\b(but|yet|though|although|even though|except|anyway|and then|until)\b/;
 const INTENSIFIER = /\b(so|really|completely|totally|never|forever|always|most|everything|entire|whole)\b/g;
@@ -149,6 +160,11 @@ export function readNarrative(text) {
       const m = c.lower.match(re);
       if (!m) return;
       if (negated(c.lower, m.index)) { negatedFeelings.push(m[0]); addTo(c.emotions, emo, -.4); return; }
+      if (DESCRIBES_THING.test(c.lower.slice(Math.max(0, m.index - 40), m.index))) {
+        addTo(c.emotions, emo, DESCRIBED_WEIGHT);
+        inferred.push({ kind: "described", detail: m[0], because: `"${m[0]}" describes what the memory is about, not how the moment felt` });
+        return;
+      }
       addTo(c.emotions, emo, 1);
       explicit.push({ kind: "feeling", detail: m[0], said: m[0] });
       lexHits++; loud = Math.max(loud, i);

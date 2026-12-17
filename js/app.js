@@ -743,6 +743,8 @@ async function readMemoryLocally(memory, box) {
     if (verdict.reason === "too_vague") {
       memoryState.text = "";
       memoryMessage("We need a little more to go on. Add where you were, who was there, the weather or how it felt.");
+    } else if (verdict.reason === "no_center") {
+      memoryMessage("Our online reader isn't available just now, and on this device we couldn't tell what happened in this memory. Try again in a moment, or add what happened and how it felt.", { retry: true });
     } else memoryMessage(bothFailed, { retry: true });
     return;
   }

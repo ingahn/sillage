@@ -48,7 +48,10 @@ export async function analyzeMemory(text, anchors, { useModel = true } = {}) {
   // Emotions: the central event first, then named feelings, then the semantic read
   const parts = [];
   if (nar.event) parts.push([norm(nar.eventEmo), .45]);
-  if (nar.lexHits || Object.values(nar.lex).some(v => v > 0)) parts.push([norm(Object.fromEntries(Object.entries(nar.lex).map(([k, v]) => [k, Math.max(0, v)]))), nar.event ? .25 : .5]);
+  // Only feelings about the moment are scaled up to full strength; a feeling that only
+  // describes something else ("a job that made me miserable") keeps its small weight.
+  const lexPos = Object.fromEntries(Object.entries(nar.lex).map(([k, v]) => [k, Math.max(0, v)]));
+  if (nar.lexHits || Object.values(lexPos).some(v => v > 0)) parts.push([nar.lexHits ? norm(lexPos) : lexPos, nar.event ? .25 : .5]);
   if (sem) parts.push([sem.emotions, nar.event ? .3 : nar.lexHits ? .5 : 1]);
   const emotions = zeros(EMOTIONS);
   const wsum = parts.reduce((s, [, w]) => s + w, 0) || 1;

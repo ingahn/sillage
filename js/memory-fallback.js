@@ -31,8 +31,21 @@ export function localReaderSupported(g = globalThis) {
 // A local reading must carry the semantic model's reading of the whole memory. Without it,
 // only the word lists would speak, which is the single-keyword matching Sillage left
 // behind, so there is no match. A reading with too little to go on asks for more.
+// Words that say the memory turns on an event: "after I quit", "because she left".
+const EVENT_CUE = /\b(after|because|since|right before|the day (i|we|she|he|they))\b/;
+
 export function judgeLocalReading(analysis) {
   if (!analysis?.profile?.vector) return { ok: false, reason: "no_model" };
   if (analysis.ambiguous) return { ok: false, reason: "too_vague" };
+  // The on-device reader matches words, not meaning. When a memory turns on something that
+  // happened ("after ...", "because ...") and the reader couldn't name it, it falls back to a
+  // word or two for the mood, which can be badly wrong ("a job that made me miserable" read
+  // as a sad ride home). A memory of a scene or a mood, with no such turn, is fine.
+  if (!analysis.centralEvent) {
+    const turns = EVENT_CUE.test(String(analysis.input || "").toLowerCase());
+    const described = (analysis.inferred || []).some(x => x.kind === "described");
+    const named = (analysis.explicit || []).filter(x => x.kind === "feeling").length;
+    if ((turns || described) && named < 2) return { ok: false, reason: "no_center" };
+  }
   return { ok: true };
 }

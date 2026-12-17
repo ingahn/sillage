@@ -8,13 +8,13 @@ Last full run: Dec 16, 2026, on branch `recovery/2026-12-16` (Phase I of the rec
 
 | Check | Command | Dec 16 result |
 |---|---|---|
-| Unit and integration tests (Anthropic API blocked) | `npm test` | 114 of 114 pass |
+| Unit and integration tests (Anthropic API blocked) | `npm test` | 117 of 117 pass |
 | Fragrance database | `node scripts/validate-fragrances.mjs` | 0 errors |
 | Database up to date with its sources | `node scripts/migrate-fragrances.mjs --check` | up to date, 120 fragrances |
 | Experimental v2 | `node experimental/v2/scripts/validate-profiles.mjs` | 0 errors, 0 warnings |
 | Archived audio code stays unimported | `node --test archive/audio-analysis/tests/` | 4 of 4 pass |
 | Production build | `npm run build` | builds; no rerank endpoint, no v2 data in the bundle |
-| Fresh clone of the branch | `git clone`, `npm ci`, `npm test`, `npm run build` | identical tree, 114 of 114, builds |
+| Fresh clone of the branch | `git clone`, `npm ci`, `npm test`, `npm run build` | identical tree, 114 of 114, builds (before the fallback fix) |
 
 The tests that use the on-device semantic model need it cached (`node_modules/@huggingface/transformers/.cache`). It downloads from Hugging Face on first use, so a machine or CI runner without that access fails those tests.
 
@@ -28,19 +28,30 @@ It prints the picks for the three bus memories (through the on-device fallback r
 
 ### The three bus memories, on-device fallback
 
+Fixed after the first Phase I run (details below).
+
 | Memory | What the reader found | Picks |
 |---|---|---|
 | ...after you just ended it with your situationship | the end of a relationship; melancholy, longing | Cape Heartache, Tears, The Ghost in the Shell |
-| ...after finally telling someone I loved them | no central event; confidence, joy | The Ghost in the Shell, Eau Capitale, Wood Sage & Sea Salt |
-| ...after leaving a job that made me miserable | no central event; melancholy 0.89, joy | The Ghost in the Shell, Cape Heartache, Wood Sage & Sea Salt |
+| ...after finally telling someone I loved them | telling someone you love them; romance, joy | Miss Dior, Valaya, The Ghost in the Shell |
+| ...after leaving a job that made me miserable | leaving a job; joy, calm | The Ghost in the Shell, Acqua di Gio, Wood Sage & Sea Salt |
 
 Judgement:
 
 - **Situationship: good.** The reading is right and the picks are a fair, melancholy set.
-- **Love: weak.** The confession isn't recognized as the central event, so the rainy bus ride leads and the picks look much like the other two.
-- **Job: wrong.** "Miserable" is read as the feeling of the moment, when leaving the job is the relief. This is the word-level misreading the Claude reader exists to avoid.
-- The Ghost in the Shell is the top pick for two of the three, and the sets share one or two perfumes each: when the event is missed, the weather and the bus decide.
-- The fallback gate (`js/memory-fallback.js`) lets all three through, because it checks only that the model loaded and the memory is long enough. It doesn't check that a central event was found.
+- **Love: good.** The confession is the center and the picks are tender florals; the rain keeps The Ghost in the Shell as the atmospheric pick.
+- **Job: fair.** The reading is now right (relief, not sadness), and Acqua di Gio's openness fits. The Ghost in the Shell still leads on the rain and the bus, so this set is the least distinct of the three.
+- Each pair of sets now shares one perfume, the rainy-bus atmospheric pick, which is what the three rides have in common.
+
+What changed (`js/narrative-reader.js`, `js/analyze-memory.js`, `js/memory-fallback.js`):
+
+- Two new central events: telling someone you love them, and leaving a job.
+- A feeling inside a clause that describes something ("a job that made me miserable") counts for a fifth of a feeling about the moment, and is no longer scaled up to full strength.
+- The gate refuses a local reading when the memory turns on something that happened ("after ...", "because ...") but the reader couldn't name it, unless at least two feelings are named. The visitor sees "Try again in a moment, or add what happened". Memories of a scene or a mood ("sitting on the beach at sunset") still go through.
+
+Before the fix, the love memory had no central event (confidence, joy) and the job memory read as melancholy 0.89; both got The Ghost in the Shell first and the gate let both through.
+
+Still a limit: the on-device reader only knows the events in its list. "After my sister's surprise visit" or "after my presentation went well" are now turned away with Try again instead of being guessed at; Claude reads them.
 
 ### The three bus memories, Claude reader (primary path)
 

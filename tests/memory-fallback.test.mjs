@@ -88,3 +88,37 @@ test("the fallback loads only after Claude fails, and the server answers before 
   const c = Number(client.match(/timeoutMs = ([\d_]+)/)[1].replace(/_/g, ""));
   assert.ok(t * (r + 1) < c, `server worst case ${t * (r + 1)} ms vs browser ${c} ms`);
 });
+
+test("the bus memories: each event is found and the feeling of the moment leads", { timeout: 120000 }, async () => {
+  const anchors = J("semantic-anchors.json").anchors;
+  const ride = "The ride back home on the bus on a rainy day after ";
+  const love = await analyzeMemory(ride + "finally telling someone I loved them.", anchors);
+  assert.equal(love.centralEvent?.label, "telling someone you love them");
+  assert.ok(["romance", "joy"].includes(love.primaryEmotions[0].emotion), love.primaryEmotions[0].emotion);
+
+  const job = await analyzeMemory(ride + "leaving a job that made me miserable.", anchors);
+  assert.equal(job.centralEvent?.label, "leaving a job");
+  assert.notEqual(job.primaryEmotions[0].emotion, "melancholy", "the misery belongs to the job, not the ride home");
+  assert.ok(job.inferred.some(x => x.kind === "described" && x.detail === "miserable"));
+
+  const breakup = await analyzeMemory(ride + "you just ended it with your situationship.", anchors);
+  assert.equal(breakup.centralEvent?.label, "the end of a relationship");
+  assert.equal(breakup.primaryEmotions[0].emotion, "melancholy");
+  for (const a of [love, job, breakup]) assert.deepEqual(judgeLocalReading(a), { ok: true });
+});
+
+test("a feeling about the moment still counts in full", { timeout: 120000 }, async () => {
+  const a = await analyzeMemory("The ride back home on the bus on a rainy day. I was miserable and kept crying the whole way.", J("semantic-anchors.json").anchors);
+  assert.equal(a.primaryEmotions[0].emotion, "melancholy");
+});
+
+test("the gate turns away a local reading with no center", () => {
+  const base = { profile: { vector: [1] }, ambiguous: false, centralEvent: null, explicit: [{ kind: "feeling" }], inferred: [] };
+  const after = "the ride home after the thing that happened";
+  assert.deepEqual(judgeLocalReading({ ...base, input: after }), { ok: false, reason: "no_center" });
+  assert.deepEqual(judgeLocalReading({ ...base, input: "the bus home", inferred: [{ kind: "described" }] }), { ok: false, reason: "no_center" });
+  assert.deepEqual(judgeLocalReading({ ...base, input: after, explicit: [{ kind: "feeling" }, { kind: "feeling" }] }), { ok: true });
+  assert.deepEqual(judgeLocalReading({ ...base, input: after, centralEvent: { label: "a trip" } }), { ok: true });
+  // A scene or a mood with nothing that happened is fine
+  assert.deepEqual(judgeLocalReading({ ...base, input: "sitting on the beach at sunset watching the waves" }), { ok: true });
+});
