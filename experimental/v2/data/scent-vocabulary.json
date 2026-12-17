@@ -1,8 +1,9 @@
 {
   "vocabularyVersion": "2.0.0",
+  "status": "experimental",
   "title": "Sillage experiential scent vocabulary",
-  "purpose": "Defines every attribute used in data/fragrance-profiles.json. These attributes describe how a fragrance feels, what world it suggests and what story it could belong to, so that memories and songs can be matched to it. They are Sillage's interpretation, never official brand information.",
-  "relationToV1": "data/vocabulary.v1.json (schema v1, used by data/fragrances.json and js/engine/) stays in place and unchanged. This vocabulary is a second, finer-grained layer. The crosswalk section shows where each v1 attribute and each js/scent-scales.js scale lands here.",
+  "purpose": "Defines every attribute used in experimental/v2/data/fragrance-profiles.json. These attributes describe how a fragrance feels, what world it suggests and what story it could belong to, so that memories and songs can be matched to it. They are Sillage's interpretation, never official brand information.",
+  "relationToV1": "EXPERIMENTAL: data/vocabulary.v1.json is the canonical vocabulary (see experimental/v2/README.md for the migration plan). data/vocabulary.v1.json (schema v1, used by data/fragrances.json and js/engine/) stays in place and unchanged. This vocabulary is a second, finer-grained layer. The crosswalk section shows where each v1 attribute and each js/scent-scales.js scale lands here.",
   "scale": {
     "min": 0,
     "max": 1,

@@ -239,32 +239,6 @@ Open the brand's own product page. If it confirms the fact, set the fact's `stat
 - `schemaVersion` (now 1.0.0) changes when the record shape changes. Bump the minor version for added optional fields and the major version for anything that breaks readers, and update the migration, the validator and the JSON Schema together.
 - `vocabularyVersion` (now 1.0.0) changes when attributes are added, removed or redefined. Adding an attribute is a minor bump: existing profiles must give it a value (it can be `null` at first, but then the profile is incomplete). Renaming or redefining is a major bump. Enrichment files record the version they were written for, and the migration refuses a mismatch so old ratings are never silently read against new meanings.
 
-## Experiential layer (vocabulary 2.0.0)
+## Experimental: vocabulary v2
 
-A second, finer-grained layer for matching memories and songs. It sits beside schema v1 and changes nothing the website or `js/engine/` reads today.
-
-| File | What it is | Edit by hand? |
-|---|---|---|
-| `data/scent-vocabulary.json` | 92 attributes in five groups (25 emotional, 21 sensory, 18 atmospheric, 12 texture, 16 narrative), each with a definition, plus a crosswalk from v1 and `js/scent-scales.js` | Only to change the vocabulary |
-| `data/fragrance-profiles.json` | Experiential profiles keyed by catalog id. Fragrances not listed are pending | Yes, except each profile's `official` block |
-| `scripts/validate-profiles.mjs` | Checks ids, duplicate keys, vocabulary, ranges, completeness, provenance, review status and near-duplicates | |
-| `scripts/report-experiential.mjs` | Writes `docs/experiential-profiles-review.md`, including the near-twin comparison | |
-| `tests/fragrance-profiles.test.mjs` | Run by `npm test` | |
-
-Each profile keeps facts and interpretation apart:
-
-- `official` is a copy of the fragrance's facts in `data/fragrances.json` with their status (`verified`, `derived`, `unverified`, `unknown`). Never type it: correct facts in `data/enrichment/`, run the migration, then `node scripts/validate-profiles.mjs --sync-official`. The validator fails if the copy drifts.
-- `interpretation` is Sillage's reading: the five scored groups, a five-part `semantic` description (summary, emotional identity, sensory texture, atmosphere, artistic associations) and `distinctFrom`, which names the closest neighbors and says how this one differs.
-- `confidence` has an overall value and one per group. `provenance` says who rated it, how, in which batch, whether it was smelled, and explains any `null` in `provenance.nulls`. `status` is `pending`, `draft`, `reviewed` or `approved`; reviewed and approved need `review.reviewedBy` and `review.reviewedAt`.
-
-The scale rules are the same as v1: 0 is evaluated and absent, `null` is unknown, two decimals at most.
-
-```bash
-node scripts/validate-profiles.mjs --verbose
-```
-
-```bash
-node scripts/report-experiential.mjs
-```
-
-To add a batch: list it under `batches` with its ids, write the profiles (start from an existing one so every attribute is present), run `--sync-official`, the validator, the report and `npm test`.
+A finer-grained experiential vocabulary (2.0.0) and 20 draft experiential profiles live in `experimental/v2/`. They are not used by the website or `js/engine/`; vocabulary v1 above stays canonical. Their catalog facts are unverified copies of this database, not official brand information. See `experimental/v2/README.md` for the files, the validator and the gated migration plan.

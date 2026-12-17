@@ -1,27 +1,27 @@
-// Validates the experiential fragrance profiles (data/fragrance-profiles.json)
-// against the experiential vocabulary (data/scent-vocabulary.json), the catalog
+// Validates the experiential fragrance profiles (experimental/v2/data/fragrance-profiles.json)
+// against the experiential vocabulary (experimental/v2/data/scent-vocabulary.json), the catalog
 // (data/perfumes.json) and the fact database (data/fragrances.json).
 //
-//   node scripts/validate-profiles.mjs                 check, print errors and a summary
-//   node scripts/validate-profiles.mjs --verbose       also print every warning and the closest pairs
-//   node scripts/validate-profiles.mjs --strict        warnings fail too
-//   node scripts/validate-profiles.mjs --sync-official copy the official block of every profile from
+//   node experimental/v2/scripts/validate-profiles.mjs                 check, print errors and a summary
+//   node experimental/v2/scripts/validate-profiles.mjs --verbose       also print every warning and the closest pairs
+//   node experimental/v2/scripts/validate-profiles.mjs --strict        warnings fail too
+//   node experimental/v2/scripts/validate-profiles.mjs --sync-facts copy the catalogFacts block of every profile from
 //                                                      data/fragrances.json, then check
 //
 // Exit code 1 when there are errors (or warnings with --strict).
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
-import { ROOT, PATHS, readJSON, cosine } from "./lib/fragrance-lib.mjs";
+import { ROOT, PATHS, readJSON, cosine } from "../../../scripts/lib/fragrance-lib.mjs";
 
 export const PROFILE_PATHS = {
-  profiles: join(ROOT, "data", "fragrance-profiles.json"),
-  vocabulary: join(ROOT, "data", "scent-vocabulary.json"),
+  profiles: join(ROOT, "experimental", "v2", "data", "fragrance-profiles.json"),
+  vocabulary: join(ROOT, "experimental", "v2", "data", "scent-vocabulary.json"),
 };
 export const SCHEMA_VERSION = "1.0.0";
 export const STATUSES = ["pending", "draft", "reviewed", "approved"];
 export const SEMANTIC_FIELDS = ["summary", "emotionalIdentity", "sensoryTexture", "atmosphere", "artisticAssociations"];
-const OFFICIAL_FACTS = ["brand", "name", "concentration", "notes", "productUrl"];
+const CATALOG_FACTS = ["brand", "name", "concentration", "notes", "productUrl"];
 const COMPLETENESS_MIN = 0.9;     // a non-pending profile below this share of rated attributes is an error
 const NEAR_DUPLICATE = 0.985;     // cosine at or above this is a warning
 const LOW_CONFIDENCE = 0.4;
@@ -74,10 +74,10 @@ function* strings(v, path = "") {
   else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) yield* strings(x, path ? `${path}.${k}` : k);
 }
 
-// The official block a profile must carry: a mirror of data/fragrances.json.
-export function officialFor(record) {
+// The catalogFacts block a profile must carry: a mirror of data/fragrances.json.
+export function catalogFactsFor(record) {
   const out = { source: "data/fragrances.json", verification: record.verification.status };
-  for (const k of OFFICIAL_FACTS) {
+  for (const k of CATALOG_FACTS) {
     const f = record.facts[k];
     out[k] = { value: f.value, status: f.status, sources: f.sources };
     if (f.note) out[k].note = f.note;
@@ -123,7 +123,10 @@ export function validateProfiles({ text = null, doc, vocab, perfumes, facts }) {
   checkVocabulary(vocab, err);
 
   if (doc.schemaVersion !== SCHEMA_VERSION) err(`schemaVersion is ${doc.schemaVersion}, expected ${SCHEMA_VERSION}`);
-  if (doc.vocabularyVersion !== vocab.vocabularyVersion) err(`vocabularyVersion ${doc.vocabularyVersion} does not match data/scent-vocabulary.json (${vocab.vocabularyVersion})`);
+  if (doc.vocabularyVersion !== vocab.vocabularyVersion) err(`vocabularyVersion ${doc.vocabularyVersion} does not match experimental/v2/data/scent-vocabulary.json (${vocab.vocabularyVersion})`);
+  // v2 stays experimental until the migration plan in experimental/v2/README.md is carried out
+  if (doc.status !== "experimental") err(`profiles status is "${doc.status}", expected "experimental"`);
+  if (vocab.status !== "experimental") err(`vocabulary status is "${vocab.status}", expected "experimental"`);
   for (const [path, s] of strings(doc)) if (EM_DASH.test(s)) err(`em dash in ${path}`);
 
   const catalog = new Map(perfumes.map(p => [p.id, p]));
@@ -153,11 +156,12 @@ export function validateProfiles({ text = null, doc, vocab, perfumes, facts }) {
     seenTitles.set(title, key);
     if (!STATUSES.includes(p.status)) { err(`${at} status "${p.status}" is not one of ${STATUSES.join(", ")}`); continue; }
 
-    // Official facts: a mirror of data/fragrances.json, never edited here
+    // Catalog facts: a mirror of data/fragrances.json, never edited here. Most are unverified,
+    // so nothing here may be shown as official brand information.
     const record = records.get(key);
     if (!record) err(`${at} missing from data/fragrances.json`);
-    else if (JSON.stringify(p.official) !== JSON.stringify(officialFor(record))) {
-      err(`${at} official block does not match data/fragrances.json (run: node scripts/validate-profiles.mjs --sync-official)`);
+    else if (JSON.stringify(p.catalogFacts) !== JSON.stringify(catalogFactsFor(record))) {
+      err(`${at} catalogFacts block does not match data/fragrances.json (run: node experimental/v2/scripts/validate-profiles.mjs --sync-facts)`);
     }
 
     // Interpretation: every group, every attribute, values in range
@@ -261,20 +265,20 @@ export function validateProfiles({ text = null, doc, vocab, perfumes, facts }) {
   const pending = perfumes.filter(p => !profiles[p.id] || profiles[p.id].status === "pending").map(p => p.id);
   const unverified = Object.keys(profiles).filter(id => records.get(id)?.verification.status !== "verified").length;
   info.push(`${profiled} of ${perfumes.length} fragrances have an experiential profile; ${pending.length} pending`);
-  if (unverified) info.push(`${unverified} profiled fragrance${unverified > 1 ? "s have" : " has"} no verified official facts yet (see official.verification)`);
+  if (unverified) info.push(`${unverified} profiled fragrance${unverified > 1 ? "s have" : " has"} no verified catalog facts yet (see catalogFacts.verification)`);
 
   return { errors, warnings, info, pairs, pending };
 }
 
-// Rewrite the file with every official block copied from data/fragrances.json.
-export function syncOfficial({ doc, facts }) {
+// Rewrite the file with every catalogFacts block copied from data/fragrances.json.
+export function syncCatalogFacts({ doc, facts }) {
   const records = new Map(facts.fragrances.map(f => [f.id, f]));
   let changed = 0;
   for (const [id, p] of Object.entries(doc.profiles || {})) {
     const r = records.get(id);
     if (!r) continue;
-    const next = officialFor(r);
-    if (JSON.stringify(p.official) !== JSON.stringify(next)) { p.official = next; changed++; }
+    const next = catalogFactsFor(r);
+    if (JSON.stringify(p.catalogFacts) !== JSON.stringify(next)) { p.catalogFacts = next; changed++; }
   }
   return changed;
 }
@@ -299,12 +303,12 @@ export function format(value, indent = 0, width = 900) {
 async function main() {
   const args = new Set(process.argv.slice(2));
   const inputs = loadInputs();
-  if (args.has("--sync-official")) {
-    const n = syncOfficial(inputs);
+  if (args.has("--sync-facts")) {
+    const n = syncCatalogFacts(inputs);
     const text = format(inputs.doc) + "\n";
     writeFileSync(PROFILE_PATHS.profiles, text);
     inputs.text = text;
-    console.log(`Synced the official block of ${n} profile${n === 1 ? "" : "s"} from data/fragrances.json`);
+    console.log(`Synced the catalogFacts block of ${n} profile${n === 1 ? "" : "s"} from data/fragrances.json`);
   }
   const { errors, warnings, info, pairs } = validateProfiles(inputs);
   for (const e of errors) console.log(`ERROR   ${e}`);

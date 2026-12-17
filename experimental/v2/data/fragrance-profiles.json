@@ -1,7 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "vocabularyVersion": "2.0.0",
-  "about": "Experiential fragrance profiles, keyed by the stable ids in data/perfumes.json. The official block mirrors data/fragrances.json (facts and their verification status) and is checked by scripts/validate-profiles.mjs. Everything under interpretation is Sillage's subjective reading, scored with data/scent-vocabulary.json. null means unknown or not yet evaluated; 0 means evaluated and absent. Fragrances not listed here are pending.",
+  "status": "experimental",
+  "about": "EXPERIMENTAL, not used by the website or js/engine/. Experiential fragrance profiles, keyed by the stable ids in data/perfumes.json. catalogFacts mirrors data/fragrances.json; most of those facts are unverified catalog data, not official brand information, and experimental/v2/scripts/validate-profiles.mjs checks the copy. Everything under interpretation is Sillage's subjective reading, scored with experimental/v2/data/scent-vocabulary.json. null means unknown or not yet evaluated; 0 means evaluated and absent. Fragrances not listed here are pending. See experimental/v2/README.md.",
   "batches": {
     "experiential-01": { "createdAt": "2026-12-16", "description": "First 20 fragrances, chosen as near-twin pairs that the legacy tags and the v1 profiles score as very similar, to test whether the new dimensions separate them.", "ids": ["glossier-you", "phlur-missing-person", "jhag-not-a-perfume", "lelabo-another-13", "ysl-black-opium", "ch-good-girl", "ag-cloud", "dedcool-mochi-milk", "kayali-vanilla-28", "nest-madagascar-vanilla", "dsd-debaser", "diptyque-philosykos", "diptyque-eau-papier", "lelabo-matcha-26", "dior-miss-dior", "pdm-delina", "jm-wood-sage", "armani-adg", "lelabo-santal-33", "tf-oud-wood"] }
   },
@@ -11,7 +12,7 @@
       "name": "Glossier You",
       "brand": "Glossier",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Glossier", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -46,7 +47,7 @@
       "name": "Missing Person",
       "brand": "Phlur",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Phlur", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -81,7 +82,7 @@
       "name": "Not a Perfume",
       "brand": "Juliette Has a Gun",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Juliette Has a Gun", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -116,7 +117,7 @@
       "name": "Another 13",
       "brand": "Le Labo",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Le Labo", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -151,7 +152,7 @@
       "name": "Black Opium",
       "brand": "Yves Saint Laurent",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Yves Saint Laurent", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -185,7 +186,7 @@
       "name": "Good Girl",
       "brand": "Carolina Herrera",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Carolina Herrera", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -219,7 +220,7 @@
       "name": "Cloud",
       "brand": "Ariana Grande",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Ariana Grande", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -253,7 +254,7 @@
       "name": "Mochi Milk",
       "brand": "DedCool",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "DedCool", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -287,7 +288,7 @@
       "name": "Vanilla 28",
       "brand": "Kayali",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Kayali", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -321,7 +322,7 @@
       "name": "Madagascar Vanilla",
       "brand": "Nest New York",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Nest New York", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -355,7 +356,7 @@
       "name": "Debaser",
       "brand": "D.S. & Durga",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "D.S. & Durga", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -389,7 +390,7 @@
       "name": "Philosykos",
       "brand": "Diptyque",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Diptyque", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -423,7 +424,7 @@
       "name": "L'Eau Papier",
       "brand": "Diptyque",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Diptyque", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -458,7 +459,7 @@
       "name": "Thé Matcha 26",
       "brand": "Le Labo",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Le Labo", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -492,7 +493,7 @@
       "name": "Miss Dior Eau de Parfum",
       "brand": "Dior",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Dior", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -526,7 +527,7 @@
       "name": "Delina",
       "brand": "Parfums de Marly",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Parfums de Marly", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -560,7 +561,7 @@
       "name": "Wood Sage & Sea Salt",
       "brand": "Jo Malone London",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Jo Malone London", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -594,7 +595,7 @@
       "name": "Acqua di Gio",
       "brand": "Giorgio Armani",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Giorgio Armani", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -628,7 +629,7 @@
       "name": "Santal 33",
       "brand": "Le Labo",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Le Labo", "status": "unverified", "sources": ["legacy-catalog"] },
@@ -662,7 +663,7 @@
       "name": "Oud Wood",
       "brand": "Tom Ford",
       "status": "draft",
-      "official": {
+      "catalogFacts": {
         "source": "data/fragrances.json",
         "verification": "unverified",
         "brand": { "value": "Tom Ford", "status": "unverified", "sources": ["legacy-catalog"] },
