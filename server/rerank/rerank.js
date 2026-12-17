@@ -13,7 +13,7 @@ export class RerankError extends Error {
 }
 
 export function makeClient(env = {}) {
-  const options = { timeout: 20_000, maxRetries: 1 };
+  const options = { timeout: 10_000, maxRetries: 0 };
   return env.ANTHROPIC_API_KEY ? new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, ...options }) : new Anthropic(options);
 }
 

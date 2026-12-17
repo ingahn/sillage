@@ -418,12 +418,9 @@ function loadLocalEngine() {
       import("./engine/app-adapter.js"), import("./engine/rerank.js"), import("./engine/debug.js"),
     ]).then(([{ catalog, fragrancesDoc }, anch, explain, log, compose, adapter, rr, debug]) => ({
       anchors: anch.default.anchors, explain, log, compose, debug,
-      // The contextual reranker is used only when VITE_RERANK_URL points at server/rerank;
+      // Contextual reranking is off unless the build sets VITE_RERANK_URL (js/engine/rerank.js);
       // otherwise ranking is numeric only.
-      shared: adapter.createAppEngine({
-        catalog, fragrancesDoc,
-        reranker: import.meta.env.VITE_RERANK_URL ? rr.httpReranker(import.meta.env.VITE_RERANK_URL) : null,
-      }),
+      shared: adapter.createAppEngine({ catalog, fragrancesDoc, reranker: rr.rerankerFromEnv(import.meta.env) }),
     })).catch(err => { localEngine = null; throw err; });
   }
   return localEngine;

@@ -65,6 +65,15 @@ export function combineScores(shortlist, validated, opts = RERANK) {
   return rows;
 }
 
+// Reranking is optional and off by default. The site uses it only when the build sets
+// VITE_RERANK_URL to the rerank endpoint (an https URL, or a same-site path starting with
+// "/"); anything else means numeric ranking only, with no request and no cost.
+export function rerankerFromEnv(env = {}, opts = {}) {
+  const url = typeof env.VITE_RERANK_URL === "string" ? env.VITE_RERANK_URL.trim() : "";
+  if (!url || !(/^https:\/\//.test(url) || /^\/[^/]/.test(url))) return null;
+  return httpReranker(url, opts);
+}
+
 // Browser side: POST to a configured endpoint (the API key stays on the server).
 export function httpReranker(url, { timeoutMs = RERANK.timeoutMs, fetchImpl = globalThis.fetch } = {}) {
   return {

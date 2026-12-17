@@ -17,7 +17,7 @@
    - Penalty = importance x input confidence x input strength x fragrance strength. The total is capped at 0.3.
    - A rule is skipped when the input holds both sides. Contrasts that are often wanted together, such as joy with melancholy, are not listed.
 7. **Retrieval.** The whole eligible catalog is scored and the top 20 kept. Ties break on coverage, then profile confidence, then a fixed hash of the ID. Popularity, brand and alphabetical order never rank.
-8. **Contextual reranking** (`rerank.js`, `server/rerank/`). This runs only when `VITE_RERANK_URL` is set at build time.
+8. **Contextual reranking** (`rerank.js`, `server/rerank/`). Optional and off by default; see Turning on the reranker.
    - The browser sends the input kind, the target numbers, the shortlist IDs with scores, and the person's own words.
    - The server looks the fragrances up in its own copy of the data and asks Claude (`claude-opus-5-5`, structured JSON output) for a contextual score, a lens and a short reason per candidate.
    - IDs not on the shortlist, duplicates and bad scores are dropped on the server and again in the browser.
@@ -47,13 +47,16 @@ These are internal scores for tuning. They are not probabilities or match percen
 
 ## Turning on the reranker
 
-The reranker needs a server, because the API key must never reach the browser.
+Contextual reranking is optional and **off by default**. With it off, every match is ranked numerically by `js/engine/` and makes no Claude call. With it on, each Music match or on-device memory match makes one paid Claude call (Claude Opus 5.5 at low effort, one attempt, 10 s limit), and any failure falls back to the numeric ranking. Claude memory readings are not reranked.
 
-1. Route `POST /api/rerank` to `createRerankHandler` (`server/rerank/handler.js`) in `server/worker.js`.
-2. Set the `ANTHROPIC_API_KEY` secret on the worker.
-3. Build the site with `VITE_RERANK_URL` set to that endpoint.
+It takes two switches, so neither alone can start spending:
 
-Without these steps the site stays fully static on GitHub Pages and ranks numerically.
+1. **Server:** set `RERANK_ENABLED = "true"` in `wrangler.toml` (it ships as `"false"`) and deploy the Worker. `POST /api/rerank` is mounted in `server/worker.js` and in the dev server, but answers 404 `disabled` until this is set. `RERANK_DAILY_MAX` caps calls per Worker instance per day. The `ANTHROPIC_API_KEY` secret must be set, as for Describe a memory.
+2. **Site:** set the repository variable `RERANK_API_URL` to the Worker's `/api/rerank` URL. The build passes it as `VITE_RERANK_URL`, and `rerankerFromEnv` (`js/engine/rerank.js`) accepts only an `https://` URL or a same-site path.
+
+For local testing, run `RERANK_ENABLED=true VITE_RERANK_URL=/api/rerank npm run dev`.
+
+To turn it off again, clear either switch.
 
 ## Tests
 
@@ -73,3 +76,7 @@ Without these steps the site stays fully static on GitHub Pages and ranks numeri
 - optional semantic scoring
 - analyzer adapters
 - rerank request validation
+
+`tests/rerank-optional.test.mjs` checks that reranking stays off unless both switches are set, that a disabled endpoint never calls Claude, and that the browser waits longer than the server's attempt.
+
+**No test makes a paid call.** `npm test` loads `tests/setup/no-paid-calls.mjs` first, which stops any request to the Anthropic API before it leaves the machine; tests use fake clients. The only checks that call Claude are in `tests/live/` and run with `npm run test:live`, on purpose and billed to your account.

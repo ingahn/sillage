@@ -10,3 +10,7 @@ ALLOWED_ORIGINS = "https://ingahn.github.io"
 MEMORY_DAILY_MAX = "500"
 # Music match: new Claude song readings per day (library and cached songs are free)
 SONG_DAILY_MAX = "300"
+# Contextual reranking (server/rerank/): off by default. "true" turns on POST /api/rerank,
+# one paid Claude call per match; the site also needs the RERANK_API_URL repository variable.
+RERANK_ENABLED = "false"
+RERANK_DAILY_MAX = "800"

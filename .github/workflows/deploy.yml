@@ -37,6 +37,10 @@ jobs:
           # Music match's API on the same Worker, for example
           # https://sillage-memory.<account>.workers.dev/api/music
           VITE_MUSIC_API_URL: ${{ vars.MUSIC_API_URL }}
+          # Optional contextual reranking, off unless this repository variable is set
+          # (and the Worker's RERANK_ENABLED is "true"). Each match then makes one paid
+          # Claude call. Example: https://sillage-memory.<account>.workers.dev/api/rerank
+          VITE_RERANK_URL: ${{ vars.RERANK_API_URL }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

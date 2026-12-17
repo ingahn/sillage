@@ -1,5 +1,6 @@
 // HTTP handler for POST /api/rerank, written against the standard fetch Request
-// and Response (Cloudflare Worker or a Node/Vite middleware).
+// and Response (Cloudflare Worker or a Node/Vite middleware). It answers 404 "disabled"
+// unless the server's RERANK_ENABLED is "true", so mounting it costs nothing by itself.
 //
 // The browser sends only: the input kind, numbers in the fragrance vocabulary,
 // shortlist IDs with numeric scores, and (for memories) the person's own words.
@@ -70,6 +71,8 @@ export function createRerankHandler({ env = {}, client, limiter, log = line => c
     const withCors = res => { Object.entries(cors).forEach(([k, v]) => res.headers.set(k, v)); return res; };
     const record = (status, extra = {}) => log({ event: "rerank", status, ms: now() - started, ...extra });
 
+    // Off unless the server says otherwise: a paid Claude call per match is opt-in
+    if (env.RERANK_ENABLED !== "true") return withCors(fail("disabled", "Reranking is turned off on this server.", 404));
     if (request.method === "OPTIONS") return withCors(new Response(null, { status: 204 }));
     if (request.method !== "POST") return withCors(fail("method_not_allowed", "Use POST.", 405));
     if (!(request.headers.get("content-type") || "").includes("application/json")) return withCors(fail("invalid_input", "Send JSON.", 415));
