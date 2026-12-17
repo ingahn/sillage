@@ -24,7 +24,7 @@ test("the rerank endpoint is disabled unless the server turns it on, and never c
   let calls = 0;
   const client = { beta: { messages: { create: async () => { calls++; throw new Error("should not be called"); } } } };
   const body = JSON.stringify({ kind: "song", shortlist: [{ id: "lelabo-santal-33", numericScore: .5 }], target: {} });
-  const req = () => new Request("http://localhost/api/rerank", { method: "POST", headers: { "content-type": "application/json" }, body });
+  const req = () => new Request("http://localhost/api/rerank", { method: "POST", headers: { "content-type": "application/json", origin: "http://localhost" }, body });
   for (const env of [{}, { RERANK_ENABLED: "false" }, { RERANK_ENABLED: "1" }, { RERANK_ENABLED: "TRUE" }]) {
     const res = await createRerankHandler({ env, client, log: () => {} })(req());
     assert.equal(res.status, 404, JSON.stringify(env));
@@ -51,4 +51,14 @@ test("tests cannot make a paid API call", async () => {
   // Live checks stay outside npm test
   assert.match(JSON.parse(read("package.json")).scripts.test, /--import \.\/tests\/setup\/no-paid-calls\.mjs/);
   assert.ok(!/\.test\.(m?js)$/.test("understanding.live.mjs"));
+});
+
+test("an enabled reranker still refuses other sites", async () => {
+  let calls = 0;
+  const client = { beta: { messages: { create: async () => { calls++; throw new Error("x"); } } } };
+  const handle = createRerankHandler({ env: { RERANK_ENABLED: "true", ALLOWED_ORIGINS: "https://ingahn.github.io" }, client, log: () => {} });
+  const req = origin => new Request("https://api.example/api/rerank", { method: "POST", headers: { "content-type": "application/json", ...(origin ? { origin } : {}) }, body: "{}" });
+  assert.equal((await handle(req("https://evil.example"))).status, 403);
+  assert.equal((await handle(req(null))).status, 403);
+  assert.equal(calls, 0);
 });

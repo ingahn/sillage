@@ -6,6 +6,8 @@ compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
+# Sites whose pages may use the API, comma separated. Paid POSTs from any other origin, or
+# with no Origin header, are refused with 403 (server/memory-analysis/handler.js originAllowed).
 ALLOWED_ORIGINS = "https://ingahn.github.io"
 MEMORY_DAILY_MAX = "500"
 # Music match: new Claude song readings per day (library and cached songs are free)

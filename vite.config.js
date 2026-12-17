@@ -20,7 +20,8 @@ function api(env) {
           const chunks = [];
           let size = 0;
           for await (const c of req) { size += c.length; if (size > maxBytes) break; chunks.push(c); }
-          const request = new Request(`http://localhost${req.originalUrl}`, {
+          // The real host, so the page's own Origin matches (server/memory-analysis/handler.js originAllowed)
+          const request = new Request(`http://${req.headers.host || "localhost"}${req.originalUrl}`, {
             method: req.method,
             headers: Object.entries(req.headers).filter(([, v]) => typeof v === "string"),
             body: ["GET", "HEAD"].includes(req.method) ? undefined : Buffer.concat(chunks),

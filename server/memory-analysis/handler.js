@@ -42,12 +42,29 @@ export function createRateLimiter({ windowMs, max, dailyMax, now = () => Date.no
 
 function lengthBucket(n) { return n < 100 ? "<100" : n < 300 ? "100-299" : n < 600 ? "300-599" : "600+"; }
 
-function corsHeaders(request, env) {
+// Origins: shared by every API handler (memory, music, rerank).
+const allowedOrigins = env => (env.ALLOWED_ORIGINS || "").split(",").map(s => s.trim()).filter(Boolean);
+
+// CORS lets an allowed site's pages read the reply in the browser. On its own it doesn't
+// stop anyone calling the API, so originAllowed is checked before any POST does work.
+export function corsHeaders(request, env, methods = "POST, OPTIONS") {
   const origin = request.headers.get("origin");
-  const allowed = (env.ALLOWED_ORIGINS || "").split(",").map(s => s.trim()).filter(Boolean);
-  if (!origin || !allowed.includes(origin)) return {};
-  return { "access-control-allow-origin": origin, "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type", "access-control-max-age": "600", vary: "origin" };
+  if (!origin || !allowedOrigins(env).includes(origin)) return {};
+  return { "access-control-allow-origin": origin, "access-control-allow-methods": methods, "access-control-allow-headers": "content-type", "access-control-max-age": "600", vary: "origin" };
 }
+
+// A POST is answered only when its Origin header is one of ALLOWED_ORIGINS, or the API's
+// own origin (same-origin pages, such as the dev server). Browsers always send Origin on a
+// POST, so Sillage's pages pass, other websites are refused, and a script that sends no
+// Origin is refused too. A script can still forge the header: this stops casual use of the
+// API, and the spending caps (docs/ROADMAP.md, P0.2) are the guard against the rest.
+export function originAllowed(request, env) {
+  const origin = request.headers.get("origin");
+  if (!origin) return false;
+  return allowedOrigins(env).includes(origin) || origin === new URL(request.url).origin;
+}
+
+export const forbiddenOrigin = () => new Response(JSON.stringify({ error: { code: "forbidden_origin", message: "This service only answers Sillage's own pages.", retryable: false } }), { status: 403, headers: { "content-type": "application/json", "cache-control": "no-store" } });
 
 function json(body, status, extra = {}) {
   return new Response(JSON.stringify(body), {
@@ -80,6 +97,7 @@ export function createHandler({ env = {}, client, limiter, log = line => console
 
     if (request.method === "OPTIONS") return withCors(new Response(null, { status: 204 }));
     if (request.method !== "POST") return withCors(fail("method_not_allowed", "Use POST.", 405, { headers: { allow: "POST, OPTIONS" } }));
+    if (!originAllowed(request, env)) { record("forbidden_origin"); return withCors(forbiddenOrigin()); }
     if (!(request.headers.get("content-type") || "").includes("application/json")) return withCors(fail("invalid_input", "Send the memory as JSON.", 415));
 
     const declared = Number(request.headers.get("content-length") || 0);

@@ -15,7 +15,7 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 ## P0: Production safety and broken functionality
 
 ### P0.1 Refuse requests from other origins
-- **Status:** to do
+- **Status:** done (Dec 16, 2026). `originAllowed` and `forbiddenOrigin` in `server/memory-analysis/handler.js` gate every POST to `/api/analyze-memory`, `/api/music/interpret` and `/api/rerank`. Song search and lookups stay open, since they cost nothing. The dev server now passes the real host, so local pages count as same-origin. A script can still forge the header, which is why P0.2 matters.
 - **Now:** CORS only controls which websites can read replies in a browser. The server answers any caller, so a script can spend the Claude budget directly.
 - **Files:** `server/memory-analysis/handler.js`, `server/music/handler.js`, `server/rerank/handler.js`
 - **Change:** answer 403 to a POST whose `Origin` is not in `ALLOWED_ORIGINS`, and add tests.

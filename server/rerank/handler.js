@@ -9,7 +9,7 @@
 // input. Nothing is stored; logs carry only status, timing and counts.
 import fragrancesDoc from "../../data/fragrances.json" with { type: "json" };
 import vocab from "../../data/vocabulary.v1.json" with { type: "json" };
-import { createRateLimiter } from "../memory-analysis/handler.js";
+import { createRateLimiter, corsHeaders, originAllowed, forbiddenOrigin } from "../memory-analysis/handler.js";
 import { rerank, makeClient, RerankError } from "./rerank.js";
 
 export const LIMITS = {
@@ -23,12 +23,6 @@ export const LIMITS = {
 
 const CATALOG = new Map(fragrancesDoc.fragrances.map(f => [f.id, f]));
 
-function corsHeaders(request, env) {
-  const origin = request.headers.get("origin");
-  const allowed = (env.ALLOWED_ORIGINS || "").split(",").map(s => s.trim()).filter(Boolean);
-  if (!origin || !allowed.includes(origin)) return {};
-  return { "access-control-allow-origin": origin, "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type", "access-control-max-age": "600", vary: "origin" };
-}
 
 function json(body, status) {
   return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
@@ -75,6 +69,7 @@ export function createRerankHandler({ env = {}, client, limiter, log = line => c
     if (env.RERANK_ENABLED !== "true") return withCors(fail("disabled", "Reranking is turned off on this server.", 404));
     if (request.method === "OPTIONS") return withCors(new Response(null, { status: 204 }));
     if (request.method !== "POST") return withCors(fail("method_not_allowed", "Use POST.", 405));
+    if (!originAllowed(request, env)) { record("forbidden_origin"); return withCors(forbiddenOrigin()); }
     if (!(request.headers.get("content-type") || "").includes("application/json")) return withCors(fail("invalid_input", "Send JSON.", 415));
     const raw = await request.text();
     if (new TextEncoder().encode(raw).length > LIMITS.maxBodyBytes) return withCors(fail("too_large", "Request too large.", 413));

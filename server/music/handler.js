@@ -19,7 +19,7 @@ import songLibraryDoc from "../../data/song-profiles.json" with { type: "json" }
 import { createLibrary } from "../../js/song-library.js";
 import { listeningLinks } from "../../js/music-links.js";
 import { INTERPRETATION_VERSION } from "../../js/song-interpretation-schema.js";
-import { createRateLimiter, cleanMemory, LIMITS as MEMORY_LIMITS } from "../memory-analysis/handler.js";
+import { createRateLimiter, cleanMemory, LIMITS as MEMORY_LIMITS, corsHeaders as sharedCors, originAllowed, forbiddenOrigin } from "../memory-analysis/handler.js";
 import { analyzeMemory, makeClient, AnalysisError } from "../memory-analysis/analyze.js";
 import { createMusicBrainz, createTtlCache, MusicBrainzError, DEFAULT_USER_AGENT } from "./musicbrainz.js";
 import { searchRecordings, normalizeRecording, cleanQuery, QUERY_LIMITS, MBID } from "./recordings.js";
@@ -34,12 +34,7 @@ export const LIMITS = {
   cacheTtlMs: 30 * 24 * 60 * 60_000,                 // saved interpretations
 };
 
-function corsHeaders(request, env) {
-  const origin = request.headers.get("origin");
-  const allowed = (env.ALLOWED_ORIGINS || "").split(",").map(s => s.trim()).filter(Boolean);
-  if (!origin || !allowed.includes(origin)) return {};
-  return { "access-control-allow-origin": origin, "access-control-allow-methods": "GET, POST, OPTIONS", "access-control-allow-headers": "content-type", "access-control-max-age": "600", vary: "origin" };
-}
+const corsHeaders = (request, env) => sharedCors(request, env, "GET, POST, OPTIONS");
 function json(body, status, extra = {}) {
   return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff", ...extra } });
 }
@@ -165,6 +160,8 @@ export function createMusicHandler({
     /* ---------- interpretation ---------- */
     if (path === "/interpret") {
       if (request.method !== "POST") return withCors(fail("method_not_allowed", "Use POST.", 405, { headers: { allow: "POST, OPTIONS" } }));
+      // Search and lookups cost nothing; a reading can call Claude, so only Sillage's pages may ask
+      if (!originAllowed(request, env)) { record("song_interpretation", "forbidden_origin"); return withCors(forbiddenOrigin()); }
       if (!(request.headers.get("content-type") || "").includes("application/json")) return withCors(fail("invalid_input", "Send JSON.", 415));
       if (Number(request.headers.get("content-length") || 0) > LIMITS.maxBodyBytes) return withCors(fail("too_long", "That's too long. Keep your words under 400 characters.", 413));
       let body;

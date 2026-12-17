@@ -18,7 +18,8 @@ function fakeClient(respond) {
 const reply = (payload, extra = {}) => ({ model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ type: "thinking", thinking: "" }, { type: "text", text: JSON.stringify(payload) }], ...extra });
 const post = (body, headers = {}) => new Request("http://localhost/api/analyze-memory", {
   method: "POST",
-  headers: { "content-type": "application/json", ...headers },
+  // A browser always sends Origin on a POST; tests default to the API's own origin
+  headers: { "content-type": "application/json", origin: "http://localhost", ...headers },
   body: typeof body === "string" ? body : JSON.stringify(body),
 });
 function setup(respond = () => reply(SITUATIONSHIP), opts = {}) {
@@ -132,7 +133,8 @@ test("CORS only answers allowed origins", async () => {
 
 test("the browser client validates responses and surfaces retryable errors", async () => {
   const { handle } = setup();
-  const viaHandler = (url, init) => handle(new Request("http://localhost" + url, init));
+  // In a browser, fetch adds the page's Origin to a POST; Node's doesn't, so add it here
+  const viaHandler = (url, init) => handle(new Request("http://localhost" + url, { ...init, headers: { ...init.headers, origin: "http://localhost" } }));
   const a = await requestAnalysis(MEMORY, { url: "/api/analyze-memory", fetchImpl: viaHandler });
   assert.equal(a.status, "analyzed");
 
@@ -151,4 +153,26 @@ test("a reply wrapped in a code fence is still read", async () => {
   assert.deepEqual(parseJsonReply('```json\n{"a":1}\n```'), { a: 1 });
   assert.deepEqual(parseJsonReply('Here it is:\n{"a":{"b":2}}'), { a: { b: 2 } });
   assert.throws(() => parseJsonReply("no json here"));
+});
+
+test("a POST from another site, or with no Origin, is refused before any work", async () => {
+  const env = { ALLOWED_ORIGINS: "https://ingahn.github.io" };
+  const { handle, client, logs } = setup(undefined, { env });
+  for (const headers of [{ origin: "https://evil.example" }, { origin: "" }, { origin: "null" }]) {
+    const res = await handle(post({ memory: MEMORY }, headers));
+    assert.equal(res.status, 403, JSON.stringify(headers));
+    assert.equal((await res.json()).error.code, "forbidden_origin");
+    assert.equal(res.headers.get("access-control-allow-origin"), null);
+  }
+  // No Origin header at all, as a script would send
+  const bare = new Request("http://localhost/api/analyze-memory", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ memory: MEMORY }) });
+  assert.equal((await handle(bare)).status, 403);
+  assert.equal(client.calls.length, 0, "Claude is never called for a refused request");
+  assert.ok(logs.every(l => !JSON.stringify(l).includes("situationship")), "the memory is not logged");
+  // The allowed site and the API's own pages pass
+  assert.equal((await handle(post({ memory: MEMORY }, { origin: "https://ingahn.github.io" }))).status, 200);
+  assert.equal((await handle(post({ memory: MEMORY }, { origin: "http://localhost" }))).status, 200);
+  // Preflight still answers the allowed site
+  const pre = await handle(new Request("http://localhost/api/analyze-memory", { method: "OPTIONS", headers: { origin: "https://ingahn.github.io" } }));
+  assert.equal(pre.status, 204);
 });

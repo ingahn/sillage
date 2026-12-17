@@ -182,7 +182,7 @@ function handler(opts = {}) {
     ...opts.extra,
   });
   const get = async (p, headers = {}) => { const r = await h(new Request(`http://x/api/music${p}`, { headers }), { clientKey: opts.client || "c1" }); return { status: r.status, body: await r.json(), headers: r.headers }; };
-  const post = async body => { const r = await h(new Request("http://x/api/music/interpret", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }), { clientKey: opts.client || "c1" }); return { status: r.status, body: await r.json() }; };
+  const post = async (body, headers = { origin: "https://ingahn.github.io" }) => { const r = await h(new Request("http://x/api/music/interpret", { method: "POST", headers: { "content-type": "application/json", ...headers }, body: JSON.stringify(body) }), { clientKey: opts.client || "c1" }); return { status: r.status, body: await r.json() }; };
   return { get, post, logs, calls };
 }
 
@@ -258,7 +258,7 @@ test("Claude unavailable or out of budget: an honest unavailable state, nothing 
   const r = await h.post({ mbid: NEW_ID });
   assert.equal(r.status, 200);
   assert.deepEqual(r.body.canonical, { source: "none", status: "unavailable", code: "unavailable" });
-  const budget = handler({ extra: { env: { SONG_DAILY_MAX: "1" } } });
+  const budget = handler({ extra: { env: { ALLOWED_ORIGINS: "https://ingahn.github.io", SONG_DAILY_MAX: "1" } } });
   await budget.post({ mbid: NEW_ID });
   const over = await budget.post({ mbid: "11111111-2222-3333-4444-666666666666" });
   assert.equal(over.body.canonical.code, "budget");
@@ -430,4 +430,17 @@ test("production code fetches, plays or analyzes no audio, and scrapes no lyrics
   }
   // Nothing in production imports the archive
   for (const f of files) assert.ok(!/(from\s*|import\(\s*)["'][^"']*archive\//.test(fs.readFileSync(f, "utf8")), `${f} imports the archive`);
+});
+
+test("song readings answer only Sillage's pages; search stays open", async () => {
+  const h = handler();
+  for (const headers of [{ origin: "https://evil.example" }, {}]) {
+    const r = await h.post({ mbid: NEW_ID }, headers);
+    assert.equal(r.status, 403, JSON.stringify(headers));
+    assert.equal(r.body.error.code, "forbidden_origin");
+  }
+  assert.equal(h.calls.interpret, 0, "Claude is never called for a refused request");
+  assert.equal((await h.post({ mbid: NEW_ID })).status, 200);
+  // Search costs nothing and reads no visitor text, so it is not gated
+  assert.equal((await h.get("/search?q=No%20Surprises")).status, 200);
 });
