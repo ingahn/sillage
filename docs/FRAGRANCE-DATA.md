@@ -1,12 +1,12 @@
 # Fragrance data, schema v1
 
-Sillage's fragrance database in one standard shape, shared by the quiz, the memory matcher and the song matcher. This document covers the schema, the vocabulary, how profiles are rated, how the migration works, and how to add a fragrance.
+Sillage's fragrance database in one standard shape. Describe a memory and Music match score against it through `js/engine/`; the quiz still reads `data/perfumes.json`. This document covers the schema, the vocabulary, how profiles are rated, how the migration works, and how to add a fragrance.
 
 ## Files
 
 | File | What it is | Edit by hand? |
 |---|---|---|
-| `data/perfumes.json` | The original catalog. The website still imports it. | Yes, as before |
+| `data/perfumes.json` | The original catalog and the migration's starting point. The quiz reads it. | Yes, as before |
 | `js/shop.js`, `js/profiles.js` | Product links and photos, results-card nicknames | Yes, as before |
 | `data/vocabulary.v1.json` | Every supported attribute and what it means | Only to change the vocabulary (see Versioning) |
 | `data/enrichment/*.json` | Hand-written profiles and fact checks, one file per batch | Yes, this is where profiling happens |
@@ -17,7 +17,7 @@ Sillage's fragrance database in one standard shape, shared by the quiz, the memo
 | `scripts/report-profiles.mjs` | Writes `docs/fragrance-profiles-review.md` for review | |
 | `tests/fragrance-data.test.mjs` | Tests run by `npm test` | |
 
-Nothing the website reads today has changed. `data/fragrances.json` sits alongside the old files until the matchers are moved over to it.
+`js/catalog.js` loads `data/fragrances.json` and `data/vocabulary.v1.json` for the shared engine. Vocabulary v1 is the canonical vocabulary; do not start another one (a draft v2 is parked in `experimental/v2/`).
 
 ## Commands
 
