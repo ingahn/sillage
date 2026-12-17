@@ -1,5 +1,6 @@
 // One engine for every experiential match. Describe a memory (Claude's reading and the
-// on-device reading) and Music match must all score with js/engine/ on the canonical
+// on-device reading) and Music match (a song reading, with or without the visitor's
+// association) must all score with js/engine/ on the canonical
 // catalog (data/fragrances.json, data/vocabulary.v1.json) and get the same result
 // contract back. The traditional quiz keeps its own matcher (js/matcher.js).   npm test
 import { test } from "node:test";
@@ -9,7 +10,7 @@ import { buildCatalog, precomputedSemantic } from "../js/engine/index.js";
 import { createAppEngine } from "../js/engine/app-adapter.js";
 import { matchMemory } from "../js/memory-match.js";
 import { analyzeMemory } from "../js/analyze-memory.js";
-import { analyzeSong } from "../js/analyze-song.js";
+import { matchSong } from "../js/song-match.js";
 import { SITUATIONSHIP } from "./fixtures/analyses.js";
 
 const J = f => JSON.parse(fs.readFileSync(new URL(`../data/${f}`, import.meta.url), "utf8"));
@@ -25,7 +26,8 @@ const canonicalIds = new Set(fragrancesDoc.fragrances.map(f => f.id));
 const readers = async () => ({
   claudeMemory: matchMemory(plain, SITUATIONSHIP),
   deviceMemory: eng.recommend("memory", await analyzeMemory("The ride back home on the bus on a rainy day after you just ended it with your situationship.", anchors)),
-  song: eng.recommend("song", await analyzeSong({ title: "Midnight Rain", artist: "Test", album: "", genre: "Pop", year: "2021" }, null, anchors)),
+  song: matchSong(plain, { song: J("song-profiles.json").profiles[0].reading }),
+  songWithAssociation: matchSong(plain, { song: J("song-profiles.json").profiles[3].reading, personal: SITUATIONSHIP }, { lens: "personal" }),
 });
 
 test("every experiential reader scores with the shared engine and the same result contract", { timeout: 120000 }, async () => {
@@ -60,9 +62,10 @@ test("the app loads only the shared engine for experiential matching", () => {
   const app = fs.readFileSync(new URL("../js/app.js", import.meta.url), "utf8");
   assert.ok(!/scent-engine|scent-profiles\.json|buildScentDb/.test(app), "the retired engine path is gone from js/app.js");
   assert.ok(!fs.existsSync(new URL("../js/scent-engine.js", import.meta.url)), "js/scent-engine.js is retired");
-  // Music match does not pull in the on-device memory reader
-  const song = fs.readFileSync(new URL("../js/analyze-song.js", import.meta.url), "utf8");
-  assert.ok(!/analyze-memory/.test(song));
+  // Music match does not pull in the on-device memory reader, and no audio analyzer at all
+  const song = fs.readFileSync(new URL("../js/song-match.js", import.meta.url), "utf8");
+  assert.ok(!/analyze-memory|audio-features|analyze-song/.test(song));
+  assert.ok(!fs.existsSync(new URL("../js/analyze-song.js", import.meta.url)) && !fs.existsSync(new URL("../js/audio-features.js", import.meta.url)), "the audio analyzer is archived");
   // The quiz keeps its own matcher
   assert.match(app, /from "\.\/matcher\.js"/);
 });

@@ -241,3 +241,17 @@ export function validateAnalysis(raw) {
   }
   return { ok: true, value, warnings };
 }
+
+/* ---------- shared with the song interpretation schema ---------- */
+
+// The schema builders and the strict checker, reused by js/song-interpretation-schema.js so
+// both Claude readings are described and validated the same way.
+export { str, num, bool, oneOf, list, obj, dedupe };
+export function checkSpec(spec, raw, path = "value") {
+  const warnings = [];
+  try { return { ok: true, value: check(spec, raw, path, warnings), warnings }; }
+  catch (e) {
+    if (e instanceof Invalid) return { ok: false, errors: [e.message], warnings };
+    throw e;
+  }
+}

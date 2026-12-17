@@ -1,0 +1,2987 @@
+{
+  "about": "Sillage's canonical song intelligence library, keyed by MusicBrainz recording MBID. Each reading is original editorial interpretation in Sillage's words: no audio was processed and no lyrics were used or stored. review_status is unreviewed until a person checks the reading and sets reviewed_by and last_reviewed. Metadata from MusicBrainz is CC0 core data. See docs/MUSIC.md.",
+  "schema_version": 1,
+  "interpretation_version": "song-reading/1",
+  "profiles": [
+    {
+      "mbid": "d13a634b-9f69-4256-9415-b7e95aac101d",
+      "title": "No One Noticed",
+      "artist": "The Marías",
+      "artist_mbids": [
+        "7a3970c9-ecd8-4eee-a267-4d8c77d97ff3"
+      ],
+      "version": null,
+      "release": {
+        "title": "Submarine",
+        "mbid": "15e32d00-a602-4513-b46f-37c940270636",
+        "year": "2024",
+        "type": "Album"
+      },
+      "first_release_year": "2024",
+      "length_ms": 236906,
+      "review_status": "unreviewed",
+      "evidence_status": "partial_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/d13a634b-9f69-4256-9415-b7e95aac101d",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "partial",
+          "note": "Known as a widely shared 2024 single from Submarine about a quietly ending relationship. Details of the arrangement and production are not reliably known here."
+        },
+        "identity": "Soft-spoken heartbreak: a love coming apart so quietly that nobody seemed to notice.",
+        "interpretation": "The song lives in the gap between how much something hurts and how little shows on the surface. It reads like replaying a relationship after the fact, alone, at a low volume, with the ache kept politely out of sight.",
+        "primary_emotion": {
+          "emotion": "melancholy",
+          "description": "A hushed sadness that stays contained rather than breaking open.",
+          "basis": "inferred",
+          "confidence": 0.55
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "longing",
+            "description": "Still reaching for someone already gone.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.55
+          },
+          {
+            "emotion": "solitude",
+            "description": "Feeling unseen inside your own sadness.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.5
+          }
+        ],
+        "intensity": {
+          "value": 0.45,
+          "description": "Deep feeling, delivered softly.",
+          "confidence": 0.5
+        },
+        "contradictions": [
+          {
+            "description": "A sweet, dreamy surface over real hurt.",
+            "basis": "inferred",
+            "confidence": 0.5
+          }
+        ],
+        "themes": [
+          {
+            "theme": "invisible grief",
+            "description": "Sadness that the people around you never register.",
+            "basis": "inferred",
+            "confidence": 0.55
+          },
+          {
+            "theme": "a relationship ending",
+            "description": "Looking back on something that faded without a scene.",
+            "basis": "inferred",
+            "confidence": 0.55
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Addressed to a partner who drifted away, or never saw what was happening.",
+          "basis": "inferred",
+          "confidence": 0.45
+        },
+        "progression": {
+          "known": false,
+          "description": "",
+          "basis": "editorial",
+          "confidence": 0
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Late, dim and private: a bedroom or a car at night, the city muted outside.",
+          "basis": "inferred",
+          "confidence": 0.45
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Dreamy and soft-focus, in the band's usual hazy style.",
+            "basis": "editorial",
+            "confidence": 0.45
+          },
+          "instrumentation": {
+            "known": false,
+            "description": "",
+            "basis": "editorial",
+            "confidence": 0
+          },
+          "vocals": {
+            "known": true,
+            "description": "María Zardoya's soft, breathy delivery.",
+            "basis": "editorial",
+            "confidence": 0.55
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a slow, rose-lit film scene with no dialogue"
+          ],
+          "sensory": [
+            "cool sheets",
+            "a dim lamp left on"
+          ],
+          "fragrance": [
+            "soft musk",
+            "a faded floral"
+          ]
+        },
+        "unknowns": [
+          "the arrangement and instrumentation",
+          "how the song develops from start to end"
+        ],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "melancholy",
+              "weight": 0.75,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "contained heartbreak"
+            },
+            {
+              "dimension": "longing",
+              "weight": 0.65,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "reaching for someone gone"
+            },
+            {
+              "dimension": "solitude",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "feeling unseen"
+            },
+            {
+              "dimension": "romance",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "the love underneath"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "heartbreak",
+              "weight": 0.75,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "a relationship ending"
+            },
+            {
+              "narrative": "farewell",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "letting go quietly"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "velvety",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "soft, hazy sound"
+            },
+            {
+              "dimension": "powdery",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "faded softness"
+            },
+            {
+              "dimension": "watery",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "a blurred, tearful edge"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "night",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "late and private"
+            },
+            {
+              "dimension": "urban",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "the city muted outside"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "cool but not cold"
+            },
+            {
+              "dimension": "brightness",
+              "value": 0.3,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "dim"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "soft delivery"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "a sweet surface over the ache"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "musk",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "skin-close and quiet"
+            },
+            {
+              "accord": "soft floral",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a faded floral"
+            },
+            {
+              "accord": "powdery",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "softness"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "playfulness",
+              "severity": 0.6,
+              "reason": "too light for a quiet heartbreak"
+            }
+          ],
+          "textures": [],
+          "atmospheres": [
+            {
+              "dimension": "nightlife",
+              "severity": 0.5,
+              "reason": "too social for a private ache"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "intensity",
+              "direction": "high",
+              "severity": 0.5,
+              "reason": "the feeling is kept low"
+            }
+          ],
+          "accords": []
+        }
+      }
+    },
+    {
+      "mbid": "15099b9e-15cd-4a02-a21d-fa4b92562a28",
+      "title": "Hush",
+      "artist": "The Marías",
+      "artist_mbids": [
+        "7a3970c9-ecd8-4eee-a267-4d8c77d97ff3"
+      ],
+      "version": null,
+      "release": {
+        "title": "CINEMA",
+        "mbid": "cdd696ea-ba32-4520-822e-b4daf6572f9e",
+        "year": "2021",
+        "type": "Album"
+      },
+      "first_release_year": "2021",
+      "length_ms": 181893,
+      "review_status": "unreviewed",
+      "evidence_status": "partial_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/15099b9e-15cd-4a02-a21d-fa4b92562a28",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "partial",
+          "note": "Known as a track from the 2021 album CINEMA with a sultry, low-lit mood. Its story and arrangement are not reliably known here, so themes are inferred and kept at low confidence."
+        },
+        "identity": "A sultry, low-lit plea to keep something close and quiet.",
+        "interpretation": "Read through its title and its place on a cinematic, late-night record, the song feels like desire with the lights turned down: discreet, a little guarded, more about the closeness than the words.",
+        "primary_emotion": {
+          "emotion": "sensuality",
+          "description": "Desire kept low and close.",
+          "basis": "inferred",
+          "confidence": 0.5
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "mystery",
+            "description": "Something held back, unspoken.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.45
+          },
+          {
+            "emotion": "romance",
+            "description": "Tenderness under the cool surface.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.4
+          }
+        ],
+        "intensity": {
+          "value": 0.5,
+          "description": "Smouldering rather than loud.",
+          "confidence": 0.4
+        },
+        "contradictions": [],
+        "themes": [
+          {
+            "theme": "discretion",
+            "description": "Wanting something kept private, between two people.",
+            "basis": "inferred",
+            "confidence": 0.45
+          },
+          {
+            "theme": "desire",
+            "description": "Closeness more than declarations.",
+            "basis": "inferred",
+            "confidence": 0.45
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Two people, and a wish that what is between them stays unspoken.",
+          "basis": "inferred",
+          "confidence": 0.4
+        },
+        "progression": {
+          "known": false,
+          "description": "",
+          "basis": "editorial",
+          "confidence": 0
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Night, low red light, a room with the door closed.",
+          "basis": "inferred",
+          "confidence": 0.45
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Smooth and groove-led, with the band's hazy polish.",
+            "basis": "editorial",
+            "confidence": 0.4
+          },
+          "instrumentation": {
+            "known": false,
+            "description": "",
+            "basis": "editorial",
+            "confidence": 0
+          },
+          "vocals": {
+            "known": true,
+            "description": "Soft, breathy and close to the microphone.",
+            "basis": "editorial",
+            "confidence": 0.5
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a neo-noir film still in red and black"
+          ],
+          "sensory": [
+            "warm skin",
+            "velvet curtains"
+          ],
+          "fragrance": [
+            "amber",
+            "a smoky edge"
+          ]
+        },
+        "unknowns": [
+          "what the song is specifically about",
+          "the instrumentation"
+        ],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "sensuality",
+              "weight": 0.7,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "desire kept close"
+            },
+            {
+              "dimension": "mystery",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "something unspoken"
+            },
+            {
+              "dimension": "romance",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "tenderness underneath"
+            },
+            {
+              "dimension": "confidence",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.35,
+              "reason": "a cool composure"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "secret",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "keeping it quiet"
+            },
+            {
+              "narrative": "seduction",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "low-lit desire"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "velvety",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "smooth and dark"
+            },
+            {
+              "dimension": "smoky",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "a low-lit haze"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "night",
+              "weight": 0.7,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "after dark"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.65,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "warm, close"
+            },
+            {
+              "dimension": "brightness",
+              "value": 0.2,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "low light"
+            },
+            {
+              "dimension": "density",
+              "value": 0.55,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "plush"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.4,
+              "basis": "inferred",
+              "confidence": 0.35,
+              "reason": "a little sweet"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "amber",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "warm and close"
+            },
+            {
+              "accord": "musk",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "skin"
+            },
+            {
+              "accord": "tobacco",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.35,
+              "reason": "a smoky edge"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "playfulness",
+              "severity": 0.4,
+              "reason": "too light for the mood"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "crisp",
+              "severity": 0.4,
+              "reason": "too brisk and clean"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "sunlit",
+              "severity": 0.5,
+              "reason": "too bright for a low-lit song"
+            }
+          ],
+          "sensory": [],
+          "accords": []
+        }
+      }
+    },
+    {
+      "mbid": "c55840a9-cb74-440c-b5b3-ca801b166528",
+      "title": "Cariño",
+      "artist": "The Marías",
+      "artist_mbids": [
+        "7a3970c9-ecd8-4eee-a267-4d8c77d97ff3"
+      ],
+      "version": null,
+      "release": {
+        "title": "Cariño",
+        "mbid": "a0364912-ca82-46be-b7b3-4d00f80eaf42",
+        "year": "2018",
+        "type": "Single"
+      },
+      "first_release_year": "2018",
+      "length_ms": 258713,
+      "review_status": "unreviewed",
+      "evidence_status": "partial_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/c55840a9-cb74-440c-b5b3-ca801b166528",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "partial",
+          "note": "Known as a 2018 single sung in Spanish, a tender love song in the band's warm, lounge-tinged style. Specific arrangement details are not reliably known here."
+        },
+        "identity": "A tender, unhurried love song in Spanish: warmth offered softly, with a little ache in it.",
+        "interpretation": "Its title is a term of endearment, and the song carries that intimacy: affection spoken slowly, as if there is all the time in the world, with a thread of longing for the person to stay close.",
+        "primary_emotion": {
+          "emotion": "romance",
+          "description": "Affection, openly and softly given.",
+          "basis": "editorial",
+          "confidence": 0.6
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "longing",
+            "description": "Wanting the other person near.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.5
+          },
+          {
+            "emotion": "comfort",
+            "description": "The ease of being with someone you love.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.45
+          },
+          {
+            "emotion": "sensuality",
+            "description": "Warm, close and unhurried.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.4
+          }
+        ],
+        "intensity": {
+          "value": 0.35,
+          "description": "Gentle and warm, never urgent.",
+          "confidence": 0.45
+        },
+        "contradictions": [],
+        "themes": [
+          {
+            "theme": "tenderness",
+            "description": "A love song addressed with endearment.",
+            "basis": "editorial",
+            "confidence": 0.55
+          },
+          {
+            "theme": "closeness",
+            "description": "Wanting to stay near the person.",
+            "basis": "inferred",
+            "confidence": 0.45
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Sung to a lover, with endearment.",
+          "basis": "editorial",
+          "confidence": 0.55
+        },
+        "progression": {
+          "known": false,
+          "description": "",
+          "basis": "editorial",
+          "confidence": 0
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Golden late light, warm air, an unhurried evening.",
+          "basis": "inferred",
+          "confidence": 0.45
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Warm, smooth and lounge-like.",
+            "basis": "editorial",
+            "confidence": 0.45
+          },
+          "instrumentation": {
+            "known": false,
+            "description": "",
+            "basis": "editorial",
+            "confidence": 0
+          },
+          "vocals": {
+            "known": true,
+            "description": "Soft, intimate singing in Spanish.",
+            "basis": "editorial",
+            "confidence": 0.55
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a sunlit 1960s bossa nova record sleeve"
+          ],
+          "sensory": [
+            "warm skin at dusk",
+            "a glass of wine"
+          ],
+          "fragrance": [
+            "vanilla",
+            "soft rose"
+          ]
+        },
+        "unknowns": [
+          "the instrumentation",
+          "the song's structure"
+        ],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "romance",
+              "weight": 0.8,
+              "basis": "editorial",
+              "confidence": 0.55,
+              "reason": "a love song"
+            },
+            {
+              "dimension": "longing",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "wanting them near"
+            },
+            {
+              "dimension": "comfort",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "ease and warmth"
+            },
+            {
+              "dimension": "sensuality",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "slow and close"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "seduction",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "unhurried closeness"
+            },
+            {
+              "narrative": "first-love",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.35,
+              "reason": "the glow of new affection"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "creamy",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "warm and smooth"
+            },
+            {
+              "dimension": "velvety",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "soft"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "sunlit",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "golden late light"
+            },
+            {
+              "dimension": "domestic",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "an intimate room"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.7,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "warm"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.55,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "sweet, not sugary"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "gentle"
+            },
+            {
+              "dimension": "density",
+              "value": 0.5,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "soft and full"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "vanilla",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "warmth"
+            },
+            {
+              "accord": "rose",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "romance"
+            },
+            {
+              "accord": "amber",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "golden light"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [],
+          "textures": [
+            {
+              "dimension": "mineral",
+              "severity": 0.45,
+              "reason": "too cold and stony"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "wintry",
+              "severity": 0.5,
+              "reason": "too cold for a warm love song"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "direction": "low",
+              "severity": 0.5,
+              "reason": "the song is warm"
+            }
+          ],
+          "accords": []
+        }
+      }
+    },
+    {
+      "mbid": "980a426e-623e-4ea5-98c7-008d037a0508",
+      "title": "No Surprises",
+      "artist": "Radiohead",
+      "artist_mbids": [
+        "a74b1b7f-71a5-4011-9441-d0b5e4122711"
+      ],
+      "version": null,
+      "release": {
+        "title": "OK Computer",
+        "mbid": "ab2c2726-a2c4-4f4d-a207-c1985c3f9a1b",
+        "year": "1997",
+        "type": "Album"
+      },
+      "first_release_year": "1997",
+      "length_ms": 228533,
+      "review_status": "unreviewed",
+      "evidence_status": "documented_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/980a426e-623e-4ea5-98c7-008d037a0508",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "well_known",
+          "note": "A well documented track from OK Computer (1997), released as a single. Known for its lullaby-like, music-box sound and its theme of numb resignation."
+        },
+        "identity": "A gentle lullaby wrapped around quiet despair: the calm of someone who has stopped expecting anything.",
+        "interpretation": "Everything about it is soft, and that is what makes it unsettling. The song soothes like a nursery melody while describing a life worn down to silence, so comfort and hopelessness sit in the same breath.",
+        "primary_emotion": {
+          "emotion": "melancholy",
+          "description": "A tired, resigned sadness rather than open grief.",
+          "basis": "editorial",
+          "confidence": 0.75
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "calm",
+            "description": "An eerie, lulling stillness.",
+            "relation": "contrasts",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          {
+            "emotion": "solitude",
+            "description": "Alone with the feeling, cut off from a loud world.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.6
+          },
+          {
+            "emotion": "comfort",
+            "description": "The false comfort of a lullaby.",
+            "relation": "contradicts",
+            "basis": "inferred",
+            "confidence": 0.45
+          }
+        ],
+        "intensity": {
+          "value": 0.35,
+          "description": "Quiet on the surface, heavy underneath.",
+          "confidence": 0.65
+        },
+        "contradictions": [
+          {
+            "description": "Soothing like a lullaby while describing despair.",
+            "basis": "editorial",
+            "confidence": 0.75
+          }
+        ],
+        "themes": [
+          {
+            "theme": "resignation",
+            "description": "Wanting nothing more than a quiet life, and no surprises.",
+            "basis": "editorial",
+            "confidence": 0.75
+          },
+          {
+            "theme": "suburban numbness",
+            "description": "Disillusion with an ordered, empty modern life.",
+            "basis": "editorial",
+            "confidence": 0.7
+          }
+        ],
+        "interpersonal": {
+          "known": false,
+          "description": "",
+          "basis": "editorial",
+          "confidence": 0
+        },
+        "progression": {
+          "known": true,
+          "description": "Holds the same gentle, lulling state from start to finish.",
+          "basis": "editorial",
+          "confidence": 0.6
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "A tidy, silent house at dusk; still air, pale light.",
+          "basis": "inferred",
+          "confidence": 0.55
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Soft, clean and music-box-like.",
+            "basis": "editorial",
+            "confidence": 0.75
+          },
+          "instrumentation": {
+            "known": true,
+            "description": "Clean guitar with a glockenspiel melody.",
+            "basis": "editorial",
+            "confidence": 0.75
+          },
+          "vocals": {
+            "known": true,
+            "description": "Thom Yorke's gentle, weary, close-up delivery.",
+            "basis": "editorial",
+            "confidence": 0.7
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a pastel suburban street photographed at dusk"
+          ],
+          "sensory": [
+            "cool clean laundry",
+            "a quiet room",
+            "pale light"
+          ],
+          "fragrance": [
+            "clean musk",
+            "powdery softness",
+            "a cool, sheer floral"
+          ]
+        },
+        "unknowns": [],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "melancholy",
+              "weight": 0.8,
+              "basis": "editorial",
+              "confidence": 0.75,
+              "reason": "resigned despair"
+            },
+            {
+              "dimension": "calm",
+              "weight": 0.65,
+              "basis": "editorial",
+              "confidence": 0.7,
+              "reason": "lullaby stillness"
+            },
+            {
+              "dimension": "solitude",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "alone with it"
+            },
+            {
+              "dimension": "comfort",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "the lullaby's false comfort"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "sanctuary",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "longing for a quiet life"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "powdery",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "music-box softness"
+            },
+            {
+              "dimension": "airy",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "sheer and still"
+            },
+            {
+              "dimension": "mineral",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a cold undertone"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "domestic",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "a tidy, silent house"
+            },
+            {
+              "dimension": "wintry",
+              "weight": 0.25,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "a chill under the calm"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.35,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "cool"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.25,
+              "basis": "inferred",
+              "confidence": 0.65,
+              "reason": "quiet"
+            },
+            {
+              "dimension": "density",
+              "value": 0.3,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "sheer"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.35,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "soft but not sugary"
+            },
+            {
+              "dimension": "brightness",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "pale"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "musk",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "clean and close"
+            },
+            {
+              "accord": "powdery",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "softness"
+            },
+            {
+              "accord": "soft floral",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a cool, sheer floral"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "playfulness",
+              "severity": 0.6,
+              "reason": "too cheerful for resignation"
+            },
+            {
+              "dimension": "confidence",
+              "severity": 0.4,
+              "reason": "too assertive"
+            }
+          ],
+          "textures": [],
+          "atmospheres": [
+            {
+              "dimension": "nightlife",
+              "severity": 0.6,
+              "reason": "too loud and social"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "intensity",
+              "direction": "high",
+              "severity": 0.6,
+              "reason": "the song never raises its voice"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "gourmand",
+              "severity": 0.5,
+              "reason": "too sugary for despair"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mbid": "23c3c36b-9449-4484-9040-6ef2125999aa",
+      "title": "Exit Music (for a Film)",
+      "artist": "Radiohead",
+      "artist_mbids": [
+        "a74b1b7f-71a5-4011-9441-d0b5e4122711"
+      ],
+      "version": null,
+      "release": {
+        "title": "OK Computer",
+        "mbid": "ab2c2726-a2c4-4f4d-a207-c1985c3f9a1b",
+        "year": "1997",
+        "type": "Album"
+      },
+      "first_release_year": "1997",
+      "length_ms": 264800,
+      "review_status": "unreviewed",
+      "evidence_status": "documented_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/23c3c36b-9449-4484-9040-6ef2125999aa",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "well_known",
+          "note": "A well documented track from OK Computer (1997), written for the end credits of Baz Luhrmann's Romeo + Juliet. Known for starting with voice and acoustic guitar and building to a heavy, distorted climax."
+        },
+        "identity": "A hushed vow to run away that swells into dread and defiance: two lovers escaping a world that will not let them be.",
+        "interpretation": "It begins as a whisper in a dark room and ends as something close to a storm. The song holds the tenderness of a secret escape and the certainty that it will not end well, and turns that fear into defiance.",
+        "primary_emotion": {
+          "emotion": "longing",
+          "description": "An urgent need to get away together.",
+          "basis": "editorial",
+          "confidence": 0.7
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "melancholy",
+            "description": "Foreboding, a sense of doom.",
+            "relation": "complements",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          {
+            "emotion": "mystery",
+            "description": "Darkness and secrecy.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.6
+          },
+          {
+            "emotion": "romance",
+            "description": "The love that drives the escape.",
+            "relation": "complements",
+            "basis": "editorial",
+            "confidence": 0.55
+          },
+          {
+            "emotion": "confidence",
+            "description": "Defiance in the final surge.",
+            "relation": "contrasts",
+            "basis": "inferred",
+            "confidence": 0.45
+          }
+        ],
+        "intensity": {
+          "value": 0.8,
+          "description": "Builds from near silence to a crushing peak.",
+          "confidence": 0.7
+        },
+        "contradictions": [
+          {
+            "description": "Tender and intimate, but full of dread.",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          {
+            "description": "Fear that turns into defiance.",
+            "basis": "inferred",
+            "confidence": 0.55
+          }
+        ],
+        "themes": [
+          {
+            "theme": "escape",
+            "description": "Two people slipping away before they are stopped.",
+            "basis": "editorial",
+            "confidence": 0.75
+          },
+          {
+            "theme": "doomed love",
+            "description": "Written for Romeo and Juliet's ending.",
+            "basis": "editorial",
+            "confidence": 0.75
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Spoken to a lover, urging them to leave now, together.",
+          "basis": "editorial",
+          "confidence": 0.65
+        },
+        "progression": {
+          "known": true,
+          "description": "From a whispered, intimate opening to a heavy, distorted climax.",
+          "basis": "editorial",
+          "confidence": 0.75
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Night, cold air, a dark house, then a storm breaking.",
+          "basis": "inferred",
+          "confidence": 0.55
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Sparse and hushed, then thick and distorted.",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          "instrumentation": {
+            "known": true,
+            "description": "Acoustic guitar and voice, choral keyboards, then fuzz bass and drums.",
+            "basis": "editorial",
+            "confidence": 0.65
+          },
+          "vocals": {
+            "known": true,
+            "description": "Close and fragile at first, then raw.",
+            "basis": "editorial",
+            "confidence": 0.65
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a candlelit crypt",
+            "a black-and-white film's final reel"
+          ],
+          "sensory": [
+            "cold night air",
+            "smoke",
+            "dark wood"
+          ],
+          "fragrance": [
+            "incense smoke",
+            "dark resin",
+            "leather"
+          ]
+        },
+        "unknowns": [],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "longing",
+              "weight": 0.7,
+              "basis": "editorial",
+              "confidence": 0.65,
+              "reason": "the urge to escape"
+            },
+            {
+              "dimension": "melancholy",
+              "weight": 0.65,
+              "basis": "editorial",
+              "confidence": 0.65,
+              "reason": "doom"
+            },
+            {
+              "dimension": "mystery",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "darkness and secrecy"
+            },
+            {
+              "dimension": "romance",
+              "weight": 0.5,
+              "basis": "editorial",
+              "confidence": 0.55,
+              "reason": "the lovers"
+            },
+            {
+              "dimension": "confidence",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "defiance"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "escape",
+              "weight": 0.85,
+              "basis": "editorial",
+              "confidence": 0.7,
+              "reason": "running away together"
+            },
+            {
+              "narrative": "secret",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "slipping away unseen"
+            },
+            {
+              "narrative": "farewell",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "a doomed ending"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "smoky",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "darkness, smoke"
+            },
+            {
+              "dimension": "resinous",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "dark and heavy"
+            },
+            {
+              "dimension": "velvety",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "the dark, soft opening"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "night",
+              "weight": 0.8,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "a dark escape"
+            },
+            {
+              "dimension": "wintry",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "cold air"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "brightness",
+              "value": 0.15,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "dark"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.75,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "the climax"
+            },
+            {
+              "dimension": "density",
+              "value": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "heavy"
+            },
+            {
+              "dimension": "temperature",
+              "value": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "cold air, a burning core"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.2,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "dry and bitter"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "resinous",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "incense and dark resin"
+            },
+            {
+              "accord": "leather",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "defiance"
+            },
+            {
+              "accord": "woody",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a dark house"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "playfulness",
+              "severity": 0.7,
+              "reason": "far too light for doom"
+            },
+            {
+              "dimension": "joy",
+              "severity": 0.5,
+              "reason": "the song is not happy"
+            }
+          ],
+          "textures": [],
+          "atmospheres": [
+            {
+              "dimension": "sunlit",
+              "severity": 0.6,
+              "reason": "too bright"
+            },
+            {
+              "dimension": "seaside",
+              "severity": 0.4,
+              "reason": "too carefree"
+            }
+          ],
+          "sensory": [],
+          "accords": [
+            {
+              "accord": "gourmand",
+              "severity": 0.5,
+              "reason": "too sweet"
+            },
+            {
+              "accord": "citrus",
+              "severity": 0.4,
+              "reason": "too sparkling"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mbid": "60bd9d53-01ff-4562-8058-eb44b3940317",
+      "title": "Everything in Its Right Place",
+      "artist": "Radiohead",
+      "artist_mbids": [
+        "a74b1b7f-71a5-4011-9441-d0b5e4122711"
+      ],
+      "version": null,
+      "release": {
+        "title": "Kid A",
+        "mbid": "1c10e255-c03f-4e60-b957-7a86e71faa59",
+        "year": "2000",
+        "type": "Album"
+      },
+      "first_release_year": "2000",
+      "length_ms": 251426,
+      "review_status": "unreviewed",
+      "evidence_status": "documented_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/60bd9d53-01ff-4562-8058-eb44b3940317",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "well_known",
+          "note": "A well documented opening track of Kid A (2000), known for its keyboard chords and electronically manipulated vocals, and for Radiohead's turn away from guitar rock."
+        },
+        "identity": "A cool, hypnotic loop of numbness: everything in order except the person inside it.",
+        "interpretation": "The song feels like standing in a clean, silent room while your own thoughts are cut up and played back to you. It is calm in the way shock is calm: detached, circular and strangely beautiful.",
+        "primary_emotion": {
+          "emotion": "mystery",
+          "description": "A detached, disorienting strangeness.",
+          "basis": "inferred",
+          "confidence": 0.7
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "solitude",
+            "description": "Cut off, even from yourself.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.6
+          },
+          {
+            "emotion": "calm",
+            "description": "An eerie, mechanical stillness.",
+            "relation": "contrasts",
+            "basis": "inferred",
+            "confidence": 0.55
+          },
+          {
+            "emotion": "melancholy",
+            "description": "Numbness with sadness under it.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.5
+          }
+        ],
+        "intensity": {
+          "value": 0.5,
+          "description": "Hypnotic rather than loud.",
+          "confidence": 0.6
+        },
+        "contradictions": [
+          {
+            "description": "Orderly and calm on the surface, unravelling underneath.",
+            "basis": "inferred",
+            "confidence": 0.6
+          }
+        ],
+        "themes": [
+          {
+            "theme": "dissociation",
+            "description": "Feeling detached from your own life.",
+            "basis": "editorial",
+            "confidence": 0.65
+          },
+          {
+            "theme": "reinvention",
+            "description": "A band starting over with a new sound.",
+            "basis": "editorial",
+            "confidence": 0.6
+          }
+        ],
+        "interpersonal": {
+          "known": false,
+          "description": "",
+          "basis": "editorial",
+          "confidence": 0
+        },
+        "progression": {
+          "known": true,
+          "description": "Circles hypnotically, layering fragments rather than building a story.",
+          "basis": "editorial",
+          "confidence": 0.6
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Cold, clean and nocturnal: glass, steel, a city seen through a window.",
+          "basis": "inferred",
+          "confidence": 0.5
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Cool, electronic and looping.",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          "instrumentation": {
+            "known": true,
+            "description": "Keyboard chords with chopped, manipulated vocal fragments.",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          "vocals": {
+            "known": true,
+            "description": "Thom Yorke's voice, processed and cut up into fragments.",
+            "basis": "editorial",
+            "confidence": 0.7
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a minimalist white gallery at night"
+          ],
+          "sensory": [
+            "cold glass",
+            "metal",
+            "fluorescent light"
+          ],
+          "fragrance": [
+            "mineral",
+            "ozonic air",
+            "cool citrus peel"
+          ]
+        },
+        "unknowns": [],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "mystery",
+              "weight": 0.75,
+              "basis": "inferred",
+              "confidence": 0.6,
+              "reason": "detached strangeness"
+            },
+            {
+              "dimension": "solitude",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "cut off"
+            },
+            {
+              "dimension": "calm",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "eerie stillness"
+            },
+            {
+              "dimension": "melancholy",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "numbness"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "reinvention",
+              "weight": 0.45,
+              "basis": "editorial",
+              "confidence": 0.5,
+              "reason": "a new beginning"
+            },
+            {
+              "narrative": "daydream",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "a trance"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "mineral",
+              "weight": 0.7,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "cold glass and metal"
+            },
+            {
+              "dimension": "crisp",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "clean edges"
+            },
+            {
+              "dimension": "airy",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "empty space"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "night",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "nocturnal"
+            },
+            {
+              "dimension": "urban",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "steel and glass"
+            },
+            {
+              "dimension": "wintry",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "cold"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.2,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "cold"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.1,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "dry"
+            },
+            {
+              "dimension": "freshness",
+              "value": 0.6,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "clean"
+            },
+            {
+              "dimension": "brightness",
+              "value": 0.4,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "cool light"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "hypnotic"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "aromatic",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "cool and clean"
+            },
+            {
+              "accord": "citrus",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "cool peel"
+            },
+            {
+              "accord": "woody",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "a dry base"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "comfort",
+              "severity": 0.5,
+              "reason": "too cozy for detachment"
+            },
+            {
+              "dimension": "playfulness",
+              "severity": 0.5,
+              "reason": "too light"
+            }
+          ],
+          "textures": [],
+          "atmospheres": [],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "direction": "high",
+              "severity": 0.5,
+              "reason": "the song is cold"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "gourmand",
+              "severity": 0.6,
+              "reason": "too warm and sweet"
+            },
+            {
+              "accord": "vanilla",
+              "severity": 0.5,
+              "reason": "too warm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mbid": "9433df6b-037b-41f8-9edf-0e8c9ffaf390",
+      "title": "Bags",
+      "artist": "Clairo",
+      "artist_mbids": [
+        "d786f59b-1836-4ddb-8393-ab753edbe984"
+      ],
+      "version": null,
+      "release": {
+        "title": "Immunity",
+        "mbid": "92d4edd2-7540-43e9-8eef-cba124fcf42a",
+        "year": "2019",
+        "type": "Album"
+      },
+      "first_release_year": "2019",
+      "length_ms": 260000,
+      "review_status": "unreviewed",
+      "evidence_status": "documented_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/9433df6b-037b-41f8-9edf-0e8c9ffaf390",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "well_known",
+          "note": "A well documented track from Clairo's debut album Immunity (2019), produced with Rostam Batmanglij, about the nervous uncertainty of a new queer relationship."
+        },
+        "identity": "The held breath of a first queer crush: wanting to reach out and being afraid of what it could cost.",
+        "interpretation": "The song sits in the moment before anything is said, close enough to touch and too nervous to move. It is tender and anxious at once, and the restraint is the point: the feeling is huge, and it is kept very still.",
+        "primary_emotion": {
+          "emotion": "longing",
+          "description": "Wanting something you are not sure you can ask for.",
+          "basis": "editorial",
+          "confidence": 0.75
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "romance",
+            "description": "A new, careful tenderness.",
+            "relation": "complements",
+            "basis": "editorial",
+            "confidence": 0.6
+          },
+          {
+            "emotion": "melancholy",
+            "description": "Fear of losing what you already have.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.4
+          },
+          {
+            "emotion": "solitude",
+            "description": "Alone with an unspoken feeling.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.35
+          }
+        ],
+        "intensity": {
+          "value": 0.5,
+          "description": "Quiet, but charged.",
+          "confidence": 0.6
+        },
+        "contradictions": [
+          {
+            "description": "Tenderness and fear in the same moment.",
+            "basis": "editorial",
+            "confidence": 0.7
+          }
+        ],
+        "themes": [
+          {
+            "theme": "a first queer relationship",
+            "description": "Uncertainty about where a new closeness is going.",
+            "basis": "editorial",
+            "confidence": 0.75
+          },
+          {
+            "theme": "hesitation",
+            "description": "Not wanting to misread the moment.",
+            "basis": "editorial",
+            "confidence": 0.65
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Sung to someone new and close, unsure whether the feeling is shared.",
+          "basis": "editorial",
+          "confidence": 0.7
+        },
+        "progression": {
+          "known": true,
+          "description": "Stays restrained and slowly gathers weight.",
+          "basis": "editorial",
+          "confidence": 0.5
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "A bedroom late at night, lamps low, staying over.",
+          "basis": "inferred",
+          "confidence": 0.5
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Soft and warm, understated soft rock.",
+            "basis": "editorial",
+            "confidence": 0.6
+          },
+          "instrumentation": {
+            "known": false,
+            "description": "",
+            "basis": "editorial",
+            "confidence": 0
+          },
+          "vocals": {
+            "known": true,
+            "description": "Clairo's soft, close, almost murmured voice.",
+            "basis": "editorial",
+            "confidence": 0.65
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a 35 mm photo of an unmade bed"
+          ],
+          "sensory": [
+            "a borrowed sweater",
+            "warm lamplight"
+          ],
+          "fragrance": [
+            "skin musk",
+            "soft cotton",
+            "a hint of tea"
+          ]
+        },
+        "unknowns": [
+          "the full instrumentation"
+        ],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "longing",
+              "weight": 0.8,
+              "basis": "editorial",
+              "confidence": 0.7,
+              "reason": "wanting to reach out"
+            },
+            {
+              "dimension": "romance",
+              "weight": 0.55,
+              "basis": "editorial",
+              "confidence": 0.6,
+              "reason": "careful tenderness"
+            },
+            {
+              "dimension": "melancholy",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "fear of loss"
+            },
+            {
+              "dimension": "solitude",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "an unspoken feeling"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "first-love",
+              "weight": 0.8,
+              "basis": "editorial",
+              "confidence": 0.7,
+              "reason": "a first queer relationship"
+            },
+            {
+              "narrative": "secret",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "the feeling is unspoken"
+            },
+            {
+              "narrative": "coming-of-age",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a formative step"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "powdery",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "softness"
+            },
+            {
+              "dimension": "velvety",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "warm and close"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "domestic",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "a bedroom"
+            },
+            {
+              "dimension": "night",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "late"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.55,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "body warm"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "restrained"
+            },
+            {
+              "dimension": "density",
+              "value": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "soft"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "tender, not sugary"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "musk",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "skin-close"
+            },
+            {
+              "accord": "soft floral",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "tenderness"
+            },
+            {
+              "accord": "tea",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "quiet and comforting"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "confidence",
+              "severity": 0.4,
+              "reason": "the song is unsure"
+            }
+          ],
+          "textures": [],
+          "atmospheres": [
+            {
+              "dimension": "nightlife",
+              "severity": 0.6,
+              "reason": "too loud for a private moment"
+            }
+          ],
+          "sensory": [],
+          "accords": [
+            {
+              "accord": "gourmand",
+              "severity": 0.4,
+              "reason": "too sugary"
+            },
+            {
+              "accord": "oud",
+              "severity": 0.4,
+              "reason": "too heavy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mbid": "5860a83e-3655-41eb-a5af-10abf2f7bb7d",
+      "title": "Sofia",
+      "artist": "Clairo",
+      "artist_mbids": [
+        "d786f59b-1836-4ddb-8393-ab753edbe984"
+      ],
+      "version": null,
+      "release": {
+        "title": "Immunity",
+        "mbid": "ad6e1e59-6b26-4476-a9bd-70dcb13684de",
+        "year": "2019",
+        "type": "Album"
+      },
+      "first_release_year": "2019",
+      "length_ms": 188000,
+      "review_status": "unreviewed",
+      "evidence_status": "documented_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/5860a83e-3655-41eb-a5af-10abf2f7bb7d",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "well_known",
+          "note": "A well documented, upbeat track from Immunity (2019) about a crush on a girl, one of Clairo's brightest and fastest songs."
+        },
+        "identity": "A bright, breathless crush you cannot stop talking about, running on nerve and adrenaline.",
+        "interpretation": "Where most of the album whispers, this one runs. It is the giddy, slightly reckless rush of liking someone so much it spills over, with youth and courage pushing past the nerves.",
+        "primary_emotion": {
+          "emotion": "joy",
+          "description": "Giddy excitement.",
+          "basis": "editorial",
+          "confidence": 0.65
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "romance",
+            "description": "A crush, bright and direct.",
+            "relation": "complements",
+            "basis": "editorial",
+            "confidence": 0.65
+          },
+          {
+            "emotion": "playfulness",
+            "description": "Reckless, youthful energy.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.55
+          },
+          {
+            "emotion": "longing",
+            "description": "Wanting the person to notice.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.5
+          },
+          {
+            "emotion": "confidence",
+            "description": "Nerve winning over fear.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.4
+          }
+        ],
+        "intensity": {
+          "value": 0.7,
+          "description": "Fast and full of energy.",
+          "confidence": 0.6
+        },
+        "contradictions": [],
+        "themes": [
+          {
+            "theme": "a queer crush",
+            "description": "Openly wanting a girl's attention.",
+            "basis": "editorial",
+            "confidence": 0.7
+          },
+          {
+            "theme": "youth",
+            "description": "Teenage nerve and impatience.",
+            "basis": "inferred",
+            "confidence": 0.6
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Addressed to the crush herself, or about her.",
+          "basis": "editorial",
+          "confidence": 0.65
+        },
+        "progression": {
+          "known": true,
+          "description": "Runs at full tilt from start to end.",
+          "basis": "editorial",
+          "confidence": 0.55
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Afternoon sun, a car with the windows down, a suburban street.",
+          "basis": "inferred",
+          "confidence": 0.45
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Bright, driving and fuzzy.",
+            "basis": "editorial",
+            "confidence": 0.6
+          },
+          "instrumentation": {
+            "known": true,
+            "description": "Driving drums and fuzzy guitars.",
+            "basis": "editorial",
+            "confidence": 0.55
+          },
+          "vocals": {
+            "known": true,
+            "description": "Clairo's voice, brighter and more urgent than usual.",
+            "basis": "editorial",
+            "confidence": 0.55
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a sun-flared skate video"
+          ],
+          "sensory": [
+            "warm wind",
+            "cold soda",
+            "cut grass"
+          ],
+          "fragrance": [
+            "sparkling citrus",
+            "juicy fruit",
+            "green leaves"
+          ]
+        },
+        "unknowns": [],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "joy",
+              "weight": 0.65,
+              "basis": "editorial",
+              "confidence": 0.6,
+              "reason": "giddy excitement"
+            },
+            {
+              "dimension": "romance",
+              "weight": 0.55,
+              "basis": "editorial",
+              "confidence": 0.6,
+              "reason": "a crush"
+            },
+            {
+              "dimension": "playfulness",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "youthful energy"
+            },
+            {
+              "dimension": "longing",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "wanting her to notice"
+            },
+            {
+              "dimension": "confidence",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "nerve"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "first-love",
+              "weight": 0.65,
+              "basis": "editorial",
+              "confidence": 0.6,
+              "reason": "a crush"
+            },
+            {
+              "narrative": "coming-of-age",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "youth"
+            },
+            {
+              "narrative": "adventure",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "reckless energy"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "crisp",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "bright and fast"
+            },
+            {
+              "dimension": "green",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "summer outdoors"
+            },
+            {
+              "dimension": "airy",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "wind"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "sunlit",
+              "weight": 0.65,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "afternoon sun"
+            },
+            {
+              "dimension": "urban",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "suburban streets"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "brightness",
+              "value": 0.8,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "bright"
+            },
+            {
+              "dimension": "freshness",
+              "value": 0.7,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "fresh"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.65,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "energetic"
+            },
+            {
+              "dimension": "density",
+              "value": 0.25,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "light"
+            },
+            {
+              "dimension": "temperature",
+              "value": 0.55,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "warm air"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "citrus",
+              "weight": 0.6,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "sparkling"
+            },
+            {
+              "accord": "fruity",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "juicy"
+            },
+            {
+              "accord": "green",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "summer leaves"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "melancholy",
+              "severity": 0.5,
+              "reason": "too sad for a giddy crush"
+            },
+            {
+              "dimension": "solitude",
+              "severity": 0.4,
+              "reason": "too lonely"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "resinous",
+              "severity": 0.5,
+              "reason": "too heavy and dark"
+            }
+          ],
+          "atmospheres": [],
+          "sensory": [
+            {
+              "dimension": "density",
+              "direction": "high",
+              "severity": 0.5,
+              "reason": "the song is light and fast"
+            },
+            {
+              "dimension": "brightness",
+              "direction": "low",
+              "severity": 0.5,
+              "reason": "the song is bright"
+            }
+          ],
+          "accords": []
+        }
+      }
+    },
+    {
+      "mbid": "4b4e3304-8655-4e2e-a91c-192a0f486134",
+      "title": "Sexy to Someone",
+      "artist": "Clairo",
+      "artist_mbids": [
+        "d786f59b-1836-4ddb-8393-ab753edbe984"
+      ],
+      "version": null,
+      "release": {
+        "title": "Charm",
+        "mbid": "2b1c343f-beee-49b4-8bad-f3ad5f52e0aa",
+        "year": "2024",
+        "type": "Album"
+      },
+      "first_release_year": "2024",
+      "length_ms": 208000,
+      "review_status": "unreviewed",
+      "evidence_status": "documented_editorial",
+      "sources": [
+        {
+          "type": "musicbrainz",
+          "what": "recording metadata (CC0)",
+          "url": "https://musicbrainz.org/recording/4b4e3304-8655-4e2e-a91c-192a0f486134",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "type": "interpretation",
+          "what": "draft editorial reading written in a Claude Code session from general knowledge; no audio and no lyrics were used",
+          "by": "Claude (claude-opus-5-5)"
+        }
+      ],
+      "schema_version": 1,
+      "interpretation_version": "song-reading/1",
+      "created": "2026-12-16",
+      "last_reviewed": null,
+      "reviewed_by": null,
+      "reading": {
+        "status": "interpreted",
+        "status_reason": "A widely known recording with enough documented context for a reading.",
+        "knowledge": {
+          "level": "well_known",
+          "note": "A well documented lead single from Clairo's album Charm (2024), produced with Leon Michels, known for its warm, vintage soul feel and its wish to feel desirable."
+        },
+        "identity": "A warm, wry wish to feel wanted again, delivered with a loose, vintage swagger.",
+        "interpretation": "It is honest about something people rarely say out loud: wanting to be desired, not forever, just enough. The song wears that longing lightly, with humor and a relaxed, late-afternoon groove.",
+        "primary_emotion": {
+          "emotion": "longing",
+          "description": "Wanting to feel desired.",
+          "basis": "editorial",
+          "confidence": 0.65
+        },
+        "secondary_emotions": [
+          {
+            "emotion": "sensuality",
+            "description": "Warm, unhurried desire.",
+            "relation": "complements",
+            "basis": "editorial",
+            "confidence": 0.6
+          },
+          {
+            "emotion": "playfulness",
+            "description": "Wry humor about wanting.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.55
+          },
+          {
+            "emotion": "confidence",
+            "description": "Owning the wish rather than hiding it.",
+            "relation": "complements",
+            "basis": "inferred",
+            "confidence": 0.45
+          }
+        ],
+        "intensity": {
+          "value": 0.45,
+          "description": "Relaxed, not urgent.",
+          "confidence": 0.55
+        },
+        "contradictions": [
+          {
+            "description": "Vulnerable wish, delivered with a shrug and a grin.",
+            "basis": "inferred",
+            "confidence": 0.55
+          }
+        ],
+        "themes": [
+          {
+            "theme": "wanting to be wanted",
+            "description": "Desire to feel attractive to someone.",
+            "basis": "editorial",
+            "confidence": 0.75
+          },
+          {
+            "theme": "self-possession",
+            "description": "Asking for it with humor and ease.",
+            "basis": "inferred",
+            "confidence": 0.5
+          }
+        ],
+        "interpersonal": {
+          "known": true,
+          "description": "Not one person yet: someone, anyone, who might want her.",
+          "basis": "editorial",
+          "confidence": 0.55
+        },
+        "progression": {
+          "known": false,
+          "description": "",
+          "basis": "editorial",
+          "confidence": 0
+        },
+        "atmosphere": {
+          "known": true,
+          "description": "Late afternoon gold, a warm room, a record playing.",
+          "basis": "inferred",
+          "confidence": 0.5
+        },
+        "sonic": {
+          "texture": {
+            "known": true,
+            "description": "Warm, analog and 1970s soul-tinged.",
+            "basis": "editorial",
+            "confidence": 0.65
+          },
+          "instrumentation": {
+            "known": true,
+            "description": "A loose rhythm section with warm keyboards.",
+            "basis": "editorial",
+            "confidence": 0.5
+          },
+          "vocals": {
+            "known": true,
+            "description": "Relaxed, conversational and close.",
+            "basis": "editorial",
+            "confidence": 0.55
+          }
+        },
+        "associations": {
+          "artistic": [
+            "a faded 1970s soul LP cover"
+          ],
+          "sensory": [
+            "warm wood",
+            "sun on skin",
+            "an old armchair"
+          ],
+          "fragrance": [
+            "amber",
+            "warm spice",
+            "worn leather"
+          ]
+        },
+        "unknowns": [],
+        "target": {
+          "emotions": [
+            {
+              "dimension": "longing",
+              "weight": 0.6,
+              "basis": "editorial",
+              "confidence": 0.6,
+              "reason": "wanting to be wanted"
+            },
+            {
+              "dimension": "sensuality",
+              "weight": 0.6,
+              "basis": "editorial",
+              "confidence": 0.55,
+              "reason": "warm desire"
+            },
+            {
+              "dimension": "playfulness",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "wry humor"
+            },
+            {
+              "dimension": "confidence",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "owning it"
+            }
+          ],
+          "narratives": [
+            {
+              "narrative": "seduction",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "wanting to attract"
+            },
+            {
+              "narrative": "reinvention",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "feeling yourself again"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "velvety",
+              "weight": 0.5,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "warm and smooth"
+            },
+            {
+              "dimension": "creamy",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "soft warmth"
+            },
+            {
+              "dimension": "earthy",
+              "weight": 0.3,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "analog grain"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "sunlit",
+              "weight": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "golden afternoon"
+            },
+            {
+              "dimension": "domestic",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a warm room"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "value": 0.7,
+              "basis": "inferred",
+              "confidence": 0.55,
+              "reason": "warm"
+            },
+            {
+              "dimension": "sweetness",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "a little sweet"
+            },
+            {
+              "dimension": "density",
+              "value": 0.5,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "full"
+            },
+            {
+              "dimension": "intensity",
+              "value": 0.45,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "relaxed"
+            }
+          ],
+          "accords": [
+            {
+              "accord": "amber",
+              "weight": 0.55,
+              "basis": "inferred",
+              "confidence": 0.5,
+              "reason": "golden warmth"
+            },
+            {
+              "accord": "spicy",
+              "weight": 0.4,
+              "basis": "inferred",
+              "confidence": 0.45,
+              "reason": "warm spice"
+            },
+            {
+              "accord": "leather",
+              "weight": 0.35,
+              "basis": "inferred",
+              "confidence": 0.4,
+              "reason": "vintage swagger"
+            }
+          ]
+        },
+        "avoid": {
+          "emotions": [
+            {
+              "dimension": "solitude",
+              "severity": 0.4,
+              "reason": "the song reaches outward"
+            }
+          ],
+          "textures": [
+            {
+              "dimension": "mineral",
+              "severity": 0.45,
+              "reason": "too cold and stony"
+            }
+          ],
+          "atmospheres": [
+            {
+              "dimension": "wintry",
+              "severity": 0.5,
+              "reason": "too cold"
+            }
+          ],
+          "sensory": [
+            {
+              "dimension": "temperature",
+              "direction": "low",
+              "severity": 0.5,
+              "reason": "the song is warm"
+            }
+          ],
+          "accords": []
+        }
+      }
+    }
+  ]
+}

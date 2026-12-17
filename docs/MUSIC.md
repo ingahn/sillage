@@ -1,0 +1,92 @@
+# Music match
+
+A visitor searches for a song, picks the exact recording, and Sillage suggests three perfumes that song would wear. The feature is three independent parts:
+
+| Part | What it does | Where |
+| --- | --- | --- |
+| A. Discovery | Finds and identifies recordings through MusicBrainz | `server/music/musicbrainz.js`, `server/music/recordings.js` |
+| B. Interpretation | Sillage's own reading of the song: curated profiles first, then Claude | `data/song-profiles.json`, `js/song-library.js`, `server/music/interpret.js`, `js/song-interpretation-schema.js` |
+| C. Listening | Links out to Spotify, Apple Music, YouTube Music and others | `js/music-links.js` |
+
+Recommendations never depend on part C. A visitor can find a scent without opening any link.
+
+## Rules that must not change
+
+- **No audio.** Sillage never hosts, streams, downloads, caches, proxies, fingerprints or analyzes third-party audio. This includes Apple and iTunes previews. Do not bring back `itunes.apple.com`, `previewUrl`, `AudioContext`, `decodeAudioData`, `<audio>` or `new Audio(`. The old audio code is kept in `archive/audio-analysis/` for a future source that explicitly allows analysis, and production code must never import it.
+- **No lyrics.** Never scrape Genius, AZLyrics, Musixmatch or any lyrics site, never store lyrics, and never send full lyrics to an AI. Licensed lyrics are a possible future option that needs Nadia's approval and a purchase decision.
+- **No cover art.** Cover Art Archive images stay copyrighted by their owners, so the site draws its own artwork from the brand palette.
+- `tests/music.test.mjs` fails the build if any of these patterns appear in `js/`, `server/` or `index.html`.
+
+## A. Discovery (MusicBrainz)
+
+Requests go through the Worker (or the Vite dev server), never straight from the browser, so one place handles identification, rate limits and caching.
+
+- **Identification.** Every request carries `User-Agent: Sillage/1.0 ( https://ingahn.github.io/sillage/ )`. Override it with the `MUSICBRAINZ_USER_AGENT` variable.
+- **Rate limit.** A single queue spaces requests 1.1 s apart (MusicBrainz allows 1 per second per IP). A 503 or 429 is retried twice, honoring `Retry-After` up to 3 s. Timeouts are 8 s.
+- **Caching.** Search results are cached for 1 hour and recording lookups for 24 hours, in memory and in the Worker's Cache API. Only CC0 core data is requested: recordings, releases, ISRCs and URL relationships. Tags, genres and ratings (CC BY-NC-SA) are not requested.
+- **Search.** `GET /api/music/search?q=` (2 to 120 characters, 40 per 10 minutes per visitor). The query is cleaned (Unicode, quotes, dashes) and split on "by" or " - " into title and artist. The first query asks for official releases only, and widens if fewer than 5 recordings come back.
+- **Ranking.** MusicBrainz's score, how many releases carry the recording, official status, the original (not a live or remix version) and the earliest year. Exact duplicates (same title, artist and version, lengths within 4 s) are folded into one row.
+- **Versions.** Live, remix, DJ mix, acoustic, demo, instrumental, edit, remaster, cover and video recordings are labeled, so visitors can tell them apart. Same-title songs by different artists stay separate. The recording MBID is the stable song id everywhere.
+- **Recording.** `GET /api/music/recording/<mbid>` returns the details, ISRCs and listening links.
+- **Failures.** If MusicBrainz is down or slow, search falls back to Sillage's song library with a notice, and an empty result says so plainly. The browser cancels a search when a new one starts and caches results for the session.
+- `node scripts/find-recording.mjs "No Surprises by Radiohead"` or `--mbid <id>` looks a recording up from the command line.
+
+## B. Interpretation
+
+`POST /api/music/interpret {mbid, context?}` (8 per 10 minutes per visitor). The song's reading comes from the first source that has one:
+
+1. a **reviewed** profile in `data/song-profiles.json`
+2. an **unreviewed** library profile, shown with "not yet reviewed by a person"
+3. a **cached** Claude reading (30 days; 1 day for "not enough known")
+4. a **new Claude reading** (`claude-opus-5-5`, structured output, the same client and error handling as Describe a memory), within the daily budget `SONG_DAILY_MAX` (default 300)
+5. the visitor's own words only, if they gave any
+6. an honest **"we can't read this song"** state
+
+There is no genre fallback. A song Sillage doesn't know is never given a generic "indie" or "pop" profile.
+
+**What Claude is told** (`server/music/prompt.js`). It gets only MusicBrainz facts (title, artist, release, year, version, length), wrapped as data. It must not claim to have listened, quote lyrics, or invent instrumentation. Every claim carries a basis (`metadata`, `editorial` or `inferred`) and a confidence, anything unknown stays unknown, and an unfamiliar song returns `insufficient_knowledge`.
+
+**What the server enforces** (`js/song-interpretation-schema.js`). Confidence is capped by how well Claude knows the song (an unfamiliar song can't make editorial or inferred claims at all). Claims marked unknown are emptied. Quotations over five words are removed. A reading with no usable target is refused.
+
+**Personal association.** The optional "What does this song mean to you?" box (up to 400 characters) is read like a memory, by the same Claude reader. It is never cached, stored or logged, and it never changes the song's own profile. It only adds a second layer to the match.
+
+## Lenses
+
+| Lens | Leads with |
+| --- | --- |
+| Overall feeling | Feeling, meaning and atmosphere in balance |
+| Meaning and narrative | What the song is about |
+| Sound and atmosphere | Texture and the world the song builds |
+| Personal association | What the song means to the visitor |
+
+A lens that has nothing to lead with (no association, sound not documented, no known story) says so and falls back to Overall feeling.
+
+## Matching
+
+`js/song-match.js` turns the readings into one engine target (`fromClaudeSongReading` in `js/engine/target.js`) and runs the shared engine in `js/engine/`. The song layer counts 1 and the personal layer 0.6, or 0.5 and 1 under the Personal association lens. Unknown sound is left out rather than scored as zero, so a song isn't penalized for it. Explanations name the song and the perfume's real notes. Picks 2 and 3 follow the readings the lens puts next.
+
+## C. Listening links
+
+`js/music-links.js`.
+
+- **Track pages** come from the recording's MusicBrainz streaming relationships and point at that exact recording.
+- **Search links** are built from title and artist and are labeled "Search", with a note that a service may show another version or not carry the song. Track ids are never guessed.
+- Only HTTPS links to approved domains are allowed: Spotify, Apple Music, YouTube, YouTube Music, Bandcamp, SoundCloud, Deezer and TIDAL. Links open in a new tab with `rel="noopener noreferrer"`.
+- No player, no autoplay and no play buttons. Service names are plain text, not logos.
+
+## Song library
+
+`data/song-profiles.json` holds curated readings, keyed by recording MBID, with title, artist, version, release, year, length, review status, sources, schema and interpretation versions, created and reviewed dates, and the reading. No audio and no lyrics.
+
+- `review_status` is `unreviewed` or `reviewed`. A reviewed profile must name `reviewed_by` and `last_reviewed`. Nothing promotes a profile to reviewed automatically: a person edits the file.
+- The 9 regression songs (The Marías, Radiohead, Clairo) are drafted and unreviewed. They need Nadia's review.
+
+## Running it
+
+- Locally, `npm run dev` serves `/api/music/*`. Search and library songs work without a key. New Claude readings need `ANTHROPIC_API_KEY` (billed).
+- Online, the routes run in the same Cloudflare Worker as the memory API (`server/worker.js`). Build the site with `VITE_MUSIC_API_URL` set to the Worker's `/api/music` address (repository variable `MUSIC_API_URL`).
+- Logs record status, timing and whether context was given, never the text.
+
+## Tests
+
+`tests/music.test.mjs`: link safety and encoding, query parsing, ranking and versions, the MusicBrainz client's spacing and retries, the endpoint's fallbacks, interpretation order and budget, unfamiliar songs, privacy of the association, the schema's caps and quote removal, the library, relevance and contrast for the 9 regression songs, explanations, determinism, and the banned-pattern guard. `archive/audio-analysis/tests/` keeps the archived audio code's tests.

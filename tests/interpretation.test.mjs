@@ -4,7 +4,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { analyzeMemory } from "../js/analyze-memory.js";
-import { analyzeSong } from "../js/analyze-song.js";
+import { lensFor, matchSong } from "../js/song-match.js";
+import { buildCatalog } from "../js/engine/index.js";
 import { createAppEngine, APP_GROUPS } from "../js/engine/app-adapter.js";
 import { composeResult } from "../js/compose-result.js";
 import { LENSES, tuningFrom, TUNING } from "../js/interpretation.js";
@@ -31,7 +32,8 @@ test("lenses are configuration: every lens id is unique and overall changes noth
     assert.equal(ids[0], "overall");
     assert.deepEqual(LENSES[kind][0].weights, {});
     // Lenses only reweight groups the engine knows; none names a perfume
-    LENSES[kind].forEach(l => Object.keys(l.weights).forEach(k => assert.ok(APP_GROUPS.includes(k), `${l.id}: ${k}`)));
+    // (song lenses may also weight the story, which a song reading carries)
+    LENSES[kind].forEach(l => Object.keys(l.weights).forEach(k => assert.ok(APP_GROUPS.includes(k) || (kind === "song" && k === "narrative"), `${l.id}: ${k}`)));
   }
   const a = await read(MEMORIES[0]);
   assert.deepEqual(eng.recommend("memory", a).picks.map(p => p.id), eng.recommend("memory", a, { lens: "overall" }).picks.map(p => p.id));
@@ -52,12 +54,21 @@ test("a lens shifts the weights toward what it reads for", { timeout: 120000 }, 
   assert.ok(changed >= 3, `lenses should matter (${changed} changed)`);
 });
 
-test("a song lens that has nothing to lead with says so and falls back", { timeout: 120000 }, async () => {
-  const a = await analyzeSong({ title: "Track 7", artist: "X", genre: "Electronic" }, null, anchors);
-  const r = eng.recommend("song", a, { lens: "sonic" });
-  assert.equal(r.lensLimited, true);
-  assert.ok(!r.picks.some(p => p.role === "sonic"), "no sound pick without a preview");
-  assert.match(composeResult("song", a, r).interpretation, /no preview/i);
+test("a song lens that has nothing to lead with says so and falls back", () => {
+  const lib = J("song-profiles.json").profiles;
+  const reading = structuredClone(lib.find(p => p.title === "Hush").reading);
+  // The sound of this recording isn't documented: the sound lens can't lead
+  for (const k of ["texture", "instrumentation", "vocals"]) reading.sonic[k] = { known: false, description: "", basis: "inferred", confidence: 0 };
+  const sonic = lensFor("sonic", { song: reading, personal: null });
+  assert.equal(sonic.lens.id, "overall");
+  assert.match(sonic.limited, /won't invent/);
+  // No association yet: the personal lens can't lead
+  assert.match(lensFor("personal", { song: reading, personal: null }).limited, /what the song means to you/);
+  const cat = buildCatalog(J("fragrances.json"), J("vocabulary.v1.json"), { perfumes });
+  const r = matchSong(cat, { song: reading }, { lens: "sonic" });
+  assert.equal(r.lens, "sonic");
+  assert.equal(r.appliedLens, "overall");
+  assert.deepEqual(r.picks.map(p => p.id), matchSong(cat, { song: reading }).picks.map(p => p.id), "falls back to the balanced reading");
 });
 
 test("the result: a unique title, three distinct picks, facts only from the database, no em dashes", { timeout: 120000 }, async () => {

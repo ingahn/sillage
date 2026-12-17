@@ -12,10 +12,13 @@ export const SCORE_GROUPS = {
   olfactory: "olfactory",
 };
 
-// Base group weights per input kind. Songs carry sensory information (tempo,
-// brightness, density); memories carry places and stories.
+// Base group weights per input kind. A song is read from its interpretation (no audio is
+// measured, see docs/MUSIC.md), so its narrative counts and its sensory scales are
+// interpretive, not measurements; memories carry places and stories. Groups an input
+// does not know hand their weight to the rest, so a song with no reliable sound
+// information is never marked down for it.
 export const GROUP_WEIGHTS = {
-  song: { emotional: .30, sensory: .22, textural: .12, atmospheric: .14, narrative: .04, olfactory: .08, semantic: .10 },
+  song: { emotional: .30, sensory: .12, textural: .12, atmospheric: .16, narrative: .14, olfactory: .10, semantic: .06 },
   memory: { emotional: .28, sensory: .10, textural: .10, atmospheric: .16, narrative: .14, olfactory: .10, semantic: .12 },
 };
 

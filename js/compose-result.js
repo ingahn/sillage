@@ -36,7 +36,7 @@ const TEXTURE_TAG = { watery: "watery", mineral: "mineral", powdery: "powdery", 
 const ATMOSPHERE_TAG = { urban: "city air", nature: "open air", seaside: "salt air", domestic: "indoors", garden: "garden", sunlit: "sunlit", rainy: "rain", night: "after dark", nightlife: "a night out", wintry: "winter air" };
 
 // An interpretive palette: colors we associate with each reading
-const COLORS = {
+export const COLORS = {
   joy: ["Marigold", "#F2C14E"], melancholy: ["Slate blue", "#5B6C8F"], nostalgia: ["Faded sepia", "#C9A27E"], romance: ["Rose", "#E07A8B"],
   sensuality: ["Garnet", "#8E2F45"], calm: ["Sage mist", "#9BB8B0"], confidence: ["Oxblood", "#6B1E33"], mystery: ["Plum dusk", "#3B2E4A"],
   playfulness: ["Bubblegum", "#F4A6C1"], longing: ["Dusk violet", "#8C7AA8"], comfort: ["Oat", "#D9BC9C"], solitude: ["Pewter", "#7D8A96"],

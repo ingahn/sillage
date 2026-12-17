@@ -15,7 +15,7 @@ import { nullSemantic, normalizeScores } from "./semantic.js";
 import { validateTarget, summarizeTarget } from "./target.js";
 import { buildRerankRequest, validateRerank, combineScores } from "./rerank.js";
 
-export { fromAnalysis, fromSongAnalysis, fromMemoryAnalysis, fromClaudeMemoryAnalysis, validateTarget, summarizeTarget } from "./target.js";
+export { fromAnalysis, fromSongAnalysis, fromMemoryAnalysis, fromClaudeMemoryAnalysis, fromClaudeSongReading, SONG_LAYER_WEIGHTS, validateTarget, summarizeTarget } from "./target.js";
 export { precomputedSemantic, nullSemantic } from "./semantic.js";
 export { httpReranker } from "./rerank.js";
 

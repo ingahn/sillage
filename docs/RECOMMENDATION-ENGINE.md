@@ -4,7 +4,7 @@
 
 ## Pipeline
 
-1. **Target profile** (`target.js`). The analyzers' output is mapped into the fragrance vocabulary. Values run from 0 to 1. 0 means evaluated and absent; null means unknown. Unmeasured sensory scales stay null, and a song has no narrative. `validateTarget` rejects unknown groups, unknown attributes and out-of-range values.
+1. **Target profile** (`target.js`). The analyzers' output is mapped into the fragrance vocabulary. Values run from 0 to 1. 0 means evaluated and absent; null means unknown. Unmeasured sensory scales stay null. `validateTarget` rejects unknown groups, unknown attributes and out-of-range values.
 2. **Attribute similarity** (`similarity.js`). There is a separate score for emotional, atmospheric, sensory (the `dimensions` spectrum), textural, narrative and olfactory.
    - Intensity groups use weighted Ruzicka similarity (sum of min over sum of max). Identical profiles score 1; disjoint profiles score 0.
    - Spectrum groups use closeness on each scale, weighted by how far the input is from neutral.
@@ -30,7 +30,8 @@
 
 ## Where it runs
 
-- **Music match** uses it through `js/engine/app-adapter.js`. The adapter keeps the existing lens picker, result text (`js/compose-result.js`), explanations and on-device log working.
+- **Music match** uses it through `js/song-match.js`. `fromClaudeSongReading` (`target.js`) turns the song's reading (from the song library or Claude) into a target. Each item is weighted by its basis: metadata claims count fully, editorial ones 0.9 and inferred ones 0.75. Items under 0.2 confidence are ignored. A visitor's personal association is a second layer, weighted 0.6 against the song's 1 (0.5 against 1 under the Personal association lens), and never changes the song's own profile. Sound the reading marks unknown is left out, so a song is never penalized for it. There is no genre profile and no audio. See `docs/MUSIC.md`.
+- **Describe a memory's on-device fallback** uses it through `js/engine/app-adapter.js`, which keeps the result text (`js/compose-result.js`), explanations and on-device log working.
 - **Describe a memory** uses it through `js/memory-match.js` after Claude reads the memory. `fromClaudeMemoryAnalysis` (`target.js`) turns the Claude reading into a target. Listed items keep their weight and confidence, inferred items count 0.8 as much, and items under 0.2 confidence are ignored. The reading's `avoid` lists become penalties for that input only. Pick 2 follows the feeling and pick 3 the setting (atmospheric, sensory and textural).
 - In both features, named smells (weight 0.8 and up) double the olfactory weight.
 

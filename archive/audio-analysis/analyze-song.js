@@ -5,9 +5,9 @@
 //   the release year, and the genre (which may count for at most 3% of a match).
 // What it cannot know, and says so: lyrics, lyrical themes, story or meaning beyond the
 // title, and anything outside the preview. It never fills those in.
-import { EMOTIONS, TEXTURES, ATMOSPHERES, zeros, clamp, round, top } from "./scent-scales.js";
-import { embed } from "./embedder.js";
-import { semanticScores, readNarrative } from "./narrative-reader.js";
+import { EMOTIONS, TEXTURES, ATMOSPHERES, zeros, clamp, round, top } from "../../js/scent-scales.js";
+import { embed } from "../../js/embedder.js";
+import { semanticScores, readNarrative } from "../../js/narrative-reader.js";
 
 const lerp = (x, lo, hi) => clamp((x - lo) / (hi - lo));
 

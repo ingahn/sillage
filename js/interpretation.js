@@ -37,33 +37,35 @@ export const LENSES = {
       reading: "Read as a work of art, the memory is taken as a whole story and translated more freely, so the matches can be less literal.",
     },
   ],
+  // Songs are read from Sillage's interpretation of the recording (server/music/), never
+  // from audio or lyrics. js/song-match.js decides when a lens can't lead (no association,
+  // no documented sound, no known story) and falls back to overall with the reason.
   song: [
     {
-      id: "overall", label: "Overall experience", hint: "Sound, mood and title, in balance",
+      id: "overall", label: "Overall feeling", hint: "Feeling, meaning and atmosphere, in balance",
       weights: {}, secondary: ["emotional", "atmospheric"],
       reading: "",
     },
     {
-      id: "lyrical", label: "Lyrical meaning", hint: "What the words point to",
-      weights: { semantic: 3.2, notes: 1.6, emotions: 1, sensory: .55, textures: .6, atmospheres: .7 },
-      secondary: ["emotional", "sonic"],
-      reading: "Read for its lyrical meaning. Sillage has no licensed lyrics, so this leans on what the title says and never guesses the words.",
-      needs: "semantic",
-      limited: "This title doesn't carry enough meaning on its own to lead, so the reading falls back to the sound and mood.",
-    },
-    {
-      id: "sonic", label: "Sonic atmosphere", hint: "The sound itself: tempo, warmth, texture",
-      weights: { sensory: 1.7, textures: 1.7, atmospheres: 1.35, emotions: .65, semantic: .3, notes: .8 },
+      id: "narrative", label: "Meaning and narrative", hint: "What the song is about",
+      weights: { narrative: 2.2, emotions: 1.2, atmospheres: .7, textures: .7, sensory: .6, notes: .8 },
       secondary: ["emotional", "semantic"],
-      reading: "Read for its sonic atmosphere, the measured sound leads: how warm or bright it is, how dense, how it moves.",
-      needs: "sensory",
-      limited: "There's no preview to measure, so the sound can't lead. The reading leans on the title instead.",
+      reading: "Read for its meaning and story. Sillage uses no lyrics, so this is our own interpretation of what the song is about, in our words.",
+      limited: "We don't know enough about this song's story to lead with it, so the reading stays balanced.",
     },
     {
-      id: "emotional", label: "Emotional experience", hint: "How it makes you feel",
-      weights: { emotions: 1.8, semantic: 1.1, sensory: .85, textures: .7, atmospheres: .6, notes: .9 },
-      secondary: ["sonic", "semantic"],
-      reading: "Read for its emotional experience, the mood of the track leads and its production stays in the background.",
+      id: "sonic", label: "Sound and atmosphere", hint: "Its texture and the world it builds",
+      weights: { atmospheres: 1.8, textures: 1.7, sensory: 1.4, emotions: .7, narrative: .5, notes: 1 },
+      secondary: ["atmospheric", "emotional"],
+      reading: "Read for its sound and atmosphere as they are documented, not measured: Sillage never listens to or analyzes the audio.",
+      limited: "We haven't heard this recording and its sound isn't reliably documented, so we won't invent it. The reading stays balanced.",
+    },
+    {
+      id: "personal", label: "Personal association", hint: "What it means to you",
+      weights: { emotions: 1.2, atmospheres: 1.2 },
+      secondary: ["emotional", "atmospheric"],
+      reading: "Read through your own association: what the song means to you leads, and the song's own reading stays in the background.",
+      limited: "Add what the song means to you to read it this way. Until then the reading stays balanced.",
     },
   ],
 };

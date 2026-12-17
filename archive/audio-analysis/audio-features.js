@@ -155,11 +155,14 @@ export function extractFeatures(samples, sr) {
   };
 }
 
-// Downloads and decodes a preview, then measures it (browser only)
-export async function measurePreview(url) {
-  const buf = await fetch(url).then(r => { if (!r.ok) throw new Error(`Preview failed (${r.status})`); return r.arrayBuffer(); });
+// Retired Dec 16 2026 (Phase E): this used to download Apple/iTunes 30 second previews and
+// measure them. Restricted third-party audio must never be fetched, cached, proxied or
+// analyzed. This takes only audio bytes you are explicitly authorized to analyze (for
+// example a licensed catalog or the visitor's own upload), and never fetches anything.
+export async function measureAuthorizedAudio(arrayBuffer, { authorized = false } = {}) {
+  if (!authorized) throw new Error("measureAuthorizedAudio needs { authorized: true } and audio you have the right to analyze.");
   const sr = 22050;
   const ctx = new OfflineAudioContext(1, sr * 31, sr);
-  const audio = await ctx.decodeAudioData(buf);
+  const audio = await ctx.decodeAudioData(arrayBuffer);
   return extractFeatures(audio.getChannelData(0), sr);
 }

@@ -23,7 +23,8 @@ A signature-scent finder website. Visitors take a short quiz about the moods, no
 - Hosted free on GitHub Pages: `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
 - Static files referenced by path (logos, photos) live in `public/assets/`.
 - Perfume data lives in `data/perfumes.json`. After changing it, `js/profiles.js` or `js/scent-scales.js`, run `npm run profiles` to rebuild the scent profiles and embeddings, then `npm test`.
-- Describe a memory and Music match run fully in the browser with a small embedding model (Nadia's choice, Dec 16 2026): no server, no API key. See README for the pipeline.
+- Describe a memory and Music match read their input with Claude through one Cloudflare Worker (`server/worker.js`); the key stays server-side. Describe a memory falls back to the on-device reader. Music match uses MusicBrainz for search, `data/song-profiles.json` and Claude for interpretation, and outbound links for listening. See `docs/MUSIC.md` and README.
+- Never reintroduce audio processing (no previews, `AudioContext` or `<audio>`), lyrics scraping or Cover Art Archive images. The old audio code lives in `archive/audio-analysis/` and must not be imported. Song profiles are never marked reviewed except by a person.
 - Mobile-friendly and accessible.
 
 ## Writing style

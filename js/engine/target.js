@@ -208,6 +208,102 @@ export function fromClaudeMemoryAnalysis(vocab, a) {
 }
 const clamp01 = x => Math.max(0, Math.min(1, Number(x) || 0));
 
+// Claude song reading (js/song-interpretation-schema.js), optionally with the visitor's own
+// association (a Claude memory reading of their words), -> one target profile.
+// Two layers, never merged at the source: the song's canonical reading stays as it is,
+// and the association only adds to this one match. Each layer is a weight on its items'
+// confidence. By default the association supplements the song (0.6); under the
+// "personal" lens it leads and the song recedes (0.5). Within a layer the same rules as a
+// memory apply: items under MIN_ITEM_CONFIDENCE are ignored, no single item may carry more
+// than max(25%, 1.5 / n) of its group, interpretations count less than documented facts,
+// and anything not listed stays unknown. Where both layers set an attribute, its value is
+// their confidence-weighted mean. Avoid lists from both layers become penalties.
+const SONG_BASIS = { metadata: 1, editorial: .9, inferred: .75, explicit: 1 };
+export const SONG_LAYER_WEIGHTS = {
+  default: { song: 1, personal: .6 },
+  personal: { song: .5, personal: 1 },
+};
+
+function readingItems(reading, layerWeight, basisDiscount) {
+  const out = [];
+  const t = reading.target || {};
+  const itemConf = it => clamp01((it.confidence ?? .5) * (basisDiscount[it.basis] ?? .8));
+  const push = (group, items, place) => {
+    const kept = (items || []).filter(it => (it.confidence ?? 0) >= MIN_ITEM_CONFIDENCE && place(it)[0]);
+    const total = kept.reduce((s, it) => s + clamp01(it.weight) * itemConf(it), 0) || 1;
+    const cap = shareLimit(kept.length);
+    for (const it of kept) {
+      const [g, k] = place(it);
+      const share = (clamp01(it.weight) * itemConf(it)) / total;
+      out.push({ group, g, k, value: clamp01(it.weight), conf: itemConf(it) * (share > cap ? cap / share : 1) * layerWeight, weight: clamp01(it.weight) });
+    }
+  };
+  push("emotional", t.emotions, it => ["emotional", it.dimension]);
+  push("narrative", t.narratives, it => ["narrative", it.narrative]);
+  push("atmospheric", t.atmospheres, it => ["atmospheric", it.dimension]);
+  push("textural", t.textures, it => TEXTURE_HOME[it.dimension] || ["textural", it.dimension]);
+  push("olfactory", (t.accords || []).filter(it => it.accord !== "powdery"), it => (ACCORD_FAMILY[it.accord] ? ["olfactory", ACCORD_FAMILY[it.accord]] : [null]));
+  push("textural", (t.accords || []).filter(it => it.accord === "powdery"), () => ["textural", "powdery"]);
+  for (const s of t.sensory || []) {
+    if ((s.confidence ?? 0) < MIN_ITEM_CONFIDENCE) continue;
+    out.push({ group: "sensory", g: "dimensions", k: s.dimension, value: clamp01(s.value), conf: itemConf(s) * layerWeight, weight: 1 });
+  }
+  const avoid = [];
+  const av = reading.avoid || {};
+  for (const it of av.emotions || []) avoid.push({ path: `emotional.${it.dimension}`, severity: it.severity * layerWeight, label: it.reason });
+  for (const it of av.atmospheres || []) avoid.push({ path: `atmospheric.${it.dimension}`, severity: it.severity * layerWeight, label: it.reason });
+  for (const it of av.textures || []) { const [g, k] = TEXTURE_HOME[it.dimension] || ["textural", it.dimension]; avoid.push({ path: `${g}.${k}`, severity: it.severity * layerWeight, label: it.reason }); }
+  for (const it of av.accords || []) {
+    if (it.accord === "powdery") avoid.push({ path: "textural.powdery", severity: it.severity * layerWeight, label: it.reason });
+    else if (ACCORD_FAMILY[it.accord]) avoid.push({ path: `olfactory.${ACCORD_FAMILY[it.accord]}`, severity: it.severity * layerWeight, label: it.reason });
+  }
+  for (const it of av.sensory || []) avoid.push({ path: `dimensions.${it.dimension}`, direction: it.direction, severity: it.severity * layerWeight, label: it.reason });
+  return { items: out, avoid };
+}
+
+// song: a validated song reading with status "interpreted", or null.
+// personal: a validated memory reading of the visitor's association with status "analyzed", or null.
+export function fromClaudeSongReading(vocab, song, { personal = null, lens = "overall" } = {}) {
+  const groups = emptyGroups(vocab);
+  const lw = SONG_LAYER_WEIGHTS[lens === "personal" ? "personal" : "default"];
+  const layers = [];
+  if (song) layers.push(readingItems(song, personal ? lw.song : 1, SONG_BASIS));
+  if (personal) layers.push(readingItems(personal, song ? lw.personal : 1, BASIS_DISCOUNT));
+  const acc = new Map();
+  const groupConf = {};
+  for (const { items } of layers) {
+    for (const it of items) {
+      if (!(it.k in groups[it.g])) continue;
+      const key = `${it.g}.${it.k}`;
+      const a = acc.get(key) || { sum: 0, conf: 0, max: 0 };
+      a.sum += it.value * it.conf; a.conf += it.conf; a.max = Math.max(a.max, it.conf);
+      acc.set(key, a);
+      const gc = groupConf[it.group] ||= { w: 0, c: 0 };
+      gc.w += it.weight; gc.c += it.weight * it.conf;
+    }
+  }
+  const attributes = {};
+  for (const [key, a] of acc) {
+    const [g, k] = key.split(".");
+    groups[g][k] = r3(a.conf ? a.sum / a.conf : 0);
+    attributes[key] = r3(Math.min(1, a.max));
+  }
+  const mean = g => (groupConf[g]?.w ? r3(groupConf[g].c / groupConf[g].w) : 0);
+  const named = !!personal && (personal.target?.accords || []).some(it => it.basis === "explicit" && it.weight >= NAMED_NOTES.namedThreshold);
+  return {
+    kind: "song", groups,
+    confidence: {
+      emotional: mean("emotional"), atmospheric: mean("atmospheric"), textural: mean("textural"),
+      olfactory: mean("olfactory"), sensory: mean("sensory"), narrative: mean("narrative"),
+      semantic: 0, attributes,
+    },
+    emphasis: named ? { olfactory: NAMED_NOTES.olfactoryBoost } : {},
+    avoid: layers.flatMap(l => l.avoid),
+    vector: null, vectorModel: null,
+    source: { input: song?.identity ?? personal?.reading ?? null, engine: "claude-song-reading", layers: { song: !!song, personal: !!personal } },
+  };
+}
+
 export function fromAnalysis(vocab, kind, analysis) {
   return kind === "memory" ? fromMemoryAnalysis(vocab, analysis) : fromSongAnalysis(vocab, analysis);
 }

@@ -17,7 +17,8 @@ Live site: https://ingahn.github.io/sillage/
 - `PHOTOS.md`: the list of site photos to replace, with file names and what to look for
 - `js/app.js`: tabs, quiz flow and results
 - `data/perfumes.json`: perfume data
-- `js/music.js`: song search through Apple's public iTunes Search API
+- `js/music-client.js`, `js/song-match.js`, `js/music-links.js`, `server/music/`: Music match (see `docs/MUSIC.md`)
+- `data/song-profiles.json`: Sillage's curated song interpretations, keyed by MusicBrainz recording id
 - `public/assets/logos/`: the lily logo at 512, 192 and 64 px (also the favicon)
 - `public/assets/photos/`: the site's own photos
 - `.github/workflows/deploy.yml`: builds the site and publishes it to GitHub Pages on every push to `main`
@@ -46,20 +47,19 @@ npx wrangler secret put ANTHROPIC_API_KEY
 npx wrangler deploy
 ```
 
-Then set the repository variable `MEMORY_API_URL` to the Worker's `/api/analyze-memory` address so the deploy workflow builds the site against it.
+Then set the repository variables `MEMORY_API_URL` (the Worker's `/api/analyze-memory` address) and `MUSIC_API_URL` (its `/api/music` address) so the deploy workflow builds the site against them.
 
 **Tests.** `npm test` covers the schema and validation, the endpoint (limits, errors, injection attempts, logging) and matching (context, negation, ambiguous feelings, the same word with different meanings). `npm run test:live` sends about 10 test memories to Claude and is billed to your account.
 
 ### Music match
-It runs entirely in the visitor's browser. No API key, no server.
+A visitor searches for a song, picks the exact recording, and gets three perfumes. Full details in `docs/MUSIC.md`.
 
-1. **Read the input.** For songs, `js/audio-features.js` measures the 30 second preview (tempo, key and mode, energy, brightness, bass, texture, how it moves) and `js/analyze-song.js` turns that and the title into the same kind of profile. Lyrics and vocals are reported as missing, never guessed, and genre counts for 3% at most.
-2. **Score every perfume** (`js/scent-engine.js`): weighted similarity on emotions, sensory scales, textures, atmospheres, named notes and meaning. Weights for missing information move to the rest. Perfumes that sit close to everything are corrected down.
-3. **Keep the top 20, rerank** for secondary feelings and sensory fit, and **penalize contradictions** (a warm, sweet perfume for a cold, sad memory).
-4. **Pick three distinct perfumes**: the closest match, the feeling, and the setting. The same input always gives the same three.
-5. **Explain** (`js/explain.js`) using only each perfume's real notes and profile and the visitor's own words.
+1. **Find the song** with MusicBrainz, the open music encyclopedia, through the same Worker as Describe a memory. Results show title, artist, album, year and version (live, remix, acoustic and so on), ranked so the original comes first.
+2. **Listen elsewhere** (optional). Links to the track on Spotify, Apple Music, YouTube Music and others when MusicBrainz knows the exact track page, or clearly labeled searches when it doesn't. Sillage plays, downloads and analyzes no audio and uses no lyrics.
+3. **Interpret the song** from Sillage's song library (`data/song-profiles.json`) or, for other songs, with Claude. The reading separates documented facts, editorial knowledge and inference, and leaves unknowns unknown. A song Claude doesn't know well gets an honest "we can't read this" instead of a genre guess. Visitors can add what the song means to them.
+4. **Match** with the shared engine (`js/song-match.js`, `js/engine/`). Explanations name the song and each perfume's real notes.
 
-**Interpretation lenses** (`js/interpretation.js`). Visitors can optionally choose what counts most. Memories: overall experience (the default), emotional experience, physical surroundings or artistic interpretation. Songs: overall experience, lyrical meaning (read from the title, since there are no lyrics), sonic atmosphere or emotional experience. A lens is a set of weight multipliers plus the two secondary readings to pick, never a list of perfumes. A lens that has nothing to lead with (no preview, a title with no meaning) says so and falls back.
+**Interpretation lenses** (`js/interpretation.js`). Visitors can optionally choose what counts most. Memories: overall experience (the default), emotional experience, physical surroundings or artistic interpretation. Songs: overall feeling, meaning and narrative, sound and atmosphere, or personal association. A lens is a set of weight multipliers plus the two secondary readings to pick, never a list of perfumes. A lens that has nothing to lead with says so and falls back.
 
 **The result** (`js/compose-result.js`): a title made from the visitor's own words, an interpretation of the whole experience, the best overall perfume and two distinct secondary picks, emotional and sensory tags, and an optional color palette. Each perfume shows three things kept apart: our reading (framed as interpretation), the facts (listed notes, accords and strength from the database) and why we chose it (in words, never as an accuracy score).
 
@@ -70,7 +70,7 @@ Every run is logged in the browser (`js/match-log.js`; type `SILLAGE_LOG()` in t
 ### The fragrance profiles
 - `js/scent-scales.js`: the shared 0 to 1 scales and what each note family brings
 - `scripts/build-scent-profiles.mjs`: builds `data/scent-profiles.json` (facts kept apart from Sillage's editorial reading), `data/scent-embeddings.json` and `data/semantic-anchors.json`. Run `npm run profiles` after changing `data/perfumes.json`, `js/profiles.js` or the scales. Hand corrections go in `data/profile-overrides.json`.
-- `tests/scent-engine.test.mjs`: same-genre songs with opposite moods, memories with the same words and different meanings, ambiguous, instrumental and emotionally complex inputs. Run `npm test`.
+- `tests/scent-engine.test.mjs`: memories with the same words and different meanings, ambiguous and emotionally complex inputs. `tests/music.test.mjs` covers Music match. Run `npm test`.
 
 ## Run locally
 Sillage is built with [Vite](https://vite.dev). Install the tools once:
@@ -88,4 +88,4 @@ npm run dev
 Then open http://localhost:5173. To make the production build in `dist/`, run `npm run build`.
 
 ## Credits
-Inspired by the internet's nosiest fragrance quizzes and classic personality quizzes. Photos from Unsplash.
+Inspired by the internet's nosiest fragrance quizzes and classic personality quizzes. Photos from Unsplash. Song details from [MusicBrainz](https://musicbrainz.org) (CC0).

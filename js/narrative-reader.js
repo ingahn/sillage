@@ -1,6 +1,6 @@
-// Narrative reader and semantic scoring, shared by the song analyzer (js/analyze-song.js)
-// and the on-device memory analyzer (js/analyze-memory.js). Moved here unchanged from
-// js/analyze-memory.js so Music match no longer loads the whole memory analyzer.
+// Narrative reader and semantic scoring, used by the on-device memory reader
+// (js/analyze-memory.js). Moved out of js/analyze-memory.js in Phase C; the retired song
+// analyzer that also used it is archived in archive/audio-analysis/.
 //   readNarrative: clauses, contrast ("but", "even though"), negation, the central event,
 //     the scene, the weather, who was there and what it smelled like.
 //   semanticScores: similarity of an embedding to each prototype anchor, as 0 to 1 scores.
