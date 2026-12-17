@@ -32,6 +32,7 @@ These are the single sources of truth. Extend them; do not build alongside them.
 - **Experimental:** the v2 vocabulary and the 20 draft experiential profiles live in `experimental/v2/`. Nothing the site runs may read them until the migration plan in `experimental/v2/README.md` is approved and carried out. Their catalog facts are unverified and must never be shown as official brand information.
 
 ## Rules for every session
+- **Roadmap:** `docs/ROADMAP.md` is the approved backlog. Work in its order, and update a task's status in the commit that finishes it. Ask Nadia before starting work that isn't on it.
 - **Do not create another engine, vocabulary, profile database, catalog loader or analyzer for an input that already has one without Nadia's approval.** If something seems missing, extend the existing piece or ask. Parallel copies are what caused the Dec 16, 2026 reconciliation.
 - Work in one Claude Code session at a time in this folder. Before a large change, commit on a branch so nothing is lost.
 - Do not push, merge into `main`, deploy the Cloudflare Worker, enable paid services or change GitHub Pages settings without Nadia's explicit approval.

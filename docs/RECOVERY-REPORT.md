@@ -239,6 +239,8 @@ None of this has been done. Each step needs your approval, and most need your ow
 
 ## 11. Recommended next steps
 
+Superseded by the approved roadmap in `docs/ROADMAP.md` (Dec 16, 2026), which comes from the post-recovery audit. The list below is kept as it was written.
+
 1. **Review the branch** and decide how to land it: open a pull request from `recovery/2026-12-16` into `main`, then merge after a look.
 2. **Run `npm run test:live` once (about 12 billed calls).** It confirms Claude reads all three bus memories well before real visitors use it.
 3. **Deploy the Worker** and set the repository variables, so memory and music work on the live site.
