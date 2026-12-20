@@ -3,7 +3,7 @@
   "vocabularyVersion": "1.0.0",
   "generatedBy": "scripts/migrate-fragrances.mjs",
   "inputs": ["data/catalog/*.json","data/vocabulary.v1.json"],
-  "count": 182,
+  "count": 187,
   "fragrances": [
     {
       "schemaVersion": "1.1.0",
@@ -28375,6 +28375,799 @@
             "brand's own description of the scent",
             "editor's reading of the notes; not smelled"
           ],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "glossier-you-doux",
+      "facts": {
+        "brand": {"value":"Glossier","status":"verified","sources":["src"]},
+        "name": {"value":"Glossier You Doux","status":"verified","sources":["src"]},
+        "concentration": {"value":null,"status":"unknown","sources":[]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["sweet violet"],"heart":["palo santo","frankincense","myrrh"],"base":["Glossier You accord"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A soft woody skin scent: violet over palo santo, frankincense and myrrh, on Glossier You's warm musky base (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-doux-launch-carousel-01.png?v=1762201739",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.glossier.com/products/glossier-you-doux","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":82,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.glossier.com/products/glossier-you-doux",
+          "title": "Glossier, Glossier You Doux",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "glossier-you-doux",
+          "name": "Glossier You Doux",
+          "brand": "Glossier",
+          "styles": ["woody"],
+          "vibes": ["clean","cozy"],
+          "occasions": ["everyday","work"],
+          "seasons": ["fall","winter"],
+          "strength": "light",
+          "price": "mid",
+          "notes": ["sweet violet","palo santo","glossier you accord","frankincense","myrrh"],
+          "dislikeTags": ["smoky"],
+          "blurb": "Violet and a wisp of palo santo smoke on a warm, musky skin base: quiet incense you wear close."
+        },
+        "shop": {
+          "url": "https://www.glossier.com/products/glossier-you-doux",
+          "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-doux-launch-carousel-01.png?v=1762201739"
+        },
+        "card": {"nick":"the lit stick of palo santo","smells":"a jumper that has been near incense all afternoon, soft and faintly sweet"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.55,"sweetness":0.25,"density":0.35,"intensity":0.3,"airiness":0.4,"brightness":0.3,"freshness":0.25,"wetness":0.1},
+        "emotional": {
+          "joy": 0,
+          "melancholy": 0,
+          "nostalgia": 0,
+          "romance": 0,
+          "sensuality": 0,
+          "calm": 0.7,
+          "confidence": 0,
+          "mystery": 0.25,
+          "playfulness": 0,
+          "longing": 0,
+          "comfort": 0.55,
+          "solitude": 0.3
+        },
+        "olfactory": {
+          "citrus": 0,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0,
+          "fruity": 0,
+          "floral": 0.2,
+          "white-floral": 0,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0.6,
+          "earthy": 0,
+          "resinous": 0.5,
+          "smoky": 0.3,
+          "amber": 0,
+          "musky": 0.5,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0,"domestic":0.6,"garden":0,"sunlit":0,"rainy":0,"night":0.25,"nightlife":0,"wintry":0},
+        "textural": {"watery":0,"mineral":0,"powdery":0.4,"creamy":0,"crisp":0,"velvety":0.35,"silky":0.3,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0.6,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0.5,
+          "rebellion": 0,
+          "daydream": 0
+        },
+        "aesthetic": {
+          "minimalist": 0.6,
+          "romantic": 0,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0.3,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Sweet violet settling into palo santo, frankincense and myrrh over a warm musky skin base: soft incense that stays close and calm rather than churchy.",
+        "palette": ["#a89a8c","#5d5048"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-houses",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.glossier.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "glossier-you-soie",
+      "facts": {
+        "brand": {"value":"Glossier","status":"verified","sources":["src"]},
+        "name": {"value":"Glossier You Soie","status":"verified","sources":["src"]},
+        "concentration": {"value":null,"status":"unknown","sources":[]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["bergamot"],"heart":["rice milk","tiare water","evening jasmine"],"base":["ambrox"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A creamy solar skin scent: bergamot over rice milk, tiare water and evening jasmine, with an ambrox base (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/new-glossier-fragrance-you-soie-carousel-01.jpg?v=1773944820",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.glossier.com/products/glossier-you-soie","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":82,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.glossier.com/products/glossier-you-soie",
+          "title": "Glossier, Glossier You Soie",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "glossier-you-soie",
+          "name": "Glossier You Soie",
+          "brand": "Glossier",
+          "styles": ["fresh","floral"],
+          "vibes": ["clean","sexy"],
+          "occasions": ["everyday","date"],
+          "seasons": ["summer","spring"],
+          "strength": "light",
+          "price": "mid",
+          "notes": ["bergamot","rice milk","ambrox","tiare water","evening jasmine"],
+          "dislikeTags": ["coconut","citrus"],
+          "blurb": "Rice milk, tiare and jasmine on salt-warm skin: the beach at dusk, worn close."
+        },
+        "shop": {
+          "url": "https://www.glossier.com/products/glossier-you-soie",
+          "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/new-glossier-fragrance-you-soie-carousel-01.jpg?v=1773944820"
+        },
+        "card": {"nick":"the last swim of the day","smells":"sun-warmed skin with salt drying on it as the evening air turns cool"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.55,"sweetness":0.3,"density":0.35,"intensity":0.3,"airiness":0.55,"brightness":0.5,"freshness":0.4,"wetness":0.35},
+        "emotional": {
+          "joy": 0.35,
+          "melancholy": 0,
+          "nostalgia": 0.3,
+          "romance": 0,
+          "sensuality": 0.55,
+          "calm": 0.5,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0,
+          "longing": 0,
+          "comfort": 0,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0.25,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0,
+          "fruity": 0,
+          "floral": 0.3,
+          "white-floral": 0.55,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0.2,
+          "musky": 0.5,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0.65,"domestic":0,"garden":0,"sunlit":0.55,"rainy":0,"night":0.2,"nightlife":0,"wintry":0},
+        "textural": {"watery":0.2,"mineral":0,"powdery":0,"creamy":0.55,"crisp":0,"velvety":0,"silky":0.5,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0.55,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0,
+          "rebellion": 0,
+          "daydream": 0.4
+        },
+        "aesthetic": {
+          "minimalist": 0.45,
+          "romantic": 0,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0.55,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Bright bergamot fading into milky rice, tiare water and evening jasmine over a salty ambrox base: warm skin at the end of a beach day, creamy but light.",
+        "palette": ["#efe3d0","#c9a27a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-houses",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.glossier.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "glossier-you-reve",
+      "facts": {
+        "brand": {"value":"Glossier","status":"verified","sources":["src"]},
+        "name": {"value":"Glossier You Rêve","status":"verified","sources":["src"]},
+        "concentration": {"value":null,"status":"unknown","sources":[]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["buttercream","plum butter","toasted almond","iris","sandalwood","ambrox","ambrette"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A dreamy gourmand skin scent: buttercream, plum butter, toasted almond, iris and sandalwood on the Glossier You base (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-reve-launch-carousel-01.png?v=1762201738",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.glossier.com/products/glossier-you-reve","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":82,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.glossier.com/products/glossier-you-reve",
+          "title": "Glossier, Glossier You Rêve",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "glossier-you-reve",
+          "name": "Glossier You Rêve",
+          "brand": "Glossier",
+          "styles": ["sweet"],
+          "vibes": ["cozy","playful"],
+          "occasions": ["everyday","date"],
+          "seasons": ["fall","winter"],
+          "strength": "moderate",
+          "price": "mid",
+          "notes": ["buttercream","plum butter","toasted almond","iris","sandalwood","ambrox"],
+          "dislikeTags": [],
+          "blurb": "Buttercream, toasted almond and plum over soft musk: a bakery sweetness that still smells like skin."
+        },
+        "shop": {
+          "url": "https://www.glossier.com/products/glossier-you-reve",
+          "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-reve-launch-carousel-01.png?v=1762201738"
+        },
+        "card": {"nick":"the frosting on your finger","smells":"licking buttercream off a spoon while something with almonds bakes in the oven"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.65,"sweetness":0.7,"density":0.55,"intensity":0.45,"airiness":0.3,"brightness":0.35,"freshness":0.1,"wetness":0.1},
+        "emotional": {
+          "joy": 0.4,
+          "melancholy": 0,
+          "nostalgia": 0,
+          "romance": 0,
+          "sensuality": 0.3,
+          "calm": 0,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0.5,
+          "longing": 0,
+          "comfort": 0.7,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0,
+          "fruity": 0.35,
+          "floral": 0.15,
+          "white-floral": 0,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0.8,
+          "vanilla": 0,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0.25,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0,
+          "musky": 0.4,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0,"domestic":0.7,"garden":0,"sunlit":0,"rainy":0,"night":0,"nightlife":0,"wintry":0},
+        "textural": {"watery":0,"mineral":0,"powdery":0.2,"creamy":0.75,"crisp":0,"velvety":0.4,"silky":0,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0.35,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0,
+          "rebellion": 0,
+          "daydream": 0.6
+        },
+        "aesthetic": {
+          "minimalist": 0,
+          "romantic": 0,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0.55,
+          "quiet-luxury": 0,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0.3,
+          "coastal": 0,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Milky buttercream and plum butter folded with toasted almond, a dusting of iris and creamy sandalwood on a warm musk: a dessert worn as a second skin.",
+        "palette": ["#f3dccb","#8a5a6b"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-houses",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.glossier.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "glossier-you-fleur",
+      "facts": {
+        "brand": {"value":"Glossier","status":"verified","sources":["src"]},
+        "name": {"value":"Glossier You Fleur","status":"verified","sources":["src"]},
+        "concentration": {"value":null,"status":"unknown","sources":[]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["mineral salt accord"],"heart":["osmanthus","ylang ylang","apricot skin","cashmeran"],"base":["Glossier You accord"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "An airy floral skin scent: a mineral salt accord over osmanthus, ylang ylang, apricot skin and cashmeran on the Glossier You base (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-fleur-50ml-carousel-01.png?v=1762201806",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.glossier.com/products/glossier-you-fleur","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":82,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.glossier.com/products/glossier-you-fleur",
+          "title": "Glossier, Glossier You Fleur",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "glossier-you-fleur",
+          "name": "Glossier You Fleur",
+          "brand": "Glossier",
+          "styles": ["floral"],
+          "vibes": ["clean","playful"],
+          "occasions": ["everyday","work"],
+          "seasons": ["spring","summer"],
+          "strength": "light",
+          "price": "mid",
+          "notes": ["mineral salt accord","osmanthus","glossier you accord","ylang ylang","apricot skin","cashmeran"],
+          "dislikeTags": [],
+          "blurb": "Osmanthus and apricot skin with a pinch of mineral salt: a light, luminous floral that sits on skin."
+        },
+        "shop": {
+          "url": "https://www.glossier.com/products/glossier-you-fleur",
+          "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-fleur-50ml-carousel-01.png?v=1762201806"
+        },
+        "card": {"nick":"the apricot in the window","smells":"apricots ripening on a sunny sill next to a jar of fresh flowers"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.5,"sweetness":0.35,"density":0.3,"intensity":0.3,"airiness":0.6,"brightness":0.6,"freshness":0.4,"wetness":0.2},
+        "emotional": {
+          "joy": 0.55,
+          "melancholy": 0,
+          "nostalgia": 0,
+          "romance": 0,
+          "sensuality": 0,
+          "calm": 0.45,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0.3,
+          "longing": 0,
+          "comfort": 0.4,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0,
+          "fruity": 0.5,
+          "floral": 0.6,
+          "white-floral": 0.25,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0,
+          "musky": 0.4,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0,"domestic":0.3,"garden":0.4,"sunlit":0.6,"rainy":0,"night":0,"nightlife":0,"wintry":0},
+        "textural": {"watery":0,"mineral":0.35,"powdery":0.25,"creamy":0,"crisp":0,"velvety":0,"silky":0.5,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0.3,
+          "reinvention": 0,
+          "escape": 0,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0,
+          "rebellion": 0,
+          "daydream": 0.5
+        },
+        "aesthetic": {
+          "minimalist": 0.5,
+          "romantic": 0,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0.35,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Osmanthus and ylang ylang brushed with fuzzy apricot skin and a pinch of mineral salt, over soft cashmeran and musk: sunny, airy and quietly fruity.",
+        "palette": ["#f2c79b","#e9e2d6"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-houses",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.glossier.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "by-rosie-jane-rosie",
+      "facts": {
+        "brand": {"value":"By Rosie Jane","status":"verified","sources":["src"]},
+        "name": {"value":"Rosie","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["naked skin","white musk"],"heart":["sweet rose oil"],"base":["white amber"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A barely-there skin scent: warm white musk with a hint of pure rose oil (summary).","status":"derived","sources":["src"]},
+        "productImage": {"value":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Rosie_EDP_01.1.png?v=1748701501","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://byrosiejane.com/products/rosie-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":86,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://byrosiejane.com/products/rosie-eau-de-parfum",
+          "title": "By Rosie Jane, Rosie Perfume",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","concentration","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "by-rosie-jane-rosie",
+          "name": "Rosie",
+          "brand": "By Rosie Jane",
+          "styles": ["floral"],
+          "vibes": ["clean","sexy"],
+          "occasions": ["everyday","date"],
+          "seasons": ["spring","fall"],
+          "strength": "light",
+          "price": "mid",
+          "notes": ["naked skin","sweet rose oil","white amber","white musk"],
+          "dislikeTags": ["rose","musk"],
+          "blurb": "White musk with a whisper of rose: the scent of skin, just a little nicer."
+        },
+        "shop": {
+          "url": "https://byrosiejane.com/products/rosie-eau-de-parfum",
+          "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Rosie_EDP_01.1.png?v=1748701501"
+        },
+        "card": {"nick":"the birthday suit","smells":"bare skin under clean sheets, with a rose somewhere in the room"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.5,"sweetness":0.25,"density":0.25,"intensity":0.2,"airiness":0.5,"brightness":0.35,"freshness":0.3,"wetness":0.1},
+        "emotional": {
+          "joy": 0,
+          "melancholy": 0,
+          "nostalgia": 0,
+          "romance": 0.35,
+          "sensuality": 0.6,
+          "calm": 0.55,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0,
+          "longing": 0,
+          "comfort": 0.5,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0,
+          "fruity": 0,
+          "floral": 0,
+          "white-floral": 0,
+          "rose": 0.4,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0.2,
+          "musky": 0.85,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0,"domestic":0.6,"garden":0,"sunlit":0,"rainy":0,"night":0,"nightlife":0,"wintry":0},
+        "textural": {"watery":0,"mineral":0,"powdery":0.35,"creamy":0,"crisp":0,"velvety":0,"silky":0.6,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0,
+          "secret": 0.4,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0.35,
+          "rebellion": 0,
+          "daydream": 0
+        },
+        "aesthetic": {
+          "minimalist": 0.7,
+          "romantic": 0.3,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Naked-skin white musk touched with a few drops of sweet rose oil and a soft white amber: sheer, warm and personal, closer to skin than perfume.",
+        "palette": ["#f1d8d3","#d8c5b7"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-houses",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on byrosiejane.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
           "reviewedBy": null,
           "reviewedAt": null,
           "vocabularyVersion": "1.0.0"

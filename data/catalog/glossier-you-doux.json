@@ -1,0 +1,80 @@
+{
+  "id": "glossier-you-doux",
+  "listOrder": 183,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Glossier You Doux",
+    "brand": "Glossier",
+    "styles": ["woody"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","winter"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["sweet violet","palo santo","glossier you accord","frankincense","myrrh"],
+    "dislikeTags": ["smoky"],
+    "blurb": "Violet and a wisp of palo santo smoke on a warm, musky skin base: quiet incense you wear close."
+  },
+  "card": {"nick":"the lit stick of palo santo","smells":"a jumper that has been near incense all afternoon, soft and faintly sweet"},
+  "shop": {
+    "url": "https://www.glossier.com/products/glossier-you-doux",
+    "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-doux-launch-carousel-01.png?v=1762201739"
+  },
+  "facts": {
+    "brand": {"value":"Glossier","status":"verified","sources":["src"]},
+    "name": {"value":"Glossier You Doux","status":"verified","sources":["src"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["sweet violet"],"heart":["palo santo","frankincense","myrrh"],"base":["Glossier You accord"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A soft woody skin scent: violet over palo santo, frankincense and myrrh, on Glossier You's warm musky base (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-doux-launch-carousel-01.png?v=1762201739","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.glossier.com/products/glossier-you-doux","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":82,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.glossier.com/products/glossier-you-doux",
+      "title": "Glossier, Glossier You Doux",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.55,"sweetness":0.25,"density":0.35,"intensity":0.3,"airiness":0.4,"brightness":0.3,"freshness":0.25,"wetness":0.1},
+    "emotional": {"calm":0.7,"comfort":0.55,"solitude":0.3,"mystery":0.25},
+    "olfactory": {"woody":0.6,"resinous":0.5,"smoky":0.3,"musky":0.5,"floral":0.2},
+    "atmospheric": {"domestic":0.6,"night":0.25},
+    "textural": {"powdery":0.4,"velvety":0.35,"silky":0.3},
+    "narrative": {"ritual":0.6,"sanctuary":0.5},
+    "aesthetic": {"minimalist":0.6,"bohemian":0.3},
+    "semanticDescription": "Sweet violet settling into palo santo, frankincense and myrrh over a warm musky skin base: soft incense that stays close and calm rather than churchy.",
+    "palette": ["#a89a8c","#5d5048"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.glossier.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

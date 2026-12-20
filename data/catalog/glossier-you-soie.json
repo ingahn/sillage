@@ -1,0 +1,84 @@
+{
+  "id": "glossier-you-soie",
+  "listOrder": 184,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Glossier You Soie",
+    "brand": "Glossier",
+    "styles": ["fresh","floral"],
+    "vibes": ["clean","sexy"],
+    "occasions": ["everyday","date"],
+    "seasons": ["summer","spring"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["bergamot","rice milk","ambrox","tiare water","evening jasmine"],
+    "dislikeTags": ["coconut","citrus"],
+    "blurb": "Rice milk, tiare and jasmine on salt-warm skin: the beach at dusk, worn close."
+  },
+  "card": {"nick":"the last swim of the day","smells":"sun-warmed skin with salt drying on it as the evening air turns cool"},
+  "shop": {
+    "url": "https://www.glossier.com/products/glossier-you-soie",
+    "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/new-glossier-fragrance-you-soie-carousel-01.jpg?v=1773944820"
+  },
+  "facts": {
+    "brand": {"value":"Glossier","status":"verified","sources":["src"]},
+    "name": {"value":"Glossier You Soie","status":"verified","sources":["src"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["bergamot"],"heart":["rice milk","tiare water","evening jasmine"],"base":["ambrox"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A creamy solar skin scent: bergamot over rice milk, tiare water and evening jasmine, with an ambrox base (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/new-glossier-fragrance-you-soie-carousel-01.jpg?v=1773944820",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.glossier.com/products/glossier-you-soie","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":82,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.glossier.com/products/glossier-you-soie",
+      "title": "Glossier, Glossier You Soie",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.55,"sweetness":0.3,"density":0.35,"intensity":0.3,"airiness":0.55,"brightness":0.5,"freshness":0.4,"wetness":0.35},
+    "emotional": {"sensuality":0.55,"calm":0.5,"joy":0.35,"nostalgia":0.3},
+    "olfactory": {"white-floral":0.55,"musky":0.5,"citrus":0.25,"floral":0.3,"amber":0.2},
+    "atmospheric": {"seaside":0.65,"sunlit":0.55,"night":0.2},
+    "textural": {"creamy":0.55,"silky":0.5,"watery":0.2},
+    "narrative": {"escape":0.55,"daydream":0.4},
+    "aesthetic": {"coastal":0.55,"minimalist":0.45},
+    "semanticDescription": "Bright bergamot fading into milky rice, tiare water and evening jasmine over a salty ambrox base: warm skin at the end of a beach day, creamy but light.",
+    "palette": ["#efe3d0","#c9a27a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.glossier.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

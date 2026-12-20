@@ -8,12 +8,12 @@
   "vocabularyVersion": "1.0.0",
   "fragrances": [
     {
-      "decision": "pending",
-      "decisionNote": null,
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Held 5 + backlog\", confirming the 5 held perfumes are separate perfumes, not duplicates. Glossier sells You Doux as its own perfume with its own notes, not a concentration of Glossier You.",
       "request": {"brand":"Glossier","name":"Glossier You Doux","url":"https://www.glossier.com/products/glossier-you-doux"},
       "id": "glossier-you-doux",
       "aliases": [],
-      "notDuplicateOf": [],
+      "notDuplicateOf": ["glossier-you"],
       "listing": {
         "name": "Glossier You Doux",
         "brand": "Glossier",
@@ -94,12 +94,12 @@
       }
     },
     {
-      "decision": "pending",
-      "decisionNote": null,
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Held 5 + backlog\", confirming the 5 held perfumes are separate perfumes, not duplicates. Glossier sells You Soie as its own perfume with its own notes, not a concentration of Glossier You.",
       "request": {"brand":"Glossier","name":"Glossier You Soie","url":"https://www.glossier.com/products/glossier-you-soie"},
       "id": "glossier-you-soie",
       "aliases": [],
-      "notDuplicateOf": [],
+      "notDuplicateOf": ["glossier-you"],
       "listing": {
         "name": "Glossier You Soie",
         "brand": "Glossier",
@@ -180,12 +180,12 @@
       }
     },
     {
-      "decision": "pending",
-      "decisionNote": null,
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Held 5 + backlog\", confirming the 5 held perfumes are separate perfumes, not duplicates. Glossier sells You Rêve as its own perfume with its own notes, not a concentration of Glossier You.",
       "request": {"brand":"Glossier","name":"Glossier You Rêve","url":"https://www.glossier.com/products/glossier-you-reve"},
       "id": "glossier-you-reve",
       "aliases": [],
-      "notDuplicateOf": [],
+      "notDuplicateOf": ["glossier-you"],
       "listing": {
         "name": "Glossier You Rêve",
         "brand": "Glossier",
@@ -262,12 +262,12 @@
       }
     },
     {
-      "decision": "pending",
-      "decisionNote": null,
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Held 5 + backlog\", confirming the 5 held perfumes are separate perfumes, not duplicates. Glossier sells You Fleur as its own perfume with its own notes, not a concentration of Glossier You.",
       "request": {"brand":"Glossier","name":"Glossier You Fleur","url":"https://www.glossier.com/products/glossier-you-fleur"},
       "id": "glossier-you-fleur",
       "aliases": [],
-      "notDuplicateOf": [],
+      "notDuplicateOf": ["glossier-you"],
       "listing": {
         "name": "Glossier You Fleur",
         "brand": "Glossier",
@@ -915,12 +915,12 @@
       }
     },
     {
-      "decision": "pending",
-      "decisionNote": null,
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Held 5 + backlog\", confirming the 5 held perfumes are separate perfumes, not duplicates. Rosie is a white musk with rose oil; Rosie Noir is nude musk over santal noir. Separate products.",
       "request": {"brand":"By Rosie Jane","name":"Rosie","url":"https://byrosiejane.com/products/rosie-eau-de-parfum"},
       "id": "by-rosie-jane-rosie",
       "aliases": [],
-      "notDuplicateOf": [],
+      "notDuplicateOf": ["by-rosie-jane-rosie-noir"],
       "listing": {
         "name": "Rosie",
         "brand": "By Rosie Jane",
@@ -5131,7 +5131,8 @@
   "applied": {
     "at": "2026-12-20",
     "branch": "catalog/2026-12-houses",
-    "imported": [
+    "imported": ["glossier-you-doux","glossier-you-soie","glossier-you-reve","glossier-you-fleur","by-rosie-jane-rosie"],
+    "skipped": [
       "by-rosie-jane-rosie-noir",
       "by-rosie-jane-matilda",
       "by-rosie-jane-remi",
@@ -5191,7 +5192,6 @@
       "indult-manakara",
       "indult-tihota"
     ],
-    "skipped": [],
     "rejected": []
   }
 }

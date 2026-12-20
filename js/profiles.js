@@ -184,6 +184,11 @@ const PROFILES = {
   "indult-cuir-404": { nick: "the new leather jacket", smells: "zipping up a soft leather jacket on a bright, cold morning" },
   "indult-manakara": { nick: "the rose sorbet", smells: "a scoop of lychee and rose sorbet on a silver spoon" },
   "indult-tihota": { nick: "the vanilla pod", smells: "a split vanilla pod warmed between your palms" },
+  "glossier-you-doux": { nick: "the lit stick of palo santo", smells: "a jumper that has been near incense all afternoon, soft and faintly sweet" },
+  "glossier-you-soie": { nick: "the last swim of the day", smells: "sun-warmed skin with salt drying on it as the evening air turns cool" },
+  "glossier-you-reve": { nick: "the frosting on your finger", smells: "licking buttercream off a spoon while something with almonds bakes in the oven" },
+  "glossier-you-fleur": { nick: "the apricot in the window", smells: "apricots ripening on a sunny sill next to a jar of fresh flowers" },
+  "by-rosie-jane-rosie": { nick: "the birthday suit", smells: "bare skin under clean sheets, with a rose somewhere in the room" },
 };
 
 export { PROFILES };

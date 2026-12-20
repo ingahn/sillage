@@ -1081,6 +1081,26 @@ const SHOP = {
   "indult-tihota": {
     "url": "https://www.luckyscent.com/products/tihota-by-indult",
     "img": "https://cdn.shopify.com/s/files/1/0765/6138/3745/files/37401.jpg?v=1755621437"
+  },
+  "glossier-you-doux": {
+    "url": "https://www.glossier.com/products/glossier-you-doux",
+    "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-doux-launch-carousel-01.png?v=1762201739"
+  },
+  "glossier-you-soie": {
+    "url": "https://www.glossier.com/products/glossier-you-soie",
+    "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/new-glossier-fragrance-you-soie-carousel-01.jpg?v=1773944820"
+  },
+  "glossier-you-reve": {
+    "url": "https://www.glossier.com/products/glossier-you-reve",
+    "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-reve-launch-carousel-01.png?v=1762201738"
+  },
+  "glossier-you-fleur": {
+    "url": "https://www.glossier.com/products/glossier-you-fleur",
+    "img": "https://cdn.shopify.com/s/files/1/0627/9164/7477/files/glossier-fleur-50ml-carousel-01.png?v=1762201806"
+  },
+  "by-rosie-jane-rosie": {
+    "url": "https://byrosiejane.com/products/rosie-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Rosie_EDP_01.1.png?v=1748701501"
   }
 };
 
