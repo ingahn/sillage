@@ -2,7 +2,7 @@
 // reading. Reuses the memory reader's client, model, error codes and fallback settings
 // (server/memory-analysis/analyze.js), so there is one Claude backend.
 import Anthropic from "@anthropic-ai/sdk";
-import { MODEL, AnalysisError, replyFormat, parseJsonReply } from "../memory-analysis/analyze.js";
+import { MODEL, EFFORT, AnalysisError, replyFormat, parseJsonReply } from "../memory-analysis/analyze.js";
 import { SONG_SYSTEM_PROMPT, songMessage } from "./prompt.js";
 import { songJsonSchema, validateSongReading } from "../../js/song-interpretation-schema.js";
 
@@ -17,7 +17,7 @@ export async function interpretSong(recording, { client }) {
       max_tokens: 12000,
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
-      output_config: { effort: "medium" },
+      output_config: { effort: EFFORT },
       system: [{ type: "text", text: `${SONG_SYSTEM_PROMPT}\n\n${FORMAT}`, cache_control: { type: "ephemeral" } }],
       messages: [{ role: "user", content: songMessage(recording) }],
     });

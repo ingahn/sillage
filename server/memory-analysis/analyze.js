@@ -5,6 +5,9 @@ import { SYSTEM_PROMPT, memoryMessage } from "./prompt.js";
 import { toJsonSchema, validateAnalysis } from "../../js/memory-analysis-schema.js";
 
 export const MODEL = "claude-opus-5-5";
+// Low effort: a visitor waits on the page, and medium took 30 to 36 s per reading
+// (Dec 20 2026), close to the 40 s timeout below. Shared with the song reader.
+export const EFFORT = "low";
 
 // The reading's JSON Schema goes to Claude as instructions, not as output_config.format.
 // The API compiles a format schema into a grammar with an unpublished size limit, and the
@@ -52,7 +55,7 @@ export async function analyzeMemory(text, { client }) {
       // If a safety classifier declines, the API reruns the request on its recommended fallback model.
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
-      output_config: { effort: "medium" },
+      output_config: { effort: EFFORT },
       system: [{ type: "text", text: `${SYSTEM_PROMPT}\n\n${FORMAT}`, cache_control: { type: "ephemeral" } }],
       messages: [{ role: "user", content: memoryMessage(text) }],
     });
