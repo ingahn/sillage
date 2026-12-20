@@ -6,6 +6,8 @@
 //   season: spring, summer, fall, winter
 // The last four questions set strength, budget, loved notes and dislikes directly.
 
+import { PLAYLIST_SONGS, PLAYLIST_NONE } from "./quiz-songs.js";
+
 // Unsplash photo ids (free license), picked for their natural pinks and greens.
 const PHOTO = id => `https://images.unsplash.com/photo-${id}`;
 
@@ -27,15 +29,8 @@ const QUESTIONS = [
     alt: "A record spinning on a turntable in pink and teal light",
     question: "You're making a playlist for your crush. Which song goes first?",
     aside: "The first track sets the tone. Choose wisely.",
-    options: [
-      { label: "\"Lovesong\" by beabadoobee", adds: { floral: 2, cozy: 2, spring: 1 } },
-      { label: "\"I Wanna Be Yours\" by Arctic Monkeys", adds: { woody: 1, "warm-spicy": 1, sexy: 2 } },
-      { label: "\"Sweater Weather\" by The Neighbourhood", adds: { woody: 2, cozy: 1, fall: 1 } },
-      { label: "\"Kiss Me\" by Sixpence None the Richer", adds: { fresh: 1, floral: 1, playful: 2, summer: 1 } },
-      { label: "\"From the Start\" by Laufey", adds: { sweet: 2, playful: 1, elegant: 1 } },
-      { label: "\"Best Part\" by Daniel Caesar and H.E.R.", adds: { "warm-spicy": 2, cozy: 1, sexy: 1 } },
-      { label: "\"Can't Help Falling in Love\" by Elvis Presley", adds: { floral: 2, elegant: 2 } },
-    ],
+    // Songs and their scoring live in js/quiz-songs.js, so the list can be refreshed there
+    options: [...PLAYLIST_SONGS.map(s => ({ label: `"${s.title}" by ${s.artist}`, adds: s.adds })), PLAYLIST_NONE],
   },
   {
     id: "candle", photo: "1603005674328-5123ec30fc53", caption: "smelled every one",
