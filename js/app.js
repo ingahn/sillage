@@ -1,7 +1,7 @@
 // Sillage app: tab routing, quiz flow, results and the bottle loader.
 import "../css/style.css";
 import perfumeData from "../data/perfumes.json";
-import { noteSketch, sketch } from "./sketches.js";
+import { noteSketch } from "./sketches.js";
 import { lily, bottle } from "./brand.js";
 import { findMatches, cap } from "./matcher.js";
 import { PHOTO, QUESTIONS, buildAnswers, VIBE_WORDS } from "./quiz.js";
@@ -44,8 +44,6 @@ function polaroid(id, alt, caption, { tape = "", w = 700 } = {}) {
 document.querySelectorAll(".logo-mark").forEach(el => { el.innerHTML = lily(); });
 loader.querySelector(".loader-bottle").innerHTML = bottle();
 
-document.querySelector(".ticker-track").innerHTML = `${sketch("flacon", "", "tick")}<a href="#/quiz">Find your sillage</a>${sketch("flacon", "", "tick flip")}`;
-
 // The loader bottle changes color every time it appears
 const LOADER_COLORS = ["cyclamen", "viridian", "magenta"];
 function nextLoaderColor() {
@@ -72,6 +70,7 @@ async function loadPerfumes() {
 
 /* ---------- Home ---------- */
 
+// Note family photos, used by the quiz results (Phase E will revisit them through the photo review)
 const FAMILIES = [
   { key: "fresh", name: "Fresh", photo: "1590482742964-2c1c0f809b8b", alt: "A close-up of juicy pink grapefruit" },
   { key: "floral", name: "Floral", photo: "1594004997706-f0ad4fc10f1e", alt: "A row of pink roses against a pale pink wall" },
@@ -80,63 +79,76 @@ const FAMILIES = [
   { key: "warm-spicy", name: "Warm & spicy", photo: "1775807554589-72b699e566b1", alt: "Pink peppercorns hanging from a green branch" },
 ];
 
+// The three ways to discover a scent, each with its own route
+const WAYS = [
+  { href: "#/quiz", tone: "magenta", title: "Find your scent", body: "A little quiz about your personality, tastes and everyday rituals.", action: "Take the quiz" },
+  { href: "#/memory", tone: "pink", title: "Scent a memory", body: "Describe a moment, and find a fragrance that captures how it felt.", action: "Describe a memory" },
+  { href: "#/music", tone: "green", title: "Music match", body: "Discover what a song you love might smell like.", action: "Find a song" },
+];
+
 function home() {
   const showcase = ["bergamot", "jasmine", "rose", "tuberose", "lavender", "iris", "pear", "black cherry", "coconut", "sea salt", "pistachio", "caramel", "vanilla", "tonka bean", "sandalwood", "amber", "musk", "incense"];
   return `
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
-        <div>
-          <h1>Every scent starts as a memory.</h1>
-          <p class="lede">Sillage finds your perfume the way you remember things: through moments. Sheets drying in the sun, the last night of summer, the bookstore you hid in when it rained. Answer ${QUESTIONS.length} oddly specific questions and we'll match you with fragrances that smell like your life.</p>
+        <div class="hero-text">
+          <h1 id="hero-title">Every scent starts as a memory.</h1>
+          <p class="lede">Sillage finds your perfume the way you remember things: through moments, the songs you love, and the memories you carry.</p>
           <div class="hero-actions">
             <a class="btn" href="#/quiz">Take the quiz</a>
-            <a href="#name">What does sillage mean?</a>
+            <a class="quiet-link" href="#discover">Other ways to discover</a>
           </div>
           <p class="hero-note">No sign up. About four minutes. Three matches.</p>
         </div>
         <div class="collage">
-          ${stamp("assets/photos/flower-market.jpg", "Shelves of pink, white and red peonies wrapped in paper at a flower market", { tape: "tl" })}
-          ${polaroid("assets/photos/miho-cherry-blossoms.jpg", "Weeping cherry trees in full bloom, seen through a round tunnel at the Miho Museum", "cherry blossoms, miho museum", { tape: "pink tr", w: 500 })}
-          ${lily("collage-lily")}
+          <span class="collage-dots" aria-hidden="true"></span>
+          <figure class="collage-main">
+            <span class="tape tl" aria-hidden="true"></span>
+            <img class="photo" src="assets/photos/flower-market.jpg" width="735" height="874" alt="Shelves of pink, white and red peonies wrapped in paper at a flower market">
+          </figure>
+          <figure class="postcard">
+            <span class="tape pink tr" aria-hidden="true"></span>
+            <img class="photo" src="assets/photos/miho-cherry-blossoms.jpg" width="669" height="444" alt="Weeping cherry trees in full bloom, seen through a round tunnel at the Miho Museum">
+          </figure>
+          <img class="collage-lily" src="assets/logos/lily-320.png" width="320" height="320" alt="">
         </div>
       </div>
     </section>
 
-    <div class="stripes" aria-hidden="true"></div>
-
-    <section class="library-teaser dots" id="library" aria-labelledby="lib-title">
+    <section class="discover" id="discover" aria-labelledby="discover-title">
       <div class="wrap">
-        <div class="paper-card">
-          <p class="construction">${lily()}<span><strong>Work in progress.</strong> The scent library is still being built.</span></p>
-          <h2 id="lib-title">The scent library</h2>
-          <p>Soon you'll be able to browse every perfume on Sillage and filter by note family, season and the memory it smells like.</p>
-          <a class="btn" href="#/library">Take a peek</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="name-block" id="name" aria-labelledby="name-title">
-      <div class="wrap">
-        ${stamp("1771990770592-2fea44c43617", "A pink perfume bottle resting on green and white marble tiles", { tape: "pink tr" })}
-        <div>
-          <h2 id="name-title">Why Sillage?</h2>
-          <p class="say">Say it like this: see-yahzh.</p>
-          <p>In French, sillage is the wake a boat draws across the water, the ripples that keep moving long after the boat has passed. Perfumers borrowed the word for something just as fleeting: the trail of fragrance that lingers in the air after you walk by or leave a room.</p>
-          <p>It's the part of your perfume other people remember. Sillage helps you choose that trail on purpose, by turning the moments you already love into notes, moods and seasons that point to your bottle.</p>
-        </div>
+        <h2 id="discover-title">Discover your fragrance</h2>
+        <ul class="ways">
+          ${WAYS.map(w => `
+          <li class="way" data-tone="${w.tone}">
+            <h3>${esc(w.title)}</h3>
+            <p>${esc(w.body)}</p>
+            <a class="way-link" href="${w.href}">${esc(w.action)}<span class="visually-hidden">: ${esc(w.title)}</span></a>
+          </li>`).join("")}
+        </ul>
       </div>
     </section>
 
     <section class="how" aria-labelledby="how-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="how-title">How it works</h2>
-          <p>A personality quiz, except the prize is a perfume you'll actually wear.</p>
+        <h2 id="how-title">How it works</h2>
+        <ol class="how-row">
+          <li class="how-step"><h3>Tell us a little</h3><p>Answer ${QUESTIONS.length} questions about candle shops, old diaries and how far you want your scent to travel, or start from a memory or a song.</p></li>
+          <li class="how-step"><h3>We read the room</h3><p>What you share becomes a mood, a season, the notes you lean toward and the moments you'll wear it.</p></li>
+          <li class="how-step"><h3>Meet your matches</h3><p>Get three perfumes, the notes inside each one and exactly why they fit.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="name-block" id="name" aria-labelledby="name-title">
+      <div class="wrap">
+        <div class="name-head">
+          <h2 id="name-title">Why Sillage?</h2>
+          <p class="say">Say it like this: see-yahzh.</p>
         </div>
-        <div class="how-row">
-          <div class="how-step">${img("1579542770124-a68cb26f2262", "A blank card between two pink rose stems", 600)}<h3>Spill a little</h3><p>${QUESTIONS.length} nosy questions about candle shops, old diaries, summer jobs and how long you want your scent to linger.</p></div>
-          <div class="how-step">${img("1780498802979-3d75e2b87ff2", "Pink peonies gathered in a bunch", 600)}<h3>We read the room</h3><p>Every answer leans you toward a note family, a mood, a season and the moments you'll wear it.</p></div>
-          <div class="how-step">${img("1541618335035-db88c53d3b3f", "Pink flowers and green leaves laid out on white paper", 600)}<h3>Meet your matches</h3><p>Get three perfumes, the notes inside each one and exactly why they fit you.</p></div>
+        <div class="name-body">
+          <p>In French, sillage is the wake a boat draws across the water, the ripples that keep moving long after the boat has passed. Perfumers borrowed the word for something just as fleeting: the trail of fragrance that lingers in the air after you walk by or leave a room.</p>
+          <p>It's the part of your perfume other people remember. Sillage helps you choose that trail on purpose, by turning the moments you already love into notes, moods and seasons that point to your bottle.</p>
         </div>
       </div>
     </section>
@@ -146,25 +158,18 @@ function home() {
         <h2 id="notes-title">Every note gets a sketch</h2>
         <p class="intro">Perfumes are built from notes: the citrus you smell first, the flowers in the middle, the woods and vanilla that stay on your skin for hours. Your results show the notes in each match so you can learn what you love.</p>
         <ul class="note-grid">
-          ${showcase.map(n => `<li>${noteSketch(n)}${esc(n)}</li>`).join("")}
+          ${showcase.map(n => `<li><span class="note-tile">${noteSketch(n)}</span>${esc(n)}</li>`).join("")}
         </ul>
+        <p class="library-line">A browsable scent library, with filters by note family, is still being built. <a href="#/library">See what's planned</a></p>
       </div>
     </section>
 
-    <section aria-label="Note families">
-      <div class="families">
-        ${FAMILIES.map(f => `<a class="family" href="#/library">${img(f.photo, f.alt, 600)}<span>${esc(f.name)}</span></a>`).join("")}
-      </div>
-    </section>
-
-    <section class="cta-block">
+    <section class="cta-block" aria-labelledby="cta-title">
       <div class="wrap">
-        <div class="cta-card">
-          ${lily("cta-lily")}
-          <h2>Ready to find yours?</h2>
-          <p>About four minutes, no sign up and no email. Just you and a few very specific memories.</p>
-          <a class="btn light" href="#/quiz">Start the quiz</a>
-        </div>
+        ${lily("cta-lily")}
+        <h2 id="cta-title">Ready to find yours?</h2>
+        <p>About four minutes, no sign up and no email. Just you and a few very specific memories.</p>
+        <a class="btn" href="#/quiz">Start the quiz</a>
       </div>
     </section>`;
 }
