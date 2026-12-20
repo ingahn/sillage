@@ -1,0 +1,76 @@
+{
+  "id": "jm-peony-and-blush-suede",
+  "listOrder": 155,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Peony & Blush Suede",
+    "brand": "Jo Malone London",
+    "styles": ["floral"],
+    "vibes": ["elegant","playful"],
+    "occasions": ["everyday","date"],
+    "seasons": ["spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["red apple","peony","suede"],
+    "dislikeTags": ["rose","leather"],
+    "blurb": "Peony and juicy red apple over soft suede: a flirtatious English garden in full bloom."
+  },
+  "card": {"nick":"the garden party","smells":"a bunch of peonies carried home in a suede tote on a spring afternoon"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L3AF01_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Peony & Blush Suede","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["red apple"],"heart":["peony"],"base":["suede"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Peonies in an English garden with red apple, jasmine and rose, over soft blush suede (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L3AF01_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+      "title": "Jo Malone London, Peony & Blush Suede Cologne (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.45,"density":0.45,"intensity":0.45,"airiness":0.45,"brightness":0.55,"freshness":0.35,"wetness":0.2},
+    "emotional": {"romance":0.6,"joy":0.45,"playfulness":0.4},
+    "olfactory": {"floral":0.75,"rose":0.35,"fruity":0.45,"leather":0.3},
+    "atmospheric": {"garden":0.75,"sunlit":0.4},
+    "textural": {"velvety":0.55,"silky":0.35},
+    "narrative": {"first-love":0.45,"daydream":0.35},
+    "aesthetic": {"romantic":0.6,"coquette":0.4},
+    "semanticDescription": "Crisp red apple opening onto peonies in voluptuous bloom with rose and honey accents, resting on supple blush suede: flirtatious, soft and very English garden.",
+    "palette": ["#f2b8c6","#c9a08a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

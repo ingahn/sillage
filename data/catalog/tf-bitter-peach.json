@@ -1,0 +1,80 @@
+{
+  "id": "tf-bitter-peach",
+  "listOrder": 168,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Bitter Peach",
+    "brand": "Tom Ford",
+    "styles": ["sweet","warm-spicy"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","summer"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["peche de vigne accord","blood orange oil","davana oil","labdanum absolute","patchouli oil","sandalwood oil"],
+    "dislikeTags": ["citrus","patchouli","smoky"],
+    "blurb": "Slick ripe peach and blood orange over rum-soaked davana and patchouli: fruit gone decadent."
+  },
+  "card": {"nick":"the peach at its peak","smells":"a very ripe peach soaked in dark rum, eaten late at night"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T9LG01_2000x2000_0_ed5e265a-8d8f-4b9c-8d69-6853bc80f070.png?v=1797787545"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Bitter Peach","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["peche de vigne accord","blood orange oil","davana oil","labdanum absolute","patchouli oil","sandalwood oil"],
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A decadent, boozy peach with dark resinous depth (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T9LG01_2000x2000_0_ed5e265a-8d8f-4b9c-8d69-6853bc80f070.png?v=1797787545",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Bitter Peach Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.7,"sweetness":0.6,"density":0.65,"intensity":0.75,"airiness":0.25,"brightness":0.4,"freshness":0.15,"wetness":0.25},
+    "emotional": {"sensuality":0.75,"confidence":0.55,"mystery":0.3},
+    "olfactory": {"fruity":0.75,"boozy":0.45,"earthy":0.35,"amber":0.35,"woody":0.25},
+    "atmospheric": {"night":0.6,"nightlife":0.4},
+    "textural": {"velvety":0.6,"creamy":0.3},
+    "narrative": {"seduction":0.7,"rebellion":0.25},
+    "aesthetic": {"opulent":0.55,"glamorous":0.4},
+    "semanticDescription": "Slick pêche de vigne and blood orange oil at their peak, over rum-infused davana, labdanum and a surge of patchouli: luscious, boozy and abandoned.",
+    "palette": ["#f0965c","#5b2a24"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "jm-myrrh-and-tonka",
+  "listOrder": 157,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Myrrh & Tonka",
+    "brand": "Jo Malone London",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["cozy","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["lavender","omumbiri myrrh","tonka bean"],
+    "dislikeTags": ["vanilla","lavender","smoky"],
+    "blurb": "Lavender, rich myrrh and tonka bean: a deep, balsamic warmth for winter nights."
+  },
+  "card": {"nick":"the winter ritual","smells":"a resin burner glowing in a dark room on a cold night, lavender on the pillow"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX201_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Myrrh & Tonka","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne Intense","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["lavender"],"heart":["omumbiri myrrh"],"base":["tonka bean"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Lavender over a rich Namibian myrrh heart and warm almond-vanilla tonka bean (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX201_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":228,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+      "title": "Jo Malone London, Myrrh & Tonka Cologne Intense (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.75,"sweetness":0.55,"density":0.65,"intensity":0.6,"airiness":0.25,"brightness":0.2,"freshness":0.1,"wetness":0.1},
+    "emotional": {"sensuality":0.6,"comfort":0.55,"mystery":0.5},
+    "olfactory": {"resinous":0.7,"amber":0.55,"vanilla":0.4,"aromatic":0.35,"gourmand":0.25},
+    "atmospheric": {"night":0.6,"domestic":0.45,"wintry":0.35},
+    "textural": {"velvety":0.6,"creamy":0.35},
+    "narrative": {"ritual":0.6,"seduction":0.35},
+    "aesthetic": {"opulent":0.5,"dark-academia":0.4},
+    "semanticDescription": "Aromatic lavender with hay and honey accents giving way to balsamic Namibian myrrh and almond-vanilla tonka bean: rich, resinous and sensual.",
+    "palette": ["#4a2c2a","#b98a5a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

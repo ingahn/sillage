@@ -1,0 +1,76 @@
+{
+  "id": "nest-cardamom-latte",
+  "listOrder": 133,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Cardamom Latte",
+    "brand": "Nest New York",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["cardamom","jasmine petals","coconut milk","vanilla cream"],
+    "dislikeTags": ["vanilla","coconut"],
+    "blurb": "Cardamom, coconut milk and a little jasmine: a spiced latte in perfume form."
+  },
+  "card": {"nick":"the café window seat","smells":"a cardamom latte in both hands while rain runs down the café window"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/cardamom-latte-eau-de-parfum-50ml-1",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/840732139728_NEST19CAM008_1_white-background.jpg?v=1787930485"
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"verified","sources":["src"]},
+    "name": {"value":"Cardamom Latte","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["cardamom","jasmine petals","coconut milk","vanilla cream"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A spicy gourmand: cardamom drifting through jasmine with creamy coconut milk (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/840732139728_NEST19CAM008_1_white-background.jpg?v=1787930485",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/cardamom-latte-eau-de-parfum-50ml-1","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":98,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/cardamom-latte-eau-de-parfum-50ml-1",
+      "title": "NEST New York, Cardamom Latte Eau de Parfum",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.55,"density":0.5,"intensity":0.45,"airiness":0.35,"brightness":0.35,"freshness":0.2,"wetness":0.15},
+    "emotional": {"comfort":0.8,"calm":0.5,"nostalgia":0.3},
+    "olfactory": {"spicy":0.6,"gourmand":0.6,"vanilla":0.4,"white-floral":0.25},
+    "atmospheric": {"domestic":0.55,"urban":0.35,"rainy":0.3},
+    "textural": {"creamy":0.7,"velvety":0.3},
+    "narrative": {"ritual":0.55,"sanctuary":0.45},
+    "aesthetic": {"quiet-luxury":0.3,"dark-academia":0.35},
+    "semanticDescription": "Warm cardamom steeped in coconut milk and vanilla cream with a breath of jasmine petals: a spiced, milky comfort that feels like a slow morning coffee.",
+    "palette": ["#c8a27c","#efe2cf"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.nestnewyork.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

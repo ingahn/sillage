@@ -1,0 +1,77 @@
+{
+  "id": "mancera-instant-crush",
+  "listOrder": 176,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Instant Crush",
+    "brand": "Mancera",
+    "styles": ["warm-spicy","floral"],
+    "vibes": ["sexy","elegant"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["citrus fruits","moroccan rose","sandalwood","saffron","egyptian jasmine","oakmoss"],
+    "dislikeTags": ["rose"],
+    "blurb": "Saffron and ginger over rose, amber and vanilla: an amber floral with instant chemistry."
+  },
+  "card": {"nick":"the instant crush","smells":"a stranger's scarf smelling of saffron and roses as they brush past"},
+  "shop": {"url":"https://www.manceraparfums.com/en/oriental/82-instant-crush.html","img":"https://www.manceraparfums.com/936-large_square/instant-crush.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Instant Crush","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["citrus fruits","saffron","ginger"],"heart":["moroccan rose","egyptian jasmine","amber"],"base":["sandalwood","oakmoss","vanilla","white musk"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "Saffron, amber and vanilla with citrus and ginger over Moroccan rose, jasmine, sandalwood and oakmoss (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/936-large_square/instant-crush.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/oriental/82-instant-crush.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/oriental/82-instant-crush.html",
+      "title": "Mancera Paris, Instant Crush (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.75,"sweetness":0.55,"density":0.65,"intensity":0.75,"airiness":0.3,"brightness":0.35,"freshness":0.15,"wetness":0.1},
+    "emotional": {"sensuality":0.7,"romance":0.5,"confidence":0.55},
+    "olfactory": {"amber":0.7,"spicy":0.45,"rose":0.45,"vanilla":0.45,"white-floral":0.25,"woody":0.3},
+    "atmospheric": {"night":0.6,"nightlife":0.35},
+    "textural": {"velvety":0.6,"silky":0.3},
+    "narrative": {"first-love":0.45,"seduction":0.55},
+    "aesthetic": {"glamorous":0.55,"opulent":0.5},
+    "semanticDescription": "Citrus, saffron and ginger opening onto Moroccan rose, Egyptian jasmine and precious amber over sandalwood, oakmoss, vanilla and musk: a warm, magnetic amber floral.",
+    "palette": ["#a2343a","#e0b06a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

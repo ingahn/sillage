@@ -1,0 +1,80 @@
+{
+  "id": "tf-vanilla-sex",
+  "listOrder": 166,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Vanilla Sex",
+    "brand": "Tom Ford",
+    "styles": ["sweet"],
+    "vibes": ["sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["vanilla tincture india","vanilla absolute","sandalwood essence","jasmine absolute","orris accord","animalis accord"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Bright and dark vanillas with sandalwood, jasmine and a skin-like animalic note."
+  },
+  "card": {"nick":"the vanilla confession","smells":"vanilla pods split open on warm skin in a dim room"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T38D01_3000x3000_0_01a5e56e-e37b-49fc-8214-2bfa88303925.png?v=1797791146"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Vanilla Sex","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["vanilla tincture india","vanilla absolute","sandalwood essence","jasmine absolute","orris accord","animalis accord"],
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Deep and bright vanilla notes around an exclusive Vanilla Tincture India accord (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T38D01_3000x3000_0_01a5e56e-e37b-49fc-8214-2bfa88303925.png?v=1797791146",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Vanilla Sex Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.75,"sweetness":0.65,"density":0.6,"intensity":0.6,"airiness":0.25,"brightness":0.35,"freshness":0.05,"wetness":0.1},
+    "emotional": {"sensuality":0.8,"confidence":0.5,"comfort":0.4},
+    "olfactory": {"vanilla":0.9,"woody":0.3,"white-floral":0.2,"animalic":0.25,"musky":0.3},
+    "atmospheric": {"night":0.6,"domestic":0.3},
+    "textural": {"creamy":0.6,"velvety":0.5},
+    "narrative": {"seduction":0.75,"secret":0.35},
+    "aesthetic": {"glamorous":0.45,"opulent":0.45},
+    "semanticDescription": "A vanilla tincture and vanilla absolute, bright and deep together, with sandalwood essence, jasmine, an orris accord and a skin-warm animalic touch: addictive, adult vanilla.",
+    "palette": ["#e7c99a","#6b4a3a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

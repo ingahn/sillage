@@ -1,0 +1,72 @@
+{
+  "id": "tf-soleil-blanc",
+  "listOrder": 167,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Soleil Blanc",
+    "brand": "Tom Ford",
+    "styles": ["floral","warm-spicy"],
+    "vibes": ["sexy","elegant"],
+    "occasions": ["date","event"],
+    "seasons": ["summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["bergamot","cardamom","ylang ylang","benzoin extract","coco de mer accord"],
+    "dislikeTags": ["citrus","smoky"],
+    "blurb": "Bergamot, cardamom and ylang ylang over benzoin and coconut: a remote beach that never ends."
+  },
+  "card": {"nick":"the endless summer","smells":"warm oiled skin on a white-sand beach as the sun goes down"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5S401_3000x3000_0.png?v=1797793217"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Soleil Blanc","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["bergamot","cardamom","ylang ylang","benzoin extract","coco de mer accord"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A solar floral amber with a coco de mer accord: bergamot, cardamom, ylang ylang and benzoin (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5S401_3000x3000_0.png?v=1797793217","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Soleil Blanc Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.7,"sweetness":0.45,"density":0.5,"intensity":0.55,"airiness":0.45,"brightness":0.6,"freshness":0.25,"wetness":0.3},
+    "emotional": {"sensuality":0.65,"calm":0.4,"joy":0.45},
+    "olfactory": {"white-floral":0.6,"amber":0.5,"citrus":0.3,"spicy":0.25,"gourmand":0.25},
+    "atmospheric": {"seaside":0.7,"sunlit":0.8},
+    "textural": {"creamy":0.6,"silky":0.45},
+    "narrative": {"escape":0.65,"seduction":0.35},
+    "aesthetic": {"glamorous":0.55,"coastal":0.45},
+    "semanticDescription": "Effervescent bergamot and cardamom over creamy ylang ylang, warmed by balsamic benzoin and a coco de mer accord: a luxurious solar floral amber.",
+    "palette": ["#f4e6cc","#d39a4d"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

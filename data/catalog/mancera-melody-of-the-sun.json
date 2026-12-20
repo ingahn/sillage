@@ -1,0 +1,81 @@
+{
+  "id": "mancera-melody-of-the-sun",
+  "listOrder": 179,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Melody of the Sun",
+    "brand": "Mancera",
+    "styles": ["fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["calabrian lemon","green tea","amber","grapefruit","jasmine","mate"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Lemon, pear and green tea over jasmine and osmanthus: a bright, solar fruity green."
+  },
+  "card": {"nick":"the sunlit melody","smells":"pears and lemons on a picnic blanket in a sunflower field with iced green tea"},
+  "shop": {"url":"https://www.manceraparfums.com/en/fruity/113-melody-of-the-sun.html","img":"https://www.manceraparfums.com/1037-large_square/melody-of-the-sun.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Melody of the Sun","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["calabrian lemon","grapefruit","pear","blackcurrant","lavender","cardamom"],
+        "heart": ["green tea","jasmine","osmanthus","cedar wood","sunflower"],
+        "base": ["amber","mate","powdery musk"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A solar woody with lemon, grapefruit, pear and blackcurrant over green tea, jasmine and osmanthus, and amber, mate and musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/1037-large_square/melody-of-the-sun.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/fruity/113-melody-of-the-sun.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/fruity/113-melody-of-the-sun.html",
+      "title": "Mancera Paris, Melody of the Sun (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.4,"density":0.35,"intensity":0.45,"airiness":0.65,"brightness":0.75,"freshness":0.6,"wetness":0.25},
+    "emotional": {"joy":0.7,"calm":0.4,"playfulness":0.35},
+    "olfactory": {"citrus":0.55,"fruity":0.5,"green":0.45,"floral":0.35,"woody":0.25,"musky":0.2,"aromatic":0.2},
+    "atmospheric": {"sunlit":0.8,"nature":0.45,"garden":0.35},
+    "textural": {"sparkling":0.5,"crisp":0.4},
+    "narrative": {"daydream":0.45,"celebration":0.3},
+    "aesthetic": {"cottagecore":0.4,"minimalist":0.3},
+    "semanticDescription": "Calabrian lemon, grapefruit, pear and blackcurrant with a touch of lavender and cardamom over green tea, jasmine, osmanthus and sunflower, drying to amber, mate and powdery musk.",
+    "palette": ["#f6d24a","#8fb36a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

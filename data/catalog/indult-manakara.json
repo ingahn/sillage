@@ -1,0 +1,73 @@
+{
+  "id": "indult-manakara",
+  "listOrder": 181,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Manakara",
+    "brand": "Indult",
+    "styles": ["floral","sweet"],
+    "vibes": ["elegant","playful"],
+    "occasions": ["date","event"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["rose","lychee"],
+    "dislikeTags": ["rose"],
+    "blurb": "Lychee and rose, creamy and sweet: a delicate floral fruit dessert."
+  },
+  "card": {"nick":"the rose sorbet","smells":"a scoop of lychee and rose sorbet on a silver spoon"},
+  "shop": {"url":"https://www.luckyscent.com/products/manakara-by-indult","img":"https://cdn.shopify.com/s/files/1/0765/6138/3745/files/37400.jpg?v=1754941787"},
+  "facts": {
+    "brand": {"value":"Indult","status":"verified","sources":["src"]},
+    "name": {"value":"Manakara","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":2006,"status":"verified","sources":["src"]},
+    "perfumers": {"value":["Francis Kurkdjian"],"status":"verified","sources":["src"]},
+    "notes": {"value":["rose","lychee"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Sweet lychee and delicate rose: a creamy floral fruit dessert (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0765/6138/3745/files/37400.jpg?v=1754941787","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.luckyscent.com/products/manakara-by-indult","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":220,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "retailer-page",
+      "url": "https://www.luckyscent.com/products/manakara-by-indult",
+      "title": "Luckyscent (authorized retailer), Manakara by Indult",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.5,"sweetness":0.6,"density":0.4,"intensity":0.45,"airiness":0.45,"brightness":0.55,"freshness":0.35,"wetness":0.3},
+    "emotional": {"romance":0.6,"joy":0.45,"playfulness":0.35},
+    "olfactory": {"rose":0.65,"fruity":0.65,"gourmand":0.25,"floral":0.3},
+    "atmospheric": {"garden":0.45,"sunlit":0.3},
+    "textural": {"creamy":0.5,"silky":0.45},
+    "narrative": {"first-love":0.45,"daydream":0.4},
+    "aesthetic": {"romantic":0.55,"coquette":0.45},
+    "semanticDescription": "Juicy, pale lychee and delicate rose blended into something creamy and sweet: a soft, refined fruity rose that reads like a floral sorbet.",
+    "palette": ["#f4c9cf","#f7efe6"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "authorized retailer notes on www.luckyscent.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

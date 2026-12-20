@@ -1,0 +1,76 @@
+{
+  "id": "jm-orange-blossom",
+  "listOrder": 159,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Orange Blossom",
+    "brand": "Jo Malone London",
+    "styles": ["floral","fresh"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["clementine flower","white lilac","orriswood"],
+    "dislikeTags": [],
+    "blurb": "Clementine flower, white lilac and soft orriswood: a sheer, sunny floral."
+  },
+  "card": {"nick":"the bridal posy","smells":"orange blossom and lilac tied with ribbon on a bright spring morning"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0JJ01_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Orange Blossom","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["clementine flower"],"heart":["white lilac"],"base":["orriswood"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Clementine flower over spicy-fresh white lilac and powdery orriswood (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0JJ01_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+      "title": "Jo Malone London, Orange Blossom Cologne (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.3,"density":0.3,"intensity":0.35,"airiness":0.6,"brightness":0.65,"freshness":0.5,"wetness":0.2},
+    "emotional": {"joy":0.5,"calm":0.5,"romance":0.4},
+    "olfactory": {"white-floral":0.6,"floral":0.5,"citrus":0.35,"woody":0.2},
+    "atmospheric": {"garden":0.6,"sunlit":0.55},
+    "textural": {"powdery":0.4,"sparkling":0.3,"silky":0.3},
+    "narrative": {"first-love":0.35,"celebration":0.3},
+    "aesthetic": {"romantic":0.55,"minimalist":0.3},
+    "semanticDescription": "Bitter-sweet clementine flower sparkling over a gently spicy white lilac, softened by powdery orriswood: transparent, sunny and classically pretty.",
+    "palette": ["#fff3df","#d5c4e3"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

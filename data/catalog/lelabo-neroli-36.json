@@ -1,0 +1,89 @@
+{
+  "id": "lelabo-neroli-36",
+  "listOrder": 148,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Neroli 36",
+    "brand": "Le Labo",
+    "styles": ["floral","fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["neroli","rose","musk","mandarin orange","jasmine","vanilla"],
+    "dislikeTags": ["vanilla","rose","musk","citrus"],
+    "blurb": "Neroli and mandarin over rose, musk and vanilla: sunny, zesty and quietly warm."
+  },
+  "card": {"nick":"the well-being bottle","smells":"orange blossom water splashed on wrists on a bright spring morning"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/neroli-36-142.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PN36100__PRODUCT_01--IMG_1200--NEROLI36-1208041132.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Neroli 36","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["neroli","rose","musk","mandarin orange","jasmine","vanilla"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A sunny neroli with a warm sensual base of rose, musk, slightly aldehydic mandarin, jasmine and vanilla (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PN36100__PRODUCT_01--IMG_1200--NEROLI36-1208041132.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/neroli-36-142.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/neroli-36-142.html?size=50ml",
+      "title": "Le Labo, Neroli 36 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.55,"sweetness":0.35,"density":0.35,"intensity":0.45,"airiness":0.55,"brightness":0.65,"freshness":0.5,"wetness":0.2},
+    "emotional": {"joy":0.6,"calm":0.45,"comfort":0.4},
+    "olfactory": {"white-floral":0.65,"citrus":0.45,"musky":0.4,"rose":0.25,"aldehydic":0.2,"vanilla":0.2},
+    "atmospheric": {"sunlit":0.65,"garden":0.4},
+    "textural": {"silky":0.45,"sparkling":0.35},
+    "narrative": {"daydream":0.4,"homecoming":0.3},
+    "aesthetic": {"minimalist":0.45,"romantic":0.35},
+    "semanticDescription": "Sunny neroli and a slightly aldehydic mandarin over rose, jasmine, musk and a soft vanilla: zest and ease up top, a warm sensual base underneath.",
+    "palette": ["#fbe3b8","#e8a2a0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

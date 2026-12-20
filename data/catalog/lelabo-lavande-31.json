@@ -1,0 +1,85 @@
+{
+  "id": "lelabo-lavande-31",
+  "listOrder": 141,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Lavande 31",
+    "brand": "Le Labo",
+    "styles": ["fresh"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","fall"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["bergamot","neroli","lavender","amber","musk","tonka"],
+    "dislikeTags": ["vanilla","musk","citrus","lavender"],
+    "blurb": "Pure lavender buds over musk and tonka: clean and a little dirty, never grandma's soap."
+  },
+  "card": {"nick":"not your grandmother's lavender","smells":"a sprig of lavender rubbed between fingers, then held against warm skin"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/lavande-31-eau-de-parfum.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/J3LM01R000__PRODUCT_01--IMG_1200--LAVANDE31-1097843625.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Lavande 31","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["bergamot","neroli","lavender","amber","musk","tonka"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A pure distilled lavender lifted by bergamot and neroli over ambery, musky, tonka-sweet notes (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/J3LM01R000__PRODUCT_01--IMG_1200--LAVANDE31-1097843625.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/lavande-31-eau-de-parfum.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/lavande-31-eau-de-parfum.html?size=50ml",
+      "title": "Le Labo, Lavande 31 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.25,"density":0.35,"intensity":0.45,"airiness":0.55,"brightness":0.5,"freshness":0.55,"wetness":0.15},
+    "emotional": {"calm":0.75,"comfort":0.45,"confidence":0.3},
+    "olfactory": {"aromatic":0.8,"floral":0.35,"musky":0.45,"amber":0.3,"citrus":0.2},
+    "atmospheric": {"domestic":0.35,"garden":0.35,"urban":0.3},
+    "textural": {"crisp":0.4,"powdery":0.3},
+    "narrative": {"ritual":0.5,"reinvention":0.35},
+    "aesthetic": {"minimalist":0.6,"vintage":0.25},
+    "semanticDescription": "Bergamot and neroli lifting a vertical, bud-distilled lavender over ambery, musky and tonka notes: clean and slightly dirty at once, lavender rescued from the soap dish.",
+    "palette": ["#9c8fc4","#d8d2c4"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

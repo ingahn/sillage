@@ -1,0 +1,81 @@
+{
+  "id": "by-rosie-jane-matilda",
+  "listOrder": 126,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Matilda",
+    "brand": "By Rosie Jane",
+    "styles": ["sweet"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["aldehydes","mango","nude musk","ambrette","meringue","milk musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Tart passionfruit, mango and finger lime over sugary meringue: a fizzy, giddy fruit dessert."
+  },
+  "card": {"nick":"dancing in the kitchen","smells":"passionfruit pulp spooned onto pavlova at a summer party"},
+  "shop": {"url":"https://byrosiejane.com/products/matilda-perfume","img":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/BRJ_Matilda_EDP_01.jpg?v=1767392053"},
+  "facts": {
+    "brand": {"value":"By Rosie Jane","status":"verified","sources":["src"]},
+    "name": {"value":"Matilda","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["aldehydes","ambrette","sun-drenched passionfruit"],
+        "heart": ["mango","meringue","finger lime"],
+        "base": ["nude musk","milk musk","australian sandalwood"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "Bright passionfruit opening onto meringue and finger lime, settling into soft musks and sandalwood (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/BRJ_Matilda_EDP_01.jpg?v=1767392053","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://byrosiejane.com/products/matilda-perfume","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":86,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://byrosiejane.com/products/matilda-perfume",
+      "title": "By Rosie Jane, Matilda Perfume",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.6,"density":0.35,"intensity":0.55,"airiness":0.55,"brightness":0.7,"freshness":0.4,"wetness":0.25},
+    "emotional": {"joy":0.75,"playfulness":0.7,"confidence":0.3},
+    "olfactory": {"fruity":0.8,"gourmand":0.45,"citrus":0.35,"musky":0.3,"aldehydic":0.2},
+    "atmospheric": {"sunlit":0.6,"domestic":0.3},
+    "textural": {"sparkling":0.5,"creamy":0.35},
+    "narrative": {"celebration":0.6,"coming-of-age":0.4},
+    "aesthetic": {"pop-kitsch":0.55,"coquette":0.35},
+    "semanticDescription": "Sun-drenched passionfruit and mango sharpened with finger lime and whipped into meringue, landing on milky musks: tropical, tart and full of giggles.",
+    "palette": ["#f6b33f","#f3e9d8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on byrosiejane.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

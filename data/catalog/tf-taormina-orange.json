@@ -1,0 +1,80 @@
+{
+  "id": "tf-taormina-orange",
+  "listOrder": 164,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Taormina Orange",
+    "brand": "Tom Ford",
+    "styles": ["fresh"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["summer","spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["blood orange sicily","cardamom oil","orange flower absolute","orange bigarade oil","patchouli oil","oakmoss absolute"],
+    "dislikeTags": ["citrus","patchouli"],
+    "blurb": "Blood orange and bitter orange over oakmoss: an Ionian breeze off Sicilian groves."
+  },
+  "card": {"nick":"the Ionian terrace","smells":"blood oranges on a terrace above the sea, salt on your skin from a morning swim"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T3Z301_3000x3000_0_13d133d1-d1bc-44b7-9574-f7b6db848670.png?v=1797791141"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Taormina Orange","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["blood orange sicily","cardamom oil","orange flower absolute","orange bigarade oil","patchouli oil","oakmoss absolute"],
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Sicilian blood orange and bitter orange bigarade with oakmoss and salt-skin musks (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T3Z301_3000x3000_0_13d133d1-d1bc-44b7-9574-f7b6db848670.png?v=1797791141",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Taormina Orange Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.3,"density":0.35,"intensity":0.5,"airiness":0.6,"brightness":0.75,"freshness":0.6,"wetness":0.3},
+    "emotional": {"joy":0.6,"calm":0.4,"confidence":0.4},
+    "olfactory": {"citrus":0.85,"earthy":0.3,"musky":0.3,"spicy":0.2,"white-floral":0.2},
+    "atmospheric": {"seaside":0.55,"sunlit":0.75},
+    "textural": {"sparkling":0.5,"crisp":0.45},
+    "narrative": {"escape":0.6,"celebration":0.25},
+    "aesthetic": {"coastal":0.55,"quiet-luxury":0.45},
+    "semanticDescription": "Teeming Sicilian blood orange and bitter-sweet bigarade with a touch of cardamom and orange flower, grounded by earthy oakmoss and salty musks: citrus in alfresco warmth.",
+    "palette": ["#e5532d","#5e7a4e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -849,6 +849,238 @@ const SHOP = {
   "replica-under-the-lemon-trees": {
     "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
     "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80"
+  },
+  "by-rosie-jane-rosie-noir": {
+    "url": "https://byrosiejane.com/products/rosie-noir-perfume",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/RosieNoir_EDP_01.png?v=1795749905"
+  },
+  "by-rosie-jane-matilda": {
+    "url": "https://byrosiejane.com/products/matilda-perfume",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/BRJ_Matilda_EDP_01.jpg?v=1767392053"
+  },
+  "by-rosie-jane-remi": {
+    "url": "https://byrosiejane.com/products/remi-perfume",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Remi_EDP_01.jpg?v=1755792919"
+  },
+  "by-rosie-jane-missy": {
+    "url": "https://byrosiejane.com/products/missy-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Missy_EDP_01.1.png?v=1748701489"
+  },
+  "by-rosie-jane-dulce": {
+    "url": "https://byrosiejane.com/products/dulce-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Dulce_EDP_01.1.png?v=1748701491"
+  },
+  "by-rosie-jane-dylan": {
+    "url": "https://byrosiejane.com/products/dylan-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Dylan_EDP_01.1.png?v=1748701500"
+  },
+  "by-rosie-jane-lake": {
+    "url": "https://byrosiejane.com/products/lake-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Lake_EDP_01.1.png?v=1748701500"
+  },
+  "by-rosie-jane-leila-lou": {
+    "url": "https://byrosiejane.com/products/leila-lou-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/LeilaLou_EDP_01.1.png?v=1748701502"
+  },
+  "nest-cardamom-latte": {
+    "url": "https://www.nestnewyork.com/products/cardamom-latte-eau-de-parfum-50ml-1",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/840732139728_NEST19CAM008_1_white-background.jpg?v=1787930485"
+  },
+  "nest-lychee-rose": {
+    "url": "https://www.nestnewyork.com/products/lychee-rose-eau-de-parfum-50-ml-2",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_LR_EDP_50ML-1_white-background.jpg?v=1787923525"
+  },
+  "nest-balinese-coconut": {
+    "url": "https://www.nestnewyork.com/products/balinese-coconut-eau-de-parfum-50-ml",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/840732135867_NEST19CCN008_1_white-background.jpg?v=1787924138"
+  },
+  "nest-santa-barbara-strawberry": {
+    "url": "https://www.nestnewyork.com/products/santa-barbara-strawberry-eau-de-parfum-50ml",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_SBS_EDP_50ML-1_white-background_246d1491-4408-4018-96c9-3e3e4d955245.jpg?v=1787922752"
+  },
+  "nest-vanilla-bourbon": {
+    "url": "https://www.nestnewyork.com/products/vanilla-bourbon-eau-de-parfum-50ml-1",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_VBO_EDP_50ML-1_white-background_97d07781-f070-4184-9874-3eddefe90ac0.jpg?v=1788794359"
+  },
+  "nest-creme-de-clementine": {
+    "url": "https://www.nestnewyork.com/products/creme-de-clementine-eau-de-parfum-50ml-1",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_CDC_EDP_50ML-1_white-background.jpg?v=1788792312"
+  },
+  "nest-indigo": {
+    "url": "https://www.nestnewyork.com/products/indigo-eau-de-parfum-50ml-4",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_IN_EDP_50ML-1_white-background_989339d2-17d1-4cf7-b531-4cababbb6f97.jpg?v=1788794131"
+  },
+  "lelabo-bergamote-22": {
+    "url": "https://www.lelabofragrances.com/bergamote-22-131.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PB22100__PRODUCT_01--IMG_1200--BERGAMOTE22--170114674.jpg"
+  },
+  "lelabo-lavande-31": {
+    "url": "https://www.lelabofragrances.com/lavande-31-eau-de-parfum.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/J3LM01R000__PRODUCT_01--IMG_1200--LAVANDE31-1097843625.jpg"
+  },
+  "lelabo-eucalyptus-20": {
+    "url": "https://www.lelabofragrances.com/classic-collection/eucalyptus-20/eau-de-parfum.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/J3F801R000__PRODUCT_01--IMG_1200--EUCALYPTUS20-849950879.jpg"
+  },
+  "lelabo-baie-19": {
+    "url": "https://www.lelabofragrances.com/baie-19-618.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/J2JX01R000__PRODUCT_01--IMG_1200--BAIE19-875228404.jpg"
+  },
+  "lelabo-lys-41": {
+    "url": "https://www.lelabofragrances.com/lys-41-140.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL41100__PRODUCT_01--IMG_1200--LYS41-1175163581.jpg"
+  },
+  "lelabo-jasmin-17": {
+    "url": "https://www.lelabofragrances.com/jasmin-17-137.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PJ17100__PRODUCT_01--IMG_1200--JASMIN17--544510800.jpg"
+  },
+  "lelabo-fleur-doranger-27": {
+    "url": "https://www.lelabofragrances.com/fleur-doranger-27-134.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PF27100__PRODUCT_01--IMG_1200--FLEURDORANGER27--2078864684.jpg"
+  },
+  "lelabo-tonka-25": {
+    "url": "https://www.lelabofragrances.com/tonka-25-515.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PT25100__PRODUCT_01--IMG_1200--TONKA25--2090234159.jpg"
+  },
+  "lelabo-neroli-36": {
+    "url": "https://www.lelabofragrances.com/neroli-36-142.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PN36100__PRODUCT_01--IMG_1200--NEROLI36-1208041132.jpg"
+  },
+  "lelabo-vetiver-46": {
+    "url": "https://www.lelabofragrances.com/vetiver-46-151.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PV46100__PRODUCT_01--IMG_1200--VETIVER46-2026942855.jpg"
+  },
+  "jm-lime-basil-and-mandarin": {
+    "url": "https://www.jomalone.com/product/25946/10101/colognes/lime-basil-mandarin-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L00401_1000x1000_0.png"
+  },
+  "jm-cypress-and-grapevine": {
+    "url": "https://www.jomalone.com/product/25946/110444/colognes/cypress-grapevine-cologne-intense",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7MB01_1000x1000_0.png"
+  },
+  "jm-sea-salt-and-bergamot": {
+    "url": "https://www.jomalone.com/product/25946/145614/colognes/sea-salt-bergamot-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L5SA01_1000x1000_0.png"
+  },
+  "jm-grapefruit": {
+    "url": "https://www.jomalone.com/product/25946/10041/colognes/grapefruit-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L00C01_1000x1000_0.png"
+  },
+  "jm-english-oak-and-hazelnut": {
+    "url": "https://www.jomalone.com/product/25946/51345/colognes/english-oak-hazelnut-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L6TF01_1000x1000_0.png"
+  },
+  "jm-peony-and-blush-suede": {
+    "url": "https://www.jomalone.com/product/25946/27028/colognes/peony-blush-suede-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L3AF01_1000x1000_0.png"
+  },
+  "jm-nectarine-blossom-and-honey": {
+    "url": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0Y501_1000x1000_0.png"
+  },
+  "jm-myrrh-and-tonka": {
+    "url": "https://www.jomalone.com/product/25946/110447/colognes/myrrh-tonka-cologne-intense",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGX201_1000x1000_0.png"
+  },
+  "jm-pomegranate-noir": {
+    "url": "https://www.jomalone.com/product/25946/9900/colognes/pomegranate-noir-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L10G01_1000x1000_0.png"
+  },
+  "jm-orange-blossom": {
+    "url": "https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0JJ01_1000x1000_0.png"
+  },
+  "tf-tobacco-chocolat": {
+    "url": "https://www.tomfordbeauty.com/products/tobacco-chocolat-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5Z101_3000x3000_0.png?v=1797787526"
+  },
+  "tf-tobacco-vanille": {
+    "url": "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5S601_3000x3000_0_324a6e45-b3fb-48d6-b7e3-20fea34d37ef.png?v=1797791142"
+  },
+  "tf-oud-voyager": {
+    "url": "https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5GD01_3000x3000_0_97477225-fd1c-4bfc-98b2-84a52928ee5a.png?v=1797789336"
+  },
+  "tf-figue-erotique": {
+    "url": "https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5GZ01_3000x3000_0.png?v=1797787465"
+  },
+  "tf-taormina-orange": {
+    "url": "https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T3Z301_3000x3000_0_13d133d1-d1bc-44b7-9574-f7b6db848670.png?v=1797791141"
+  },
+  "tf-neroli-portofino": {
+    "url": "https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6K501_2000x2000_0_c0ab48df-b5a9-40d4-b6f9-1ac05255d2e0.png?v=1797789337"
+  },
+  "tf-vanilla-sex": {
+    "url": "https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T38D01_3000x3000_0_01a5e56e-e37b-49fc-8214-2bfa88303925.png?v=1797791146"
+  },
+  "tf-soleil-blanc": {
+    "url": "https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5S401_3000x3000_0.png?v=1797793217"
+  },
+  "tf-bitter-peach": {
+    "url": "https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T9LG01_2000x2000_0_ed5e265a-8d8f-4b9c-8d69-6853bc80f070.png?v=1797787545"
+  },
+  "tf-santal-blush": {
+    "url": "https://www.tomfordbeauty.com/products/santal-blush-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5S201_3000x3000_0.png?v=1797787472"
+  },
+  "mancera-amore-caffe": {
+    "url": "https://www.manceraparfums.com/en/gourmand/119-amore-caffe.html",
+    "img": "https://www.manceraparfums.com/1046-large_square/amore-caffe.jpg"
+  },
+  "mancera-hazel-latte": {
+    "url": "https://www.manceraparfums.com/en/gourmand/153-hazel-latte.html",
+    "img": "https://www.manceraparfums.com/1204-large_square/hazel-latte.jpg"
+  },
+  "mancera-roses-vanille": {
+    "url": "https://www.manceraparfums.com/en/gourmand/15-roses-vanille.html",
+    "img": "https://www.manceraparfums.com/941-large_square/roses-vanille.jpg"
+  },
+  "mancera-cedrat-boise": {
+    "url": "https://www.manceraparfums.com/en/woody/16-cedrat-boise.html",
+    "img": "https://www.manceraparfums.com/952-large_square/cedrat-boise.jpg"
+  },
+  "mancera-coco-vanille": {
+    "url": "https://www.manceraparfums.com/en/gourmand/55-coco-vanille.html",
+    "img": "https://www.manceraparfums.com/953-large_square/coco-vanille.jpg"
+  },
+  "mancera-red-tobacco": {
+    "url": "https://www.manceraparfums.com/en/oriental/67-red-tobacco.html",
+    "img": "https://www.manceraparfums.com/1040-large_square/red-tobacco.jpg"
+  },
+  "mancera-instant-crush": {
+    "url": "https://www.manceraparfums.com/en/oriental/82-instant-crush.html",
+    "img": "https://www.manceraparfums.com/936-large_square/instant-crush.jpg"
+  },
+  "mancera-french-riviera": {
+    "url": "https://www.manceraparfums.com/en/marine/106-french-riviera.html",
+    "img": "https://www.manceraparfums.com/1035-large_square/french-riviera.jpg"
+  },
+  "mancera-mochi-musk": {
+    "url": "https://www.manceraparfums.com/en/gourmand/150-mochi-musk.html",
+    "img": "https://www.manceraparfums.com/1194-large_square/mochi-musk.jpg"
+  },
+  "mancera-melody-of-the-sun": {
+    "url": "https://www.manceraparfums.com/en/fruity/113-melody-of-the-sun.html",
+    "img": "https://www.manceraparfums.com/1037-large_square/melody-of-the-sun.jpg"
+  },
+  "indult-cuir-404": {
+    "url": "https://www.luckyscent.com/products/cuir-404-by-indult",
+    "img": "https://cdn.shopify.com/s/files/1/0765/6138/3745/files/374013_0d1f57ba-bb44-4434-b085-d7c9a8208db2.jpg?v=1754966184"
+  },
+  "indult-manakara": {
+    "url": "https://www.luckyscent.com/products/manakara-by-indult",
+    "img": "https://cdn.shopify.com/s/files/1/0765/6138/3745/files/37400.jpg?v=1754941787"
+  },
+  "indult-tihota": {
+    "url": "https://www.luckyscent.com/products/tihota-by-indult",
+    "img": "https://cdn.shopify.com/s/files/1/0765/6138/3745/files/37401.jpg?v=1755621437"
   }
 };
 

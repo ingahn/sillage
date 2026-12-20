@@ -1,0 +1,85 @@
+{
+  "id": "lelabo-fleur-doranger-27",
+  "listOrder": 146,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Fleur d'Oranger 27",
+    "brand": "Le Labo",
+    "styles": ["floral","fresh"],
+    "vibes": ["elegant","clean"],
+    "occasions": ["everyday","date"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["orange blossom","musk","bergamot","petit grain","lemon"],
+    "dislikeTags": ["musk","citrus"],
+    "blurb": "Orange blossom with bergamot and lemon over musk: a bright, sensual neroli that took three years."
+  },
+  "card": {"nick":"the orange grove at noon","smells":"orange blossom on the breeze in a grove at the height of spring"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/fleur-doranger-27-134.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PF27100__PRODUCT_01--IMG_1200--FLEURDORANGER27--2078864684.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Fleur d'Oranger 27","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["orange blossom","musk","bergamot","petit grain","lemon"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A natural orange blossom with fresh, lemony notes, musk, bergamot, petit grain and lemon (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PF27100__PRODUCT_01--IMG_1200--FLEURDORANGER27--2078864684.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/fleur-doranger-27-134.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/fleur-doranger-27-134.html?size=50ml",
+      "title": "Le Labo, Fleur d'Oranger 27 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.3,"density":0.4,"intensity":0.5,"airiness":0.55,"brightness":0.65,"freshness":0.5,"wetness":0.25},
+    "emotional": {"joy":0.5,"sensuality":0.5,"romance":0.45},
+    "olfactory": {"white-floral":0.75,"citrus":0.5,"musky":0.35,"floral":0.3},
+    "atmospheric": {"garden":0.6,"sunlit":0.6},
+    "textural": {"silky":0.45,"sparkling":0.3},
+    "narrative": {"first-love":0.35,"daydream":0.35},
+    "aesthetic": {"romantic":0.45,"quiet-luxury":0.4},
+    "semanticDescription": "Natural orange blossom, noble and slightly ambiguous, lifted by bergamot, petit grain and lemon and smoothed with musk: a sunlit, sensual floral that reads clean.",
+    "palette": ["#f8efe0","#f2b36b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

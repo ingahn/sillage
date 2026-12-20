@@ -1,0 +1,76 @@
+{
+  "id": "nest-santa-barbara-strawberry",
+  "listOrder": 136,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Santa Barbara Strawberry",
+    "brand": "Nest New York",
+    "styles": ["sweet","floral"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["strawberry","raspberry","dewy pink peony","solar woods"],
+    "dislikeTags": ["rose"],
+    "blurb": "Ripe strawberry and dewy peony on sunny woods: a strawberry field in California sun."
+  },
+  "card": {"nick":"the farm-stand basket","smells":"a basket of strawberries picked warm from the field on a Californian afternoon"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/santa-barbara-strawberry-eau-de-parfum-50ml",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_SBS_EDP_50ML-1_white-background_246d1491-4408-4018-96c9-3e3e4d955245.jpg?v=1787922752"
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"verified","sources":["src"]},
+    "name": {"value":"Santa Barbara Strawberry","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["strawberry","raspberry","dewy pink peony","solar woods"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A fruity floral of luscious strawberry and dewy pink peony warmed by solar woods (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_SBS_EDP_50ML-1_white-background_246d1491-4408-4018-96c9-3e3e4d955245.jpg?v=1787922752",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/santa-barbara-strawberry-eau-de-parfum-50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":98,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/santa-barbara-strawberry-eau-de-parfum-50ml",
+      "title": "NEST New York, Santa Barbara Strawberry Eau de Parfum",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.55,"sweetness":0.6,"density":0.4,"intensity":0.5,"airiness":0.5,"brightness":0.65,"freshness":0.35,"wetness":0.35},
+    "emotional": {"joy":0.7,"playfulness":0.6,"nostalgia":0.35},
+    "olfactory": {"fruity":0.8,"floral":0.45,"woody":0.2},
+    "atmospheric": {"sunlit":0.7,"garden":0.45,"nature":0.3},
+    "textural": {"silky":0.35,"sparkling":0.3},
+    "narrative": {"childhood":0.45,"daydream":0.35},
+    "aesthetic": {"cottagecore":0.45,"coquette":0.4},
+    "semanticDescription": "Luscious strawberry and raspberry over dewy pink peony, warmed by sunny woods: a juicy, wholesome fruity floral that smells of summer fields rather than candy.",
+    "palette": ["#e94f5d","#f6d7d0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.nestnewyork.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

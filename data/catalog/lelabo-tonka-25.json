@@ -1,0 +1,85 @@
+{
+  "id": "lelabo-tonka-25",
+  "listOrder": 147,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Tonka 25",
+    "brand": "Le Labo",
+    "styles": ["warm-spicy","woody"],
+    "vibes": ["cozy","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["orange flower absolute","atlas cedar","styrax","tonka absolute","musk"],
+    "dislikeTags": ["vanilla","musk"],
+    "blurb": "Tonka, cedar and styrax resin with musk: warm skin in a summer forest at dusk."
+  },
+  "card": {"nick":"the underwoods at dusk","smells":"warm skin and resinous wood after a humid summer day in the forest"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/tonka-25-515.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PT25100__PRODUCT_01--IMG_1200--TONKA25--2090234159.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Tonka 25","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["orange flower absolute","atlas cedar","styrax","tonka absolute","musk"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A dark, addictive warmth built on tonka, cedar and resins (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PT25100__PRODUCT_01--IMG_1200--TONKA25--2090234159.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/tonka-25-515.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/tonka-25-515.html?size=50ml",
+      "title": "Le Labo, Tonka 25 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.75,"sweetness":0.5,"density":0.6,"intensity":0.55,"airiness":0.3,"brightness":0.25,"freshness":0.1,"wetness":0.2},
+    "emotional": {"sensuality":0.7,"comfort":0.55,"mystery":0.4},
+    "olfactory": {"amber":0.55,"resinous":0.55,"woody":0.55,"vanilla":0.35,"musky":0.45,"white-floral":0.15},
+    "atmospheric": {"nature":0.45,"night":0.5},
+    "textural": {"velvety":0.55,"creamy":0.3},
+    "narrative": {"seduction":0.5,"secret":0.4},
+    "aesthetic": {"dark-academia":0.45,"quiet-luxury":0.4},
+    "semanticDescription": "Orange flower absolute and Atlas cedar sunk into styrax resins, tonka absolute and musks: a dark, addictive warmth of resinous wood and skin, sweet but shadowed.",
+    "palette": ["#5b3a29","#c79a63"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

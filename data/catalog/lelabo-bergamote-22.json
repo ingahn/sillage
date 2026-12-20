@@ -1,0 +1,89 @@
+{
+  "id": "lelabo-bergamote-22",
+  "listOrder": 140,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Bergamote 22",
+    "brand": "Le Labo",
+    "styles": ["fresh"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["bergamot","petit grain","grapefruit","amber","musk","vetiver"],
+    "dislikeTags": ["musk","citrus"],
+    "blurb": "Bergamot and grapefruit with a warm amber-musk back: a citrus with more heat than most."
+  },
+  "card": {"nick":"the fire cologne","smells":"a squeeze of grapefruit over warm skin just after a hot shower"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/bergamote-22-131.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PB22100__PRODUCT_01--IMG_1200--BERGAMOTE22--170114674.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Bergamote 22","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["bergamot","petit grain","grapefruit","amber","musk","vetiver"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A bergamot with petit grain, grapefruit, amber, musk and a touch of vetiver, code-named Fire Cologne (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PB22100__PRODUCT_01--IMG_1200--BERGAMOTE22--170114674.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/bergamote-22-131.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/bergamote-22-131.html?size=50ml",
+      "title": "Le Labo, Bergamote 22 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.25,"density":0.35,"intensity":0.5,"airiness":0.55,"brightness":0.7,"freshness":0.6,"wetness":0.2},
+    "emotional": {"confidence":0.55,"joy":0.45,"sensuality":0.35},
+    "olfactory": {"citrus":0.8,"musky":0.4,"amber":0.35,"woody":0.25,"floral":0.15},
+    "atmospheric": {"urban":0.45,"sunlit":0.45},
+    "textural": {"crisp":0.55,"sparkling":0.4},
+    "narrative": {"reinvention":0.4,"celebration":0.25},
+    "aesthetic": {"minimalist":0.5,"quiet-luxury":0.45},
+    "semanticDescription": "Dazzling bergamot sharpened by bitter grapefruit and floral petit grain, then warmed by amber, musk and a dry touch of vetiver: a citrus cologne with a sensual afterglow.",
+    "palette": ["#e6d36a","#b98d5b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

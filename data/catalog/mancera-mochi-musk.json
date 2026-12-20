@@ -1,0 +1,77 @@
+{
+  "id": "mancera-mochi-musk",
+  "listOrder": 178,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Mochi Musk",
+    "brand": "Mancera",
+    "styles": ["sweet"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["winter","spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["rice powder","pistachio ice cream","soft musks","crushed pistachio","vanilla pods","brazilian tonka bean"],
+    "dislikeTags": ["vanilla","musk"],
+    "blurb": "Rice powder, pistachio ice cream and soft musk: a pastel, powdery treat."
+  },
+  "card": {"nick":"the mochi box","smells":"a box of pastel mochi dusted with rice flour, opened in a quiet shop"},
+  "shop": {"url":"https://www.manceraparfums.com/en/gourmand/150-mochi-musk.html","img":"https://www.manceraparfums.com/1194-large_square/mochi-musk.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Mochi Musk","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["rice powder","crushed pistachio","brown sugar"],
+        "heart": ["pistachio ice cream","vanilla pods","italian iris"],
+        "base": ["soft musks","brazilian tonka bean","ambergris"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Powdered rice, pistachio and soft musk with iris, vanilla, tonka and ambergris (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.manceraparfums.com/1194-large_square/mochi-musk.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/150-mochi-musk.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/gourmand/150-mochi-musk.html",
+      "title": "Mancera Paris, Mochi Musk (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.55,"sweetness":0.6,"density":0.45,"intensity":0.4,"airiness":0.4,"brightness":0.45,"freshness":0.2,"wetness":0.1},
+    "emotional": {"comfort":0.7,"playfulness":0.45,"calm":0.45},
+    "olfactory": {"gourmand":0.65,"musky":0.6,"vanilla":0.4,"floral":0.15},
+    "atmospheric": {"domestic":0.55,"urban":0.3},
+    "textural": {"powdery":0.75,"creamy":0.5},
+    "narrative": {"daydream":0.5,"childhood":0.35},
+    "aesthetic": {"coquette":0.55,"minimalist":0.3},
+    "semanticDescription": "Rice powder and crushed pistachio with brown sugar, melting into pistachio ice cream, vanilla and Italian iris over soft musks, tonka and ambergris: pastel, powdery and sweet.",
+    "palette": ["#cfe0c3","#f4ece4"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

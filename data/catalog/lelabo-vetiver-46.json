@@ -1,0 +1,85 @@
+{
+  "id": "lelabo-vetiver-46",
+  "listOrder": 149,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Vetiver 46",
+    "brand": "Le Labo",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["vetiver","pepper","gaiac","labdanum","cedar","olibanum"],
+    "dislikeTags": ["smoky"],
+    "blurb": "Dark vetiver with pepper, gaiac wood and incense: moody, spiritual and very grown-up."
+  },
+  "card": {"nick":"the dark study","smells":"smoke from a church censer drifting into a library of old wood"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/vetiver-46-151.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PV46100__PRODUCT_01--IMG_1200--VETIVER46-2026942855.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Vetiver 46","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["vetiver","pepper","gaiac","labdanum","cedar","olibanum"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"One of Le Labo's darkest: Haitian vetiver with pepper, gaiac, labdanum, cedar and olibanum (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PV46100__PRODUCT_01--IMG_1200--VETIVER46-2026942855.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/vetiver-46-151.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/vetiver-46-151.html?size=50ml",
+      "title": "Le Labo, Vetiver 46 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.6,"sweetness":0.1,"density":0.6,"intensity":0.75,"airiness":0.3,"brightness":0.2,"freshness":0.25,"wetness":0.1},
+    "emotional": {"mystery":0.7,"confidence":0.6,"solitude":0.45},
+    "olfactory": {"woody":0.75,"earthy":0.5,"smoky":0.45,"resinous":0.4,"spicy":0.35},
+    "atmospheric": {"night":0.55,"urban":0.35},
+    "textural": {"velvety":0.4,"mineral":0.3},
+    "narrative": {"ritual":0.55,"secret":0.4},
+    "aesthetic": {"dark-academia":0.7,"gothic":0.3},
+    "semanticDescription": "Deep Haitian vetiver darkened with pepper, gaiac, labdanum and cedar, haloed by olibanum incense: an earthy, smoky, moody woody with a spiritual edge.",
+    "palette": ["#2f2a24","#7c6a4e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

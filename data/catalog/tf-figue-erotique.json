@@ -1,0 +1,80 @@
+{
+  "id": "tf-figue-erotique",
+  "listOrder": 163,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Figue Érotique",
+    "brand": "Tom Ford",
+    "styles": ["sweet","woody"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date","event"],
+    "seasons": ["summer","fall"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["kadota fig accord","vert de bergamote","muscovado accord","fig leaf accord","ylang ylang absolute","vetiver essence"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Green fig leaf to ripe Kadota fig with muscovado and vetiver: fleshy, sticky and sensual."
+  },
+  "card": {"nick":"the fig about to burst","smells":"a ripe fig split open in the heat, sticky with dark sugar"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5GZ01_3000x3000_0.png?v=1797787465"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Figue Érotique","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Shyamala Maisondieu"],"status":"verified","sources":["src"]},
+    "notes": {
+      "value": ["kadota fig accord","vert de bergamote","muscovado accord","fig leaf accord","ylang ylang absolute","vetiver essence"],
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "The arc of a fig, from green freshness to ripe resinous nectar, around an exclusive Kadota fig accord (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5GZ01_3000x3000_0.png?v=1797787465","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Figue Érotique Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.55,"density":0.6,"intensity":0.7,"airiness":0.35,"brightness":0.45,"freshness":0.3,"wetness":0.35},
+    "emotional": {"sensuality":0.75,"confidence":0.45,"longing":0.3},
+    "olfactory": {"fruity":0.7,"green":0.4,"gourmand":0.35,"woody":0.35,"amber":0.3,"floral":0.2},
+    "atmospheric": {"garden":0.45,"sunlit":0.45,"night":0.3},
+    "textural": {"velvety":0.55,"creamy":0.35},
+    "narrative": {"seduction":0.7,"secret":0.3},
+    "aesthetic": {"opulent":0.45,"avant-garde":0.3},
+    "semanticDescription": "Green fig leaf and vert de bergamote ripening into a resinous Kadota fig with muscovado, ylang ylang and vetiver: fleshy, floral and indulgent.",
+    "palette": ["#5a2d4a","#7f9a4f"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

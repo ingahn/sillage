@@ -1,0 +1,80 @@
+{
+  "id": "indult-cuir-404",
+  "listOrder": 180,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Cuir 404",
+    "brand": "Indult",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["fall","spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["citrus accord","clove","bergamot","cardamom","leather accord","pink pepper"],
+    "dislikeTags": ["citrus","leather"],
+    "blurb": "Citrus and cardamom over supple leather and suede: an airy, modern leather."
+  },
+  "card": {"nick":"the new leather jacket","smells":"zipping up a soft leather jacket on a bright, cold morning"},
+  "shop": {
+    "url": "https://www.luckyscent.com/products/cuir-404-by-indult",
+    "img": "https://cdn.shopify.com/s/files/1/0765/6138/3745/files/374013_0d1f57ba-bb44-4434-b085-d7c9a8208db2.jpg?v=1754966184"
+  },
+  "facts": {
+    "brand": {"value":"Indult","status":"verified","sources":["src"]},
+    "name": {"value":"Cuir 404","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":2024,"status":"verified","sources":["src"]},
+    "perfumers": {"value":["Francis Kurkdjian"],"status":"verified","sources":["src"]},
+    "notes": {"value":["citrus accord","clove","bergamot","cardamom","leather accord","pink pepper","suede","cedar","vetiver"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A lighter, airy reworking of Rêve en Cuir: leather brightened by citrus and spice (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0765/6138/3745/files/374013_0d1f57ba-bb44-4434-b085-d7c9a8208db2.jpg?v=1754966184",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.luckyscent.com/products/cuir-404-by-indult","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":220,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "retailer-page",
+      "url": "https://www.luckyscent.com/products/cuir-404-by-indult",
+      "title": "Luckyscent (authorized retailer), Cuir 404 by Indult",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.5,"sweetness":0.15,"density":0.45,"intensity":0.55,"airiness":0.5,"brightness":0.5,"freshness":0.4,"wetness":0.1},
+    "emotional": {"confidence":0.7,"mystery":0.35,"calm":0.3},
+    "olfactory": {"leather":0.75,"citrus":0.4,"spicy":0.4,"woody":0.45,"earthy":0.2},
+    "atmospheric": {"urban":0.55},
+    "textural": {"velvety":0.45,"crisp":0.35},
+    "narrative": {"reinvention":0.5,"rebellion":0.35},
+    "aesthetic": {"quiet-luxury":0.5,"grunge":0.25},
+    "semanticDescription": "Bright citrus and bergamot with clove, cardamom and pink pepper over a leather accord and soft suede, grounded in cedar and vetiver: leather made airy and modern.",
+    "palette": ["#5e4636","#d6c3a5"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "authorized retailer notes on www.luckyscent.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "by-rosie-jane-dulce",
+  "listOrder": 129,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Dulce",
+    "brand": "By Rosie Jane",
+    "styles": ["sweet"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["vanilla bean","vanilla flower","sugar cane","brown sugar","dulce de leche","gilded amber"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Vanilla bean, brown sugar and dulce de leche with a little wood: pure, unapologetic sweetness."
+  },
+  "card": {"nick":"the caramel jar","smells":"a spoonful of dulce de leche eaten straight from the jar on a cold night"},
+  "shop": {"url":"https://byrosiejane.com/products/dulce-eau-de-parfum","img":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Dulce_EDP_01.1.png?v=1748701491"},
+  "facts": {
+    "brand": {"value":"By Rosie Jane","status":"verified","sources":["src"]},
+    "name": {"value":"Dulce","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["vanilla bean","brown sugar"],"heart":["vanilla flower","dulce de leche"],"base":["sugar cane","gilded amber","tonka bean"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A sweet vanilla gourmand with brown sugar and a touch of warm hinoki wood (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Dulce_EDP_01.1.png?v=1748701491","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://byrosiejane.com/products/dulce-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":86,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://byrosiejane.com/products/dulce-eau-de-parfum",
+      "title": "By Rosie Jane, Dulce Perfume",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.7,"sweetness":0.85,"density":0.6,"intensity":0.5,"airiness":0.25,"brightness":0.3,"freshness":0.05,"wetness":0.1},
+    "emotional": {"comfort":0.8,"joy":0.45,"playfulness":0.4,"nostalgia":0.3},
+    "olfactory": {"vanilla":0.85,"gourmand":0.8,"amber":0.3,"woody":0.15},
+    "atmospheric": {"domestic":0.7,"wintry":0.25},
+    "textural": {"creamy":0.65,"velvety":0.4},
+    "narrative": {"childhood":0.5,"daydream":0.4},
+    "aesthetic": {"coquette":0.55,"pop-kitsch":0.35},
+    "semanticDescription": "Vanilla bean and brown sugar melting into dulce de leche over sugar cane, gilded amber and tonka: a warm caramel-vanilla sweetness that leans dessert rather than skin.",
+    "palette": ["#c98a4b","#f4e3c3"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on byrosiejane.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "nest-creme-de-clementine",
+  "listOrder": 138,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Crème de Clementine",
+    "brand": "Nest New York",
+    "styles": ["fresh","sweet"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["winter","spring"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["clementine zest","vanilla creme","blonde woods","citron accord"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Clementine zest and vanilla crème: a creamsicle with a sunny citrus bite."
+  },
+  "card": {"nick":"the creamsicle","smells":"peeling clementines into a bowl of vanilla custard"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/creme-de-clementine-eau-de-parfum-50ml-1",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_CDC_EDP_50ML-1_white-background.jpg?v=1788792312"
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"verified","sources":["src"]},
+    "name": {"value":"Crème de Clementine","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["clementine zest","vanilla creme","blonde woods","citron accord"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A joyful citrus gourmand: clementine zest swirled with vanilla crème and blonde woods (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_CDC_EDP_50ML-1_white-background.jpg?v=1788792312",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/creme-de-clementine-eau-de-parfum-50ml-1","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":98,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/creme-de-clementine-eau-de-parfum-50ml-1",
+      "title": "NEST New York, Crème de Clementine Eau de Parfum",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.6,"density":0.4,"intensity":0.45,"airiness":0.5,"brightness":0.75,"freshness":0.45,"wetness":0.2},
+    "emotional": {"joy":0.75,"playfulness":0.55,"comfort":0.4},
+    "olfactory": {"citrus":0.7,"gourmand":0.55,"vanilla":0.5,"woody":0.2},
+    "atmospheric": {"sunlit":0.6,"domestic":0.35},
+    "textural": {"creamy":0.6,"sparkling":0.35},
+    "narrative": {"childhood":0.45,"celebration":0.3},
+    "aesthetic": {"pop-kitsch":0.45,"coquette":0.3},
+    "semanticDescription": "Sun-bright clementine zest and a citron accord whipped into vanilla crème over blonde woods: a cheerful citrus dessert, zesty first and creamy after.",
+    "palette": ["#ff9d3c","#fbe9c6"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.nestnewyork.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

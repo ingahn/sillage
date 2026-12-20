@@ -1,0 +1,76 @@
+{
+  "id": "jm-nectarine-blossom-and-honey",
+  "listOrder": 156,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Nectarine Blossom & Honey",
+    "brand": "Jo Malone London",
+    "styles": ["sweet"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["cassis","acacia honey","peach"],
+    "dislikeTags": [],
+    "blurb": "Cassis, acacia honey and peach: a market stall of ripe fruit on a summer morning."
+  },
+  "card": {"nick":"the market stall","smells":"a paper bag of ripe nectarines and a jar of honey from the Saturday market"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0Y501_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Nectarine Blossom & Honey","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["cassis"],"heart":["acacia honey"],"base":["peach"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Cassis and acacia honey over velvety peach (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L0Y501_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/10079/colognes/nectarine-blossom-honey-cologne",
+      "title": "Jo Malone London, Nectarine Blossom & Honey Cologne (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.55,"sweetness":0.55,"density":0.35,"intensity":0.4,"airiness":0.55,"brightness":0.65,"freshness":0.4,"wetness":0.3},
+    "emotional": {"joy":0.65,"playfulness":0.45,"comfort":0.35},
+    "olfactory": {"fruity":0.8,"gourmand":0.3,"floral":0.25},
+    "atmospheric": {"sunlit":0.65,"urban":0.25,"garden":0.35},
+    "textural": {"velvety":0.45,"silky":0.3},
+    "narrative": {"daydream":0.4,"childhood":0.3},
+    "aesthetic": {"cottagecore":0.45,"coquette":0.3},
+    "semanticDescription": "Juicy cassis and ripe peach drizzled with acacia honey and its waxy, blossomy sweetness: a light, cheerful fruit scent with soft velvety edges.",
+    "palette": ["#f8a87a","#e6c35c"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

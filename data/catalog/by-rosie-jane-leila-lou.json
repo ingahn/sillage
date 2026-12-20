@@ -1,0 +1,76 @@
+{
+  "id": "by-rosie-jane-leila-lou",
+  "listOrder": 132,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Leila Lou",
+    "brand": "By Rosie Jane",
+    "styles": ["fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["juicy pear","star jasmine","meadow musk","green apple","spring nectarine","sandalwood"],
+    "dislikeTags": ["musk"],
+    "blurb": "Pear, green apple and fresh-cut grass with a little jasmine: a blue-sky spring morning."
+  },
+  "card": {"nick":"favourite jeans in spring","smells":"biting into a cold pear on a sunny morning walk past freshly mown grass"},
+  "shop": {
+    "url": "https://byrosiejane.com/products/leila-lou-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/LeilaLou_EDP_01.1.png?v=1748701502"
+  },
+  "facts": {
+    "brand": {"value":"By Rosie Jane","status":"verified","sources":["src"]},
+    "name": {"value":"Leila Lou","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["juicy pear","green apple","tangerine skin"],"heart":["star jasmine","spring nectarine","fresh cut grass"],"base":["meadow musk","sandalwood"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Juicy pear, sweet jasmine, tangerine and fresh-cut grass: light, floral and clean (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/LeilaLou_EDP_01.1.png?v=1748701502","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://byrosiejane.com/products/leila-lou-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":86,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://byrosiejane.com/products/leila-lou-eau-de-parfum",
+      "title": "By Rosie Jane, Leila Lou Perfume",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.4,"sweetness":0.4,"density":0.25,"intensity":0.35,"airiness":0.65,"brightness":0.7,"freshness":0.7,"wetness":0.3},
+    "emotional": {"joy":0.6,"calm":0.45,"playfulness":0.4},
+    "olfactory": {"fruity":0.65,"green":0.5,"citrus":0.3,"floral":0.3,"musky":0.25},
+    "atmospheric": {"garden":0.55,"sunlit":0.6,"nature":0.3},
+    "textural": {"crisp":0.55,"sparkling":0.3},
+    "narrative": {"coming-of-age":0.4,"first-love":0.35,"daydream":0.3},
+    "aesthetic": {"cottagecore":0.4,"minimalist":0.35},
+    "semanticDescription": "Juicy pear, green apple and tangerine skin over star jasmine, spring nectarine and freshly cut grass, softened by meadow musk: crisp, green and sunny.",
+    "palette": ["#cfe39a","#f4f0e1"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on byrosiejane.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

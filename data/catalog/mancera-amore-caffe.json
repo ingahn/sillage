@@ -1,0 +1,73 @@
+{
+  "id": "mancera-amore-caffe",
+  "listOrder": 170,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Amore Caffè",
+    "brand": "Mancera",
+    "styles": ["sweet","warm-spicy"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["black coffee","vanilla ice cream","vanilla pods","amaretto liquor","speculoos","brown sugar"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Black coffee poured over vanilla ice cream, with amaretto and speculoos: an affogato."
+  },
+  "card": {"nick":"the affogato","smells":"espresso poured over vanilla gelato with a biscuit on the side in a Roman café"},
+  "shop": {"url":"https://www.manceraparfums.com/en/gourmand/119-amore-caffe.html","img":"https://www.manceraparfums.com/1046-large_square/amore-caffe.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Amore Caffè","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["black coffee","amaretto liquor"],"heart":["vanilla ice cream","speculoos"],"base":["vanilla pods","brown sugar","grey amber"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"An affogato: black coffee and amaretto over vanilla ice cream, speculoos, brown sugar and amber (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.manceraparfums.com/1046-large_square/amore-caffe.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/119-amore-caffe.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/gourmand/119-amore-caffe.html",
+      "title": "Mancera Paris, Amore Caffè (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.7,"sweetness":0.75,"density":0.6,"intensity":0.65,"airiness":0.25,"brightness":0.3,"freshness":0.05,"wetness":0.1},
+    "emotional": {"comfort":0.7,"joy":0.45,"playfulness":0.4},
+    "olfactory": {"gourmand":0.85,"vanilla":0.6,"boozy":0.3,"amber":0.3,"spicy":0.2},
+    "atmospheric": {"urban":0.45,"domestic":0.4},
+    "textural": {"creamy":0.7,"velvety":0.35},
+    "narrative": {"ritual":0.45,"daydream":0.35},
+    "aesthetic": {"pop-kitsch":0.35,"dark-academia":0.3},
+    "semanticDescription": "Bitter black coffee and amaretto liqueur poured over vanilla ice cream and a hint of speculoos, finished with vanilla pods, brown sugar and grey amber: a dessert-café gourmand.",
+    "palette": ["#4b2e20","#efdcc0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

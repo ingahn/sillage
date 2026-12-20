@@ -1,0 +1,77 @@
+{
+  "id": "by-rosie-jane-lake",
+  "listOrder": 131,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Lake",
+    "brand": "By Rosie Jane",
+    "styles": ["fresh","woody"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["summer","fall"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["lakeside lemon","madagascar vanilla","fir needle","bergamot","wild neroli","sandalwood"],
+    "dislikeTags": ["vanilla","citrus"],
+    "blurb": "Lemon and neroli over fir needles and a soft vanilla: a summer cabin by a mountain lake."
+  },
+  "card": {"nick":"the cabin on the lake","smells":"lemonade on a wooden dock, pine trees all around and the water cold"},
+  "shop": {"url":"https://byrosiejane.com/products/lake-eau-de-parfum","img":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Lake_EDP_01.1.png?v=1748701500"},
+  "facts": {
+    "brand": {"value":"By Rosie Jane","status":"verified","sources":["src"]},
+    "name": {"value":"Lake","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["lakeside lemon","bergamot","orange zest"],
+        "heart": ["madagascar vanilla","wild neroli","amber sap"],
+        "base": ["fir needle","sandalwood","white cedar"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Lemon, soft cedar, wild neroli and sweet vanilla, inspired by summers at Lake Tahoe (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Lake_EDP_01.1.png?v=1748701500","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://byrosiejane.com/products/lake-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":86,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://byrosiejane.com/products/lake-eau-de-parfum",
+      "title": "By Rosie Jane, Lake Perfume",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.4,"density":0.35,"intensity":0.4,"airiness":0.6,"brightness":0.6,"freshness":0.55,"wetness":0.35},
+    "emotional": {"nostalgia":0.55,"joy":0.45,"romance":0.3,"calm":0.35},
+    "olfactory": {"citrus":0.55,"woody":0.5,"vanilla":0.35,"green":0.3,"floral":0.2,"amber":0.2},
+    "atmospheric": {"nature":0.7,"sunlit":0.45},
+    "textural": {"crisp":0.45,"creamy":0.25},
+    "narrative": {"escape":0.55,"homecoming":0.35,"adventure":0.3},
+    "aesthetic": {"bohemian":0.4,"cottagecore":0.35},
+    "semanticDescription": "Lakeside lemon and orange zest over wild neroli and Madagascar vanilla, settling into fir needle, sandalwood and white cedar: bright mountain air with a soft sweet warmth.",
+    "palette": ["#9cc5d1","#c9a66b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on byrosiejane.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

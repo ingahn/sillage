@@ -1,0 +1,80 @@
+{
+  "id": "tf-oud-voyager",
+  "listOrder": 162,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Oud Voyager",
+    "brand": "Tom Ford",
+    "styles": ["woody","floral"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["event","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["geranium absolute","living red peony accord","floral oud tri-distillate","cypriol","oud","osmanthus"],
+    "dislikeTags": ["rose","oud"],
+    "blurb": "Oud fused with geranium and red peony: a glowing, futuristic floral oud."
+  },
+  "card": {"nick":"the time traveller","smells":"an ancient wooden chest opened in a room lit with neon pink"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5GD01_3000x3000_0_97477225-fd1c-4bfc-98b2-84a52928ee5a.png?v=1797789336"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Oud Voyager","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Dominique Ropion"],"status":"verified","sources":["src"]},
+    "notes": {"value":["geranium absolute","living red peony accord","floral oud tri-distillate","cypriol","oud","osmanthus"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "Ancient oud meets futuristic florals: a floral oud tri-distillate of oud, geranium and a red peony accord (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T5GD01_3000x3000_0_97477225-fd1c-4bfc-98b2-84a52928ee5a.png?v=1797789336",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Oud Voyager Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.6,"sweetness":0.3,"density":0.6,"intensity":0.75,"airiness":0.35,"brightness":0.45,"freshness":0.2,"wetness":0.1},
+    "emotional": {"mystery":0.6,"confidence":0.65,"sensuality":0.4},
+    "olfactory": {"woody":0.65,"floral":0.55,"rose":0.3,"amber":0.35,"earthy":0.25},
+    "atmospheric": {"urban":0.45,"night":0.5},
+    "textural": {"velvety":0.5,"silky":0.3},
+    "narrative": {"adventure":0.5,"reinvention":0.45},
+    "aesthetic": {"avant-garde":0.6,"opulent":0.45},
+    "semanticDescription": "Enigmatic oud fused with rosy geranium absolute and a vivid red peony accord, with cypriol and osmanthus: a woody, ambery oud recoloured in saturated florals.",
+    "palette": ["#b3264a","#4a3326"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

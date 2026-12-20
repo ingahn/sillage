@@ -1,0 +1,77 @@
+{
+  "id": "by-rosie-jane-remi",
+  "listOrder": 127,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Remi",
+    "brand": "By Rosie Jane",
+    "styles": ["fresh"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["winter","spring"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["sparkling bergamot leaf","fresh petitgrain","milk musk","zesty mandarin","verbena leaf","white amber"],
+    "dislikeTags": ["musk","citrus"],
+    "blurb": "Zesty mandarin, green cardamom and verbena on soft white amber: bright, calm and easy to wear."
+  },
+  "card": {"nick":"the winter beach walk","smells":"peeling a mandarin on a cold beach, the cardamom in your thermos still warm"},
+  "shop": {"url":"https://byrosiejane.com/products/remi-perfume","img":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Remi_EDP_01.jpg?v=1755792919"},
+  "facts": {
+    "brand": {"value":"By Rosie Jane","status":"verified","sources":["src"]},
+    "name": {"value":"Remi","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["sparkling bergamot leaf","zesty mandarin","fresh cardamom pods"],
+        "heart": ["fresh petitgrain","verbena leaf","white gardenia","indian jasmine","green hemp"],
+        "base": ["milk musk","white amber","green cedar"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Mandarin, cardamom and white amber, inspired by citrus groves and winter beach walks (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Remi_EDP_01.jpg?v=1755792919","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://byrosiejane.com/products/remi-perfume","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":86,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://byrosiejane.com/products/remi-perfume",
+      "title": "By Rosie Jane, Remi Perfume",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.4,"sweetness":0.25,"density":0.3,"intensity":0.35,"airiness":0.6,"brightness":0.65,"freshness":0.65,"wetness":0.2},
+    "emotional": {"calm":0.65,"comfort":0.45,"joy":0.35},
+    "olfactory": {"citrus":0.7,"aromatic":0.4,"spicy":0.25,"green":0.3,"musky":0.3,"amber":0.2,"white-floral":0.15},
+    "atmospheric": {"seaside":0.45,"wintry":0.3,"sunlit":0.3},
+    "textural": {"crisp":0.5,"silky":0.3},
+    "narrative": {"sanctuary":0.45,"homecoming":0.3},
+    "aesthetic": {"minimalist":0.55,"quiet-luxury":0.35},
+    "semanticDescription": "Sparkling bergamot leaf and mandarin warmed by fresh cardamom pods, a green thread of verbena and petitgrain, resting on milk musk and white amber: citrus for cold, clear days.",
+    "palette": ["#f2a65a","#d9d6c8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on byrosiejane.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "nest-lychee-rose",
+  "listOrder": 134,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Lychee Rose",
+    "brand": "Nest New York",
+    "styles": ["floral","sweet"],
+    "vibes": ["playful","elegant"],
+    "occasions": ["date","event"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["rose absolute","lychee","effervescent pink champagne","raspberry"],
+    "dislikeTags": ["rose"],
+    "blurb": "Lychee and rose with a pop of pink champagne: a fizzy, celebratory fruity floral."
+  },
+  "card": {"nick":"the champagne toast","smells":"a rose petal dropped into a glass of pink champagne at a garden party"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/lychee-rose-eau-de-parfum-50-ml-2",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_LR_EDP_50ML-1_white-background.jpg?v=1787923525"
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"verified","sources":["src"]},
+    "name": {"value":"Lychee Rose","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["rose absolute","lychee","effervescent pink champagne","raspberry"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"Rose absolute and fresh lychee with sparkling pink champagne and a hint of raspberry (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_LR_EDP_50ML-1_white-background.jpg?v=1787923525",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/lychee-rose-eau-de-parfum-50-ml-2","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":98,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/lychee-rose-eau-de-parfum-50-ml-2",
+      "title": "NEST New York, Lychee Rose Eau de Parfum",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.5,"density":0.4,"intensity":0.55,"airiness":0.5,"brightness":0.65,"freshness":0.35,"wetness":0.3},
+    "emotional": {"joy":0.65,"romance":0.55,"playfulness":0.45},
+    "olfactory": {"rose":0.7,"fruity":0.65,"boozy":0.3,"floral":0.4},
+    "atmospheric": {"garden":0.45,"nightlife":0.35,"sunlit":0.3},
+    "textural": {"sparkling":0.7,"silky":0.3},
+    "narrative": {"celebration":0.75,"first-love":0.35},
+    "aesthetic": {"coquette":0.5,"glamorous":0.4},
+    "semanticDescription": "Juicy lychee and raspberry bubbling with effervescent pink champagne around a rose absolute: bright, fizzy and party-ready rather than powdery.",
+    "palette": ["#f7b6c2","#f9e6d3"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.nestnewyork.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

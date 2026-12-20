@@ -1,0 +1,76 @@
+{
+  "id": "nest-balinese-coconut",
+  "listOrder": 135,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Balinese Coconut",
+    "brand": "Nest New York",
+    "styles": ["sweet","floral"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["creamy coconut","solar frangipani accord","salted musk","tropical tiare blossom"],
+    "dislikeTags": ["coconut","musk"],
+    "blurb": "Creamy coconut, tiare and salted musk: a beach in Bali on a bottle."
+  },
+  "card": {"nick":"the hammock in Bali","smells":"coconut oil on sun-warm skin, a tiare flower tucked behind one ear"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/balinese-coconut-eau-de-parfum-50-ml",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/840732135867_NEST19CCN008_1_white-background.jpg?v=1787924138"
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"verified","sources":["src"]},
+    "name": {"value":"Balinese Coconut","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["creamy coconut","solar frangipani accord","salted musk","tropical tiare blossom"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A fresh solar scent with creamy coconut, tiare blossom and salted musk (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/840732135867_NEST19CCN008_1_white-background.jpg?v=1787924138",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/balinese-coconut-eau-de-parfum-50-ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":98,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/balinese-coconut-eau-de-parfum-50-ml",
+      "title": "NEST New York, Balinese Coconut Eau de Parfum",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.5,"density":0.45,"intensity":0.4,"airiness":0.45,"brightness":0.55,"freshness":0.3,"wetness":0.35},
+    "emotional": {"calm":0.55,"joy":0.5,"sensuality":0.4},
+    "olfactory": {"gourmand":0.45,"white-floral":0.55,"musky":0.4,"aquatic":0.2},
+    "atmospheric": {"seaside":0.75,"sunlit":0.7},
+    "textural": {"creamy":0.7,"silky":0.35},
+    "narrative": {"escape":0.7,"daydream":0.4},
+    "aesthetic": {"coastal":0.55,"bohemian":0.3},
+    "semanticDescription": "Creamy coconut flesh and a solar frangipani accord opening into tropical tiare blossom over salted musk: a lazy, sun-warmed beach scent, more skin than piña colada.",
+    "palette": ["#f5eadb","#3fb0c9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.nestnewyork.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

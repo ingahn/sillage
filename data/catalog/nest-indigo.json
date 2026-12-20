@@ -1,0 +1,76 @@
+{
+  "id": "nest-indigo",
+  "listOrder": 139,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Indigo",
+    "brand": "Nest New York",
+    "styles": ["fresh","woody"],
+    "vibes": ["elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["moroccan tea","bergamot","wild fig","cashmere woods"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Moroccan mint tea, bergamot and wild fig over soft woods: a cool riad courtyard."
+  },
+  "card": {"nick":"the courtyard tea","smells":"mint tea poured in a shaded tiled courtyard with a fig tree overhead"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/indigo-eau-de-parfum-50ml-4",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_IN_EDP_50ML-1_white-background_989339d2-17d1-4cf7-b531-4cababbb6f97.jpg?v=1788794131"
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"verified","sources":["src"]},
+    "name": {"value":"Indigo","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["moroccan tea","bergamot","wild fig","cashmere woods"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A Mediterranean journey: Italian lemon, bergamot, Moroccan tea, cashmere woods and wild fig (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_IN_EDP_50ML-1_white-background_989339d2-17d1-4cf7-b531-4cababbb6f97.jpg?v=1788794131",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/indigo-eau-de-parfum-50ml-4","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":98,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/indigo-eau-de-parfum-50ml-4",
+      "title": "NEST New York, Indigo Eau de Parfum",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.25,"density":0.35,"intensity":0.4,"airiness":0.55,"brightness":0.55,"freshness":0.55,"wetness":0.25},
+    "emotional": {"calm":0.6,"longing":0.3,"nostalgia":0.35},
+    "olfactory": {"green":0.5,"citrus":0.45,"aromatic":0.35,"woody":0.45,"fruity":0.25},
+    "atmospheric": {"garden":0.5,"sunlit":0.45,"urban":0.25},
+    "textural": {"crisp":0.4,"silky":0.3},
+    "narrative": {"escape":0.5,"adventure":0.35,"ritual":0.3},
+    "aesthetic": {"bohemian":0.5,"quiet-luxury":0.3},
+    "semanticDescription": "Bergamot and lemon over Moroccan tea and the green milk of wild fig, resting on cashmere woods: cool, shaded and well travelled.",
+    "palette": ["#2e4a7d","#a8b88a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.nestnewyork.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

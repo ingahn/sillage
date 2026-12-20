@@ -1,0 +1,77 @@
+{
+  "id": "mancera-french-riviera",
+  "listOrder": 177,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "French Riviera",
+    "brand": "Mancera",
+    "styles": ["fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["tangerine","sea spray","amber","orange","iodine notes","sea salt"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Citrus and ginger over sea spray, mimosa and pine: a salty Mediterranean breeze."
+  },
+  "card": {"nick":"the Riviera breeze","smells":"pine trees above a rocky cove, sea spray and oranges at a picnic"},
+  "shop": {"url":"https://www.manceraparfums.com/en/marine/106-french-riviera.html","img":"https://www.manceraparfums.com/1035-large_square/french-riviera.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"French Riviera","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["tangerine","orange","lemon","ginger","pepper"],
+        "heart": ["sea spray","iodine notes","tiare","mimosa","pine notes","vetiver roots"],
+        "base": ["amber","sea salt","white musk"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A solar, salty and green Mediterranean marine (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.manceraparfums.com/1035-large_square/french-riviera.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/marine/106-french-riviera.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/marine/106-french-riviera.html",
+      "title": "Mancera Paris, French Riviera (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.25,"density":0.3,"intensity":0.5,"airiness":0.75,"brightness":0.7,"freshness":0.75,"wetness":0.55},
+    "emotional": {"joy":0.6,"calm":0.45,"playfulness":0.35},
+    "olfactory": {"citrus":0.6,"aquatic":0.65,"green":0.3,"white-floral":0.25,"spicy":0.2,"musky":0.2},
+    "atmospheric": {"seaside":0.85,"sunlit":0.65,"nature":0.3},
+    "textural": {"mineral":0.5,"sparkling":0.45,"watery":0.4},
+    "narrative": {"escape":0.6,"adventure":0.35},
+    "aesthetic": {"coastal":0.7,"sporty":0.35},
+    "semanticDescription": "Tangerine, orange and lemon with ginger and pepper over iodine sea spray, tiare, mimosa and pine, drying to amber, sea salt and white musk: solar, saline and green.",
+    "palette": ["#2f8fbf","#f5d76e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

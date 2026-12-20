@@ -1,0 +1,76 @@
+{
+  "id": "tf-neroli-portofino",
+  "listOrder": 165,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Neroli Portofino",
+    "brand": "Tom Ford",
+    "styles": ["fresh","floral"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["summer","spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["neroli accord","bergamot","lemon","amber"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Neroli, bergamot and lemon over a soft amber: a splashy Riviera cologne."
+  },
+  "card": {"nick":"the yacht off Portofino","smells":"white linen and lemon groves above a harbour on the Italian Riviera"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6K501_2000x2000_0_c0ab48df-b5a9-40d4-b6f9-1ac05255d2e0.png?v=1797789337"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Neroli Portofino","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["neroli accord","bergamot","lemon","amber"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A modern eau de cologne of neroli, bergamot and lemon over amber, capturing the Italian Riviera (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6K501_2000x2000_0_c0ab48df-b5a9-40d4-b6f9-1ac05255d2e0.png?v=1797789337",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Neroli Portofino Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.45,"sweetness":0.2,"density":0.3,"intensity":0.45,"airiness":0.7,"brightness":0.8,"freshness":0.75,"wetness":0.35},
+    "emotional": {"joy":0.55,"calm":0.5,"confidence":0.4},
+    "olfactory": {"citrus":0.75,"white-floral":0.5,"aromatic":0.25,"amber":0.2},
+    "atmospheric": {"seaside":0.7,"sunlit":0.7},
+    "textural": {"crisp":0.5,"sparkling":0.45},
+    "narrative": {"escape":0.6,"sanctuary":0.3},
+    "aesthetic": {"coastal":0.6,"quiet-luxury":0.55},
+    "semanticDescription": "Radiant neroli with green-citrus bergamot and sunlit lemon over soft amber undertones: a splashy yet substantial reinvention of the classic eau de cologne.",
+    "palette": ["#5aa8cf","#f6e7a8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

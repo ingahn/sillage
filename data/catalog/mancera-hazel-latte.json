@@ -1,0 +1,73 @@
+{
+  "id": "mancera-hazel-latte",
+  "listOrder": 171,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Hazel Latte",
+    "brand": "Mancera",
+    "styles": ["sweet"],
+    "vibes": ["cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["hazelnut milk","milk flower","creamy sandalwood","pear","pecan","benzoin resin"],
+    "dislikeTags": ["smoky"],
+    "blurb": "Pear, hazelnut milk and toasted pecan on creamy sandalwood: a nutty autumn latte."
+  },
+  "card": {"nick":"the hazelnut latte","smells":"a hazelnut latte and a slice of pear on a cold autumn afternoon"},
+  "shop": {"url":"https://www.manceraparfums.com/en/gourmand/153-hazel-latte.html","img":"https://www.manceraparfums.com/1204-large_square/hazel-latte.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Hazel Latte","status":"verified","sources":["src"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["hazelnut milk","pear"],"heart":["milk flower","pecan"],"base":["creamy sandalwood","benzoin resin","cistus absolute"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A nutty, milky gourmand of pear and hazelnut latte on a woody base (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.manceraparfums.com/1204-large_square/hazel-latte.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/153-hazel-latte.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/gourmand/153-hazel-latte.html",
+      "title": "Mancera Paris, Hazel Latte (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.6,"density":0.55,"intensity":0.5,"airiness":0.3,"brightness":0.35,"freshness":0.15,"wetness":0.1},
+    "emotional": {"comfort":0.75,"calm":0.45,"nostalgia":0.35},
+    "olfactory": {"gourmand":0.75,"fruity":0.3,"woody":0.4,"resinous":0.25},
+    "atmospheric": {"domestic":0.55,"urban":0.3},
+    "textural": {"creamy":0.75,"velvety":0.3},
+    "narrative": {"ritual":0.45,"homecoming":0.35},
+    "aesthetic": {"dark-academia":0.35,"cottagecore":0.3},
+    "semanticDescription": "Hazelnut milk and juicy pear opening onto milk flower and toasted pecan, over creamy sandalwood, benzoin and cistus: a milky, nutty gourmand with a woody spine.",
+    "palette": ["#a87b52","#efe1cb"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

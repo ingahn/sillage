@@ -1,0 +1,77 @@
+{
+  "id": "mancera-coco-vanille",
+  "listOrder": 174,
+  "addedIn": "2026-12-houses",
+  "listing": {
+    "name": "Coco Vanille",
+    "brand": "Mancera",
+    "styles": ["sweet","floral"],
+    "vibes": ["playful","sexy"],
+    "occasions": ["everyday","date"],
+    "seasons": ["summer"],
+    "strength": "strong",
+    "price": "mid",
+    "notes": ["coconut","ylang-ylang","woody notes","white peach","tiare flowers","madagascar vanilla pods"],
+    "dislikeTags": ["vanilla","coconut"],
+    "blurb": "Coconut, white peach and tiare over Madagascar vanilla: a holiday you can wear all year."
+  },
+  "card": {"nick":"the poolside cocktail","smells":"coconut cream, white peach and a gardenia floating in a pool at noon"},
+  "shop": {"url":"https://www.manceraparfums.com/en/gourmand/55-coco-vanille.html","img":"https://www.manceraparfums.com/953-large_square/coco-vanille.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Coco Vanille","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["coconut","white peach"],"heart":["ylang-ylang","tiare flowers","egyptian jasmine"],"base":["woody notes","madagascar vanilla pods","white musk"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "Gourmand, exotic and solar: coconut and white peach over ylang-ylang, tiare and jasmine, with vanilla and musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/953-large_square/coco-vanille.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/55-coco-vanille.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":85,"currency":"EUR","sizeMl":60,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/gourmand/55-coco-vanille.html",
+      "title": "Mancera Paris, Coco Vanille (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.7,"density":0.55,"intensity":0.6,"airiness":0.35,"brightness":0.55,"freshness":0.15,"wetness":0.2},
+    "emotional": {"joy":0.6,"sensuality":0.55,"playfulness":0.45},
+    "olfactory": {"gourmand":0.6,"vanilla":0.6,"white-floral":0.55,"fruity":0.3,"musky":0.25},
+    "atmospheric": {"seaside":0.55,"sunlit":0.65},
+    "textural": {"creamy":0.75,"silky":0.3},
+    "narrative": {"escape":0.55,"seduction":0.3},
+    "aesthetic": {"coastal":0.35,"glamorous":0.4},
+    "semanticDescription": "Creamy coconut and white peach opening onto ylang-ylang, tiare and Egyptian jasmine over Madagascar vanilla pods and white musk: solar, exotic and dessert-sweet.",
+    "palette": ["#f7ecd9","#e9b26b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-houses",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}
