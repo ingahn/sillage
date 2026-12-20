@@ -1,3 +1,4 @@
+// GENERATED from data/catalog/<id>.json by `npm run catalog:build`. Do not edit by hand.
 // Extra personality for each perfume on the results card:
 // a nickname and what it smells like, written as a moment.
 const PROFILES = {

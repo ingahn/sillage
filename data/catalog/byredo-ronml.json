@@ -1,0 +1,86 @@
+{
+  "id": "byredo-ronml",
+  "listOrder": 112,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Rose of No Man's Land",
+    "brand": "Byredo",
+    "styles": ["floral"],
+    "vibes": ["elegant","clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["pink pepper","rose","raspberry blossom","papyrus","white amber"],
+    "dislikeTags": ["rose"],
+    "blurb": "A bright, peppery Turkish rose with raspberry and soft amber.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the brave rose","smells":"rose petals and pink pepper on clean skin"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/byredo-rose-of-no-mans-land-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Byredo_Rose_Of_No_Man_s_Land_Eau_de_Parfum_1.jpg?width=800",
+    "crop": [138.2,-19.7,-20]
+  },
+  "facts": {
+    "brand": {"value":"Byredo","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Rose of No Man's Land","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2015,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Jérôme Epinette"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["pink pepper","rose","raspberry blossom","papyrus","white amber"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Byredo_Rose_Of_No_Man_s_Land_Eau_de_Parfum_1.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://zgoperfumery.com/products/byredo-rose-of-no-mans-land-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/byredo-rose-of-no-mans-land-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.35,"sweetness":0.3,"density":0.25,"intensity":0.35,"airiness":0.75,"brightness":0.7,"freshness":0.7,"wetness":0.3},
+    "emotional": {"calm":0.6,"romance":0.5,"solitude":0.4,"longing":0.4,"melancholy":0.35,"joy":0.2},
+    "olfactory": {"rose":0.7,"spicy":0.3,"floral":0.3,"fruity":0.2,"woody":0.3,"musky":0.3,"amber":0.2},
+    "atmospheric": {"garden":0.4,"urban":0.3,"rainy":0.3,"sunlit":0.3,"wintry":0.1},
+    "textural": {"silky":0.5,"crisp":0.4,"powdery":0.3,"sparkling":0.3,"watery":0.1},
+    "narrative": {"daydream":0.5,"sanctuary":0.4,"farewell":0.3,"reinvention":0.3},
+    "aesthetic": {"minimalist":0.8,"quiet-luxury":0.6,"romantic":0.4},
+    "semanticDescription": "A pale, airy rose with pink pepper fizz and a papery dryness. Clean and almost transparent, it feels like a petal pressed in a white notebook: tender, composed and a little distant.",
+    "palette": ["#f3d6d4","#e8e4df","#c9a3a8","#b9b3aa"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

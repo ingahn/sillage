@@ -1,0 +1,70 @@
+{
+  "id": "jpg-divine",
+  "listOrder": 88,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Divine",
+    "brand": "Jean Paul Gaultier",
+    "styles": ["floral","sweet"],
+    "vibes": ["playful","bold"],
+    "occasions": ["event","date"],
+    "seasons": ["spring","summer"],
+    "strength": "strong",
+    "price": "mid",
+    "notes": ["bergamot","lily","sea salt","meringue","musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Lily and salty sea air finished with meringue. A sweet white floral that sparkles."
+  },
+  "card": {"nick":"the boardwalk","smells":"salt air and a lemon meringue pie"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Jean Paul Gaultier","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Divine","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2023,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["bergamot","lily","sea salt","meringue","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.5,"sweetness":0.65,"density":0.55,"intensity":0.75,"airiness":0.5,"brightness":0.85,"freshness":0.5,"wetness":0.45},
+    "emotional": {"joy":0.7,"confidence":0.7,"playfulness":0.6,"sensuality":0.4},
+    "olfactory": {"white-floral":0.6,"floral":0.4,"aquatic":0.4,"gourmand":0.5,"musky":0.4},
+    "atmospheric": {"seaside":0.6,"sunlit":0.7,"nightlife":0.3},
+    "textural": {"sparkling":0.6,"creamy":0.4,"mineral":0.3},
+    "narrative": {"celebration":0.6,"escape":0.4},
+    "aesthetic": {"pop-kitsch":0.6,"glamorous":0.6,"coastal":0.4},
+    "semanticDescription": "White lily and salty sea air topped with sugary meringue. Sparkly and theatrical, it's a sweet white floral wearing a sailor stripe.",
+    "palette": ["#ffffff","#1f3a7a","#f2d4d9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

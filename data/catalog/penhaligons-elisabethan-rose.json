@@ -1,0 +1,63 @@
+{
+  "id": "penhaligons-elisabethan-rose",
+  "listOrder": 106,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Elisabethan Rose",
+    "brand": "Penhaligon's",
+    "styles": ["floral","woody"],
+    "vibes": ["elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["spring","fall"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["rose","hazelnut leaf","vetiver"],
+    "dislikeTags": ["rose"],
+    "blurb": "An airy English rose with green hazelnut leaves and woods."
+  },
+  "card": {"nick":"the English garden","smells":"a rose from a walled garden after the rain"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Penhaligon's","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Elisabethan Rose","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["rose","hazelnut leaf","vetiver"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.25,"density":0.45,"intensity":0.45,"airiness":0.5,"brightness":0.5,"freshness":0.55,"wetness":0.45},
+    "emotional": {"nostalgia":0.8,"romance":0.6,"calm":0.5,"melancholy":0.3,"comfort":0.3},
+    "olfactory": {"rose":0.8,"green":0.6,"earthy":0.3,"woody":0.3,"floral":0.2,"musky":0.1},
+    "atmospheric": {"garden":0.9,"rainy":0.4,"nature":0.4,"domestic":0.2},
+    "textural": {"velvety":0.4,"powdery":0.4,"watery":0.2,"crisp":0.2},
+    "narrative": {"homecoming":0.4,"daydream":0.4,"childhood":0.3,"ritual":0.2,"farewell":0.2},
+    "aesthetic": {"vintage":0.8,"cottagecore":0.7,"romantic":0.7,"dark-academia":0.3,"quiet-luxury":0.3},
+    "semanticDescription": "An English garden rose with its leaves and stems still attached, cooled by green hazelnut leaf and rooted in vetiver. Nostalgic and well-mannered, like a rose cut from a grandmother's garden after rain.",
+    "palette": ["#c97b84","#7f8f5a","#e9d6c5","#5d6b3b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "acne-malle",
+  "listOrder": 114,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Acne Studios par Frédéric Malle",
+    "brand": "Frédéric Malle",
+    "styles": ["floral","sweet"],
+    "vibes": ["cozy","elegant"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter","spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["aldehydes","rose","peach","vanilla","sandalwood"],
+    "dislikeTags": ["rose","vanilla"],
+    "blurb": "Powdery and nostalgic, like makeup, peach and rose in a vintage handbag.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the vintage handbag","smells":"lipstick and face powder in an old purse"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-acne-studios-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Acne_Studios_Eau_de_Parfum_100ml.jpg?width=800",
+    "crop": [116.7,-9,-14.1]
+  },
+  "facts": {
+    "brand": {"value":"Frédéric Malle","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Acne Studios par Frédéric Malle","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["aldehydes","rose","peach","vanilla","sandalwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Acne_Studios_Eau_de_Parfum_100ml.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-acne-studios-eau-de-parfum",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-acne-studios-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.55,"sweetness":0.5,"density":0.5,"intensity":0.5,"airiness":0.45,"brightness":0.5,"freshness":0.3,"wetness":0.1},
+    "emotional": {"nostalgia":0.85,"comfort":0.6,"romance":0.5,"melancholy":0.3},
+    "olfactory": {"aldehydic":0.7,"rose":0.5,"fruity":0.4,"vanilla":0.4,"woody":0.3},
+    "atmospheric": {"domestic":0.6,"urban":0.4},
+    "textural": {"powdery":0.9,"creamy":0.3},
+    "narrative": {"childhood":0.5,"homecoming":0.4,"farewell":0.2},
+    "aesthetic": {"vintage":0.8,"avant-garde":0.4,"romantic":0.4},
+    "semanticDescription": "Aldehydes, rose and peach over vanilla sandalwood, powdery as a compact. Nostalgic and intimate, like makeup and perfume found in a vintage handbag.",
+    "palette": ["#f2c8b8","#e9e1d8","#c9a38a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "tf-oud-wood",
+  "listOrder": 23,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Oud Wood",
+    "brand": "Tom Ford",
+    "styles": ["woody"],
+    "vibes": ["elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["oud","sandalwood","vetiver","cardamom"],
+    "dislikeTags": ["oud"],
+    "blurb": "Smooth, refined wood. Quietly expensive."
+  },
+  "card": {"nick":"the quiet library","smells":"rare woods and cardamom in an old leather armchair"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum",
+    "img": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S301_3000x3000_0.png?v=1797387934",
+    "crop": [114.7,-7.3,-7.7]
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Oud Wood","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2007,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Richard Herpin"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["oud","sandalwood","vetiver","cardamom"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S301_3000x3000_0.png?v=1797387934","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.6,"sweetness":0.15,"density":0.6,"intensity":0.55,"airiness":0.35,"brightness":0.3,"freshness":0.2,"wetness":0.05},
+    "emotional": {"confidence":0.8,"mystery":0.6,"calm":0.5,"solitude":0.4,"sensuality":0.4},
+    "olfactory": {"woody":0.9,"resinous":0.4,"spicy":0.4,"earthy":0.4,"smoky":0.3,"amber":0.3},
+    "atmospheric": {"urban":0.5,"night":0.5,"domestic":0.2},
+    "textural": {"velvety":0.5,"creamy":0.4,"powdery":0.1},
+    "narrative": {"ritual":0.5,"sanctuary":0.3,"secret":0.3},
+    "aesthetic": {"quiet-luxury":0.9,"dark-academia":0.5,"minimalist":0.4,"opulent":0.3},
+    "semanticDescription": "A polished, wearable oud: smooth and creamy rather than animalic, softened by sandalwood and lifted by cardamom. It smells expensive in a quiet, tailored way, like a dark wood-panelled lounge.",
+    "palette": ["#4a3426","#8a6a4f","#c9a982","#2c241e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

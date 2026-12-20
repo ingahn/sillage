@@ -1,0 +1,80 @@
+{
+  "id": "pdm-delina",
+  "listOrder": 104,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Delina",
+    "brand": "Parfums de Marly",
+    "styles": ["floral","sweet"],
+    "vibes": ["elegant","playful"],
+    "occasions": ["event","date"],
+    "seasons": ["spring","summer"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["lychee","rhubarb","rose","peony","vanilla"],
+    "dislikeTags": ["rose","vanilla"],
+    "blurb": "A big pink rose with lychee and rhubarb. Glamorous and impossible to miss.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the pink ballroom","smells":"lychee and pink roses at a garden party"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/delina",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Delina_75ml-Parfums_de_Marly_60e2736b-cfac-4a37-8f90-ab2396c82809.jpg?width=800",
+    "crop": [120.4,-8.8,-12.1]
+  },
+  "facts": {
+    "brand": {"value":"Parfums de Marly","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Delina","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2017,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Quentin Bisch"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["lychee","rhubarb","rose","peony","vanilla"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/Delina_75ml-Parfums_de_Marly_60e2736b-cfac-4a37-8f90-ab2396c82809.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/delina","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/delina","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.55,"sweetness":0.7,"density":0.55,"intensity":0.7,"airiness":0.45,"brightness":0.7,"freshness":0.45,"wetness":0.35},
+    "emotional": {"romance":0.8,"playfulness":0.6,"joy":0.5,"confidence":0.5,"sensuality":0.3},
+    "olfactory": {"rose":0.8,"fruity":0.6,"floral":0.4,"vanilla":0.4,"musky":0.4,"green":0.2,"gourmand":0.2},
+    "atmospheric": {"garden":0.5,"urban":0.4,"nightlife":0.3,"sunlit":0.3},
+    "textural": {"sparkling":0.5,"silky":0.4,"creamy":0.3,"powdery":0.2},
+    "narrative": {"celebration":0.6,"first-love":0.5,"seduction":0.3},
+    "aesthetic": {"coquette":0.8,"glamorous":0.7,"romantic":0.7,"pop-kitsch":0.2},
+    "semanticDescription": "A glossy pink rose sweetened with lychee and given a tart snap of rhubarb, set on a soft vanilla musk. Feminine in the most deliberate way: a ribbon-wrapped box that is meant to be noticed.",
+    "palette": ["#f2a7c3","#e4607f","#f8dfe8","#c9a7e0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

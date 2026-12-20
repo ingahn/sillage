@@ -1,0 +1,76 @@
+{
+  "id": "ia-memoirs-trespasser",
+  "listOrder": 42,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Memoirs of a Trespasser",
+    "brand": "Imaginary Authors",
+    "styles": ["warm-spicy","sweet","woody"],
+    "vibes": ["cozy","sexy"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["vanilla","guaiac wood","myrrh","benzoin"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Smoky vanilla in an old oak barrel. Warm, resinous and quietly addictive.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the secret wine cellar","smells":"vanilla pods hidden in an old oak barrel"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/memoirs-of-a-trespasser",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Memoirs.jpg?width=800",
+    "crop": [74,13.1,-0.2]
+  },
+  "facts": {
+    "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Memoirs of a Trespasser","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Josh Meyer"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["vanilla","guaiac wood","myrrh","benzoin"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/products/Memoirs.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://ministryofscent.com/products/memoirs-of-a-trespasser","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/memoirs-of-a-trespasser","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.75,"sweetness":0.5,"density":0.7,"intensity":0.55,"airiness":0.25,"brightness":0.2,"freshness":0.1,"wetness":0.05},
+    "emotional": {"nostalgia":0.7,"comfort":0.7,"mystery":0.5,"solitude":0.5,"calm":0.4,"melancholy":0.3},
+    "olfactory": {"vanilla":0.8,"resinous":0.7,"woody":0.6,"smoky":0.5,"amber":0.3},
+    "atmospheric": {"wintry":0.6,"domestic":0.5,"night":0.5,"nature":0.2},
+    "textural": {"velvety":0.5,"creamy":0.3},
+    "narrative": {"secret":0.6,"sanctuary":0.5,"adventure":0.3,"ritual":0.3},
+    "aesthetic": {"dark-academia":0.7,"vintage":0.6,"grunge":0.3,"bohemian":0.3},
+    "semanticDescription": "Vanilla seen through woodsmoke: resinous myrrh and benzoin over dry guaiac wood, like a vanilla pod left in an old oak drawer. Warm but shadowy, more library at night than bakery.",
+    "palette": ["#6b4a2f","#a87b4f","#2e2520","#d8b98a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

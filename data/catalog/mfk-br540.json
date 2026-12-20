@@ -1,0 +1,85 @@
+{
+  "id": "mfk-br540",
+  "listOrder": 17,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Baccarat Rouge 540 Eau de Parfum",
+    "brand": "Maison Francis Kurkdjian",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["elegant","bold"],
+    "occasions": ["event","date"],
+    "seasons": ["fall","winter","spring"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["saffron","jasmine","ambergris","cedar"],
+    "dislikeTags": [],
+    "blurb": "Airy, sugary and glowing. A luxury signature that people notice."
+  },
+  "card": {"nick":"the glass elevator","smells":"spun sugar and saffron in a glittering hotel lobby"},
+  "shop": {
+    "url": "https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12231.html",
+    "img": "https://www.franciskurkdjian.com/dw/image/v2/BJSB_PRD/on/demandware.static/-/Sites-mfk-master-catalog/default/dwfc4022d2/BACCARAT_ROUGE_540/FRAGRANCE/3700559605417_BR540_EDP_200ML_1.png?sw=640&sh=640&strip=false",
+    "crop": [107,0.5,1.8]
+  },
+  "facts": {
+    "brand": {"value":"Maison Francis Kurkdjian","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Baccarat Rouge 540 Eau de Parfum","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":"Eau de Parfum","status":"derived","sources":["legacy-catalog"],"note":"Read from the product title."},
+    "releaseYear": {"value":2015,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Francis Kurkdjian"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["saffron","jasmine","ambergris","cedar"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.franciskurkdjian.com/dw/image/v2/BJSB_PRD/on/demandware.static/-/Sites-mfk-master-catalog/default/dwfc4022d2/BACCARAT_ROUGE_540/FRAGRANCE/3700559605417_BR540_EDP_200ML_1.png?sw=640&sh=640&strip=false",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12231.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12231.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.7,
+    "dimensions": {"temperature":0.6,"sweetness":0.55,"density":0.55,"intensity":0.85,"airiness":0.55,"brightness":0.7,"freshness":0.3,"wetness":0.05},
+    "emotional": {"confidence":0.8,"sensuality":0.5,"mystery":0.5,"joy":0.2},
+    "olfactory": {"amber":0.9,"woody":0.6,"spicy":0.4,"white-floral":0.3,"gourmand":0.3,"resinous":0.2},
+    "atmospheric": {"urban":0.7,"nightlife":0.6,"night":0.3},
+    "textural": {"sparkling":0.5,"mineral":0.5,"crisp":0.3,"silky":0.3},
+    "narrative": {"celebration":0.6,"seduction":0.4,"reinvention":0.3},
+    "aesthetic": {"glamorous":0.9,"opulent":0.6,"quiet-luxury":0.3},
+    "semanticDescription": "Burnt-sugar ambergris and saffron with a glassy, almost metallic radiance that hangs in the air. Crystalline and unmistakable, it's luxury that wants to be recognized from across the room.",
+    "palette": ["#b11d2a","#f2c9b2","#e7e0d8","#d4a65a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

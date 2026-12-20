@@ -1,0 +1,70 @@
+{
+  "id": "loewe-001-woman",
+  "listOrder": 97,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "001 Woman",
+    "brand": "Loewe",
+    "styles": ["woody","floral"],
+    "vibes": ["clean","sexy"],
+    "occasions": ["everyday","date"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["bergamot","pink pepper","jasmine","sandalwood","musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "The morning after: clean linen, sandalwood and soft musk."
+  },
+  "card": {"nick":"the morning after","smells":"fresh sheets and someone's sandalwood soap"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Loewe","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"001 Woman","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2016,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["bergamot","pink pepper","jasmine","sandalwood","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.55,"sweetness":0.25,"density":0.25,"intensity":0.3,"airiness":0.7,"brightness":0.55,"freshness":0.55,"wetness":0.15},
+    "emotional": {"sensuality":0.6,"calm":0.6,"romance":0.5,"comfort":0.4},
+    "olfactory": {"musky":0.7,"woody":0.5,"white-floral":0.3,"citrus":0.2,"spicy":0.2},
+    "atmospheric": {"domestic":0.7,"sunlit":0.4},
+    "textural": {"silky":0.6,"creamy":0.3},
+    "narrative": {"seduction":0.4,"secret":0.4,"sanctuary":0.3},
+    "aesthetic": {"minimalist":0.8,"quiet-luxury":0.6},
+    "semanticDescription": "The morning after: clean linen, soft sandalwood and skin musk with a little jasmine. Intimate and understated, like light through white curtains.",
+    "palette": ["#efe6dc","#d9c2a8","#ffffff"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

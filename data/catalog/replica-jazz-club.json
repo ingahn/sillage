@@ -1,0 +1,70 @@
+{
+  "id": "replica-jazz-club",
+  "listOrder": 100,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Replica Jazz Club",
+    "brand": "Maison Margiela",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["cozy","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["pink pepper","rum","tobacco leaf","vanilla"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Rum, tobacco and vanilla in a dim club. Warm and smooth."
+  },
+  "card": {"nick":"the speakeasy","smells":"a rum cocktail in a leather booth"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Replica Jazz Club","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2013,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Alienor Massenet"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["pink pepper","rum","tobacco leaf","vanilla"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.75,"sweetness":0.55,"density":0.6,"intensity":0.55,"airiness":0.3,"brightness":0.3,"freshness":0.15,"wetness":0.25},
+    "emotional": {"nostalgia":0.6,"sensuality":0.6,"confidence":0.5,"calm":0.4,"mystery":0.4,"comfort":0.4},
+    "olfactory": {"boozy":0.7,"vanilla":0.5,"spicy":0.3,"smoky":0.3,"woody":0.3,"earthy":0.2,"gourmand":0.2},
+    "atmospheric": {"nightlife":0.8,"night":0.7,"urban":0.5},
+    "textural": {"velvety":0.6,"creamy":0.2},
+    "narrative": {"seduction":0.5,"secret":0.4,"celebration":0.3},
+    "aesthetic": {"vintage":0.7,"dark-academia":0.5,"glamorous":0.3},
+    "semanticDescription": "Rum and sweet tobacco leaf in a low-lit bar, with a shake of pink pepper. Relaxed rather than rowdy: a leather armchair, a drink in hand and a saxophone in the next room.",
+    "palette": ["#5a2e1a","#a5662e","#1e1a1a","#d9b27c"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

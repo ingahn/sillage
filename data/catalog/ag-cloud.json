@@ -1,0 +1,71 @@
+{
+  "id": "ag-cloud",
+  "listOrder": 2,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Cloud",
+    "brand": "Ariana Grande",
+    "styles": ["sweet"],
+    "vibes": ["playful","cozy"],
+    "occasions": ["everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "budget",
+    "notes": ["lavender","pear","whipped cream","praline","coconut","musk"],
+    "dislikeTags": ["coconut","vanilla","musk","lavender"],
+    "blurb": "Fluffy, creamy and sweet, like a cozy sweater in a bottle."
+  },
+  "card": {"nick":"the pastel daydream","smells":"whipped cream on a lavender latte, eaten on a cloud"},
+  "shop": {"url":"https://arianagrandefragrances.com/products/cloud","img":"https://arianagrandefragrances.com/cdn/shop/files/cloud_1024x1024.webp?v=1749775674"},
+  "facts": {
+    "brand": {"value":"Ariana Grande","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Cloud","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2018,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["lavender","pear","whipped cream","praline","coconut","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://arianagrandefragrances.com/cdn/shop/files/cloud_1024x1024.webp?v=1749775674","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://arianagrandefragrances.com/products/cloud","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://arianagrandefragrances.com/products/cloud","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.6,"sweetness":0.85,"density":0.5,"intensity":0.55,"airiness":0.55,"brightness":0.65,"freshness":0.3,"wetness":0.15},
+    "emotional": {"playfulness":0.8,"comfort":0.7,"joy":0.6,"calm":0.3},
+    "olfactory": {"gourmand":0.8,"vanilla":0.5,"musky":0.4,"aromatic":0.3,"fruity":0.3},
+    "atmospheric": {"domestic":0.5,"sunlit":0.4},
+    "textural": {"creamy":0.8,"powdery":0.2,"sparkling":0.2},
+    "narrative": {"daydream":0.8,"childhood":0.5,"first-love":0.3},
+    "aesthetic": {"coquette":0.8,"pop-kitsch":0.7},
+    "semanticDescription": "Whipped cream, praline and a touch of lavender, light enough to feel airy despite the sugar. A soft-focus pastel gourmand: dreamy, playful and very easy to like.",
+    "palette": ["#cfd6f5","#f3e8f8","#b8c8ee","#ffffff"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

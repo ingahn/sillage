@@ -1,0 +1,78 @@
+{
+  "id": "dior-miss-dior",
+  "listOrder": 10,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Miss Dior Eau de Parfum",
+    "brand": "Dior",
+    "styles": ["floral"],
+    "vibes": ["elegant","playful"],
+    "occasions": ["everyday","event"],
+    "seasons": ["spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["rose","peony","lily of the valley","musk"],
+    "dislikeTags": ["rose","musk"],
+    "blurb": "A romantic bouquet of fresh flowers. Pretty without being heavy."
+  },
+  "card": {"nick":"the hopeless romantic","smells":"a bouquet of peonies handed over on a first date"},
+  "shop": {
+    "url": "https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+    "img": "https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwa1f2f5d4/Y0000393/Y0000393_E000001555_E01_ZHC.jpg?sw=800",
+    "crop": [290.9,-89.5,-53.5]
+  },
+  "facts": {
+    "brand": {"value":"Dior","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Miss Dior Eau de Parfum","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":"Eau de Parfum","status":"derived","sources":["legacy-catalog"],"note":"Read from the product title."},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["rose","peony","lily of the valley","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwa1f2f5d4/Y0000393/Y0000393_E000001555_E01_ZHC.jpg?sw=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.5,"sweetness":0.45,"density":0.4,"intensity":0.5,"airiness":0.6,"brightness":0.75,"freshness":0.6,"wetness":0.35},
+    "emotional": {"romance":0.9,"joy":0.6,"playfulness":0.4,"confidence":0.3,"nostalgia":0.2},
+    "olfactory": {"rose":0.7,"floral":0.7,"musky":0.4,"woody":0.2,"fruity":0.1,"citrus":0.1},
+    "atmospheric": {"garden":0.8,"sunlit":0.6,"urban":0.2},
+    "textural": {"silky":0.5,"powdery":0.3,"sparkling":0.3},
+    "narrative": {"first-love":0.8,"celebration":0.5,"coming-of-age":0.4},
+    "aesthetic": {"romantic":0.9,"coquette":0.6,"glamorous":0.4},
+    "semanticDescription": "A bright, pink bouquet of rose and peony tied with a clean musk ribbon. Optimistic and polished, it smells like being handed flowers on a first date and actually liking them.",
+    "palette": ["#f4b6c2","#fbe3e8","#d9667f","#ffffff"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

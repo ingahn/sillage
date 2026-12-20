@@ -9,3 +9,6 @@ dist/
 # Cloudflare local secrets (wrangler dev)
 .dev.vars
 .dev.vars.*
+
+# Catalog intake dry runs (npm run catalog:preview)
+.catalog-staging/

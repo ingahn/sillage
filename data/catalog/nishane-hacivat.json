@@ -1,0 +1,79 @@
+{
+  "id": "nishane-hacivat",
+  "listOrder": 65,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Hacivat",
+    "brand": "Nishane",
+    "styles": ["fresh","woody"],
+    "vibes": ["bold"],
+    "occasions": ["work","event"],
+    "seasons": ["spring","summer"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["pineapple","bergamot","oakmoss","patchouli","cedarwood"],
+    "dislikeTags": ["patchouli","citrus"],
+    "blurb": "Bright pineapple over mossy woods. Confident and fresh.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the corner office","smells":"pineapple and cedar on a rooftop bar"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/nishane-hacivat-extrait-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/nishane-hacivat-extrait-de-parfum__90764.1681073322.1280.1280.jpg?width=800",
+    "crop": [142.2,-20.7,-23.7]
+  },
+  "facts": {
+    "brand": {"value":"Nishane","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Hacivat","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["pineapple","bergamot","oakmoss","patchouli","cedarwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/nishane-hacivat-extrait-de-parfum__90764.1681073322.1280.1280.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://zgoperfumery.com/products/nishane-hacivat-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/nishane-hacivat-extrait-de-parfum",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.3,"density":0.55,"intensity":0.85,"airiness":0.45,"brightness":0.65,"freshness":0.6,"wetness":0.15},
+    "emotional": {"confidence":0.9,"joy":0.4,"solitude":0.2},
+    "olfactory": {"fruity":0.6,"earthy":0.7,"woody":0.6,"citrus":0.4},
+    "atmospheric": {"nature":0.6,"urban":0.5,"sunlit":0.4},
+    "textural": {"crisp":0.6,"mineral":0.3,"sparkling":0.3},
+    "narrative": {"adventure":0.6,"reinvention":0.3},
+    "aesthetic": {"quiet-luxury":0.5,"sporty":0.4,"glamorous":0.3},
+    "semanticDescription": "Sharp, bright pineapple over dry oakmoss, patchouli and cedar. A modern chypre that's fresh and assertive, like a well-cut linen suit in a forest clearing.",
+    "palette": ["#e0c34a","#3f5a3a","#8b7a5a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

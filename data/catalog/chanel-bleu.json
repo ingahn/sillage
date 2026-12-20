@@ -1,0 +1,85 @@
+{
+  "id": "chanel-bleu",
+  "listOrder": 32,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Bleu de Chanel Eau de Parfum",
+    "brand": "Chanel",
+    "styles": ["fresh","woody"],
+    "vibes": ["elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["grapefruit","incense","ginger","sandalwood"],
+    "dislikeTags": ["citrus","smoky"],
+    "blurb": "Clean citrus and smooth woods. A sharp, versatile staple."
+  },
+  "card": {"nick":"the sharp suit","smells":"grapefruit and incense in a cool marble hallway"},
+  "shop": {
+    "url": "https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/",
+    "img": "https://www.chanel.com/images/t_one/w_0.51,h_0.51,c_crop/q_auto:good,f_auto,fl_lossy,dpr_1.1/w_620/bleu-de-chanel-eau-de-parfum-spray-3-4fl-oz--packshot-default-107360-9564894232606.jpg",
+    "crop": [119.6,-6.5,-14]
+  },
+  "facts": {
+    "brand": {"value":"Chanel","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Bleu de Chanel Eau de Parfum","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":"Eau de Parfum","status":"derived","sources":["legacy-catalog"],"note":"Read from the product title."},
+    "releaseYear": {"value":2014,"status":"unverified","sources":["editor-recall"],"note":"Year of the Eau de Parfum; the Eau de Toilette came first."},
+    "perfumers": {"value":["Jacques Polge"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["grapefruit","incense","ginger","sandalwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.chanel.com/images/t_one/w_0.51,h_0.51,c_crop/q_auto:good,f_auto,fl_lossy,dpr_1.1/w_620/bleu-de-chanel-eau-de-parfum-spray-3-4fl-oz--packshot-default-107360-9564894232606.jpg",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.5,"sweetness":0.2,"density":0.45,"intensity":0.6,"airiness":0.5,"brightness":0.6,"freshness":0.65,"wetness":0.1},
+    "emotional": {"confidence":0.85,"calm":0.4,"sensuality":0.3},
+    "olfactory": {"citrus":0.6,"woody":0.7,"resinous":0.4,"spicy":0.4,"amber":0.3},
+    "atmospheric": {"urban":0.9,"nightlife":0.3},
+    "textural": {"crisp":0.6,"silky":0.3,"mineral":0.3},
+    "narrative": {"reinvention":0.3,"adventure":0.3,"seduction":0.3},
+    "aesthetic": {"quiet-luxury":0.7,"glamorous":0.4,"sporty":0.3,"minimalist":0.3},
+    "semanticDescription": "Grapefruit and ginger over smooth sandalwood with a soft thread of incense. Tailored and versatile, it smells like a crisp navy suit that works anywhere.",
+    "palette": ["#1b2a4a","#6b7b93","#d9d4c8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

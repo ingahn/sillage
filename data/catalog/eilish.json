@@ -1,0 +1,74 @@
+{
+  "id": "eilish",
+  "listOrder": 27,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Eilish",
+    "brand": "Billie Eilish",
+    "styles": ["sweet","warm-spicy"],
+    "vibes": ["cozy"],
+    "occasions": ["everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "budget",
+    "notes": ["sugared petals","mandarin","vanilla","cocoa","musk"],
+    "dislikeTags": ["vanilla","musk"],
+    "blurb": "Soft vanilla and cocoa. Warm and comforting on a budget."
+  },
+  "card": {"nick":"the cozy confessional","smells":"sugared petals and cocoa under a heavy blanket"},
+  "shop": {
+    "url": "https://store.billieeilish.com/products/eilish-eau-de-parfum",
+    "img": "https://store.billieeilish.com/cdn/shop/files/Eilish_1.png?v=1795633297&width=800"
+  },
+  "facts": {
+    "brand": {"value":"Billie Eilish","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Eilish","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2021,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["sugared petals","mandarin","vanilla","cocoa","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://store.billieeilish.com/cdn/shop/files/Eilish_1.png?v=1795633297&width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://store.billieeilish.com/products/eilish-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://store.billieeilish.com/products/eilish-eau-de-parfum","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.75,"sweetness":0.75,"density":0.6,"intensity":0.5,"airiness":0.3,"brightness":0.4,"freshness":0.15,"wetness":0.1},
+    "emotional": {"comfort":0.8,"sensuality":0.4,"nostalgia":0.4,"calm":0.4},
+    "olfactory": {"vanilla":0.8,"gourmand":0.6,"musky":0.4,"floral":0.2,"citrus":0.1,"amber":0.3},
+    "atmospheric": {"domestic":0.6,"wintry":0.5,"night":0.3},
+    "textural": {"creamy":0.6,"velvety":0.5,"powdery":0.2},
+    "narrative": {"sanctuary":0.6,"secret":0.3,"homecoming":0.3},
+    "aesthetic": {"grunge":0.4,"coquette":0.3,"gothic":0.2},
+    "semanticDescription": "Sugared petals, soft cocoa and warm vanilla musk that wraps close. A cozy, slightly moody gourmand, like an oversized hoodie on a cold evening.",
+    "palette": ["#b8763e","#e9c48f","#3b2a22"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

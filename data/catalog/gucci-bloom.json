@@ -1,0 +1,81 @@
+{
+  "id": "gucci-bloom",
+  "listOrder": 24,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Bloom",
+    "brand": "Gucci",
+    "styles": ["floral"],
+    "vibes": ["elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["tuberose","jasmine","rangoon creeper"],
+    "dislikeTags": [],
+    "blurb": "A full garden of white flowers. Lush and graceful."
+  },
+  "card": {"nick":"the secret garden","smells":"a white garden of tuberose and jasmine in full bloom"},
+  "shop": {"url":"https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099"},
+  "facts": {
+    "brand": {"value":"Gucci","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Bloom","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2017,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Alberto Morillas"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["tuberose","jasmine","rangoon creeper"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {
+      "value": "https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.55,"sweetness":0.3,"density":0.6,"intensity":0.65,"airiness":0.4,"brightness":0.55,"freshness":0.45,"wetness":0.3},
+    "emotional": {"romance":0.6,"calm":0.4,"sensuality":0.5,"confidence":0.5},
+    "olfactory": {"white-floral":0.95,"green":0.3,"floral":0.3},
+    "atmospheric": {"garden":0.95,"sunlit":0.4,"nature":0.3},
+    "textural": {"velvety":0.5,"creamy":0.4,"powdery":0.2},
+    "narrative": {"daydream":0.5,"sanctuary":0.3,"first-love":0.2},
+    "aesthetic": {"romantic":0.7,"bohemian":0.5,"vintage":0.4,"cottagecore":0.3},
+    "semanticDescription": "A dense, almost green garden of tuberose and jasmine, with no sugar to soften it. Lush and serious, like walking into a greenhouse full of white flowers.",
+    "palette": ["#f3c7c9","#6e8b5e","#fbf5ef"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

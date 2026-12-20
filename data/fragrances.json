@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "vocabularyVersion": "1.0.0",
   "generatedBy": "scripts/migrate-fragrances.mjs",
-  "inputs": ["data/perfumes.json","js/shop.js","js/profiles.js","data/vocabulary.v1.json","data/enrichment/batch-02.json","data/enrichment/sample-v1.json"],
+  "inputs": ["data/catalog/*.json","data/vocabulary.v1.json"],
   "count": 120,
   "fragrances": [
     {

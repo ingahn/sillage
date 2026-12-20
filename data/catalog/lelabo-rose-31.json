@@ -1,0 +1,71 @@
+{
+  "id": "lelabo-rose-31",
+  "listOrder": 93,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Rose 31",
+    "brand": "Le Labo",
+    "styles": ["floral","warm-spicy"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["event","work"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["rose","cumin","cedarwood","vetiver","guaiac wood"],
+    "dislikeTags": ["rose"],
+    "blurb": "A dry, spicy rose with cumin and woods. Rose for people who think they don't like rose."
+  },
+  "card": {"nick":"the rose with an edge","smells":"a rose dried between cedar boards"},
+  "shop": {"url":"https://www.lelabofragrances.com/rose-31.html","img":"https://lelabo.ips.photos/lelabo-java/images/content/14_LARGE_IMAGE_01_17684_-799383507.jpg"},
+  "facts": {
+    "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Rose 31","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2006,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Daphné Bugey"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["rose","cumin","cedarwood","vetiver","guaiac wood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://lelabo.ips.photos/lelabo-java/images/content/14_LARGE_IMAGE_01_17684_-799383507.jpg","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.lelabofragrances.com/rose-31.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.lelabofragrances.com/rose-31.html","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.6,"sweetness":0.1,"density":0.55,"intensity":0.65,"airiness":0.35,"brightness":0.35,"freshness":0.3,"wetness":0.1},
+    "emotional": {"confidence":0.7,"mystery":0.5,"sensuality":0.5,"solitude":0.4,"romance":0.3},
+    "olfactory": {"rose":0.6,"spicy":0.7,"woody":0.7,"earthy":0.4,"animalic":0.3,"amber":0.2},
+    "atmospheric": {"urban":0.6,"night":0.3,"sunlit":0.2,"nature":0.2},
+    "textural": {"velvety":0.3,"powdery":0.2,"crisp":0.2,"mineral":0.2},
+    "narrative": {"reinvention":0.5,"rebellion":0.4,"adventure":0.4,"secret":0.3},
+    "aesthetic": {"minimalist":0.5,"avant-garde":0.5,"bohemian":0.4,"grunge":0.2},
+    "semanticDescription": "A rose stripped of its sweetness: dry cumin and cedar give it a sun-baked, slightly sweaty edge. Less a bouquet than a leather jacket left on a hot terrace, it reads unisex, confident and a little feral.",
+    "palette": ["#8c3b2f","#c48a5a","#5a4636","#d9c2a7"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

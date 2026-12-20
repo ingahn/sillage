@@ -1,0 +1,67 @@
+{
+  "id": "lelabo-matcha-26",
+  "listOrder": 94,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Thé Matcha 26",
+    "brand": "Le Labo",
+    "styles": ["fresh","woody"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["matcha","fig","bitter orange","vetiver","cedarwood"],
+    "dislikeTags": [],
+    "blurb": "Green matcha and fig over dry woods. A quiet skin scent."
+  },
+  "card": {"nick":"the tea ceremony","smells":"a bowl of matcha whisked on a wooden table"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/th-matcha-26.html",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/content/642_LARGE_IMAGE_01_17683_-990854668.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Thé Matcha 26","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["matcha","fig","bitter orange","vetiver","cedarwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://lelabo.ips.photos/lelabo-java/images/content/642_LARGE_IMAGE_01_17683_-990854668.jpg","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.lelabofragrances.com/th-matcha-26.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.lelabofragrances.com/th-matcha-26.html","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.4,"sweetness":0.15,"density":0.35,"intensity":0.35,"airiness":0.55,"brightness":0.5,"freshness":0.6,"wetness":0.3},
+    "emotional": {"calm":0.8,"solitude":0.5,"comfort":0.4,"nostalgia":0.2,"melancholy":0.1},
+    "olfactory": {"green":0.7,"woody":0.5,"earthy":0.4,"citrus":0.3,"fruity":0.2},
+    "atmospheric": {"domestic":0.4,"rainy":0.4,"nature":0.4,"urban":0.3},
+    "textural": {"powdery":0.3,"creamy":0.3,"crisp":0.2},
+    "narrative": {"ritual":0.7,"sanctuary":0.7},
+    "aesthetic": {"minimalist":0.8,"quiet-luxury":0.4},
+    "semanticDescription": "Whisked matcha powder over soft fig and dry vetiver. Quiet and meditative, it smells like a slow morning tea ritual in a sparse, sunlit room.",
+    "palette": ["#9bb37a","#cfd8b0","#6e7d4a","#efe9d9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

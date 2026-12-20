@@ -1,0 +1,64 @@
+{
+  "id": "aesop-virere",
+  "listOrder": 72,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Virēre",
+    "brand": "Aesop",
+    "styles": ["fresh"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["work","everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["bergamot","galbanum","green tea","fig","cedarwood"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Green tea, fig and cut stems. Like a cool greenhouse first thing in the morning."
+  },
+  "card": {"nick":"the greenhouse","smells":"green tea steam and fig leaves in a glasshouse"},
+  "shop": {"url":"https://www.aesop.com/us/p/fragrance/fresh/vir-re-eau-de-parfum/"},
+  "facts": {
+    "brand": {"value":"Aesop","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Virēre","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["bergamot","galbanum","green tea","fig","cedarwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":"https://www.aesop.com/us/p/fragrance/fresh/vir-re-eau-de-parfum/","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.aesop.com/us/p/fragrance/fresh/vir-re-eau-de-parfum/","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.3,"sweetness":0.1,"density":0.3,"intensity":0.4,"airiness":0.6,"brightness":0.55,"freshness":0.85,"wetness":0.55},
+    "emotional": {"calm":0.8,"solitude":0.5,"joy":0.2},
+    "olfactory": {"green":0.95,"citrus":0.3,"woody":0.3,"fruity":0.1},
+    "atmospheric": {"garden":0.7,"nature":0.6,"rainy":0.4},
+    "textural": {"crisp":0.6,"watery":0.4,"mineral":0.3},
+    "narrative": {"sanctuary":0.6,"ritual":0.4},
+    "aesthetic": {"minimalist":0.8,"quiet-luxury":0.4,"avant-garde":0.3},
+    "semanticDescription": "Galbanum, cut stems and green tea with a hint of fig and cedar. Cool and bitter-green, like a greenhouse first thing in the morning before anyone arrives.",
+    "palette": ["#5b7a52","#d6e0cc","#2f3d2b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

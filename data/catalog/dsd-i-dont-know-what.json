@@ -1,0 +1,76 @@
+{
+  "id": "dsd-i-dont-know-what",
+  "listOrder": 45,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "I Don't Know What",
+    "brand": "D.S. & Durga",
+    "styles": ["fresh","woody"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["bergamot","vetiver","sandalwood","iso e super"],
+    "dislikeTags": ["citrus"],
+    "blurb": "A sheer, glowing skin scent built to make anything you layer it with shine. On its own it smells like you, but brighter.",
+    "stores": ["Ministry of Scent","ZGO Perfumery"]
+  },
+  "card": {"nick":"the glow up","smells":"your own skin after the best nap of your life"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/i-dont-know-what",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/IDKW50mlbyD.S._Durga.jpg?width=800",
+    "crop": [104.3,-2.4,-2.8]
+  },
+  "facts": {
+    "brand": {"value":"D.S. & Durga","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"I Don't Know What","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["David Seth Moltz"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["bergamot","vetiver","sandalwood","iso e super"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/IDKW50mlbyD.S._Durga.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://ministryofscent.com/products/i-dont-know-what","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/i-dont-know-what","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.1,"density":0.2,"intensity":0.25,"airiness":0.8,"brightness":0.7,"freshness":0.6,"wetness":0.1},
+    "emotional": {"calm":0.6,"confidence":0.4,"mystery":0.4,"joy":0.3},
+    "olfactory": {"woody":0.7,"citrus":0.4,"earthy":0.3,"amber":0.3},
+    "atmospheric": {"urban":0.6,"sunlit":0.4},
+    "textural": {"mineral":0.4,"silky":0.4,"sparkling":0.4},
+    "narrative": {"reinvention":0.4,"secret":0.3},
+    "aesthetic": {"minimalist":0.8,"avant-garde":0.5},
+    "semanticDescription": "A glowing veil of bergamot, vetiver and sheer woods, made to brighten whatever it touches. On its own it reads like clean skin in a sunny studio.",
+    "palette": ["#f2f0e6","#c9b98d","#dde5d0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

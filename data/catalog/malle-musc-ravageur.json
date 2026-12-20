@@ -1,0 +1,90 @@
+{
+  "id": "malle-musc-ravageur",
+  "listOrder": 84,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Musc Ravageur",
+    "brand": "Frédéric Malle",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["bergamot","cinnamon","vanilla","musk","amber"],
+    "dislikeTags": ["musk","vanilla"],
+    "blurb": "Warm musk, cinnamon and vanilla. Famously sensual.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the late night","smells":"cinnamon and warm skin under a velvet throw"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-musc-ravageur-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Musc_Ravageur_Eau_de_Parfum_100ml.jpg?width=800",
+    "crop": [116.8,-8.9,-14.3]
+  },
+  "facts": {
+    "brand": {"value":"Frédéric Malle","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Musc Ravageur","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2000,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Maurice Roucel"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["bergamot","cinnamon","vanilla","musk","amber"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Musc_Ravageur_Eau_de_Parfum_100ml.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-musc-ravageur-eau-de-parfum",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-musc-ravageur-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.85,"sweetness":0.55,"density":0.75,"intensity":0.85,"airiness":0.2,"brightness":0.3,"freshness":0.15,"wetness":0.1},
+    "emotional": {"sensuality":0.95,"confidence":0.7,"mystery":0.5,"comfort":0.4},
+    "olfactory": {"musky":0.8,"animalic":0.6,"spicy":0.5,"vanilla":0.6,"amber":0.6,"citrus":0.2},
+    "atmospheric": {"night":0.8,"domestic":0.3,"wintry":0.4},
+    "textural": {"velvety":0.8,"creamy":0.3},
+    "narrative": {"seduction":0.95,"secret":0.5},
+    "aesthetic": {"opulent":0.6,"vintage":0.4,"glamorous":0.4},
+    "semanticDescription": "Warm, skin-like musk with cinnamon, vanilla and amber, unashamedly bodily. Famously sensual, it's a perfume for being very close to someone.",
+    "palette": ["#7a3a2a","#c98a5a","#2a1a1a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "jm-wood-sage",
+  "listOrder": 28,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Wood Sage & Sea Salt",
+    "brand": "Jo Malone London",
+    "styles": ["fresh","woody"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["ambrette","sea salt","sage"],
+    "dislikeTags": [],
+    "blurb": "A breezy walk on the coast. Natural and calm."
+  },
+  "card": {"nick":"the windswept coast","smells":"sea salt, driftwood and sage on a cliffside walk"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L41501_1000x1000_0.png",
+    "crop": [123.3,-17.9,-14.4]
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Wood Sage & Sea Salt","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2014,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Christine Nagel"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["ambrette","sea salt","sage"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L41501_1000x1000_0.png","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.4,"sweetness":0.1,"density":0.2,"intensity":0.3,"airiness":0.8,"brightness":0.55,"freshness":0.75,"wetness":0.5},
+    "emotional": {"calm":0.8,"solitude":0.6,"nostalgia":0.4,"joy":0.3,"melancholy":0.2},
+    "olfactory": {"aquatic":0.6,"aromatic":0.6,"musky":0.5,"woody":0.4,"earthy":0.2},
+    "atmospheric": {"seaside":0.9,"nature":0.6,"rainy":0.3},
+    "textural": {"mineral":0.8,"crisp":0.4,"watery":0.3},
+    "narrative": {"escape":0.6,"sanctuary":0.5,"farewell":0.2},
+    "aesthetic": {"coastal":0.9,"minimalist":0.6,"quiet-luxury":0.3},
+    "semanticDescription": "Windswept cliffs, sea salt and grey driftwood with a soft herbal sage. Mineral and quiet, it smells like a solitary walk along a cold British coastline.",
+    "palette": ["#8c9a94","#d7d2c4","#55615c","#eef0ec"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -4,13 +4,32 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+
+// data/catalog/<id>.json is the only hand-edited fragrance data: one record per perfume.
+// Everything in GENERATED is rebuilt from those records (npm run catalog:build).
 export const PATHS = {
-  legacy: join(ROOT, "data", "perfumes.json"),
+  catalogDir: join(ROOT, "data", "catalog"),
   vocabulary: join(ROOT, "data", "vocabulary.v1.json"),
-  enrichmentDir: join(ROOT, "data", "enrichment"),
+  intakeDir: join(ROOT, "intake"),
+  stagingDir: join(ROOT, ".catalog-staging"),
+  // Generated files, kept here so older callers still find them
+  legacy: join(ROOT, "data", "perfumes.json"),
   output: join(ROOT, "data", "fragrances.json"),
   shop: join(ROOT, "js", "shop.js"),
   cards: join(ROOT, "js", "profiles.js"),
+};
+
+// Every file generated from data/catalog, relative to an output root (the repository,
+// or a staging folder during a dry run).
+export const GENERATED = {
+  perfumes: "data/perfumes.json",
+  shop: "js/shop.js",
+  cards: "js/profiles.js",
+  fragrances: "data/fragrances.json",
+  scentProfiles: "data/scent-profiles.json",
+  embeddings: "data/scent-embeddings.json",
+  anchors: "data/semantic-anchors.json",
+  review: "docs/fragrance-profiles-review.md",
 };
 
 export const SCHEMA_VERSION = "1.0.0";
@@ -21,18 +40,26 @@ export const PROFILE_STATUSES = ["pending", "draft", "reviewed", "approved"];
 export const readJSON = path => JSON.parse(readFileSync(path, "utf8"));
 export const loadVocabulary = () => readJSON(PATHS.vocabulary);
 
-// The frontend modules that hold product links and results-card copy, keyed by perfume id.
-export async function loadFrontendTables() {
-  const { SHOP } = await import(pathToFileURL(PATHS.shop).href);
-  const { PROFILES } = await import(pathToFileURL(PATHS.cards).href);
-  return { shop: SHOP, cards: PROFILES };
+// Every record in data/catalog (or another folder), in list order.
+export function loadRecords(dir = PATHS.catalogDir) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter(f => f.endsWith(".json")).map(f => ({ ...readJSON(join(dir, f)), _file: f }))
+    .sort((a, b) => a.listOrder - b.listOrder || (a.id < b.id ? -1 : 1));
 }
 
-// Every enrichment file in data/enrichment, in name order so the output is stable.
-export function loadEnrichment() {
-  if (!existsSync(PATHS.enrichmentDir)) return [];
-  return readdirSync(PATHS.enrichmentDir).filter(f => f.endsWith(".json")).sort()
-    .map(file => ({ file, data: readJSON(join(PATHS.enrichmentDir, file)) }));
+// The website tables a set of records produces, keyed by perfume id.
+export function tablesFrom(records) {
+  const perfumes = records.map(r => ({ id: r.id, ...r.listing }));
+  const shop = Object.fromEntries(records.filter(r => r.shop).map(r => [r.id, r.shop]));
+  const cards = Object.fromEntries(records.filter(r => r.card).map(r => [r.id, r.card]));
+  return { perfumes, shop, cards };
+}
+
+// The frontend modules that hold product links and results-card copy, keyed by perfume id.
+export async function loadFrontendTables(root = ROOT) {
+  const { SHOP } = await import(pathToFileURL(join(root, GENERATED.shop)).href);
+  const { PROFILES } = await import(pathToFileURL(join(root, GENERATED.cards)).href);
+  return { shop: SHOP, cards: PROFILES };
 }
 
 // Attribute keys of a vocabulary group, in vocabulary order.

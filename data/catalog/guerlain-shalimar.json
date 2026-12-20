@@ -1,0 +1,70 @@
+{
+  "id": "guerlain-shalimar",
+  "listOrder": 86,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Shalimar",
+    "brand": "Guerlain",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["elegant","sexy"],
+    "occasions": ["event","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["bergamot","iris","vanilla","tonka bean","incense"],
+    "dislikeTags": ["vanilla","smoky"],
+    "blurb": "The classic from 1925. Smoky vanilla and iris with a bright bergamot top."
+  },
+  "card": {"nick":"the old Hollywood","smells":"vanilla and powder in a grandmother's dressing room"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Guerlain","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Shalimar","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":1925,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Jacques Guerlain"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["bergamot","iris","vanilla","tonka bean","incense"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.75,"sweetness":0.6,"density":0.75,"intensity":0.8,"airiness":0.3,"brightness":0.45,"freshness":0.25,"wetness":0.1},
+    "emotional": {"sensuality":0.8,"nostalgia":0.7,"romance":0.6,"confidence":0.6,"mystery":0.5},
+    "olfactory": {"vanilla":0.8,"amber":0.6,"citrus":0.5,"resinous":0.5,"smoky":0.3,"animalic":0.3,"leather":0.2,"floral":0.2},
+    "atmospheric": {"night":0.6,"nightlife":0.3,"wintry":0.3,"urban":0.3},
+    "textural": {"powdery":0.7,"velvety":0.6,"creamy":0.4},
+    "narrative": {"seduction":0.7,"ritual":0.3,"secret":0.3,"farewell":0.2},
+    "aesthetic": {"vintage":0.9,"opulent":0.7,"glamorous":0.7,"romantic":0.5},
+    "semanticDescription": "Bright bergamot sinking into smoky, powdery vanilla and resins. A 1920s legend that still feels plush and a little indecent, like old Hollywood glamour seen through cigarette smoke.",
+    "palette": ["#1d3a6b","#c9a35b","#f2e1c2","#6b4a2e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

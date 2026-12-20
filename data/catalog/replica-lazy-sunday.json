@@ -1,0 +1,89 @@
+{
+  "id": "replica-lazy-sunday",
+  "listOrder": 13,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Replica Lazy Sunday Morning",
+    "brand": "Maison Margiela",
+    "styles": ["fresh","floral"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["lily of the valley","pear","iris","white musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Fresh laundry and soft skin. Quiet, clean comfort."
+  },
+  "card": {"nick":"the sleep-in specialist","smells":"clean white sheets and pear, with the window cracked open"},
+  "shop": {
+    "url": "https://www.maisonmargiela.com/en-us/replica-lazy-sunday-morning-eau-de-toilette-S33YX0018S10932001.html",
+    "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw2b620cab/images/large/S33YX0018_S10932_001_F.webp?sw=800&sfrm=jpg&q=80",
+    "crop": [111.3,-5.3,-43.3]
+  },
+  "facts": {
+    "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Replica Lazy Sunday Morning","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2013,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["lily of the valley","pear","iris","white musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw2b620cab/images/large/S33YX0018_S10932_001_F.webp?sw=800&sfrm=jpg&q=80",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.maisonmargiela.com/en-us/replica-lazy-sunday-morning-eau-de-toilette-S33YX0018S10932001.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.maisonmargiela.com/en-us/replica-lazy-sunday-morning-eau-de-toilette-S33YX0018S10932001.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.4,"sweetness":0.3,"density":0.2,"intensity":0.2,"airiness":0.7,"brightness":0.6,"freshness":0.75,"wetness":0.3},
+    "emotional": {"calm":0.9,"comfort":0.8,"joy":0.3,"nostalgia":0.3,"solitude":0.3},
+    "olfactory": {"musky":0.9,"floral":0.5,"aldehydic":0.3,"fruity":0.2},
+    "atmospheric": {"domestic":0.95,"sunlit":0.5},
+    "textural": {"powdery":0.5,"silky":0.5,"creamy":0.2},
+    "narrative": {"sanctuary":0.8,"homecoming":0.4,"daydream":0.3},
+    "aesthetic": {"minimalist":0.7,"cottagecore":0.3,"coastal":0.2},
+    "semanticDescription": "Clean white sheets in morning light: soft musk, a breath of lily of the valley and a slice of pear. Weightless and comforting, it smells like having nowhere to be.",
+    "palette": ["#ffffff","#f1ede6","#d9e2e6","#e8dcc8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

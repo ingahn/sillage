@@ -1,0 +1,79 @@
+{
+  "id": "tf-lost-cherry",
+  "listOrder": 22,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Lost Cherry",
+    "brand": "Tom Ford",
+    "styles": ["sweet"],
+    "vibes": ["sexy","playful"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["black cherry","bitter almond","cherry liqueur","tonka bean"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Juicy cherry and almond. Sweet, flirty and a little decadent."
+  },
+  "card": {"nick":"the cherry on top","smells":"a black cherry soaked in almond liqueur"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
+    "img": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S501_3000x3000_0_3454e5f6-ec3e-4a2d-8f59-b7aed616d38b.png?v=1797387936",
+    "crop": [115.2,-7.6,-7.8]
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Lost Cherry","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2018,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Louise Turner"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["black cherry","bitter almond","cherry liqueur","tonka bean"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S501_3000x3000_0_3454e5f6-ec3e-4a2d-8f59-b7aed616d38b.png?v=1797387936",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.7,"sweetness":0.8,"density":0.7,"intensity":0.8,"airiness":0.25,"brightness":0.4,"freshness":0.15,"wetness":0.4},
+    "emotional": {"sensuality":0.8,"playfulness":0.6,"confidence":0.6,"mystery":0.4,"romance":0.4},
+    "olfactory": {"fruity":0.9,"gourmand":0.6,"boozy":0.6,"vanilla":0.5,"woody":0.2,"amber":0.2,"floral":0.1},
+    "atmospheric": {"nightlife":0.8,"night":0.6,"urban":0.3},
+    "textural": {"velvety":0.6,"silky":0.4,"creamy":0.3},
+    "narrative": {"seduction":0.9,"celebration":0.4,"secret":0.4,"rebellion":0.3},
+    "aesthetic": {"glamorous":0.7,"coquette":0.5,"opulent":0.5,"gothic":0.3,"pop-kitsch":0.2},
+    "semanticDescription": "Glossy black cherry soaked in liqueur and bitter almond, like a candied cherry from the bottom of a cocktail glass. Sweet, boozy and knowingly flirtatious.",
+    "palette": ["#7a0b1e","#b0172f","#3b0a12","#f0d1c3"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

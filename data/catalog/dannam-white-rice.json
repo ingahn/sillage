@@ -1,0 +1,69 @@
+{
+  "id": "dannam-white-rice",
+  "listOrder": 48,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "White Rice",
+    "brand": "d'Annam",
+    "styles": ["sweet","floral"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["rice","pandan","orris","jasmine","white musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Steamed rice, pandan and soft iris. Milky, comforting and a little nutty.",
+    "stores": ["Ministry of Scent","ZGO Perfumery","Scent Bar"]
+  },
+  "card": {"nick":"the home cooking","smells":"a pot of jasmine rice with a pandan leaf on top"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/white-rice",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/White_Rice_50ml_by_dAnnam.jpg?width=800",
+    "crop": [167.2,-33,-34.3]
+  },
+  "facts": {
+    "brand": {"value":"d'Annam","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"White Rice","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["rice","pandan","orris","jasmine","white musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/White_Rice_50ml_by_dAnnam.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://ministryofscent.com/products/white-rice","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/white-rice","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.5,"sweetness":0.35,"density":0.35,"intensity":0.25,"airiness":0.55,"brightness":0.55,"freshness":0.45,"wetness":0.35},
+    "emotional": {"comfort":0.8,"calm":0.8,"nostalgia":0.7,"joy":0.2},
+    "olfactory": {"musky":0.6,"green":0.4,"gourmand":0.3,"floral":0.3,"white-floral":0.2},
+    "atmospheric": {"domestic":0.9,"rainy":0.2},
+    "textural": {"creamy":0.6,"powdery":0.5,"silky":0.3},
+    "narrative": {"homecoming":0.9,"childhood":0.6,"sanctuary":0.5,"ritual":0.4},
+    "aesthetic": {"minimalist":0.6,"cottagecore":0.3},
+    "semanticDescription": "Steamed white rice and grassy-sweet pandan softened with powdery orris and musk. Gentle and nourishing, it smells like a family kitchen and the comfort of being fed.",
+    "palette": ["#f6f2e8","#b9d39b","#e9e1cf","#d6c8e3"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

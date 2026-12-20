@@ -1,3 +1,4 @@
+// GENERATED from data/catalog/<id>.json by `npm run catalog:build`. Do not edit by hand.
 // Official product pages and product photos for each perfume, from each brand's own site.
 // A perfume with no "img" shows the drawn Sillage bottle instead.
 // "crop" zooms the photo onto the bottle: [image width, left, top] as % of the square frame.
@@ -7,7 +8,7 @@ const SHOP = {
     "img": "https://www.glossier.com/cdn/shop/files/glossier-fragrance-you-01.png?v=1762200697",
     "crop": [
       161.5,
-      -33.0,
+      -33,
       -88.8
     ]
   },
@@ -28,7 +29,7 @@ const SHOP = {
     "url": "https://us.kayali.com/products/vanilla-28",
     "img": "https://us.kayali.com/cdn/shop/files/Vanilla_28_100_d5e20e92-2e80-4a3e-9235-0631fad584b4.png?v=1759851587&width=1024",
     "crop": [
-      130.0,
+      130,
       -15.1,
       -15.3
     ]
@@ -122,7 +123,7 @@ const SHOP = {
     "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw53b06c9b/images/large/S33YX0014_S10931_001_F.webp?sw=800&sfrm=jpg&q=80",
     "crop": [
       110.5,
-      -5.0,
+      -5,
       -43.1
     ]
   },
@@ -134,7 +135,7 @@ const SHOP = {
     "url": "https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12231.html",
     "img": "https://www.franciskurkdjian.com/dw/image/v2/BJSB_PRD/on/demandware.static/-/Sites-mfk-master-catalog/default/dwfc4022d2/BACCARAT_ROUGE_540/FRAGRANCE/3700559605417_BR540_EDP_200ML_1.png?sw=640&sh=640&strip=false",
     "crop": [
-      107.0,
+      107,
       0.5,
       1.8
     ]
@@ -148,7 +149,7 @@ const SHOP = {
     "img": "https://www.clinique.com/cdn/shop/files/cl_sku_635M01_3000x3000_0.png?v=1797365836&width=1200",
     "crop": [
       124.6,
-      -12.0,
+      -12,
       -15.9
     ]
   },
@@ -167,7 +168,7 @@ const SHOP = {
     "crop": [
       116.1,
       -7.6,
-      -8.0
+      -8
     ]
   },
   "tf-lost-cherry": {
@@ -227,7 +228,7 @@ const SHOP = {
     "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L26L01_1000x1000_0.png",
     "crop": [
       123.5,
-      -18.0,
+      -18,
       -14.4
     ]
   },
@@ -255,7 +256,7 @@ const SHOP = {
     "crop": [
       119.6,
       -6.5,
-      -14.0
+      -14
     ]
   },
   "versace-eros": {
@@ -321,7 +322,7 @@ const SHOP = {
     "img": "https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dw02c781c0/Y0998031/Y0998031_C099800244_E01_ZHC.jpg?sw=800",
     "crop": [
       250.8,
-      -73.0,
+      -73,
       -35.7
     ]
   },
@@ -338,7 +339,7 @@ const SHOP = {
     "url": "https://ministryofscent.com/products/memoirs-of-a-trespasser",
     "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Memoirs.jpg?width=800",
     "crop": [
-      74.0,
+      74,
       13.1,
       -0.2
     ]
@@ -347,7 +348,7 @@ const SHOP = {
     "url": "https://ministryofscent.com/products/first-peach-of-the-season",
     "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/First_Peach_of_the_Season_50ml_by_Imaginary_Authors.jpg?width=800",
     "crop": [
-      114.0,
+      114,
       -6.6,
       -6.8
     ]
@@ -393,7 +394,7 @@ const SHOP = {
     "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/White_Rice_50ml_by_dAnnam.jpg?width=800",
     "crop": [
       167.2,
-      -33.0,
+      -33,
       -34.3
     ]
   },
@@ -410,7 +411,7 @@ const SHOP = {
     "url": "https://ministryofscent.com/products/celestial-object",
     "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Celestial_Object_50ml_by_Liis_bf7ae829-29cb-42e7-96f6-6ca48581bd21.jpg?width=800",
     "crop": [
-      96.0,
+      96,
       1.4,
       2.1
     ]
@@ -502,7 +503,7 @@ const SHOP = {
     "crop": [
       155.3,
       -27.5,
-      -25.0
+      -25
     ]
   },
   "zappas-marshmallow-muff": {
@@ -520,7 +521,7 @@ const SHOP = {
     "crop": [
       110.6,
       -5.3,
-      -5.0
+      -5
     ]
   },
   "bp-203-mure-ebene": {
@@ -572,7 +573,7 @@ const SHOP = {
     "url": "https://zgoperfumery.com/products/diptyque-eau-capitale-eau-de-parfum-75ml",
     "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/diptyque-eau-capitale-eau-de-parfum-75ml__34512.1681074764.1280.1280.jpg?width=800",
     "crop": [
-      106.0,
+      106,
       -1.6,
       -4.2
     ]
@@ -656,7 +657,7 @@ const SHOP = {
     "url": "https://www.hugoboss.com/boss-alive-eau-de-parfum-80ml/hbeu58087617_999.html",
     "img": "https://images.hugoboss.com/is/image/boss/hbeu58087617_999_200?$social_sharing$",
     "crop": [
-      87.0,
+      87,
       6.6,
       -15.9
     ]
@@ -764,7 +765,7 @@ const SHOP = {
     "crop": [
       138.2,
       -19.7,
-      -20.0
+      -20
     ]
   },
   "byredo-bal-dafrique": {
@@ -781,7 +782,7 @@ const SHOP = {
     "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Editions_de_Parfums_Frederic_Malle_Acne_Studios_Eau_de_Parfum_100ml.jpg?width=800",
     "crop": [
       116.7,
-      -9.0,
+      -9,
       -14.1
     ]
   },
@@ -800,7 +801,7 @@ const SHOP = {
     "crop": [
       120.8,
       -16.6,
-      -10.0
+      -10
     ]
   },
   "mlm-bois-balincourt": {

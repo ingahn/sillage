@@ -1,0 +1,79 @@
+{
+  "id": "bp-203-mure-ebene",
+  "listOrder": 63,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "203 Mûre Ébène",
+    "brand": "Bon Parfumeur",
+    "styles": ["sweet","floral"],
+    "vibes": ["playful"],
+    "occasions": ["everyday","date"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["raspberry","blackberry","pear","jasmine","vanilla"],
+    "dislikeTags": ["vanilla","rose"],
+    "blurb": "Blackberries, raspberries and soft vanilla. Like jam on toast in summer.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the berry picker","smells":"blackberries straight from the bush"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/203-raspberry-vanilla-blackberry",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/203_Mure_Ebene_100ml_by_Bon_Parfumeur.jpg?width=800",
+    "crop": [152.1,-26.5,-31.3]
+  },
+  "facts": {
+    "brand": {"value":"Bon Parfumeur","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"203 Mûre Ébène","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["raspberry","blackberry","pear","jasmine","vanilla"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/203_Mure_Ebene_100ml_by_Bon_Parfumeur.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/203-raspberry-vanilla-blackberry","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://ministryofscent.com/products/203-raspberry-vanilla-blackberry",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.6,"sweetness":0.7,"density":0.5,"intensity":0.5,"airiness":0.4,"brightness":0.55,"freshness":0.35,"wetness":0.4},
+    "emotional": {"playfulness":0.6,"comfort":0.6,"joy":0.5,"nostalgia":0.4},
+    "olfactory": {"fruity":0.9,"vanilla":0.5,"white-floral":0.2,"gourmand":0.4},
+    "atmospheric": {"domestic":0.6,"sunlit":0.5,"garden":0.3},
+    "textural": {"velvety":0.4,"creamy":0.3,"watery":0.2},
+    "narrative": {"childhood":0.4,"homecoming":0.4,"daydream":0.2},
+    "aesthetic": {"cottagecore":0.6,"coquette":0.3},
+    "semanticDescription": "Blackberry and raspberry jam with pear and soft vanilla. Ripe and homey, like jam spread on toast at a summer breakfast table.",
+    "palette": ["#4a1a3a","#a22a4a","#f1dcc4"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

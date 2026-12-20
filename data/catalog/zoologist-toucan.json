@@ -1,0 +1,69 @@
+{
+  "id": "zoologist-toucan",
+  "listOrder": 62,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Toucan",
+    "brand": "Zoologist",
+    "styles": ["fresh","floral","sweet"],
+    "vibes": ["playful","bold"],
+    "occasions": ["everyday","event"],
+    "seasons": ["summer"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["papaya","coconut","jasmine","ylang ylang","vanilla"],
+    "dislikeTags": ["coconut","citrus"],
+    "blurb": "Papaya, coconut and tropical flowers. A vacation you can spray on.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the tropical getaway","smells":"papaya and coconut at a beach bar"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/toucan",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Toucan_60ml_by_Zoologist.jpg?width=800",
+    "crop": [110.6,-5.3,-5]
+  },
+  "facts": {
+    "brand": {"value":"Zoologist","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Toucan","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["papaya","coconut","jasmine","ylang ylang","vanilla"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/Toucan_60ml_by_Zoologist.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://ministryofscent.com/products/toucan","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/toucan","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.7,"sweetness":0.7,"density":0.6,"intensity":0.8,"airiness":0.35,"brightness":0.85,"freshness":0.4,"wetness":0.4},
+    "emotional": {"joy":0.9,"playfulness":0.9,"confidence":0.5,"sensuality":0.4},
+    "olfactory": {"fruity":0.9,"white-floral":0.6,"gourmand":0.4,"vanilla":0.4},
+    "atmospheric": {"sunlit":0.9,"seaside":0.5,"nature":0.5,"garden":0.3},
+    "textural": {"creamy":0.6,"sparkling":0.4,"watery":0.2},
+    "narrative": {"escape":0.8,"celebration":0.6,"adventure":0.5},
+    "aesthetic": {"pop-kitsch":0.8,"bohemian":0.4,"coastal":0.3},
+    "semanticDescription": "A riot of ripe papaya, coconut and heady tropical flowers. Loud, colorful and cheerful, it's a vacation shirt in perfume form.",
+    "palette": ["#ff7a1a","#ffd23f","#1fa36b","#111111"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

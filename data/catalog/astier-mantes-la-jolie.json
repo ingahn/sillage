@@ -1,0 +1,79 @@
+{
+  "id": "astier-mantes-la-jolie",
+  "listOrder": 64,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Mantes-la-Jolie",
+    "brand": "Astier de Villatte",
+    "styles": ["fresh"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["mint","basil","lemon","green fig","maté"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Mint, basil and green fig. A kitchen garden right after the rain.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the herb garden","smells":"fresh basil and mint picked after the rain"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/astier-de-villatte-mantes-la-jolie-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Astier_de_Villatte_Mantes-la-Jolie_Parfum_1.jpg?width=800",
+    "crop": [100.1,-0.1,-0.1]
+  },
+  "facts": {
+    "brand": {"value":"Astier de Villatte","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Mantes-la-Jolie","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["mint","basil","lemon","green fig","maté"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/Astier_de_Villatte_Mantes-la-Jolie_Parfum_1.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://zgoperfumery.com/products/astier-de-villatte-mantes-la-jolie-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/astier-de-villatte-mantes-la-jolie-parfum",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.25,"sweetness":0.1,"density":0.2,"intensity":0.4,"airiness":0.75,"brightness":0.75,"freshness":0.95,"wetness":0.6},
+    "emotional": {"calm":0.6,"joy":0.6,"solitude":0.3,"nostalgia":0.3},
+    "olfactory": {"green":0.9,"aromatic":0.8,"citrus":0.5,"fruity":0.1},
+    "atmospheric": {"garden":0.8,"rainy":0.6,"nature":0.5},
+    "textural": {"crisp":0.8,"watery":0.4},
+    "narrative": {"escape":0.4,"sanctuary":0.4,"ritual":0.2},
+    "aesthetic": {"cottagecore":0.6,"vintage":0.4,"minimalist":0.3},
+    "semanticDescription": "Crushed mint, basil and lemon with green fig and mate. Cold and herbal, like a French kitchen garden right after the rain.",
+    "palette": ["#7fae6b","#e6efd6","#3e5a34"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

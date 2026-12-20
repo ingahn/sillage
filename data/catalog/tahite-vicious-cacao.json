@@ -1,0 +1,73 @@
+{
+  "id": "tahite-vicious-cacao",
+  "listOrder": 52,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Vicious Cacao",
+    "brand": "Maison Tahité",
+    "styles": ["sweet","warm-spicy"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["cocoa","raspberry","rum","salted caramel","sandalwood"],
+    "dislikeTags": [],
+    "blurb": "Dark chocolate, rum and raspberry. Rich, boozy and made for a late night.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the midnight dessert","smells":"a chocolate truffle with a splash of rum"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/vicious-cacao",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Vicious_Cacao_100ml_by_Maison_Tahite.jpg?width=800",
+    "crop": [120.3,-10.8,-17.9]
+  },
+  "facts": {
+    "brand": {"value":"Maison Tahité","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Vicious Cacao","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["cocoa","raspberry","rum","salted caramel","sandalwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/products/Vicious_Cacao_100ml_by_Maison_Tahite.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/vicious-cacao","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/vicious-cacao","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.8,"sweetness":0.75,"density":0.85,"intensity":0.85,"airiness":0.15,"brightness":0.2,"freshness":0.05,"wetness":0.2},
+    "emotional": {"sensuality":0.8,"confidence":0.6,"mystery":0.5,"playfulness":0.4},
+    "olfactory": {"gourmand":0.9,"boozy":0.6,"fruity":0.4,"woody":0.3},
+    "atmospheric": {"night":0.7,"nightlife":0.7,"wintry":0.3},
+    "textural": {"velvety":0.8,"creamy":0.4},
+    "narrative": {"seduction":0.8,"secret":0.5,"celebration":0.3},
+    "aesthetic": {"opulent":0.7,"gothic":0.4,"glamorous":0.4},
+    "semanticDescription": "Dark cocoa soaked in rum with raspberry and salted caramel. Rich and boozy, it's a chocolate dessert served very late in a dimly lit bar.",
+    "palette": ["#3b1f16","#8a1c2e","#c98a4b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

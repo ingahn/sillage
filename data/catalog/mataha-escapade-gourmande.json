@@ -1,0 +1,73 @@
+{
+  "id": "mataha-escapade-gourmande",
+  "listOrder": 55,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Escapade Gourmande",
+    "brand": "Maison Mataha",
+    "styles": ["sweet"],
+    "vibes": ["cozy","sexy"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["black sugar","vanilla","tonka bean"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Vanilla and caramelized black sugar, as rich as it gets.",
+    "stores": ["Ministry of Scent","Scent Bar"]
+  },
+  "card": {"nick":"the crème brûlée","smells":"the burnt sugar top of a crème brûlée"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/escapade-gourmande-grand-cru",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Escapade_Gourmande_Grand_Cru_100ml_by_Maison_Mataha.jpg?width=800",
+    "crop": [99.7,1.1,-0.3]
+  },
+  "facts": {
+    "brand": {"value":"Maison Mataha","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Escapade Gourmande","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["black sugar","vanilla","tonka bean"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/Escapade_Gourmande_Grand_Cru_100ml_by_Maison_Mataha.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/escapade-gourmande-grand-cru","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/escapade-gourmande-grand-cru","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.85,"sweetness":0.95,"density":0.9,"intensity":0.85,"airiness":0.1,"brightness":0.25,"freshness":0.05,"wetness":0.1},
+    "emotional": {"sensuality":0.7,"comfort":0.8,"mystery":0.3},
+    "olfactory": {"gourmand":0.9,"vanilla":0.9,"amber":0.4,"smoky":0.1},
+    "atmospheric": {"night":0.6,"wintry":0.6,"domestic":0.4},
+    "textural": {"velvety":0.7,"creamy":0.6},
+    "narrative": {"seduction":0.6,"secret":0.3,"sanctuary":0.3},
+    "aesthetic": {"opulent":0.8,"gothic":0.2,"glamorous":0.4},
+    "semanticDescription": "Molasses-dark black sugar and vanilla, caramelized almost to bitterness. As rich as a gourmand gets, it's a heavy brocade cloak of sweetness for winter nights.",
+    "palette": ["#2b1a12","#8b5a2b","#d9a35f"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

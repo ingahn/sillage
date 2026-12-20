@@ -1,0 +1,90 @@
+{
+  "id": "mfk-gentle-fluidity",
+  "listOrder": 99,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Gentle Fluidity Gold",
+    "brand": "Maison Francis Kurkdjian",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["cozy","elegant"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["juniper","nutmeg","coriander","vanilla","musk"],
+    "dislikeTags": ["musk","vanilla"],
+    "blurb": "Spiced juniper melting into vanilla and amber woods. Warm and golden.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the golden hour","smells":"nutmeg and vanilla in a warm kitchen"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum__03349.1683149158.1280.1280.jpg?width=800",
+    "crop": [124.7,-7.4,-27.2]
+  },
+  "facts": {
+    "brand": {"value":"Maison Francis Kurkdjian","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Gentle Fluidity Gold","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2019,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Francis Kurkdjian"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["juniper","nutmeg","coriander","vanilla","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum__03349.1683149158.1280.1280.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://zgoperfumery.com/products/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.5,"density":0.5,"intensity":0.5,"airiness":0.45,"brightness":0.55,"freshness":0.3,"wetness":0.05},
+    "emotional": {"comfort":0.7,"calm":0.6,"confidence":0.4,"sensuality":0.4},
+    "olfactory": {"vanilla":0.6,"spicy":0.5,"aromatic":0.4,"musky":0.5,"amber":0.4,"woody":0.3},
+    "atmospheric": {"domestic":0.4,"wintry":0.5,"urban":0.4},
+    "textural": {"silky":0.5,"creamy":0.4},
+    "narrative": {"sanctuary":0.5,"reinvention":0.3},
+    "aesthetic": {"quiet-luxury":0.8,"minimalist":0.5},
+    "semanticDescription": "Juniper and nutmeg melting into vanilla and amber musk. Warm, golden and genderless, like late sun on a brass door handle.",
+    "palette": ["#d4a54a","#f3e2bf","#8a6a3a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ia-first-peach",
+  "listOrder": 43,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "First Peach of the Season",
+    "brand": "Imaginary Authors",
+    "styles": ["sweet","floral"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["peach","bitter orange","chantilly cream","jasmine","honeydew melon"],
+    "dislikeTags": [],
+    "blurb": "A ripe peach with whipped cream and a little jasmine. Juicy, soft and sunny.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the farmers market sample","smells":"peach juice running down your wrist in June"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/first-peach-of-the-season",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/First_Peach_of_the_Season_50ml_by_Imaginary_Authors.jpg?width=800",
+    "crop": [114,-6.6,-6.8]
+  },
+  "facts": {
+    "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"First Peach of the Season","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Josh Meyer"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["peach","bitter orange","chantilly cream","jasmine","honeydew melon"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/First_Peach_of_the_Season_50ml_by_Imaginary_Authors.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/first-peach-of-the-season","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/first-peach-of-the-season","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.6,"sweetness":0.65,"density":0.45,"intensity":0.5,"airiness":0.5,"brightness":0.75,"freshness":0.45,"wetness":0.55},
+    "emotional": {"joy":0.8,"playfulness":0.5,"nostalgia":0.5,"sensuality":0.3},
+    "olfactory": {"fruity":0.9,"gourmand":0.4,"white-floral":0.3,"citrus":0.2},
+    "atmospheric": {"sunlit":0.8,"garden":0.4,"nature":0.4},
+    "textural": {"creamy":0.5,"watery":0.4,"velvety":0.3},
+    "narrative": {"childhood":0.5,"daydream":0.5,"first-love":0.3},
+    "aesthetic": {"cottagecore":0.7,"romantic":0.3,"bohemian":0.3},
+    "semanticDescription": "A fuzzy, dripping peach with whipped cream and a little jasmine and melon. Soft and sun-ripened, it's the first stone fruit bought at a farmers market in June.",
+    "palette": ["#ffb38a","#ffe3c4","#9cc07a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

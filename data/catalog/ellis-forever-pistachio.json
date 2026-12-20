@@ -1,0 +1,79 @@
+{
+  "id": "ellis-forever-pistachio",
+  "listOrder": 58,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Forever Pistachio Perfume Mist",
+    "brand": "Ellis Brooklyn",
+    "styles": ["sweet"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "budget",
+    "notes": ["pistachio","tonka bean","salted caramel"],
+    "dislikeTags": [],
+    "blurb": "Pistachio gelato and salted caramel in an easy, inexpensive body mist.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the gelato run","smells":"a scoop of pistachio gelato on a hot afternoon"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/forever-pistachio-perfume-mist",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Forever_Pistachio_90ml_Perfume_Mist_by_Ellis_Brooklyn.jpg?width=800",
+    "crop": [125.3,-12.7,-13.4]
+  },
+  "facts": {
+    "brand": {"value":"Ellis Brooklyn","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Forever Pistachio Perfume Mist","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":"Perfume Mist","status":"derived","sources":["legacy-catalog"],"note":"Read from the product title."},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["pistachio","tonka bean","salted caramel"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/Forever_Pistachio_90ml_Perfume_Mist_by_Ellis_Brooklyn.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/forever-pistachio-perfume-mist","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://ministryofscent.com/products/forever-pistachio-perfume-mist",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.6,"sweetness":0.75,"density":0.45,"intensity":0.4,"airiness":0.45,"brightness":0.55,"freshness":0.25,"wetness":0.2},
+    "emotional": {"playfulness":0.7,"comfort":0.6,"joy":0.5,"nostalgia":0.3},
+    "olfactory": {"gourmand":0.9,"vanilla":0.4,"woody":0.1},
+    "atmospheric": {"urban":0.5,"sunlit":0.4,"domestic":0.3},
+    "textural": {"creamy":0.8,"powdery":0.2},
+    "narrative": {"childhood":0.3,"daydream":0.4,"celebration":0.2},
+    "aesthetic": {"pop-kitsch":0.5,"coquette":0.5,"minimalist":0.2},
+    "semanticDescription": "Nutty pistachio gelato and a ribbon of salted caramel, smooth rather than beachy. A light, creamy treat to spritz on before an afternoon walk through the city.",
+    "palette": ["#c3d89a","#f3e7cf","#c98a4b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

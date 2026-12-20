@@ -1,0 +1,65 @@
+{
+  "id": "bdk-gris-charnel",
+  "listOrder": 66,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Gris Charnel",
+    "brand": "BDK Parfums",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["sexy","elegant"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["fig","cardamom","black tea","iris","sandalwood"],
+    "dislikeTags": [],
+    "blurb": "Fig, black tea and cardamom over creamy sandalwood. Smooth and sensual.",
+    "stores": ["Scent Bar"]
+  },
+  "card": {"nick":"the slow morning","smells":"fig and black tea on linen sheets"},
+  "shop": {"url":"https://www.luckyscent.com/products/gris-charnel-by-bdk-parfums"},
+  "facts": {
+    "brand": {"value":"BDK Parfums","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Gris Charnel","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["fig","cardamom","black tea","iris","sandalwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":"https://www.luckyscent.com/products/gris-charnel-by-bdk-parfums","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.luckyscent.com/products/gris-charnel-by-bdk-parfums","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.6,"sweetness":0.3,"density":0.55,"intensity":0.5,"airiness":0.35,"brightness":0.35,"freshness":0.25,"wetness":0.1},
+    "emotional": {"sensuality":0.8,"calm":0.5,"mystery":0.5,"romance":0.4},
+    "olfactory": {"woody":0.7,"fruity":0.4,"spicy":0.5,"green":0.3,"floral":0.2},
+    "atmospheric": {"urban":0.6,"night":0.4,"domestic":0.3},
+    "textural": {"creamy":0.6,"powdery":0.3,"velvety":0.4},
+    "narrative": {"seduction":0.6,"secret":0.4},
+    "aesthetic": {"quiet-luxury":0.7,"minimalist":0.4,"dark-academia":0.3},
+    "semanticDescription": "Fig, black tea and cardamom over creamy sandalwood. Smooth and sensual in shades of grey, like a soft wool coat brushing against skin.",
+    "palette": ["#9a9590","#5c5450","#d8cfc4"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "diptyque-philosykos",
+  "listOrder": 78,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Philosykos",
+    "brand": "Diptyque",
+    "styles": ["fresh","woody"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["fig leaf","fig","coconut","cedarwood"],
+    "dislikeTags": ["coconut"],
+    "blurb": "Fig in every form: the leaf, the green fruit, the milky sap and the bark.",
+    "stores": ["ZGO Perfumery"]
+  },
+  "card": {"nick":"the fig tree","smells":"shade under a fig tree in Greece"},
+  "shop": {
+    "url": "https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml",
+    "img": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/diptyque-philosykos-eau-de-parfum-75ml__81233.1691108273.1280.1280.jpg?width=800",
+    "crop": [67.6,15.9,0.2]
+  },
+  "facts": {
+    "brand": {"value":"Diptyque","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Philosykos","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":1996,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Olivia Giacobetti"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["fig leaf","fig","coconut","cedarwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0848/5820/8559/files/diptyque-philosykos-eau-de-parfum-75ml__81233.1691108273.1280.1280.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.5,"sweetness":0.3,"density":0.4,"intensity":0.45,"airiness":0.55,"brightness":0.55,"freshness":0.55,"wetness":0.3},
+    "emotional": {"calm":0.6,"nostalgia":0.6,"joy":0.4,"solitude":0.3,"sensuality":0.3},
+    "olfactory": {"green":0.8,"woody":0.6,"fruity":0.4,"gourmand":0.1},
+    "atmospheric": {"sunlit":0.8,"nature":0.7,"garden":0.5,"seaside":0.3},
+    "textural": {"creamy":0.5,"crisp":0.3},
+    "narrative": {"escape":0.7,"daydream":0.5,"childhood":0.3},
+    "aesthetic": {"bohemian":0.6,"coastal":0.4,"minimalist":0.3,"cottagecore":0.3},
+    "semanticDescription": "The whole fig tree in Mediterranean heat: milky green leaves, creamy fruit and sun-warmed bark. Green, quiet and transporting, like an afternoon nap in the shade on a Greek island.",
+    "palette": ["#6f8a4b","#a9c08a","#efe5cf","#6b4f3a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "phlur-missing-person",
+  "listOrder": 18,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Missing Person",
+    "brand": "Phlur",
+    "styles": ["fresh"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["bergamot","jasmine","white musk"],
+    "dislikeTags": ["musk","citrus"],
+    "blurb": "Warm, soft musk that feels like a hug from someone you miss."
+  },
+  "card": {"nick":"the one you can't stop thinking about","smells":"the pillow they slept on, still faintly warm"},
+  "shop": {
+    "url": "https://phlur.com/products/missing-person-50ml",
+    "img": "https://phlur.com/cdn/shop/products/1-PHLUR_PDP_MissingPerson_EDP_CapOn_1000x.jpg?v=1659480801"
+  },
+  "facts": {
+    "brand": {"value":"Phlur","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Missing Person","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["bergamot","jasmine","white musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://phlur.com/cdn/shop/products/1-PHLUR_PDP_MissingPerson_EDP_CapOn_1000x.jpg?v=1659480801",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://phlur.com/products/missing-person-50ml","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://phlur.com/products/missing-person-50ml","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.55,"sweetness":0.25,"density":0.25,"intensity":0.3,"airiness":0.6,"brightness":0.45,"freshness":0.5,"wetness":0.15},
+    "emotional": {"longing":0.9,"comfort":0.7,"melancholy":0.5,"nostalgia":0.6,"romance":0.4},
+    "olfactory": {"musky":0.9,"white-floral":0.2,"citrus":0.2},
+    "atmospheric": {"domestic":0.7,"urban":0.2},
+    "textural": {"silky":0.6,"powdery":0.3,"creamy":0.2},
+    "narrative": {"heartbreak":0.7,"farewell":0.6,"homecoming":0.3},
+    "aesthetic": {"minimalist":0.8,"romantic":0.3},
+    "semanticDescription": "Soft white musk that smells like the skin of someone you love, after they've gone. Intimate and wistful, a perfume about the memory of a hug.",
+    "palette": ["#f2e4dc","#d9c4b8","#ffffff"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

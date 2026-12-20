@@ -1,23 +1,28 @@
-// Fragrance database (schema v1): migration output is current, valid, and keeps every
-// id and legacy field the website relies on.
+// Fragrance database (schema v1): built from data/catalog/, current, valid, and keeps every
+// id and website field.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { migrate } from "../scripts/migrate-fragrances.mjs";
 import { validate } from "../scripts/validate-fragrances.mjs";
-import { PATHS, readJSON, loadVocabulary, groupKeys } from "../scripts/lib/fragrance-lib.mjs";
+import { PATHS, readJSON, loadVocabulary, loadRecords, groupKeys } from "../scripts/lib/fragrance-lib.mjs";
 
 const legacy = readJSON(PATHS.legacy);
-const { doc, text, errors: migrationErrors } = await migrate();
+const { doc, text, errors: migrationErrors } = migrate();
 
 test("migration runs cleanly and data/fragrances.json is up to date", () => {
   assert.deepEqual(migrationErrors, []);
-  assert.equal(readFileSync(PATHS.output, "utf8"), text, "run: node scripts/migrate-fragrances.mjs");
+  assert.equal(readFileSync(PATHS.output, "utf8"), text, "run: npm run catalog:build");
 });
 
-test("every legacy perfume keeps its id, order and fields", () => {
+test("every perfume keeps its id, order and website fields", () => {
+  const records = loadRecords();
   assert.deepEqual(doc.fragrances.map(f => f.id), legacy.map(p => p.id));
+  assert.deepEqual(records.map(r => r.id), legacy.map(p => p.id));
   doc.fragrances.forEach((f, i) => assert.deepEqual(f.catalog.perfume, legacy[i]));
+  // The 120 perfumes of the Dec 2026 catalog must never lose their ids
+  const original = JSON.parse(readFileSync(new URL("./fixtures/catalog-ids-2026-12.json", import.meta.url)));
+  for (const id of original) assert.ok(legacy.some(p => p.id === id), `${id} disappeared`);
 });
 
 test("validation reports no errors", async () => {

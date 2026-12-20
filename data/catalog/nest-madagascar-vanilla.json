@@ -1,0 +1,78 @@
+{
+  "id": "nest-madagascar-vanilla",
+  "listOrder": 118,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Madagascar Vanilla",
+    "brand": "Nest New York",
+    "styles": ["sweet"],
+    "vibes": ["cozy"],
+    "occasions": ["everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["vanilla bean","vanilla orchid","coconut"],
+    "dislikeTags": ["vanilla","coconut"],
+    "blurb": "Pure, creamy vanilla bean with a touch of coconut."
+  },
+  "card": {"nick":"the vanilla pod","smells":"a split vanilla bean in warm cream"},
+  "shop": {
+    "url": "https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml",
+    "img": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_MAV_EDP_50ML-1_white-background.jpg?width=800",
+    "crop": [143.8,-21.8,-10.9]
+  },
+  "facts": {
+    "brand": {"value":"Nest New York","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Madagascar Vanilla","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["vanilla bean","vanilla orchid","coconut"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0178/2608/6966/files/NESTNY_MAV_EDP_50ML-1_white-background.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.75,"sweetness":0.75,"density":0.55,"intensity":0.45,"airiness":0.35,"brightness":0.45,"freshness":0.15,"wetness":0.15},
+    "emotional": {"comfort":0.9,"calm":0.6,"nostalgia":0.4,"sensuality":0.4},
+    "olfactory": {"vanilla":0.95,"gourmand":0.3,"floral":0.1},
+    "atmospheric": {"domestic":0.7,"sunlit":0.3,"seaside":0.2},
+    "textural": {"creamy":0.8,"silky":0.3},
+    "narrative": {"sanctuary":0.6,"homecoming":0.4},
+    "aesthetic": {"minimalist":0.5,"quiet-luxury":0.3,"cottagecore":0.2},
+    "semanticDescription": "Pure vanilla bean and vanilla orchid with a touch of coconut, simple and creamy. Less candy than the pod itself, like a warm bath before bed.",
+    "palette": ["#f3e2c4","#5a3a22","#fffaf0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

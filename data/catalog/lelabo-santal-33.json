@@ -1,0 +1,78 @@
+{
+  "id": "lelabo-santal-33",
+  "listOrder": 16,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Santal 33",
+    "brand": "Le Labo",
+    "styles": ["woody"],
+    "vibes": ["bold","cozy"],
+    "occasions": ["everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["sandalwood","cardamom","iris","leather","violet"],
+    "dislikeTags": ["leather"],
+    "blurb": "Creamy, dry wood with a hint of leather. Instantly recognizable."
+  },
+  "card": {"nick":"the coffee shop regular","smells":"sandalwood, cardamom and a worn leather journal"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/santal-33-147.html",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PS33100__PRODUCT_01--IMG_1200--SANTAL33-200129705.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Santal 33","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2011,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Frank Voelkl"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["sandalwood","cardamom","iris","leather","violet"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PS33100__PRODUCT_01--IMG_1200--SANTAL33-200129705.jpg",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/santal-33-147.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.lelabofragrances.com/santal-33-147.html","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.7,
+    "dimensions": {"temperature":0.6,"sweetness":0.15,"density":0.55,"intensity":0.7,"airiness":0.4,"brightness":0.4,"freshness":0.3,"wetness":0.05},
+    "emotional": {"confidence":0.8,"solitude":0.5,"calm":0.4,"sensuality":0.4,"mystery":0.3},
+    "olfactory": {"woody":0.9,"leather":0.5,"spicy":0.4,"musky":0.2,"amber":0.2,"floral":0.2,"smoky":0.1},
+    "atmospheric": {"urban":0.8,"nature":0.2,"sunlit":0.2},
+    "textural": {"powdery":0.3,"creamy":0.3,"velvety":0.2,"crisp":0.2},
+    "narrative": {"reinvention":0.6,"adventure":0.4,"rebellion":0.3},
+    "aesthetic": {"minimalist":0.7,"quiet-luxury":0.6,"grunge":0.3,"avant-garde":0.3,"bohemian":0.2},
+    "semanticDescription": "Dry sandalwood with a tangy cardamom edge and a thread of leather and violet. It became shorthand for a certain downtown cool: woody, unisex and instantly recognizable across a room.",
+    "palette": ["#d8c3a5","#9b7b5b","#5c4b3c","#efe7da"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

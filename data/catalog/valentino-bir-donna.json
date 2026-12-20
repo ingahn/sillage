@@ -1,0 +1,89 @@
+{
+  "id": "valentino-bir-donna",
+  "listOrder": 25,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Born in Roma Donna",
+    "brand": "Valentino",
+    "styles": ["warm-spicy","sweet","floral"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["jasmine","bourbon vanilla","cashmeran"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Warm vanilla and jasmine with a modern edge. Glamorous."
+  },
+  "card": {"nick":"the Roman holiday","smells":"jasmine and warm vanilla on a scooter through Rome at dusk"},
+  "shop": {
+    "url": "https://www.valentino-beauty.us/fragrances/fragrances-women/fragrances-women-born-in-roma/born-in-roma-donna-eau-de-parfum-MPL00468.html",
+    "img": "https://www.valentino-beauty.us/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-valentino-master-catalog/default/dwd9c1eb7d/images/pdp/MPL00468/3614272761445.jpg?sw=800",
+    "crop": [116.8,-8.5,-15.9]
+  },
+  "facts": {
+    "brand": {"value":"Valentino","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Born in Roma Donna","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2019,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["jasmine","bourbon vanilla","cashmeran"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.valentino-beauty.us/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-valentino-master-catalog/default/dwd9c1eb7d/images/pdp/MPL00468/3614272761445.jpg?sw=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.valentino-beauty.us/fragrances/fragrances-women/fragrances-women-born-in-roma/born-in-roma-donna-eau-de-parfum-MPL00468.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.valentino-beauty.us/fragrances/fragrances-women/fragrances-women-born-in-roma/born-in-roma-donna-eau-de-parfum-MPL00468.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.7,"sweetness":0.7,"density":0.65,"intensity":0.8,"airiness":0.35,"brightness":0.5,"freshness":0.2,"wetness":0.05},
+    "emotional": {"confidence":0.8,"sensuality":0.6,"playfulness":0.4,"romance":0.3},
+    "olfactory": {"vanilla":0.8,"white-floral":0.6,"woody":0.4,"musky":0.3,"gourmand":0.2},
+    "atmospheric": {"nightlife":0.7,"urban":0.7,"night":0.4},
+    "textural": {"creamy":0.5,"silky":0.4,"mineral":0.2},
+    "narrative": {"celebration":0.6,"rebellion":0.4,"seduction":0.5},
+    "aesthetic": {"glamorous":0.8,"pop-kitsch":0.2,"grunge":0.2},
+    "semanticDescription": "Bourbon vanilla and jasmine with a modern, woody cashmeran edge. Glossy and a bit punk, it's couture glamour worn to a late party in Rome.",
+    "palette": ["#e7a4b4","#c0a062","#2a2a2a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

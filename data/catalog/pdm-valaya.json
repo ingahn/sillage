@@ -1,0 +1,73 @@
+{
+  "id": "pdm-valaya",
+  "listOrder": 105,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Valaya",
+    "brand": "Parfums de Marly",
+    "styles": ["floral","fresh"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["work","event"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["white peach","orange flower","bergamot","musk","vetiver"],
+    "dislikeTags": ["musk","citrus"],
+    "blurb": "White peach and orange flower over clean musk. Soft, airy and polished.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the clean luxury","smells":"white peach and freshly ironed silk"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/valaya",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Valaya_75ml-Parfums_de_Marly_55ec5b84-4df9-43f3-944f-6cf89f037f4e.jpg?width=800",
+    "crop": [125.1,-13.6,-11.3]
+  },
+  "facts": {
+    "brand": {"value":"Parfums de Marly","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Valaya","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["white peach","orange flower","bergamot","musk","vetiver"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/Valaya_75ml-Parfums_de_Marly_55ec5b84-4df9-43f3-944f-6cf89f037f4e.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/valaya","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/valaya","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.45,"sweetness":0.4,"density":0.3,"intensity":0.45,"airiness":0.75,"brightness":0.75,"freshness":0.65,"wetness":0.25},
+    "emotional": {"calm":0.6,"joy":0.5,"romance":0.5,"confidence":0.4},
+    "olfactory": {"fruity":0.5,"white-floral":0.5,"musky":0.7,"aldehydic":0.3,"citrus":0.3,"earthy":0.2},
+    "atmospheric": {"sunlit":0.6,"urban":0.4,"domestic":0.3},
+    "textural": {"silky":0.6,"powdery":0.3,"sparkling":0.3},
+    "narrative": {"daydream":0.4,"celebration":0.3},
+    "aesthetic": {"quiet-luxury":0.8,"romantic":0.4,"minimalist":0.4},
+    "semanticDescription": "White peach and orange flower over soft, aldehydic musk. Airy and polished, like white silk in a sunlit hotel suite.",
+    "palette": ["#fbe6dc","#ffffff","#d9c9b8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

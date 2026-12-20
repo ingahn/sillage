@@ -1,0 +1,89 @@
+{
+  "id": "replica-fireplace",
+  "listOrder": 14,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Replica By the Fireplace",
+    "brand": "Maison Margiela",
+    "styles": ["warm-spicy","woody"],
+    "vibes": ["cozy"],
+    "occasions": ["everyday","date"],
+    "seasons": ["winter","fall"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["chestnut","clove","vanilla","smoky woods"],
+    "dislikeTags": ["vanilla","smoky"],
+    "blurb": "Roasted chestnuts and a crackling fire. Winter in a bottle."
+  },
+  "card": {"nick":"the cabin storyteller","smells":"roasted chestnuts and woodsmoke on a snowy night"},
+  "shop": {
+    "url": "https://www.maisonmargiela.com/en-us/replica-by-the-fireplace-eau-de-toilette-S33YX0024S11331961.html",
+    "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwa3b982cd/images/large/S33YX0024_S11331_961_F.webp?sw=800&sfrm=jpg&q=80",
+    "crop": [111.1,-5.4,-43.2]
+  },
+  "facts": {
+    "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Replica By the Fireplace","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2015,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Marie Salamagne"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["chestnut","clove","vanilla","smoky woods"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwa3b982cd/images/large/S33YX0024_S11331_961_F.webp?sw=800&sfrm=jpg&q=80",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.maisonmargiela.com/en-us/replica-by-the-fireplace-eau-de-toilette-S33YX0024S11331961.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.maisonmargiela.com/en-us/replica-by-the-fireplace-eau-de-toilette-S33YX0024S11331961.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.85,"sweetness":0.55,"density":0.65,"intensity":0.55,"airiness":0.25,"brightness":0.3,"freshness":0.1,"wetness":0.05},
+    "emotional": {"comfort":0.9,"nostalgia":0.8,"calm":0.5,"romance":0.2},
+    "olfactory": {"smoky":0.7,"woody":0.6,"vanilla":0.5,"gourmand":0.5,"spicy":0.4},
+    "atmospheric": {"wintry":0.9,"domestic":0.8,"night":0.4,"nature":0.2},
+    "textural": {"velvety":0.4,"creamy":0.3},
+    "narrative": {"homecoming":0.8,"sanctuary":0.7,"childhood":0.4},
+    "aesthetic": {"cottagecore":0.5,"dark-academia":0.4,"vintage":0.3},
+    "semanticDescription": "Roasting chestnuts, clove and vanilla curling into woodsmoke. Cozy and literal in the best way, it smells like warming your hands by a fire after coming in from the cold.",
+    "palette": ["#7a3b1d","#c56a2b","#3b2a20","#f2c38b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "clinique-happy",
+  "listOrder": 19,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Happy",
+    "brand": "Clinique",
+    "styles": ["fresh"],
+    "vibes": ["playful","clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "budget",
+    "notes": ["grapefruit","mandarin","orange","floral notes"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Bright, juicy citrus. Pure good mood."
+  },
+  "card": {"nick":"the cheerleader","smells":"a squeezed orange and a burst of spring sunshine"},
+  "shop": {
+    "url": "https://www.clinique.com/products/clinique-happy-eau-de-parfum-spray",
+    "img": "https://www.clinique.com/cdn/shop/files/cl_sku_635M01_3000x3000_0.png?v=1797365836&width=1200",
+    "crop": [124.6,-12,-15.9]
+  },
+  "facts": {
+    "brand": {"value":"Clinique","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Happy","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":1997,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["grapefruit","mandarin","orange","floral notes"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://www.clinique.com/cdn/shop/files/cl_sku_635M01_3000x3000_0.png?v=1797365836&width=1200","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.clinique.com/products/clinique-happy-eau-de-parfum-spray","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.clinique.com/products/clinique-happy-eau-de-parfum-spray",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.45,"sweetness":0.4,"density":0.2,"intensity":0.55,"airiness":0.75,"brightness":0.95,"freshness":0.85,"wetness":0.4},
+    "emotional": {"joy":0.95,"playfulness":0.7,"nostalgia":0.4},
+    "olfactory": {"citrus":0.9,"floral":0.3,"fruity":0.3,"musky":0.2},
+    "atmospheric": {"sunlit":0.9,"urban":0.3,"garden":0.2},
+    "textural": {"sparkling":0.8,"crisp":0.6,"watery":0.2},
+    "narrative": {"celebration":0.5,"coming-of-age":0.4,"childhood":0.2},
+    "aesthetic": {"pop-kitsch":0.6,"sporty":0.5},
+    "semanticDescription": "A fizzy burst of grapefruit, mandarin and orange with a light floral heart. Bright as a highlighter pen, it is unapologetically cheerful.",
+    "palette": ["#ff9a1f","#ffd84d","#ff5e7e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

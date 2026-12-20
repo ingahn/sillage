@@ -1,0 +1,85 @@
+{
+  "id": "ch-good-girl",
+  "listOrder": 12,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Good Girl",
+    "brand": "Carolina Herrera",
+    "styles": ["warm-spicy","sweet","floral"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["tuberose","jasmine","tonka bean","cocoa","coffee"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Dark, sweet and dramatic. Big flowers with a chocolatey finish."
+  },
+  "card": {"nick":"the velvet heartbreaker","smells":"tuberose and cocoa on a dark, glittery night out"},
+  "shop": {
+    "url": "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum",
+    "img": "https://medias.carolinaherrera.com/medias/sys_master/images/h94/ha1/11055810379806/11055810314270/11055810314270.jpg",
+    "crop": [115.6,-5.9,-25.8]
+  },
+  "facts": {
+    "brand": {"value":"Carolina Herrera","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Good Girl","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2016,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Louise Turner"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["tuberose","jasmine","tonka bean","cocoa","coffee"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://medias.carolinaherrera.com/medias/sys_master/images/h94/ha1/11055810379806/11055810314270/11055810314270.jpg",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.75,"sweetness":0.7,"density":0.8,"intensity":0.85,"airiness":0.2,"brightness":0.3,"freshness":0.1,"wetness":0.1},
+    "emotional": {"sensuality":0.8,"confidence":0.8,"mystery":0.5,"playfulness":0.3},
+    "olfactory": {"white-floral":0.8,"gourmand":0.6,"vanilla":0.6,"amber":0.2,"woody":0.1},
+    "atmospheric": {"nightlife":0.8,"night":0.7,"urban":0.4},
+    "textural": {"velvety":0.7,"creamy":0.4},
+    "narrative": {"seduction":0.8,"rebellion":0.4,"celebration":0.4},
+    "aesthetic": {"glamorous":0.8,"opulent":0.5,"gothic":0.3},
+    "semanticDescription": "Heady tuberose and jasmine poured over tonka, cocoa and coffee. Dark and sweet at once, it plays the femme fatale in a stiletto-shaped bottle.",
+    "palette": ["#0f1a3d","#c9a24b","#2b1d26"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

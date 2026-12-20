@@ -1,0 +1,74 @@
+{
+  "id": "jpg-scandal-absolu",
+  "listOrder": 89,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Scandal Pour Homme Absolu",
+    "brand": "Jean Paul Gaultier",
+    "styles": ["woody","sweet"],
+    "vibes": ["sexy","cozy"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "mid",
+    "notes": ["chestnut","sandalwood","mirabelle plum"],
+    "dislikeTags": [],
+    "blurb": "Roasted chestnut and plum over sandalwood. Gourmand and woody."
+  },
+  "card": {"nick":"the winter market","smells":"roasted chestnuts on a cold street"},
+  "shop": {"url":"https://www.jeanpaulgaultier.com/us/en/p/range-scandal-pour-homme/scandal-pour-homme-absolu-parfum-concentre-000000000065189840"},
+  "facts": {
+    "brand": {"value":"Jean Paul Gaultier","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Scandal Pour Homme Absolu","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["chestnut","sandalwood","mirabelle plum"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {
+      "value": "https://www.jeanpaulgaultier.com/us/en/p/range-scandal-pour-homme/scandal-pour-homme-absolu-parfum-concentre-000000000065189840",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.jeanpaulgaultier.com/us/en/p/range-scandal-pour-homme/scandal-pour-homme-absolu-parfum-concentre-000000000065189840",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.8,"sweetness":0.65,"density":0.7,"intensity":0.75,"airiness":0.2,"brightness":0.3,"freshness":0.1,"wetness":0.1},
+    "emotional": {"sensuality":0.7,"comfort":0.6,"confidence":0.6},
+    "olfactory": {"gourmand":0.7,"woody":0.6,"fruity":0.5,"smoky":0.2},
+    "atmospheric": {"wintry":0.7,"night":0.5,"nightlife":0.4},
+    "textural": {"creamy":0.5,"velvety":0.5},
+    "narrative": {"seduction":0.6,"celebration":0.3},
+    "aesthetic": {"opulent":0.5,"glamorous":0.5},
+    "semanticDescription": "Roasted chestnut and mirabelle plum over creamy sandalwood. Sweet and woody, like a winter street market at night with a date.",
+    "palette": ["#7a4a2a","#e0b14a","#2a1a12"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

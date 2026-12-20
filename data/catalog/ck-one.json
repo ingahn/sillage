@@ -1,0 +1,70 @@
+{
+  "id": "ck-one",
+  "listOrder": 73,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "CK One",
+    "brand": "Calvin Klein",
+    "styles": ["fresh"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["bergamot","green tea","papaya","musk"],
+    "dislikeTags": ["citrus","musk"],
+    "blurb": "The original shared scent from the 90s. Clean tea, citrus and soft musk."
+  },
+  "card": {"nick":"the 90s ad","smells":"a white T-shirt and a clean slate"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Calvin Klein","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"CK One","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":1994,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Alberto Morillas","Harry Fremont"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["bergamot","green tea","papaya","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.4,"sweetness":0.2,"density":0.2,"intensity":0.35,"airiness":0.8,"brightness":0.7,"freshness":0.9,"wetness":0.3},
+    "emotional": {"nostalgia":0.6,"calm":0.5,"joy":0.5,"playfulness":0.4},
+    "olfactory": {"citrus":0.8,"green":0.5,"musky":0.5,"aromatic":0.3,"fruity":0.2,"aldehydic":0.2,"floral":0.2},
+    "atmospheric": {"urban":0.6,"sunlit":0.4,"domestic":0.3},
+    "textural": {"crisp":0.7,"sparkling":0.3,"silky":0.2},
+    "narrative": {"coming-of-age":0.8,"first-love":0.3,"rebellion":0.3},
+    "aesthetic": {"minimalist":0.8,"grunge":0.4,"sporty":0.4},
+    "semanticDescription": "Clean citrus and green tea over soft musk, shared by everyone in the 1990s. Easy and unisex, it smells like freshly showered youth in a white T-shirt.",
+    "palette": ["#e4e4dc","#b7c7b0","#9a9a92","#ffffff"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

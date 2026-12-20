@@ -1,0 +1,77 @@
+{
+  "id": "mj-daisy",
+  "listOrder": 11,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Daisy",
+    "brand": "Marc Jacobs",
+    "styles": ["floral","fresh"],
+    "vibes": ["playful","clean"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["strawberry","violet","jasmine","musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Light, fruity and cheerful. An easy first perfume."
+  },
+  "card": {"nick":"the picnic blanket","smells":"wild strawberries in a field of violets"},
+  "shop": {"url":"https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html"},
+  "facts": {
+    "brand": {"value":"Marc Jacobs","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Daisy","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2007,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Alberto Morillas"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["strawberry","violet","jasmine","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":"https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.45,"sweetness":0.5,"density":0.25,"intensity":0.35,"airiness":0.75,"brightness":0.85,"freshness":0.7,"wetness":0.3},
+    "emotional": {"joy":0.8,"playfulness":0.7,"nostalgia":0.5,"romance":0.3},
+    "olfactory": {"fruity":0.5,"floral":0.6,"white-floral":0.2,"musky":0.4},
+    "atmospheric": {"garden":0.6,"sunlit":0.8,"nature":0.3},
+    "textural": {"sparkling":0.4,"powdery":0.3,"silky":0.3},
+    "narrative": {"coming-of-age":0.8,"first-love":0.5,"childhood":0.3},
+    "aesthetic": {"cottagecore":0.5,"coquette":0.5,"romantic":0.4},
+    "semanticDescription": "Wild strawberry and violet in a field of daisies, light and innocent. For many people it was their first perfume, and it still smells like being sixteen in early summer.",
+    "palette": ["#ffffff","#f7e07a","#f4a7b9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

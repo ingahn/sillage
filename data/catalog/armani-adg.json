@@ -1,0 +1,89 @@
+{
+  "id": "armani-adg",
+  "listOrder": 34,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Acqua di Gio",
+    "brand": "Giorgio Armani",
+    "styles": ["fresh"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["summer","spring"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["sea notes","bergamot","rosemary"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Ocean air and citrus. The definition of fresh and clean."
+  },
+  "card": {"nick":"the sea breeze","smells":"a dive into cold blue water off a sunny dock"},
+  "shop": {
+    "url": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html",
+    "img": "https://www.giorgioarmanibeauty-usa.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-gab-master-catalog/default/dw360bc712/products/2025/A005%20RESTAGE/3614273955560_01.jpg?sw=800",
+    "crop": [168.4,-33.9,-67.2]
+  },
+  "facts": {
+    "brand": {"value":"Giorgio Armani","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Acqua di Gio","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":1996,"status":"unverified","sources":["editor-recall"],"note":"Year of the original Acqua di Giò pour homme."},
+    "perfumers": {"value":["Alberto Morillas"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["sea notes","bergamot","rosemary"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.giorgioarmanibeauty-usa.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-gab-master-catalog/default/dw360bc712/products/2025/A005%20RESTAGE/3614273955560_01.jpg?sw=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.7,
+    "dimensions": {"temperature":0.3,"sweetness":0.15,"density":0.25,"intensity":0.5,"airiness":0.8,"brightness":0.7,"freshness":0.9,"wetness":0.8},
+    "emotional": {"calm":0.6,"joy":0.5,"confidence":0.5,"nostalgia":0.4},
+    "olfactory": {"aquatic":0.9,"citrus":0.6,"aromatic":0.5,"woody":0.2,"musky":0.2},
+    "atmospheric": {"seaside":0.95,"sunlit":0.6,"nature":0.3},
+    "textural": {"watery":0.9,"mineral":0.5,"crisp":0.5},
+    "narrative": {"escape":0.7,"coming-of-age":0.3,"adventure":0.3},
+    "aesthetic": {"coastal":0.8,"sporty":0.6,"minimalist":0.3},
+    "semanticDescription": "Salt water, citrus and sun-warmed rosemary on rocks by the sea. A clean, classic marine freshness that defined a generation of summers and still smells like a swim.",
+    "palette": ["#2a7ab0","#a8d4e6","#f1f5f7","#5f8f6b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

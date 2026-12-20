@@ -1,0 +1,81 @@
+{
+  "id": "jm-pear-freesia",
+  "listOrder": 29,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "English Pear & Freesia",
+    "brand": "Jo Malone London",
+    "styles": ["fresh","floral"],
+    "vibes": ["elegant","clean"],
+    "occasions": ["work","everyday"],
+    "seasons": ["fall","spring"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["pear","freesia","patchouli"],
+    "dislikeTags": ["patchouli"],
+    "blurb": "Ripe pear and white flowers. Gentle and polished."
+  },
+  "card": {"nick":"the orchard poet","smells":"a ripe pear picked in an English garden in early fall"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L26L01_1000x1000_0.png",
+    "crop": [123.5,-18,-14.4]
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"English Pear & Freesia","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2010,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Christine Nagel"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["pear","freesia","patchouli"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L26L01_1000x1000_0.png","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.45,"sweetness":0.45,"density":0.25,"intensity":0.35,"airiness":0.65,"brightness":0.7,"freshness":0.7,"wetness":0.45},
+    "emotional": {"calm":0.6,"joy":0.5,"nostalgia":0.4,"romance":0.3},
+    "olfactory": {"fruity":0.8,"floral":0.6,"earthy":0.2,"musky":0.2},
+    "atmospheric": {"garden":0.7,"nature":0.4,"sunlit":0.4,"rainy":0.2},
+    "textural": {"crisp":0.5,"watery":0.4,"silky":0.3},
+    "narrative": {"daydream":0.4,"homecoming":0.3,"sanctuary":0.3},
+    "aesthetic": {"cottagecore":0.6,"quiet-luxury":0.5,"minimalist":0.3},
+    "semanticDescription": "A ripe, juicy pear and white freesia over a whisper of patchouli. Polite and pretty, it smells like an English orchard in late summer.",
+    "palette": ["#d5e09a","#f7f1e1","#b9a27a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

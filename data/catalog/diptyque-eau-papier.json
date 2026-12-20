@@ -1,0 +1,85 @@
+{
+  "id": "diptyque-eau-papier",
+  "listOrder": 76,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "L'Eau Papier",
+    "brand": "Diptyque",
+    "styles": ["woody","fresh"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["white musk","mimosa","rice steam","blonde woods","sesame"],
+    "dislikeTags": ["musk"],
+    "blurb": "Clean paper and soft musk, like a fresh notebook. Quiet and close."
+  },
+  "card": {"nick":"the blank page","smells":"a new notebook and a sharpened pencil"},
+  "shop": {
+    "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100",
+    "img": "https://cdn.shopify.com/s/files/1/0991/4784/1850/files/diptyque-l-eau-papier-eau-de-toilette-PAPIER100_front.webp?width=800",
+    "crop": [104.3,-0.3,-26.7]
+  },
+  "facts": {
+    "brand": {"value":"Diptyque","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"L'Eau Papier","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2020,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["white musk","mimosa","rice steam","blonde woods","sesame"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0991/4784/1850/files/diptyque-l-eau-papier-eau-de-toilette-PAPIER100_front.webp?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.25,"density":0.3,"intensity":0.25,"airiness":0.65,"brightness":0.5,"freshness":0.45,"wetness":0.2},
+    "emotional": {"calm":0.8,"comfort":0.6,"solitude":0.5,"nostalgia":0.4,"melancholy":0.2},
+    "olfactory": {"musky":0.8,"woody":0.4,"floral":0.2,"gourmand":0.1},
+    "atmospheric": {"domestic":0.6,"urban":0.3,"rainy":0.2},
+    "textural": {"powdery":0.5,"creamy":0.3,"mineral":0.3,"silky":0.2},
+    "narrative": {"sanctuary":0.5,"ritual":0.4,"daydream":0.4},
+    "aesthetic": {"minimalist":0.9,"quiet-luxury":0.4,"dark-academia":0.3},
+    "semanticDescription": "Blank paper, ink and a wisp of steamed rice over soft musk. Quiet and contemplative, it smells like the moment before writing in a brand-new notebook.",
+    "palette": ["#f4efe6","#d8d2c4","#2f2f2f","#e7d9a8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

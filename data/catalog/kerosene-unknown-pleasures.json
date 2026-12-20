@@ -1,0 +1,79 @@
+{
+  "id": "kerosene-unknown-pleasures",
+  "listOrder": 47,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Unknown Pleasures",
+    "brand": "Kerosene",
+    "styles": ["sweet","fresh"],
+    "vibes": ["cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["earl grey tea","lemon","honey","caramel","vanilla","waffle cone"],
+    "dislikeTags": ["vanilla","citrus"],
+    "blurb": "Earl Grey with honey and a waffle cone. A cup of tea that turned into dessert.",
+    "stores": ["Ministry of Scent","Scent Bar"]
+  },
+  "card": {"nick":"the tea time","smells":"Earl Grey with honey and the end of a waffle cone"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/kerosene-fragrances-unknown-pleasures",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/Unknown_Pleasures_100ml_by_Kerosene.png?width=800",
+    "crop": [106.7,-3.5,-5.1]
+  },
+  "facts": {
+    "brand": {"value":"Kerosene","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Unknown Pleasures","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["earl grey tea","lemon","honey","caramel","vanilla","waffle cone"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/products/Unknown_Pleasures_100ml_by_Kerosene.png?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/kerosene-fragrances-unknown-pleasures","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://ministryofscent.com/products/kerosene-fragrances-unknown-pleasures",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.65,"sweetness":0.7,"density":0.55,"intensity":0.55,"airiness":0.35,"brightness":0.5,"freshness":0.3,"wetness":0.25},
+    "emotional": {"comfort":0.8,"nostalgia":0.6,"calm":0.5,"playfulness":0.3},
+    "olfactory": {"gourmand":0.8,"citrus":0.4,"green":0.3,"vanilla":0.4},
+    "atmospheric": {"domestic":0.7,"rainy":0.4,"urban":0.3},
+    "textural": {"creamy":0.4,"velvety":0.3,"crisp":0.2},
+    "narrative": {"ritual":0.5,"sanctuary":0.5,"childhood":0.2},
+    "aesthetic": {"dark-academia":0.4,"cottagecore":0.4,"vintage":0.3},
+    "semanticDescription": "Earl Grey with lemon and honey turning into a crisp waffle cone and caramel. A cup of tea that became dessert, enjoyed on a gray afternoon indoors.",
+    "palette": ["#c49a6c","#5e4b3a","#f3e3c4"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "commodity-milk-orchid",
+  "listOrder": 116,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Milk Orchid",
+    "brand": "Commodity",
+    "styles": ["sweet","floral"],
+    "vibes": ["cozy","clean"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["fig milk","coconut cream","vanilla orchid","magnolia","sandalwood"],
+    "dislikeTags": ["coconut"],
+    "blurb": "Fig milk and vanilla orchid over warm cotton. Milky, soft and comforting."
+  },
+  "card": {"nick":"the warm cotton","smells":"fig milk and laundry fresh from the dryer"},
+  "shop": {
+    "url": "https://commodityfragrances.com/products/milk-orchid-expressive",
+    "img": "https://cdn.shopify.com/s/files/1/0253/4293/5121/files/PPage_72dpi_Scent_Space_100ml_V2_Milk_Orchid_Expressive.jpg?width=800",
+    "crop": [120.8,-16.6,-10]
+  },
+  "facts": {
+    "brand": {"value":"Commodity","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Milk Orchid","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["fig milk","coconut cream","vanilla orchid","magnolia","sandalwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0253/4293/5121/files/PPage_72dpi_Scent_Space_100ml_V2_Milk_Orchid_Expressive.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://commodityfragrances.com/products/milk-orchid-expressive","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://commodityfragrances.com/products/milk-orchid-expressive","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.35,
+    "dimensions": {"temperature":0.6,"sweetness":0.55,"density":0.5,"intensity":0.4,"airiness":0.4,"brightness":0.5,"freshness":0.3,"wetness":0.3},
+    "emotional": {"comfort":0.8,"calm":0.6,"sensuality":0.4,"nostalgia":0.3},
+    "olfactory": {"gourmand":0.4,"white-floral":0.5,"floral":0.3,"vanilla":0.5,"woody":0.3,"green":0.2},
+    "atmospheric": {"domestic":0.8,"garden":0.2},
+    "textural": {"creamy":0.9,"silky":0.4},
+    "narrative": {"sanctuary":0.6,"homecoming":0.4},
+    "aesthetic": {"minimalist":0.5,"romantic":0.3,"quiet-luxury":0.3},
+    "semanticDescription": "Fig milk and coconut cream with vanilla orchid and magnolia over warm sandalwood. Milky and soft, like freshly washed cotton sheets on a slow morning.",
+    "palette": ["#f8f1e8","#e4d2c0","#c9b8d9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

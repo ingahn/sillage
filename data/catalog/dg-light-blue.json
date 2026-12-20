@@ -1,0 +1,89 @@
+{
+  "id": "dg-light-blue",
+  "listOrder": 20,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Light Blue",
+    "brand": "Dolce & Gabbana",
+    "styles": ["fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["summer","spring"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["Sicilian lemon","green apple","bamboo","cedar","musk"],
+    "dislikeTags": ["citrus","musk"],
+    "blurb": "Crisp lemon and apple. A Mediterranean summer classic."
+  },
+  "card": {"nick":"the Mediterranean postcard","smells":"a cold lemon soda and green apples on a boat in Capri"},
+  "shop": {
+    "url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+    "img": "https://www.dolcegabbana.com/on/demandware.static/-/Sites-15/default/dw8a77087f/images/zoom/VT01JMVT000_9V000_0.jpg",
+    "crop": [103.3,1.2,-17.7]
+  },
+  "facts": {
+    "brand": {"value":"Dolce & Gabbana","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Light Blue","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2001,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Olivier Cresp"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["Sicilian lemon","green apple","bamboo","cedar","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.dolcegabbana.com/on/demandware.static/-/Sites-15/default/dw8a77087f/images/zoom/VT01JMVT000_9V000_0.jpg",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.7,
+    "dimensions": {"temperature":0.35,"sweetness":0.3,"density":0.2,"intensity":0.5,"airiness":0.8,"brightness":0.9,"freshness":0.9,"wetness":0.45},
+    "emotional": {"joy":0.9,"playfulness":0.6,"calm":0.3,"nostalgia":0.3},
+    "olfactory": {"citrus":0.9,"fruity":0.5,"woody":0.4,"green":0.3,"musky":0.3},
+    "atmospheric": {"sunlit":0.95,"seaside":0.8,"nature":0.2},
+    "textural": {"crisp":0.8,"sparkling":0.6,"watery":0.3},
+    "narrative": {"escape":0.8,"celebration":0.3,"adventure":0.3},
+    "aesthetic": {"coastal":0.8,"sporty":0.4,"glamorous":0.3},
+    "semanticDescription": "Sicilian lemon and crisp green apple on sun-bleached cedar. Pure holiday optimism, like the first jump into the Mediterranean on a cloudless day.",
+    "palette": ["#7fb8e6","#f6f1a8","#ffffff","#c9e3f2"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

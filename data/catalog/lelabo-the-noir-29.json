@@ -1,0 +1,71 @@
+{
+  "id": "lelabo-the-noir-29",
+  "listOrder": 96,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Thé Noir 29",
+    "brand": "Le Labo",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["cozy","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["black tea","fig","bergamot","bay leaf","tobacco"],
+    "dislikeTags": [],
+    "blurb": "Smoky black tea, fig and tobacco. Dry, dark and comforting."
+  },
+  "card": {"nick":"the reading room","smells":"black tea leaves and an old leather chair"},
+  "shop": {"url":"https://www.lelabofragrances.com/th-noir-29.html","img":"https://lelabo.ips.photos/lelabo-java/images/content/45_LARGE_IMAGE_01_17680_64888621.jpg"},
+  "facts": {
+    "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Thé Noir 29","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2015,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["black tea","fig","bergamot","bay leaf","tobacco"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://lelabo.ips.photos/lelabo-java/images/content/45_LARGE_IMAGE_01_17680_64888621.jpg","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://www.lelabofragrances.com/th-noir-29.html","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.lelabofragrances.com/th-noir-29.html","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.6,"sweetness":0.2,"density":0.55,"intensity":0.55,"airiness":0.35,"brightness":0.3,"freshness":0.3,"wetness":0.15},
+    "emotional": {"calm":0.6,"comfort":0.6,"solitude":0.5,"mystery":0.4,"nostalgia":0.4},
+    "olfactory": {"green":0.4,"fruity":0.3,"woody":0.6,"smoky":0.4,"earthy":0.3,"aromatic":0.3},
+    "atmospheric": {"domestic":0.5,"rainy":0.5,"urban":0.4,"wintry":0.3},
+    "textural": {"velvety":0.4,"crisp":0.2},
+    "narrative": {"ritual":0.6,"sanctuary":0.5,"secret":0.2},
+    "aesthetic": {"dark-academia":0.7,"minimalist":0.5,"quiet-luxury":0.4},
+    "semanticDescription": "Smoky black tea, dried fig and bay leaf over a hint of tobacco. Dry and dark but comforting, like a strong pot of tea in a bookshop on a rainy afternoon.",
+    "palette": ["#2a2420","#7a5a3a","#c9b89a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

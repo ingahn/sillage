@@ -1,0 +1,75 @@
+{
+  "id": "glossier-you",
+  "listOrder": 1,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Glossier You",
+    "brand": "Glossier",
+    "styles": ["woody"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["iris","pink pepper","ambrette","ambrox"],
+    "dislikeTags": ["musk"],
+    "blurb": "A soft skin scent that smells like you, only better. Close to the body and easy to wear anywhere."
+  },
+  "card": {"nick":"the your-skin-but-better","smells":"a warm neck in a clean sweater, right after a hug"},
+  "shop": {
+    "url": "https://glossier.com/products/glossier-you",
+    "img": "https://www.glossier.com/cdn/shop/files/glossier-fragrance-you-01.png?v=1762200697",
+    "crop": [161.5,-33,-88.8]
+  },
+  "facts": {
+    "brand": {"value":"Glossier","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Glossier You","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2017,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["iris","pink pepper","ambrette","ambrox"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://www.glossier.com/cdn/shop/files/glossier-fragrance-you-01.png?v=1762200697","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://glossier.com/products/glossier-you","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://glossier.com/products/glossier-you","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.55,"sweetness":0.2,"density":0.2,"intensity":0.2,"airiness":0.6,"brightness":0.5,"freshness":0.5,"wetness":0.1},
+    "emotional": {"comfort":0.7,"calm":0.6,"sensuality":0.5,"confidence":0.3},
+    "olfactory": {"musky":0.8,"amber":0.6,"spicy":0.2,"floral":0.2},
+    "atmospheric": {"domestic":0.5,"urban":0.5},
+    "textural": {"silky":0.6,"powdery":0.4,"creamy":0.2},
+    "narrative": {"sanctuary":0.3,"coming-of-age":0.3,"reinvention":0.2},
+    "aesthetic": {"minimalist":0.8,"coquette":0.2,"quiet-luxury":0.2},
+    "semanticDescription": "Barely-there warm skin: ambrette musk and ambrox with a soft iris haze and a prick of pink pepper. It sits so close it reads as your own skin, just cleaner and warmer.",
+    "palette": ["#f6d3cf","#ff4a2a","#f5ede6","#d9b8a6"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

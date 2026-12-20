@@ -1,0 +1,73 @@
+{
+  "id": "zappas-marshmallow-muff",
+  "listOrder": 61,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Marshmallow Muff",
+    "brand": "Marissa Zappas",
+    "styles": ["sweet"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["toasted marshmallow","graham cracker","orris","tonka bean","musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Toasted marshmallow and graham crackers by a campfire, softened with iris.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the s'more","smells":"a marshmallow toasted until it's just golden"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/marshmallow-muff",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Marshmallow_Muff_50ml_by_Marissa_Zappas_ceea9bed-122d-4fd3-99ca-4635820f2f8c.jpg?width=800",
+    "crop": [109.9,-4.2,-5.4]
+  },
+  "facts": {
+    "brand": {"value":"Marissa Zappas","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Marshmallow Muff","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["toasted marshmallow","graham cracker","orris","tonka bean","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/Marshmallow_Muff_50ml_by_Marissa_Zappas_ceea9bed-122d-4fd3-99ca-4635820f2f8c.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/marshmallow-muff","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/marshmallow-muff","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.75,"sweetness":0.8,"density":0.55,"intensity":0.5,"airiness":0.35,"brightness":0.4,"freshness":0.1,"wetness":0.05},
+    "emotional": {"comfort":0.8,"nostalgia":0.7,"playfulness":0.6},
+    "olfactory": {"gourmand":0.9,"smoky":0.3,"vanilla":0.4,"musky":0.3,"floral":0.1},
+    "atmospheric": {"nature":0.4,"night":0.4,"wintry":0.4,"domestic":0.3},
+    "textural": {"powdery":0.4,"creamy":0.4,"velvety":0.3},
+    "narrative": {"childhood":0.7,"adventure":0.3,"homecoming":0.3},
+    "aesthetic": {"cottagecore":0.5,"vintage":0.4,"coquette":0.3},
+    "semanticDescription": "Toasted marshmallow and graham cracker by a campfire, softened with powdery iris. Sweet and a little smoky, like s'mores at summer camp.",
+    "palette": ["#f2d6b3","#b87d4b","#e7dce8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

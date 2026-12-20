@@ -1,0 +1,79 @@
+{
+  "id": "byredo-mojave-ghost",
+  "listOrder": 37,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Mojave Ghost",
+    "brand": "Byredo",
+    "styles": ["woody","floral"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["ambrette","magnolia","sandalwood"],
+    "dislikeTags": [],
+    "blurb": "Airy flowers on soft wood. Calm, minimal and chic."
+  },
+  "card": {"nick":"the desert flower","smells":"a soft magnolia blooming somewhere dry and golden"},
+  "shop": {
+    "url": "https://www.byredo.com/us_en/p/mojave-ghost-eau-de-parfum",
+    "img": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/0/0/0065204854_1_full_no.jpg",
+    "crop": [186.9,-49.6,-70.4]
+  },
+  "facts": {
+    "brand": {"value":"Byredo","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Mojave Ghost","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2014,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Jérôme Epinette"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["ambrette","magnolia","sandalwood"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/0/0/0065204854_1_full_no.jpg",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.byredo.com/us_en/p/mojave-ghost-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.byredo.com/us_en/p/mojave-ghost-eau-de-parfum","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.55,"sweetness":0.35,"density":0.25,"intensity":0.3,"airiness":0.75,"brightness":0.6,"freshness":0.45,"wetness":0.05},
+    "emotional": {"calm":0.7,"solitude":0.6,"mystery":0.4,"longing":0.3},
+    "olfactory": {"floral":0.5,"musky":0.6,"woody":0.6,"fruity":0.2},
+    "atmospheric": {"nature":0.6,"sunlit":0.6,"urban":0.2},
+    "textural": {"silky":0.5,"powdery":0.4,"mineral":0.3},
+    "narrative": {"escape":0.6,"daydream":0.5,"sanctuary":0.3},
+    "aesthetic": {"minimalist":0.8,"bohemian":0.4,"quiet-luxury":0.5},
+    "semanticDescription": "Soft ambrette and magnolia on dry sandalwood, airy and sun-faded. It evokes a lone flower blooming in a desert: hushed, warm and quietly strange.",
+    "palette": ["#e8d9c7","#c9b2a0","#f5f0ea"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

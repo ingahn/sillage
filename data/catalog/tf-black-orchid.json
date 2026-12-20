@@ -1,0 +1,79 @@
+{
+  "id": "tf-black-orchid",
+  "listOrder": 21,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Black Orchid",
+    "brand": "Tom Ford",
+    "styles": ["warm-spicy"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date","event"],
+    "seasons": ["winter","fall"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["black truffle","orchid","patchouli","dark chocolate","incense"],
+    "dislikeTags": ["patchouli","smoky"],
+    "blurb": "Dark, mysterious and rich. For when you want to stand out."
+  },
+  "card": {"nick":"the midnight mystery","smells":"dark chocolate and truffle in a candlelit velvet room"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum",
+    "img": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5H501_2000x2000_0_3a39baa5-8d1a-4526-a178-ecdd42dff187.png?v=1797390083",
+    "crop": [116.1,-7.6,-8]
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Black Orchid","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2006,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["David Apel","Pierre Negrin"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["black truffle","orchid","patchouli","dark chocolate","incense"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5H501_2000x2000_0_3a39baa5-8d1a-4526-a178-ecdd42dff187.png?v=1797390083",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.7,"sweetness":0.5,"density":0.9,"intensity":0.9,"airiness":0.1,"brightness":0.1,"freshness":0.05,"wetness":0.2},
+    "emotional": {"mystery":0.95,"sensuality":0.8,"confidence":0.8,"solitude":0.2,"melancholy":0.2},
+    "olfactory": {"earthy":0.8,"gourmand":0.5,"resinous":0.5,"floral":0.4,"spicy":0.3,"amber":0.3,"animalic":0.3,"fruity":0.2,"white-floral":0.2},
+    "atmospheric": {"night":0.95,"nightlife":0.5,"urban":0.3},
+    "textural": {"velvety":0.9,"creamy":0.2},
+    "narrative": {"seduction":0.8,"secret":0.8,"rebellion":0.3},
+    "aesthetic": {"gothic":0.9,"opulent":0.8,"glamorous":0.6},
+    "semanticDescription": "An inky, earthy dark floral: black truffle and patchouli under a bitter chocolate and incense haze. Deliberately unsettling and glamorous, it is perfume as a black velvet dress.",
+    "palette": ["#1a0f1f","#3d1a40","#5c3b2e","#0d0b0c"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "room1015-love-o-matic",
+  "listOrder": 54,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Love-O-Matic",
+    "brand": "Room 1015",
+    "styles": ["sweet","fresh"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["strawberry","blackcurrant","lemon","bubblegum","musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Strawberry bubblegum and clean musk. A pop song in a bottle.",
+    "stores": ["Ministry of Scent","Scent Bar"]
+  },
+  "card": {"nick":"the arcade date","smells":"strawberry bubblegum at a photo booth"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/love-o-matic",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/LOVE-O-MATIC-100ML-EDP-ROOM1015.jpg?width=800",
+    "crop": [111.6,-10.7,-10.2]
+  },
+  "facts": {
+    "brand": {"value":"Room 1015","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Love-O-Matic","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["strawberry","blackcurrant","lemon","bubblegum","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/LOVE-O-MATIC-100ML-EDP-ROOM1015.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/love-o-matic","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/love-o-matic","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.5,"sweetness":0.85,"density":0.4,"intensity":0.7,"airiness":0.5,"brightness":0.9,"freshness":0.45,"wetness":0.3},
+    "emotional": {"playfulness":0.95,"joy":0.8,"romance":0.3},
+    "olfactory": {"fruity":0.8,"gourmand":0.7,"citrus":0.3,"musky":0.4},
+    "atmospheric": {"nightlife":0.5,"sunlit":0.5,"urban":0.4},
+    "textural": {"sparkling":0.7,"creamy":0.2},
+    "narrative": {"celebration":0.6,"first-love":0.5,"rebellion":0.3},
+    "aesthetic": {"pop-kitsch":0.95,"coquette":0.5},
+    "semanticDescription": "Strawberry bubblegum and blackcurrant fizz over clean musk. Pure pop: neon pink, a little cheeky and impossible to take seriously.",
+    "palette": ["#ff4f9a","#ffd23f","#5ad1ff"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

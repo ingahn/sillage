@@ -1,0 +1,85 @@
+{
+  "id": "tf-fabulous",
+  "listOrder": 110,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Fucking Fabulous",
+    "brand": "Tom Ford",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["bold","sexy"],
+    "occasions": ["event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["lavender","clary sage","almond","leather","tonka bean"],
+    "dislikeTags": ["lavender","leather"],
+    "blurb": "Lavender and almond over creamy leather. Loud, glamorous and proud of it."
+  },
+  "card": {"nick":"the red carpet","smells":"almond and lavender on a leather clutch"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T7KC01_2000x2000_0_bd479bcb-e654-438d-80ae-96527538700d.png?width=800",
+    "crop": [115.7,-7.8,-7.7]
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Fucking Fabulous","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2017,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["lavender","clary sage","almond","leather","tonka bean"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T7KC01_2000x2000_0_bd479bcb-e654-438d-80ae-96527538700d.png?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.65,"sweetness":0.45,"density":0.7,"intensity":0.85,"airiness":0.3,"brightness":0.45,"freshness":0.35,"wetness":0.05},
+    "emotional": {"confidence":0.95,"sensuality":0.6,"playfulness":0.5,"mystery":0.3},
+    "olfactory": {"aromatic":0.7,"leather":0.7,"gourmand":0.4,"vanilla":0.4},
+    "atmospheric": {"nightlife":0.8,"urban":0.6,"night":0.5},
+    "textural": {"velvety":0.6,"creamy":0.4,"powdery":0.2},
+    "narrative": {"rebellion":0.8,"celebration":0.6,"seduction":0.5},
+    "aesthetic": {"glamorous":0.8,"avant-garde":0.4,"opulent":0.4},
+    "semanticDescription": "Lavender and clary sage over bitter almond, creamy leather and tonka. Loud, glamorous and proud of it, a scent that walks in like it owns the place.",
+    "palette": ["#1a1a1a","#b8a9c9","#c9a24b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

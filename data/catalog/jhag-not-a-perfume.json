@@ -1,0 +1,74 @@
+{
+  "id": "jhag-not-a-perfume",
+  "listOrder": 38,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Not a Perfume",
+    "brand": "Juliette Has a Gun",
+    "styles": ["woody"],
+    "vibes": ["clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "light",
+    "price": "mid",
+    "notes": ["ambroxan"],
+    "dislikeTags": [],
+    "blurb": "One soft, clean note. Great for people who usually dislike perfume."
+  },
+  "card": {"nick":"the invisible signature","smells":"your own skin, but somehow everyone notices"},
+  "shop": {
+    "url": "https://us.juliettehasagun.com/products/not-a-perfume-parfum",
+    "img": "https://us.juliettehasagun.com/cdn/shop/files/03_Not_A_Perfume_Packshot_bestseller_200ml_fcfa45e3-d48a-431b-9ecf-0962fa34460d_1200x1200.jpg?v=1740580581",
+    "crop": [108.6,-4.8,-1.4]
+  },
+  "facts": {
+    "brand": {"value":"Juliette Has a Gun","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Not a Perfume","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2010,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["ambroxan"],"status":"unverified","sources":["legacy-catalog"],"note":"Catalog note list. Not yet matched to the brand's official note pyramid."},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://us.juliettehasagun.com/cdn/shop/files/03_Not_A_Perfume_Packshot_bestseller_200ml_fcfa45e3-d48a-431b-9ecf-0962fa34460d_1200x1200.jpg?v=1740580581",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://us.juliettehasagun.com/products/not-a-perfume-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://us.juliettehasagun.com/products/not-a-perfume-parfum","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.5,"sweetness":0.15,"density":0.15,"intensity":0.2,"airiness":0.85,"brightness":0.6,"freshness":0.6,"wetness":0.1},
+    "emotional": {"calm":0.7,"comfort":0.5,"confidence":0.3,"sensuality":0.3},
+    "olfactory": {"amber":0.8,"musky":0.5,"woody":0.3},
+    "atmospheric": {"domestic":0.4,"urban":0.5},
+    "textural": {"mineral":0.4,"silky":0.5,"crisp":0.2},
+    "narrative": {"sanctuary":0.4,"reinvention":0.2},
+    "aesthetic": {"minimalist":0.95,"sporty":0.2},
+    "semanticDescription": "One clean, salty-woody ambroxan note and nothing else. Barely perfume at all, it's the smell of fresh laundry drying on warm skin.",
+    "palette": ["#ffffff","#ececec","#d8d2c8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "ysl-black-opium",
+  "listOrder": 6,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Black Opium",
+    "brand": "Yves Saint Laurent",
+    "styles": ["sweet","warm-spicy"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["coffee","vanilla","white flowers"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Coffee and vanilla with a night-out edge. Made for evenings."
+  },
+  "card": {"nick":"the last one on the dance floor","smells":"an espresso martini and white flowers at 1am"},
+  "shop": {
+    "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html",
+    "img": "https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dwfe82221c/Black%20Opium%20Packshots/BO%20EDP/3365440787858.jpg?sw=600",
+    "crop": [144.6,-22.4,-22.4]
+  },
+  "facts": {
+    "brand": {"value":"Yves Saint Laurent","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Black Opium","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2014,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Nathalie Lorson","Marie Salamagne","Olivier Cresp","Honorine Blanc"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["coffee","vanilla","white flowers"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dwfe82221c/Black%20Opium%20Packshots/BO%20EDP/3365440787858.jpg?sw=600",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.75,"sweetness":0.8,"density":0.75,"intensity":0.85,"airiness":0.2,"brightness":0.3,"freshness":0.1,"wetness":0.15},
+    "emotional": {"confidence":0.8,"sensuality":0.7,"playfulness":0.6,"mystery":0.4},
+    "olfactory": {"gourmand":0.8,"vanilla":0.8,"white-floral":0.4,"fruity":0.2,"woody":0.2,"amber":0.2},
+    "atmospheric": {"nightlife":0.95,"night":0.8,"urban":0.5},
+    "textural": {"creamy":0.5,"velvety":0.5,"sparkling":0.3},
+    "narrative": {"celebration":0.7,"seduction":0.6,"rebellion":0.5,"coming-of-age":0.4},
+    "aesthetic": {"glamorous":0.7,"pop-kitsch":0.3,"gothic":0.3,"coquette":0.2},
+    "semanticDescription": "Sweet black coffee and vanilla with a fizz of white flowers, built for the hours after midnight. Loud, sugary and a little rock and roll, like glitter on a black dress.",
+    "palette": ["#0d0d0d","#c51f7a","#5a3825","#e6c39a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

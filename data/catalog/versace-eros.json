@@ -1,0 +1,89 @@
+{
+  "id": "versace-eros",
+  "listOrder": 33,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Eros Eau de Toilette",
+    "brand": "Versace",
+    "styles": ["sweet","fresh"],
+    "vibes": ["sexy","bold"],
+    "occasions": ["date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "mid",
+    "notes": ["mint","green apple","tonka bean","vanilla"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Minty and sweet with lots of projection. Built for nights out."
+  },
+  "card": {"nick":"the summer fling","smells":"mint, green apple and vanilla at a rooftop party"},
+  "shop": {
+    "url": "https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros/eros-edt-100-ml-blue/R740010-R100MLS_RNUL.html",
+    "img": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Sites-ver-master-catalog/default/dw8b197414/original/90_R740010-R100MLS_RNUL_20_Eros~EDT~100~ml-Accessories-Versace-online-store_3_1.jpg?sw=850&q=85&strip=true",
+    "crop": [123.4,-11.6,-34.1]
+  },
+  "facts": {
+    "brand": {"value":"Versace","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Eros Eau de Toilette","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":"Eau de Toilette","status":"derived","sources":["legacy-catalog"],"note":"Read from the product title."},
+    "releaseYear": {"value":2012,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Aurélien Guichard"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["mint","green apple","tonka bean","vanilla"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Sites-ver-master-catalog/default/dw8b197414/original/90_R740010-R100MLS_RNUL_20_Eros~EDT~100~ml-Accessories-Versace-online-store_3_1.jpg?sw=850&q=85&strip=true",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros/eros-edt-100-ml-blue/R740010-R100MLS_RNUL.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros/eros-edt-100-ml-blue/R740010-R100MLS_RNUL.html",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.55,"sweetness":0.7,"density":0.55,"intensity":0.9,"airiness":0.4,"brightness":0.75,"freshness":0.6,"wetness":0.15},
+    "emotional": {"confidence":0.9,"playfulness":0.6,"sensuality":0.6},
+    "olfactory": {"aromatic":0.7,"fruity":0.4,"vanilla":0.7,"gourmand":0.3,"woody":0.2},
+    "atmospheric": {"nightlife":0.95,"night":0.5,"urban":0.4},
+    "textural": {"crisp":0.5,"sparkling":0.5,"creamy":0.3},
+    "narrative": {"seduction":0.7,"celebration":0.7,"rebellion":0.2},
+    "aesthetic": {"glamorous":0.6,"pop-kitsch":0.5,"sporty":0.4},
+    "semanticDescription": "Cold mint and green apple crashing into sweet vanilla and tonka. Loud and unsubtle on purpose, it is the smell of a crowded dance floor at 1am.",
+    "palette": ["#2fa8b5","#d6b25a","#0e2a3b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "chanel-chance-tendre",
+  "listOrder": 9,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Chance Eau Tendre",
+    "brand": "Chanel",
+    "styles": ["fresh","floral"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["grapefruit","quince","jasmine","white musk"],
+    "dislikeTags": ["citrus","musk"],
+    "blurb": "Soft, fruity and fresh. Like a clean spring morning."
+  },
+  "card": {"nick":"the sunny optimist","smells":"pink grapefruit and quince on a breezy patio"},
+  "shop": {
+    "url": "https://www.chanel.com/us/fragrance/p/126290/chance-eau-tendre-eau-de-toilette-spray/",
+    "img": "https://www.chanel.com/images/t_one/w_0.51,h_0.51,c_crop/q_auto:good,f_auto,fl_lossy,dpr_1.1/w_620/chance-eau-tendre-eau-de-toilette-spray-1-2fl-oz--packshot-default-126290-9564851601438.jpg",
+    "crop": [173.1,-34.3,-39.3]
+  },
+  "facts": {
+    "brand": {"value":"Chanel","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Chance Eau Tendre","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":2010,"status":"unverified","sources":["editor-recall"]},
+    "perfumers": {"value":["Jacques Polge"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["grapefruit","quince","jasmine","white musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.chanel.com/images/t_one/w_0.51,h_0.51,c_crop/q_auto:good,f_auto,fl_lossy,dpr_1.1/w_620/chance-eau-tendre-eau-de-toilette-spray-1-2fl-oz--packshot-default-126290-9564851601438.jpg",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/126290/chance-eau-tendre-eau-de-toilette-spray/","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.chanel.com/us/fragrance/p/126290/chance-eau-tendre-eau-de-toilette-spray/",
+      "title": null,
+      "accessed": null
+    },
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.65,
+    "dimensions": {"temperature":0.45,"sweetness":0.45,"density":0.25,"intensity":0.35,"airiness":0.8,"brightness":0.85,"freshness":0.8,"wetness":0.35},
+    "emotional": {"joy":0.8,"playfulness":0.5,"calm":0.4,"romance":0.3},
+    "olfactory": {"citrus":0.6,"fruity":0.5,"musky":0.5,"floral":0.4,"white-floral":0.3},
+    "atmospheric": {"sunlit":0.8,"garden":0.5,"urban":0.2},
+    "textural": {"sparkling":0.6,"crisp":0.5,"silky":0.3,"watery":0.2},
+    "narrative": {"daydream":0.5,"first-love":0.4,"coming-of-age":0.3},
+    "aesthetic": {"romantic":0.4,"coquette":0.4,"minimalist":0.3,"coastal":0.2},
+    "semanticDescription": "Grapefruit and soft quince float over a sheer, clean musk. Easygoing and sunny, it's a pastel cardigan of a perfume: pretty, light and hard to dislike.",
+    "palette": ["#f7c6cf","#fde2c8","#ffffff","#f39cae"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

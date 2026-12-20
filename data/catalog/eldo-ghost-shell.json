@@ -1,0 +1,73 @@
+{
+  "id": "eldo-ghost-shell",
+  "listOrder": 82,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "The Ghost in the Shell",
+    "brand": "Etat Libre d'Orange",
+    "styles": ["fresh"],
+    "vibes": ["clean","bold"],
+    "occasions": ["everyday","event"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["yuzu","jasmine","milky skin","moss","sea air"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Cool, watery and futuristic, with milky skin under yuzu and jasmine.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the future","smells":"rain on chrome and warm skin underneath"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/the-ghost-in-the-shell",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/The_Ghost_In_The_Shell_by_Etat_Libre_d_Orange-100ml_Eau_de_Parfum_91bd7672-1669-4f8f-8206-be282ea248e9.jpg?width=800",
+    "crop": [115.9,-12.5,-19.6]
+  },
+  "facts": {
+    "brand": {"value":"Etat Libre d'Orange","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"The Ghost in the Shell","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["yuzu","jasmine","milky skin","moss","sea air"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0403/2605/files/The_Ghost_In_The_Shell_by_Etat_Libre_d_Orange-100ml_Eau_de_Parfum_91bd7672-1669-4f8f-8206-be282ea248e9.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://ministryofscent.com/products/the-ghost-in-the-shell","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/the-ghost-in-the-shell","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.3,"sweetness":0.15,"density":0.3,"intensity":0.55,"airiness":0.6,"brightness":0.5,"freshness":0.7,"wetness":0.45},
+    "emotional": {"solitude":0.7,"mystery":0.6,"melancholy":0.4,"calm":0.4,"confidence":0.3},
+    "olfactory": {"citrus":0.6,"aquatic":0.5,"musky":0.5,"white-floral":0.3,"earthy":0.3},
+    "atmospheric": {"urban":0.9,"night":0.5,"rainy":0.5,"seaside":0.2},
+    "textural": {"mineral":0.7,"crisp":0.5,"watery":0.3,"silky":0.2},
+    "narrative": {"daydream":0.4,"reinvention":0.4,"secret":0.4,"adventure":0.3},
+    "aesthetic": {"avant-garde":0.8,"minimalist":0.5,"sporty":0.1},
+    "semanticDescription": "Sharp yuzu and a synthetic, milky-skin note over mossy sea air. Futuristic and slightly cold, it evokes a neon city in the rain and the blurry line between human and machine.",
+    "palette": ["#9fb7c9","#e7eef2","#3c4a56","#c6e04a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

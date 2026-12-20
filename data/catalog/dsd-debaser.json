@@ -1,0 +1,76 @@
+{
+  "id": "dsd-debaser",
+  "listOrder": 46,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Debaser",
+    "brand": "D.S. & Durga",
+    "styles": ["fresh","woody"],
+    "vibes": ["playful","clean"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["fig","pear","coconut","iris","moss"],
+    "dislikeTags": ["coconut"],
+    "blurb": "Green fig and coconut milk on a lazy summer picnic. Fresh, creamy and a little grassy.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the picnic blanket","smells":"fig leaves and coconut milk in the tall grass"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/debaser",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/files/Debaser_50ml_by_DS_DURGA.jpg?width=800",
+    "crop": [104.2,-1.8,-4.1]
+  },
+  "facts": {
+    "brand": {"value":"D.S. & Durga","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Debaser","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["David Seth Moltz"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["fig","pear","coconut","iris","moss"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/Debaser_50ml_by_DS_DURGA.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://ministryofscent.com/products/debaser","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/debaser","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.5,"sweetness":0.35,"density":0.4,"intensity":0.45,"airiness":0.5,"brightness":0.55,"freshness":0.6,"wetness":0.4},
+    "emotional": {"playfulness":0.5,"calm":0.5,"nostalgia":0.5,"joy":0.4},
+    "olfactory": {"green":0.8,"fruity":0.5,"earthy":0.3,"floral":0.2,"gourmand":0.2},
+    "atmospheric": {"nature":0.7,"sunlit":0.6,"garden":0.4},
+    "textural": {"creamy":0.6,"powdery":0.2,"crisp":0.2},
+    "narrative": {"escape":0.4,"daydream":0.4,"rebellion":0.3},
+    "aesthetic": {"bohemian":0.6,"grunge":0.4,"cottagecore":0.3},
+    "semanticDescription": "Green fig and pear on a bed of coconut milk and moss, with a little iris. Grassy and creamy, like a lazy summer picnic soundtracked by an old indie record.",
+    "palette": ["#8aa05a","#f0e8d2","#5e6b3c"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

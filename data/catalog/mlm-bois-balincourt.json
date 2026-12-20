@@ -1,0 +1,78 @@
+{
+  "id": "mlm-bois-balincourt",
+  "listOrder": 117,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "No.04 Bois de Balincourt",
+    "brand": "Maison Louis Marie",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["cozy","clean"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["sandalwood","cedarwood","vetiver","cinnamon","nutmeg"],
+    "dislikeTags": [],
+    "blurb": "Creamy sandalwood and cedar with a pinch of cinnamon and nutmeg."
+  },
+  "card": {"nick":"the cabin","smells":"a cedar cabin with spiced cider on the stove"},
+  "shop": {
+    "url": "https://maisonlouismarie.com/products/no-04-bois-de-balincourt-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0203/7348/files/AS_MLM_PPage-Refresh_Bottles_EDP_No04_Bois_de_Balincourt_4x5_v2_81f0b7e7-53ab-4df0-b054-538dce561ecb.jpg?width=800",
+    "crop": [87.7,6.2,-10.3]
+  },
+  "facts": {
+    "brand": {"value":"Maison Louis Marie","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"No.04 Bois de Balincourt","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["sandalwood","cedarwood","vetiver","cinnamon","nutmeg"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0203/7348/files/AS_MLM_PPage-Refresh_Bottles_EDP_No04_Bois_de_Balincourt_4x5_v2_81f0b7e7-53ab-4df0-b054-538dce561ecb.jpg?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://maisonlouismarie.com/products/no-04-bois-de-balincourt-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://maisonlouismarie.com/products/no-04-bois-de-balincourt-eau-de-parfum",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.65,"sweetness":0.25,"density":0.55,"intensity":0.45,"airiness":0.35,"brightness":0.35,"freshness":0.3,"wetness":0.05},
+    "emotional": {"comfort":0.7,"calm":0.7,"solitude":0.4,"confidence":0.4},
+    "olfactory": {"woody":0.9,"spicy":0.4,"earthy":0.4},
+    "atmospheric": {"domestic":0.6,"nature":0.5,"wintry":0.4},
+    "textural": {"creamy":0.6,"velvety":0.3},
+    "narrative": {"sanctuary":0.6,"homecoming":0.4},
+    "aesthetic": {"quiet-luxury":0.6,"minimalist":0.5,"cottagecore":0.3},
+    "semanticDescription": "Creamy sandalwood and cedar with a pinch of cinnamon and nutmeg. Warm and grounded, like a cabin with wooden floors and a spice jar left open.",
+    "palette": ["#b88a5a","#e9dcc6","#5a3a2a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

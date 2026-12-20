@@ -1,0 +1,76 @@
+{
+  "id": "ia-cape-heartache",
+  "listOrder": 41,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Cape Heartache",
+    "brand": "Imaginary Authors",
+    "styles": ["woody","fresh"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["douglas fir","pine resin","strawberry","vanilla leaf"],
+    "dislikeTags": [],
+    "blurb": "A foggy walk through a pine forest with a strawberry in your pocket. Green, resinous and a little sweet.",
+    "stores": ["Ministry of Scent"]
+  },
+  "card": {"nick":"the long drive north","smells":"pine trees in the fog and a strawberry you saved for later"},
+  "shop": {
+    "url": "https://ministryofscent.com/products/cape-heartache",
+    "img": "https://cdn.shopify.com/s/files/1/0403/2605/products/CapeHeartache.jpg?width=800",
+    "crop": [101.6,-0.2,-1.4]
+  },
+  "facts": {
+    "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Cape Heartache","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Josh Meyer"],"status":"unverified","sources":["editor-recall"]},
+    "notes": {
+      "value": ["douglas fir","pine resin","strawberry","vanilla leaf"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/products/CapeHeartache.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
+    "productUrl": {"value":"https://ministryofscent.com/products/cape-heartache","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://ministryofscent.com/products/cape-heartache","title":null,"accessed":null},
+    {
+      "id": "editor-recall",
+      "kind": "editor-recall",
+      "url": null,
+      "title": "Recalled by the profile author. Confirm against the brand's own page before marking verified.",
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.35,"sweetness":0.35,"density":0.4,"intensity":0.5,"airiness":0.5,"brightness":0.4,"freshness":0.7,"wetness":0.5},
+    "emotional": {"longing":0.8,"nostalgia":0.7,"solitude":0.7,"melancholy":0.6,"calm":0.3},
+    "olfactory": {"resinous":0.6,"woody":0.6,"green":0.5,"fruity":0.4,"vanilla":0.2,"smoky":0.2},
+    "atmospheric": {"nature":0.9,"rainy":0.7,"wintry":0.4,"seaside":0.3},
+    "textural": {"crisp":0.4,"watery":0.3},
+    "narrative": {"heartbreak":0.7,"farewell":0.5,"adventure":0.4,"escape":0.4},
+    "aesthetic": {"grunge":0.4,"bohemian":0.3,"dark-academia":0.3,"cottagecore":0.3},
+    "semanticDescription": "Fog rolling through Douglas firs, sticky pine resin and a single wild strawberry. Melancholy and outdoorsy, it smells like the walk you take to get over someone.",
+    "palette": ["#2f4a3a","#6d8a7a","#b04a5a","#c9d3cf"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "lush-american-cream",
+  "listOrder": 98,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "American Cream",
+    "brand": "Lush",
+    "styles": ["sweet"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer","fall","winter"],
+    "strength": "moderate",
+    "price": "budget",
+    "notes": ["vanilla","strawberry","orange","lavender","benzoin"],
+    "dislikeTags": ["vanilla","lavender"],
+    "blurb": "A strawberry vanilla milkshake with a hint of lavender."
+  },
+  "card": {"nick":"the milkshake","smells":"a vanilla strawberry milkshake at a diner"},
+  "shop": {"url":"https://www.lush.com/us/en_us/p/american-cream-perfume"},
+  "facts": {
+    "brand": {"value":"Lush","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"American Cream","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["vanilla","strawberry","orange","lavender","benzoin"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":"https://www.lush.com/us/en_us/p/american-cream-perfume","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.lush.com/us/en_us/p/american-cream-perfume","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.6,"sweetness":0.75,"density":0.45,"intensity":0.45,"airiness":0.45,"brightness":0.6,"freshness":0.3,"wetness":0.2},
+    "emotional": {"comfort":0.7,"playfulness":0.6,"nostalgia":0.6,"joy":0.4},
+    "olfactory": {"vanilla":0.7,"fruity":0.5,"gourmand":0.5,"aromatic":0.2,"citrus":0.2,"resinous":0.2},
+    "atmospheric": {"domestic":0.7,"sunlit":0.3},
+    "textural": {"creamy":0.8},
+    "narrative": {"childhood":0.6,"homecoming":0.3},
+    "aesthetic": {"vintage":0.5,"pop-kitsch":0.5,"cottagecore":0.3},
+    "semanticDescription": "A strawberry vanilla milkshake with orange zest and a hint of lavender. Sweet and retro, like a 1950s diner booth.",
+    "palette": ["#f7c6cf","#fff3e0","#e85a6a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sdj-62",
+  "listOrder": 3,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Cheirosa 62 Perfume Mist",
+    "brand": "Sol de Janeiro",
+    "styles": ["sweet"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "budget",
+    "notes": ["pistachio","salted caramel","vanilla"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Warm, nutty and beachy. A fun body mist for sunny days."
+  },
+  "card": {"nick":"the beach bag souvenir","smells":"pistachio gelato melting onto a sunburned wrist"},
+  "shop": {
+    "url": "https://www.soldejaneiro.com/products/cheirosa-62-perfume-mist",
+    "img": "https://soldejaneiro.com/cdn/shop/files/01_SDJ_PPage_DTC_C62_240ML_OVERHEAD_RGB_1452X1452_222bd1a6-2a46-4d97-9101-d4c20edacc6c.jpg?v=1788866500",
+    "crop": [121.3,-8.6,-15.5]
+  },
+  "facts": {
+    "brand": {"value":"Sol de Janeiro","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Cheirosa 62 Perfume Mist","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":"Perfume Mist","status":"derived","sources":["legacy-catalog"],"note":"Read from the product title."},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["pistachio","salted caramel","vanilla"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://soldejaneiro.com/cdn/shop/files/01_SDJ_PPage_DTC_C62_240ML_OVERHEAD_RGB_1452X1452_222bd1a6-2a46-4d97-9101-d4c20edacc6c.jpg?v=1788866500",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://www.soldejaneiro.com/products/cheirosa-62-perfume-mist","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.soldejaneiro.com/products/cheirosa-62-perfume-mist","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.7,"sweetness":0.75,"density":0.35,"intensity":0.45,"airiness":0.55,"brightness":0.7,"freshness":0.35,"wetness":0.3},
+    "emotional": {"joy":0.8,"playfulness":0.8,"comfort":0.4,"sensuality":0.3},
+    "olfactory": {"gourmand":0.8,"vanilla":0.5,"musky":0.3,"aquatic":0.1},
+    "atmospheric": {"seaside":0.8,"sunlit":0.9},
+    "textural": {"creamy":0.5,"sparkling":0.3},
+    "narrative": {"escape":0.7,"celebration":0.4,"daydream":0.3},
+    "aesthetic": {"coastal":0.6,"pop-kitsch":0.6,"sporty":0.2},
+    "semanticDescription": "Salted caramel and pistachio sprayed over sun-warm skin, more beach bag than bakery. Breezy and cheerful, a body mist for the walk back from the water.",
+    "palette": ["#f6c28b","#b5cf7a","#ff8a65"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

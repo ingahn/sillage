@@ -1,0 +1,72 @@
+{
+  "id": "boysmells-coco-cream",
+  "listOrder": 115,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Coco Cream",
+    "brand": "Boy Smells",
+    "styles": ["sweet","floral"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "mid",
+    "notes": ["coconut milk","vanilla","tiare","tonka bean","musk"],
+    "dislikeTags": ["coconut","vanilla","musk"],
+    "blurb": "Coconut milk and tiare flowers with soft vanilla. Creamy and beachy."
+  },
+  "card": {"nick":"the piña colada","smells":"coconut milk and white flowers on a hammock"},
+  "shop": {
+    "url": "https://boysmells.com/products/coco-cream-perfume-50ml",
+    "img": "https://cdn.shopify.com/s/files/1/0068/9494/4323/files/BS_PDP_Fragrance_Bottle_Scent_Name_Lowered_-_Coco_Cream_copy.png?width=800",
+    "crop": [121.6,-10.7,-10.6]
+  },
+  "facts": {
+    "brand": {"value":"Boy Smells","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Coco Cream","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["coconut milk","vanilla","tiare","tonka bean","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0068/9494/4323/files/BS_PDP_Fragrance_Bottle_Scent_Name_Lowered_-_Coco_Cream_copy.png?width=800",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {"value":"https://boysmells.com/products/coco-cream-perfume-50ml","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://boysmells.com/products/coco-cream-perfume-50ml","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.7,"sweetness":0.65,"density":0.5,"intensity":0.45,"airiness":0.4,"brightness":0.65,"freshness":0.3,"wetness":0.35},
+    "emotional": {"comfort":0.7,"calm":0.6,"joy":0.5,"sensuality":0.4},
+    "olfactory": {"white-floral":0.6,"vanilla":0.6,"gourmand":0.4,"musky":0.4},
+    "atmospheric": {"seaside":0.7,"sunlit":0.7,"domestic":0.3},
+    "textural": {"creamy":0.9,"silky":0.3},
+    "narrative": {"escape":0.6,"sanctuary":0.4},
+    "aesthetic": {"coastal":0.6,"bohemian":0.4,"minimalist":0.3},
+    "semanticDescription": "Coconut milk and tiare flowers in a cloud of vanilla musk. Creamy and beachy, like suntan lotion on a lazy island afternoon.",
+    "palette": ["#fff7ea","#f2d6b3","#8fd1c7"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

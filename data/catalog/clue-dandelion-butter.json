@@ -1,0 +1,65 @@
+{
+  "id": "clue-dandelion-butter",
+  "listOrder": 67,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Dandelion Butter",
+    "brand": "Clue",
+    "styles": ["floral","fresh"],
+    "vibes": ["playful"],
+    "occasions": ["everyday"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["dandelion","pollen","green stem","milk","salted butter"],
+    "dislikeTags": [],
+    "blurb": "Dandelions rubbed under your chin and a little salted butter. Green, milky and odd in the best way.",
+    "stores": ["Scent Bar"]
+  },
+  "card": {"nick":"the backyard","smells":"dandelions rubbed under your chin to see if you like butter"},
+  "shop": {"url":"https://www.luckyscent.com/products/dandelion-butter-by-clue"},
+  "facts": {
+    "brand": {"value":"Clue","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Dandelion Butter","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["dandelion","pollen","green stem","milk","salted butter"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":"https://www.luckyscent.com/products/dandelion-butter-by-clue","status":"unverified","sources":["legacy-catalog"]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {"id":"official-page","kind":"official-product-page","url":"https://www.luckyscent.com/products/dandelion-butter-by-clue","title":null,"accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.35,
+    "dimensions": {"temperature":0.45,"sweetness":0.3,"density":0.35,"intensity":0.4,"airiness":0.55,"brightness":0.75,"freshness":0.6,"wetness":0.35},
+    "emotional": {"playfulness":0.6,"nostalgia":0.7,"joy":0.5,"calm":0.3},
+    "olfactory": {"green":0.8,"floral":0.5,"gourmand":0.2},
+    "atmospheric": {"nature":0.7,"sunlit":0.7,"garden":0.4},
+    "textural": {"creamy":0.6,"powdery":0.3},
+    "narrative": {"childhood":0.8,"daydream":0.5},
+    "aesthetic": {"cottagecore":0.8,"avant-garde":0.4},
+    "semanticDescription": "Dandelion stems, pollen and a smear of salted butter. Green, milky and odd in the best way, like holding a dandelion under a friend's chin in a sunny field.",
+    "palette": ["#f6d743","#9cbf5c","#fff6d5"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

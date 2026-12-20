@@ -1,0 +1,63 @@
+{
+  "id": "lutens-fille-berlin",
+  "listOrder": 108,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "La Fille de Berlin",
+    "brand": "Serge Lutens",
+    "styles": ["floral","warm-spicy"],
+    "vibes": ["bold","sexy"],
+    "occasions": ["event","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["rose","black pepper","geranium","honey","patchouli"],
+    "dislikeTags": ["rose","patchouli"],
+    "blurb": "A peppery red rose with honey and patchouli. Sharp and dramatic."
+  },
+  "card": {"nick":"the rose with thorns","smells":"a red rose and a leather jacket"},
+  "shop": null,
+  "facts": {
+    "brand": {"value":"Serge Lutens","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"La Fille de Berlin","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["rose","black pepper","geranium","honey","patchouli"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {"value":null,"status":"unknown","sources":[]},
+    "productUrl": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.6,"sweetness":0.45,"density":0.7,"intensity":0.8,"airiness":0.2,"brightness":0.25,"freshness":0.2,"wetness":0.3},
+    "emotional": {"mystery":0.8,"sensuality":0.7,"confidence":0.7,"melancholy":0.4,"longing":0.4,"romance":0.4},
+    "olfactory": {"rose":0.9,"spicy":0.5,"earthy":0.4,"animalic":0.3,"fruity":0.2,"floral":0.2,"woody":0.1,"amber":0.1},
+    "atmospheric": {"night":0.9,"urban":0.5,"nightlife":0.4,"wintry":0.3},
+    "textural": {"velvety":0.9,"silky":0.2},
+    "narrative": {"seduction":0.7,"secret":0.6,"heartbreak":0.5,"rebellion":0.5},
+    "aesthetic": {"gothic":0.9,"opulent":0.5,"vintage":0.4,"avant-garde":0.3,"romantic":0.3},
+    "semanticDescription": "A blood-red rose sharpened with black pepper and a jammy, honeyed darkness. Velvety and dramatic, it belongs to candlelit rooms and black coats in winter: romantic, but with teeth.",
+    "palette": ["#5b0f1f","#1c1416","#8e1b2c","#3b2a2e"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "sample-v1",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

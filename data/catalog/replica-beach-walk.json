@@ -1,0 +1,82 @@
+{
+  "id": "replica-beach-walk",
+  "listOrder": 15,
+  "addedIn": "legacy-catalog",
+  "listing": {
+    "name": "Replica Beach Walk",
+    "brand": "Maison Margiela",
+    "styles": ["fresh"],
+    "vibes": ["playful","clean"],
+    "occasions": ["everyday"],
+    "seasons": ["summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["lemon","bergamot","coconut milk","ylang-ylang","musk"],
+    "dislikeTags": ["coconut","citrus","musk"],
+    "blurb": "Sunscreen, salty air and warm skin. A vacation mood."
+  },
+  "card": {"nick":"the salt-and-sunscreen soul","smells":"coconut milk and lemon on warm skin by the water"},
+  "shop": {
+    "url": "https://www.maisonmargiela.com/en-us/replica-beach-walk-eau-de-toilette-S33YX0014S10931001.html",
+    "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw53b06c9b/images/large/S33YX0014_S10931_001_F.webp?sw=800&sfrm=jpg&q=80",
+    "crop": [110.5,-5,-43.1]
+  },
+  "facts": {
+    "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
+    "name": {"value":"Replica Beach Walk","status":"unverified","sources":["legacy-catalog"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["lemon","bergamot","coconut milk","ylang-ylang","musk"],
+      "status": "unverified",
+      "sources": ["legacy-catalog"],
+      "note": "Catalog note list. Not yet matched to the brand's official note pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":null,"status":"unknown","sources":[]},
+    "productImage": {
+      "value": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dw53b06c9b/images/large/S33YX0014_S10931_001_F.webp?sw=800&sfrm=jpg&q=80",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    },
+    "productUrl": {
+      "value": "https://www.maisonmargiela.com/en-us/replica-beach-walk-eau-de-toilette-S33YX0014S10931001.html",
+      "status": "unverified",
+      "sources": ["legacy-catalog"]
+    }
+  },
+  "sources": [
+    {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
+    {
+      "id": "official-page",
+      "kind": "official-product-page",
+      "url": "https://www.maisonmargiela.com/en-us/replica-beach-walk-eau-de-toilette-S33YX0014S10931001.html",
+      "title": null,
+      "accessed": null
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.6,"sweetness":0.4,"density":0.25,"intensity":0.35,"airiness":0.7,"brightness":0.8,"freshness":0.6,"wetness":0.5},
+    "emotional": {"joy":0.7,"calm":0.6,"nostalgia":0.6,"playfulness":0.4},
+    "olfactory": {"citrus":0.6,"white-floral":0.3,"musky":0.5,"aquatic":0.3,"gourmand":0.2},
+    "atmospheric": {"seaside":0.95,"sunlit":0.9},
+    "textural": {"creamy":0.5,"watery":0.3,"mineral":0.2},
+    "narrative": {"escape":0.8,"childhood":0.3,"daydream":0.4},
+    "aesthetic": {"coastal":0.9,"minimalist":0.3},
+    "semanticDescription": "Sunscreen, coconut milk and lemon on warm, salty skin. Relaxed and nostalgic, it captures the specific smell of a towel spread on hot sand.",
+    "palette": ["#f6e3c1","#7ec8d8","#fff7e6"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "batch-02",
+      "createdAt": "2026-12-16",
+      "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}
