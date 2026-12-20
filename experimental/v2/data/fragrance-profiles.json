@@ -21,7 +21,7 @@
         "notes": { "value": ["iris", "pink pepper", "ambrette", "ambrox"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://glossier.com/products/glossier-you", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0, "nostalgia": 0.1, "grief": 0, "vulnerability": 0.1, "intimacy": 0.4, "tenderness": 0.3, "desire": 0.25, "confidence": 0.35, "rebellion": 0, "mystery": 0.15, "detachment": 0.1, "alienation": 0, "comfort": 0.55, "familiarity": 0.6, "serenity": 0.45, "euphoria": 0, "playfulness": 0.15, "innocence": 0.2, "hope": 0.2, "acceptance": 0.3, "introspection": 0.2, "freedom": 0.15, "obsession": 0.05, "unease": 0 },
@@ -56,7 +56,7 @@
         "notes": { "value": ["bergamot", "jasmine", "white musk"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://phlur.com/products/missing-person-50ml", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.55, "longing": 0.9, "nostalgia": 0.65, "grief": 0.35, "vulnerability": 0.6, "intimacy": 0.8, "tenderness": 0.7, "desire": 0.2, "confidence": 0, "rebellion": 0, "mystery": 0.1, "detachment": 0, "alienation": 0.05, "comfort": 0.65, "familiarity": 0.75, "serenity": 0.2, "euphoria": 0, "playfulness": 0, "innocence": 0.15, "hope": 0.1, "acceptance": 0.25, "introspection": 0.45, "freedom": 0, "obsession": 0.35, "unease": 0.05 },
@@ -91,7 +91,7 @@
         "notes": { "value": ["ambroxan"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://us.juliettehasagun.com/products/not-a-perfume-parfum", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0, "nostalgia": 0, "grief": 0, "vulnerability": 0.05, "intimacy": 0.25, "tenderness": 0.1, "desire": 0.15, "confidence": 0.4, "rebellion": 0.3, "mystery": 0.25, "detachment": 0.55, "alienation": 0.1, "comfort": 0.3, "familiarity": 0.3, "serenity": 0.4, "euphoria": 0, "playfulness": 0.1, "innocence": 0.1, "hope": 0.1, "acceptance": 0.2, "introspection": 0.2, "freedom": 0.4, "obsession": 0.15, "unease": 0 },
@@ -126,7 +126,7 @@
         "notes": { "value": ["ambrette", "iso e super", "moss", "musk", "ambroxan"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.lelabofragrances.com/another-13.html", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.05, "longing": 0.1, "nostalgia": 0, "grief": 0, "vulnerability": 0.05, "intimacy": 0.5, "tenderness": 0.1, "desire": 0.55, "confidence": 0.6, "rebellion": 0.2, "mystery": 0.6, "detachment": 0.55, "alienation": 0.2, "comfort": 0.2, "familiarity": 0.15, "serenity": 0.2, "euphoria": 0, "playfulness": 0, "innocence": 0, "hope": 0, "acceptance": 0.1, "introspection": 0.3, "freedom": 0.15, "obsession": 0.45, "unease": 0.15 },
@@ -161,7 +161,7 @@
         "notes": { "value": ["coffee", "vanilla", "white flowers"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.1, "nostalgia": 0.05, "grief": 0, "vulnerability": 0.05, "intimacy": 0.3, "tenderness": 0.05, "desire": 0.7, "confidence": 0.75, "rebellion": 0.45, "mystery": 0.35, "detachment": 0, "alienation": 0, "comfort": 0.2, "familiarity": 0.25, "serenity": 0, "euphoria": 0.7, "playfulness": 0.4, "innocence": 0, "hope": 0.1, "acceptance": 0, "introspection": 0, "freedom": 0.35, "obsession": 0.3, "unease": 0.1 },
@@ -195,7 +195,7 @@
         "notes": { "value": ["tuberose", "jasmine", "tonka bean", "cocoa", "coffee"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.05, "longing": 0.15, "nostalgia": 0, "grief": 0, "vulnerability": 0, "intimacy": 0.45, "tenderness": 0.05, "desire": 0.85, "confidence": 0.85, "rebellion": 0.25, "mystery": 0.55, "detachment": 0.1, "alienation": 0, "comfort": 0.15, "familiarity": 0.15, "serenity": 0, "euphoria": 0.35, "playfulness": 0.2, "innocence": 0, "hope": 0, "acceptance": 0, "introspection": 0, "freedom": 0.15, "obsession": 0.45, "unease": 0.15 },
@@ -229,7 +229,7 @@
         "notes": { "value": ["lavender", "pear", "whipped cream", "praline", "coconut", "musk"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://arianagrandefragrances.com/products/cloud", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.3, "grief": 0, "vulnerability": 0.15, "intimacy": 0.15, "tenderness": 0.45, "desire": 0.1, "confidence": 0.15, "rebellion": 0, "mystery": 0, "detachment": 0, "alienation": 0, "comfort": 0.75, "familiarity": 0.45, "serenity": 0.35, "euphoria": 0.35, "playfulness": 0.7, "innocence": 0.7, "hope": 0.45, "acceptance": 0.05, "introspection": 0.05, "freedom": 0.2, "obsession": 0.1, "unease": 0 },
@@ -263,7 +263,7 @@
         "notes": { "value": ["marshmallow", "peach", "rice milk", "vanilla", "sandalwood"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://ministryofscent.com/products/mochi-milk", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0, "nostalgia": 0.35, "grief": 0, "vulnerability": 0.1, "intimacy": 0.1, "tenderness": 0.35, "desire": 0.05, "confidence": 0.1, "rebellion": 0, "mystery": 0, "detachment": 0, "alienation": 0, "comfort": 0.65, "familiarity": 0.55, "serenity": 0.3, "euphoria": 0.25, "playfulness": 0.8, "innocence": 0.55, "hope": 0.3, "acceptance": 0.05, "introspection": 0, "freedom": 0.1, "obsession": 0.1, "unease": 0 },
@@ -297,7 +297,7 @@
         "notes": { "value": ["vanilla", "brown sugar", "tonka bean", "amber"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://us.kayali.com/products/vanilla-28", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.15, "nostalgia": 0.35, "grief": 0, "vulnerability": 0.05, "intimacy": 0.5, "tenderness": 0.3, "desire": 0.55, "confidence": 0.45, "rebellion": 0, "mystery": 0.05, "detachment": 0, "alienation": 0, "comfort": 0.9, "familiarity": 0.6, "serenity": 0.25, "euphoria": 0.15, "playfulness": 0.2, "innocence": 0.1, "hope": 0.05, "acceptance": 0.15, "introspection": 0.05, "freedom": 0, "obsession": 0.3, "unease": 0 },
@@ -331,7 +331,7 @@
         "notes": { "value": ["vanilla bean", "vanilla orchid", "coconut"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.3, "grief": 0, "vulnerability": 0.15, "intimacy": 0.35, "tenderness": 0.5, "desire": 0.15, "confidence": 0.05, "rebellion": 0, "mystery": 0.05, "detachment": 0, "alienation": 0, "comfort": 0.85, "familiarity": 0.65, "serenity": 0.65, "euphoria": 0, "playfulness": 0.05, "innocence": 0.3, "hope": 0.1, "acceptance": 0.35, "introspection": 0.2, "freedom": 0, "obsession": 0.05, "unease": 0 },
@@ -365,7 +365,7 @@
         "notes": { "value": ["fig", "pear", "coconut", "iris", "moss"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://ministryofscent.com/products/debaser", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "releaseYear", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "releaseYear", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.1, "longing": 0.2, "nostalgia": 0.55, "grief": 0, "vulnerability": 0.15, "intimacy": 0.2, "tenderness": 0.2, "desire": 0.1, "confidence": 0.25, "rebellion": 0.35, "mystery": 0.1, "detachment": 0.1, "alienation": 0.05, "comfort": 0.35, "familiarity": 0.3, "serenity": 0.4, "euphoria": 0.25, "playfulness": 0.55, "innocence": 0.3, "hope": 0.35, "acceptance": 0.2, "introspection": 0.2, "freedom": 0.55, "obsession": 0.05, "unease": 0 },
@@ -399,7 +399,7 @@
         "notes": { "value": ["fig leaf", "fig", "coconut", "cedarwood"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.1, "longing": 0.25, "nostalgia": 0.5, "grief": 0, "vulnerability": 0.05, "intimacy": 0.15, "tenderness": 0.2, "desire": 0.1, "confidence": 0.3, "rebellion": 0, "mystery": 0.1, "detachment": 0.15, "alienation": 0, "comfort": 0.4, "familiarity": 0.35, "serenity": 0.8, "euphoria": 0.05, "playfulness": 0.1, "innocence": 0.15, "hope": 0.2, "acceptance": 0.45, "introspection": 0.4, "freedom": 0.35, "obsession": 0, "unease": 0 },
@@ -433,7 +433,7 @@
         "notes": { "value": ["white musk", "mimosa", "rice steam", "blonde woods", "sesame"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.15, "longing": 0.1, "nostalgia": 0.3, "grief": 0, "vulnerability": 0.3, "intimacy": 0.2, "tenderness": 0.3, "desire": 0, "confidence": 0.05, "rebellion": 0, "mystery": 0.1, "detachment": 0.25, "alienation": 0.05, "comfort": 0.4, "familiarity": 0.35, "serenity": 0.65, "euphoria": 0, "playfulness": 0.05, "innocence": 0.35, "hope": 0.45, "acceptance": 0.3, "introspection": 0.8, "freedom": 0.1, "obsession": 0, "unease": 0 },
@@ -468,7 +468,7 @@
         "notes": { "value": ["matcha", "fig", "bitter orange", "vetiver", "cedarwood"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.lelabofragrances.com/th-matcha-26.html", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "releaseYear", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.05, "longing": 0.05, "nostalgia": 0.15, "grief": 0, "vulnerability": 0.05, "intimacy": 0.1, "tenderness": 0.1, "desire": 0.05, "confidence": 0.35, "rebellion": 0, "mystery": 0.15, "detachment": 0.4, "alienation": 0, "comfort": 0.3, "familiarity": 0.3, "serenity": 0.8, "euphoria": 0, "playfulness": 0, "innocence": 0.05, "hope": 0.2, "acceptance": 0.45, "introspection": 0.6, "freedom": 0.1, "obsession": 0, "unease": 0 },
@@ -502,7 +502,7 @@
         "notes": { "value": ["rose", "peony", "lily of the valley", "musk"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["releaseYear", "perfumers", "accords", "officialDescription"]
+        "unknownFacts": ["releaseYear", "perfumers", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.15, "nostalgia": 0.15, "grief": 0, "vulnerability": 0.25, "intimacy": 0.35, "tenderness": 0.75, "desire": 0.3, "confidence": 0.4, "rebellion": 0, "mystery": 0, "detachment": 0, "alienation": 0, "comfort": 0.3, "familiarity": 0.35, "serenity": 0.2, "euphoria": 0.45, "playfulness": 0.4, "innocence": 0.55, "hope": 0.75, "acceptance": 0.05, "introspection": 0, "freedom": 0.2, "obsession": 0.05, "unease": 0 },
@@ -536,7 +536,7 @@
         "notes": { "value": ["lychee", "rhubarb", "rose", "peony", "vanilla"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://ministryofscent.com/products/delina", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.05, "grief": 0, "vulnerability": 0.05, "intimacy": 0.25, "tenderness": 0.35, "desire": 0.45, "confidence": 0.75, "rebellion": 0, "mystery": 0.05, "detachment": 0.05, "alienation": 0, "comfort": 0.2, "familiarity": 0.1, "serenity": 0.05, "euphoria": 0.55, "playfulness": 0.5, "innocence": 0.25, "hope": 0.35, "acceptance": 0, "introspection": 0, "freedom": 0.1, "obsession": 0.3, "unease": 0 },
@@ -570,7 +570,7 @@
         "notes": { "value": ["ambrette", "sea salt", "sage"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.35, "longing": 0.3, "nostalgia": 0.3, "grief": 0.05, "vulnerability": 0.15, "intimacy": 0.05, "tenderness": 0.1, "desire": 0, "confidence": 0.2, "rebellion": 0, "mystery": 0.15, "detachment": 0.35, "alienation": 0.1, "comfort": 0.25, "familiarity": 0.2, "serenity": 0.6, "euphoria": 0, "playfulness": 0, "innocence": 0.05, "hope": 0.2, "acceptance": 0.5, "introspection": 0.7, "freedom": 0.55, "obsession": 0, "unease": 0.05 },
@@ -604,7 +604,7 @@
         "notes": { "value": ["sea notes", "bergamot", "rosemary"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0, "longing": 0.05, "nostalgia": 0.4, "grief": 0, "vulnerability": 0, "intimacy": 0.05, "tenderness": 0.05, "desire": 0.15, "confidence": 0.55, "rebellion": 0, "mystery": 0, "detachment": 0.15, "alienation": 0, "comfort": 0.25, "familiarity": 0.75, "serenity": 0.35, "euphoria": 0.4, "playfulness": 0.25, "innocence": 0.15, "hope": 0.35, "acceptance": 0.05, "introspection": 0, "freedom": 0.7, "obsession": 0, "unease": 0 },
@@ -638,7 +638,7 @@
         "notes": { "value": ["sandalwood", "cardamom", "iris", "leather", "violet"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.lelabofragrances.com/santal-33-147.html", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.1, "longing": 0.15, "nostalgia": 0.2, "grief": 0, "vulnerability": 0, "intimacy": 0.25, "tenderness": 0.05, "desire": 0.35, "confidence": 0.7, "rebellion": 0.3, "mystery": 0.3, "detachment": 0.35, "alienation": 0.1, "comfort": 0.35, "familiarity": 0.5, "serenity": 0.2, "euphoria": 0, "playfulness": 0, "innocence": 0, "hope": 0, "acceptance": 0.1, "introspection": 0.3, "freedom": 0.35, "obsession": 0.25, "unease": 0.05 },
@@ -672,7 +672,7 @@
         "notes": { "value": ["oud", "sandalwood", "vetiver", "cardamom"], "status": "unverified", "sources": ["legacy-catalog"], "note": "Catalog note list. Not yet matched to the brand's official note pyramid." },
         "productUrl": { "value": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum", "status": "unverified", "sources": ["legacy-catalog"] },
         "verifiedFacts": [],
-        "unknownFacts": ["concentration", "accords", "officialDescription"]
+        "unknownFacts": ["concentration", "accords", "officialDescription", "retail"]
       },
       "interpretation": {
         "emotional": { "melancholy": 0.1, "longing": 0.05, "nostalgia": 0.2, "grief": 0, "vulnerability": 0, "intimacy": 0.35, "tenderness": 0.05, "desire": 0.35, "confidence": 0.75, "rebellion": 0, "mystery": 0.55, "detachment": 0.35, "alienation": 0, "comfort": 0.4, "familiarity": 0.15, "serenity": 0.45, "euphoria": 0, "playfulness": 0, "innocence": 0, "hope": 0, "acceptance": 0.2, "introspection": 0.45, "freedom": 0, "obsession": 0.15, "unease": 0.05 },

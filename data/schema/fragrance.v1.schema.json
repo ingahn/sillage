@@ -1,17 +1,17 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "sillage/fragrance.v1.schema.json",
-  "title": "Sillage fragrance record, schema v1.0.0",
+  "title": "Sillage fragrance record, schema v1.1.0",
   "description": "One fragrance in data/fragrances.json. Attribute keys inside each profile group come from data/vocabulary.v1.json; scripts/validate-fragrances.mjs checks them.",
   "type": "object",
   "required": ["schemaVersion", "id", "facts", "sources", "verification", "catalog", "profile"],
   "additionalProperties": false,
   "properties": {
-    "schemaVersion": { "const": "1.0.0" },
+    "schemaVersion": { "const": "1.1.0" },
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Stable id. Never change it: the website, shop links and results cards use it." },
     "facts": {
       "type": "object",
-      "required": ["brand", "name", "concentration", "releaseYear", "perfumers", "notes", "accords", "officialDescription", "productImage", "productUrl"],
+      "required": ["brand", "name", "concentration", "releaseYear", "perfumers", "notes", "accords", "officialDescription", "productImage", "productUrl", "retail"],
       "additionalProperties": false,
       "properties": {
         "brand": { "$ref": "#/$defs/fact" },
@@ -23,7 +23,8 @@
         "accords": { "$ref": "#/$defs/fact" },
         "officialDescription": { "$ref": "#/$defs/fact" },
         "productImage": { "$ref": "#/$defs/fact" },
-        "productUrl": { "$ref": "#/$defs/fact" }
+        "productUrl": { "$ref": "#/$defs/fact" },
+        "retail": { "$ref": "#/$defs/fact", "description": "Added in 1.1.0. { amount, currency, sizeMl, checked }: a full-bottle price seen on a source, with the date it was checked." }
       }
     },
     "sources": {

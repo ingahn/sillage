@@ -32,8 +32,9 @@ export const GENERATED = {
   review: "docs/fragrance-profiles-review.md",
 };
 
-export const SCHEMA_VERSION = "1.0.0";
-export const FACT_KEYS = ["brand", "name", "concentration", "releaseYear", "perfumers", "notes", "accords", "officialDescription", "productImage", "productUrl"];
+// 1.1.0 added the retail fact (price, currency, bottle size, date checked).
+export const SCHEMA_VERSION = "1.1.0";
+export const FACT_KEYS = ["brand", "name", "concentration", "releaseYear", "perfumers", "notes", "accords", "officialDescription", "productImage", "productUrl", "retail"];
 export const FACT_STATUSES = ["verified", "derived", "unverified", "unknown"];
 export const PROFILE_STATUSES = ["pending", "draft", "reviewed", "approved"];
 

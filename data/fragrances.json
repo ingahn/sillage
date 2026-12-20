@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "vocabularyVersion": "1.0.0",
   "generatedBy": "scripts/migrate-fragrances.mjs",
   "inputs": ["data/catalog/*.json","data/vocabulary.v1.json"],
   "count": 120,
   "fragrances": [
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "glossier-you",
       "facts": {
         "brand": {"value":"Glossier","status":"unverified","sources":["legacy-catalog"]},
@@ -23,7 +23,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://www.glossier.com/cdn/shop/files/glossier-fragrance-you-01.png?v=1762200697","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://glossier.com/products/glossier-you","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://glossier.com/products/glossier-you","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -40,7 +41,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -158,7 +159,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ag-cloud",
       "facts": {
         "brand": {"value":"Ariana Grande","status":"unverified","sources":["legacy-catalog"]},
@@ -175,7 +176,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://arianagrandefragrances.com/cdn/shop/files/cloud_1024x1024.webp?v=1749775674","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://arianagrandefragrances.com/products/cloud","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://arianagrandefragrances.com/products/cloud","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -192,7 +194,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -306,7 +308,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "sdj-62",
       "facts": {
         "brand": {"value":"Sol de Janeiro","status":"unverified","sources":["legacy-catalog"]},
@@ -327,7 +329,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.soldejaneiro.com/products/cheirosa-62-perfume-mist","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.soldejaneiro.com/products/cheirosa-62-perfume-mist","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -343,7 +346,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -461,7 +464,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "kayali-vanilla-28",
       "facts": {
         "brand": {"value":"Kayali","status":"unverified","sources":["legacy-catalog"]},
@@ -482,7 +485,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://us.kayali.com/products/vanilla-28","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://us.kayali.com/products/vanilla-28","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -492,7 +496,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -610,7 +614,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ysl-libre",
       "facts": {
         "brand": {"value":"Yves Saint Laurent","status":"unverified","sources":["legacy-catalog"]},
@@ -635,7 +639,8 @@
           "value": "https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum/109YSL.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -658,7 +663,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["accords","officialDescription"]
+        "unknownFacts": ["accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -776,7 +781,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ysl-black-opium",
       "facts": {
         "brand": {"value":"Yves Saint Laurent","status":"unverified","sources":["legacy-catalog"]},
@@ -801,7 +806,8 @@
           "value": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -824,7 +830,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -942,7 +948,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lancome-lveb",
       "facts": {
         "brand": {"value":"Lancome","status":"unverified","sources":["legacy-catalog"]},
@@ -967,7 +973,8 @@
           "value": "https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/la-vie-est-belle-eau-de-parfum/100606.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -990,7 +997,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -1108,7 +1115,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "chanel-coco-mademoiselle",
       "facts": {
         "brand": {"value":"Chanel","status":"unverified","sources":["legacy-catalog"]},
@@ -1129,7 +1136,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/116520/coco-mademoiselle-eau-de-parfum-spray/","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/116520/coco-mademoiselle-eau-de-parfum-spray/","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -1152,7 +1160,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -1270,7 +1278,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "chanel-chance-tendre",
       "facts": {
         "brand": {"value":"Chanel","status":"unverified","sources":["legacy-catalog"]},
@@ -1291,7 +1299,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/126290/chance-eau-tendre-eau-de-toilette-spray/","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/126290/chance-eau-tendre-eau-de-toilette-spray/","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -1314,7 +1323,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -1432,7 +1441,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dior-miss-dior",
       "facts": {
         "brand": {"value":"Dior","status":"unverified","sources":["legacy-catalog"]},
@@ -1453,7 +1462,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/miss-dior-eau-de-parfum-Y0000393.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -1469,7 +1479,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -1587,7 +1597,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "mj-daisy",
       "facts": {
         "brand": {"value":"Marc Jacobs","status":"unverified","sources":["legacy-catalog"]},
@@ -1604,7 +1614,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -1627,7 +1638,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -1741,7 +1752,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ch-good-girl",
       "facts": {
         "brand": {"value":"Carolina Herrera","status":"unverified","sources":["legacy-catalog"]},
@@ -1762,7 +1773,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -1785,7 +1797,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -1903,7 +1915,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "replica-lazy-sunday",
       "facts": {
         "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
@@ -1928,7 +1940,8 @@
           "value": "https://www.maisonmargiela.com/en-us/replica-lazy-sunday-morning-eau-de-toilette-S33YX0018S10932001.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -1951,7 +1964,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -2069,7 +2082,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "replica-fireplace",
       "facts": {
         "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
@@ -2094,7 +2107,8 @@
           "value": "https://www.maisonmargiela.com/en-us/replica-by-the-fireplace-eau-de-toilette-S33YX0024S11331961.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -2117,7 +2131,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -2235,7 +2249,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "replica-beach-walk",
       "facts": {
         "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
@@ -2260,7 +2274,8 @@
           "value": "https://www.maisonmargiela.com/en-us/replica-beach-walk-eau-de-toilette-S33YX0014S10931001.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -2276,7 +2291,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -2394,7 +2409,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lelabo-santal-33",
       "facts": {
         "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
@@ -2415,7 +2430,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.lelabofragrances.com/santal-33-147.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.lelabofragrances.com/santal-33-147.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -2432,7 +2448,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -2549,7 +2565,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "mfk-br540",
       "facts": {
         "brand": {"value":"Maison Francis Kurkdjian","status":"unverified","sources":["legacy-catalog"]},
@@ -2570,7 +2586,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12231.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12231.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -2593,7 +2610,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["accords","officialDescription"]
+        "unknownFacts": ["accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -2711,7 +2728,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "phlur-missing-person",
       "facts": {
         "brand": {"value":"Phlur","status":"unverified","sources":["legacy-catalog"]},
@@ -2732,7 +2749,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://phlur.com/products/missing-person-50ml","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://phlur.com/products/missing-person-50ml","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -2742,7 +2760,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -2859,7 +2877,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "clinique-happy",
       "facts": {
         "brand": {"value":"Clinique","status":"unverified","sources":["legacy-catalog"]},
@@ -2880,7 +2898,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.clinique.com/products/clinique-happy-eau-de-parfum-spray","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.clinique.com/products/clinique-happy-eau-de-parfum-spray","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -2903,7 +2922,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3021,7 +3040,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dg-light-blue",
       "facts": {
         "brand": {"value":"Dolce & Gabbana","status":"unverified","sources":["legacy-catalog"]},
@@ -3046,7 +3065,8 @@
           "value": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -3069,7 +3089,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3187,7 +3207,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "tf-black-orchid",
       "facts": {
         "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
@@ -3208,7 +3228,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -3231,7 +3252,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3349,7 +3370,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "tf-lost-cherry",
       "facts": {
         "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
@@ -3370,7 +3391,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -3393,7 +3415,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3511,7 +3533,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "tf-oud-wood",
       "facts": {
         "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
@@ -3528,7 +3550,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://www.tomfordbeauty.com/cdn/shop/files/tf_sku_T5S301_3000x3000_0.png?v=1797387934","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -3545,7 +3568,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3663,7 +3686,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "gucci-bloom",
       "facts": {
         "brand": {"value":"Gucci","status":"unverified","sources":["legacy-catalog"]},
@@ -3684,7 +3707,8 @@
           "value": "https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -3707,7 +3731,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3821,7 +3845,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "valentino-bir-donna",
       "facts": {
         "brand": {"value":"Valentino","status":"unverified","sources":["legacy-catalog"]},
@@ -3846,7 +3870,8 @@
           "value": "https://www.valentino-beauty.us/fragrances/fragrances-women/fragrances-women-born-in-roma/born-in-roma-donna-eau-de-parfum-MPL00468.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -3869,7 +3894,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -3987,7 +4012,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "burberry-her",
       "facts": {
         "brand": {"value":"Burberry","status":"unverified","sources":["legacy-catalog"]},
@@ -4004,7 +4029,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://media.assets.burberry.com/image/upload/F69B2B97-3537-4C68-B79E-6DC8650F9CCA","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://us.burberry.com/her-eau-de-parfum-50ml-p40804581","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://us.burberry.com/her-eau-de-parfum-50ml-p40804581","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4021,7 +4047,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["accords","officialDescription"]
+        "unknownFacts": ["accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -4139,7 +4165,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "eilish",
       "facts": {
         "brand": {"value":"Billie Eilish","status":"unverified","sources":["legacy-catalog"]},
@@ -4156,7 +4182,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://store.billieeilish.com/cdn/shop/files/Eilish_1.png?v=1795633297&width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://store.billieeilish.com/products/eilish-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://store.billieeilish.com/products/eilish-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4173,7 +4200,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -4290,7 +4317,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "jm-wood-sage",
       "facts": {
         "brand": {"value":"Jo Malone London","status":"unverified","sources":["legacy-catalog"]},
@@ -4311,7 +4338,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4334,7 +4362,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -4452,7 +4480,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "jm-pear-freesia",
       "facts": {
         "brand": {"value":"Jo Malone London","status":"unverified","sources":["legacy-catalog"]},
@@ -4473,7 +4501,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4496,7 +4525,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -4614,7 +4643,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "prada-paradoxe",
       "facts": {
         "brand": {"value":"Prada","status":"unverified","sources":["legacy-catalog"]},
@@ -4635,7 +4664,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.prada-beauty.com/fragrance/paradoxe/paradoxe-eau-de-parfum/MPL01610.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.prada-beauty.com/fragrance/paradoxe/paradoxe-eau-de-parfum/MPL01610.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4658,7 +4688,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -4776,7 +4806,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dior-sauvage",
       "facts": {
         "brand": {"value":"Dior","status":"unverified","sources":["legacy-catalog"]},
@@ -4797,7 +4827,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/sauvage-eau-de-toilette-Y0685240.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/sauvage-eau-de-toilette-Y0685240.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4820,7 +4851,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["accords","officialDescription"]
+        "unknownFacts": ["accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -4938,7 +4969,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "chanel-bleu",
       "facts": {
         "brand": {"value":"Chanel","status":"unverified","sources":["legacy-catalog"]},
@@ -4959,7 +4990,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -4982,7 +5014,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["accords","officialDescription"]
+        "unknownFacts": ["accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -5100,7 +5132,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "versace-eros",
       "facts": {
         "brand": {"value":"Versace","status":"unverified","sources":["legacy-catalog"]},
@@ -5125,7 +5157,8 @@
           "value": "https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros/eros-edt-100-ml-blue/R740010-R100MLS_RNUL.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -5148,7 +5181,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["accords","officialDescription"]
+        "unknownFacts": ["accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -5266,7 +5299,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "armani-adg",
       "facts": {
         "brand": {"value":"Giorgio Armani","status":"unverified","sources":["legacy-catalog"]},
@@ -5291,7 +5324,8 @@
           "value": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -5314,7 +5348,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -5432,7 +5466,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "rabanne-1-million",
       "facts": {
         "brand": {"value":"Rabanne","status":"unverified","sources":["legacy-catalog"]},
@@ -5453,7 +5487,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.rabanne.com/us/en_US/fragrance/p/1-million--000000000065249551","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.rabanne.com/us/en_US/fragrance/p/1-million--000000000065249551","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -5476,7 +5511,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -5594,7 +5629,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "kilian-ldbs",
       "facts": {
         "brand": {"value":"Kilian Paris","status":"unverified","sources":["legacy-catalog"]},
@@ -5611,7 +5646,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://www.bykilian.com/media/images/products/833x968/kl_sku_N3E601_833x968_0.jpg","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://www.bykilian.com/product/19797/50771/perfume/love-dont-be-shy/the-narcotics","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.bykilian.com/product/19797/50771/perfume/love-dont-be-shy/the-narcotics","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -5634,7 +5670,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -5751,7 +5787,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "byredo-mojave-ghost",
       "facts": {
         "brand": {"value":"Byredo","status":"unverified","sources":["legacy-catalog"]},
@@ -5772,7 +5808,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.byredo.com/us_en/p/mojave-ghost-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.byredo.com/us_en/p/mojave-ghost-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -5789,7 +5826,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -5907,7 +5944,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "jhag-not-a-perfume",
       "facts": {
         "brand": {"value":"Juliette Has a Gun","status":"unverified","sources":["legacy-catalog"]},
@@ -5928,7 +5965,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://us.juliettehasagun.com/products/not-a-perfume-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://us.juliettehasagun.com/products/not-a-perfume-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -5945,7 +5983,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -6063,7 +6101,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "vs-bombshell",
       "facts": {
         "brand": {"value":"Victoria's Secret","status":"unverified","sources":["legacy-catalog"]},
@@ -6080,7 +6118,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://www.victoriassecret.com/p/760x1013/png/zz/25/03/20/02/112542112457_OM_F.jpg","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://www.victoriassecret.com/us/vs/beauty-catalog/5000010457","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.victoriassecret.com/us/vs/beauty-catalog/5000010457","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -6103,7 +6142,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -6221,7 +6260,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dior-jadore",
       "facts": {
         "brand": {"value":"Dior","status":"unverified","sources":["legacy-catalog"]},
@@ -6242,7 +6281,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/j%E2%80%99adore-eau-de-parfum-Y0998031.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.dior.com/en_us/beauty/products/j%E2%80%99adore-eau-de-parfum-Y0998031.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -6265,7 +6305,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -6383,7 +6423,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ia-cape-heartache",
       "facts": {
         "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
@@ -6400,7 +6440,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/products/CapeHeartache.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/cape-heartache","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/cape-heartache","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -6417,7 +6458,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -6536,7 +6577,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ia-memoirs-trespasser",
       "facts": {
         "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
@@ -6553,7 +6594,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/products/Memoirs.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/memoirs-of-a-trespasser","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/memoirs-of-a-trespasser","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -6570,7 +6612,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -6689,7 +6731,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ia-first-peach",
       "facts": {
         "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
@@ -6710,7 +6752,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/first-peach-of-the-season","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/first-peach-of-the-season","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -6733,7 +6776,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -6852,7 +6895,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ia-a-little-secret",
       "facts": {
         "brand": {"value":"Imaginary Authors","status":"unverified","sources":["legacy-catalog"]},
@@ -6873,7 +6916,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/a-little-secret","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/a-little-secret","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -6890,7 +6934,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7009,7 +7053,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dsd-i-dont-know-what",
       "facts": {
         "brand": {"value":"D.S. & Durga","status":"unverified","sources":["legacy-catalog"]},
@@ -7026,7 +7070,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/IDKW50mlbyD.S._Durga.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/i-dont-know-what","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/i-dont-know-what","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7043,7 +7088,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7162,7 +7207,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dsd-debaser",
       "facts": {
         "brand": {"value":"D.S. & Durga","status":"unverified","sources":["legacy-catalog"]},
@@ -7179,7 +7224,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/Debaser_50ml_by_DS_DURGA.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/debaser","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/debaser","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7196,7 +7242,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7315,7 +7361,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "kerosene-unknown-pleasures",
       "facts": {
         "brand": {"value":"Kerosene","status":"unverified","sources":["legacy-catalog"]},
@@ -7336,7 +7382,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/kerosene-fragrances-unknown-pleasures","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/kerosene-fragrances-unknown-pleasures","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7352,7 +7399,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7471,7 +7518,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dannam-white-rice",
       "facts": {
         "brand": {"value":"d'Annam","status":"unverified","sources":["legacy-catalog"]},
@@ -7488,7 +7535,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/White_Rice_50ml_by_dAnnam.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/white-rice","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/white-rice","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7498,7 +7546,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7617,7 +7665,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "cdg-avignon",
       "facts": {
         "brand": {"value":"Comme des Garçons","status":"unverified","sources":["legacy-catalog"]},
@@ -7638,7 +7686,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/incense-series-3-avignon","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/incense-series-3-avignon","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7655,7 +7704,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7774,7 +7823,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "liis-celestial-object",
       "facts": {
         "brand": {"value":"Liis","status":"unverified","sources":["legacy-catalog"]},
@@ -7795,7 +7844,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/celestial-object","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/celestial-object","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7805,7 +7855,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -7924,7 +7974,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "regime-tears",
       "facts": {
         "brand": {"value":"Régime des Fleurs","status":"unverified","sources":["legacy-catalog"]},
@@ -7945,7 +7995,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/tears","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/tears","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -7955,7 +8006,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8074,7 +8125,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "tahite-vicious-cacao",
       "facts": {
         "brand": {"value":"Maison Tahité","status":"unverified","sources":["legacy-catalog"]},
@@ -8095,7 +8146,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/vicious-cacao","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/vicious-cacao","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -8105,7 +8157,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8224,7 +8276,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "fugazzi-angel-dust",
       "facts": {
         "brand": {"value":"Fugazzi","status":"unverified","sources":["legacy-catalog"]},
@@ -8245,7 +8297,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/angel-dust-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/angel-dust-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -8261,7 +8314,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8380,7 +8433,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "room1015-love-o-matic",
       "facts": {
         "brand": {"value":"Room 1015","status":"unverified","sources":["legacy-catalog"]},
@@ -8401,7 +8454,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/love-o-matic","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/love-o-matic","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -8411,7 +8465,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8530,7 +8584,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "mataha-escapade-gourmande",
       "facts": {
         "brand": {"value":"Maison Mataha","status":"unverified","sources":["legacy-catalog"]},
@@ -8551,7 +8605,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/escapade-gourmande-grand-cru","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/escapade-gourmande-grand-cru","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -8567,7 +8622,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8686,7 +8741,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "giardini-bianco-latte",
       "facts": {
         "brand": {"value":"Giardini di Toscana","status":"unverified","sources":["legacy-catalog"]},
@@ -8707,7 +8762,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/bianco-latte-giardini-di-toscana","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/bianco-latte-giardini-di-toscana","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -8723,7 +8779,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8842,7 +8898,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ellis-vanilla-salt",
       "facts": {
         "brand": {"value":"Ellis Brooklyn","status":"unverified","sources":["legacy-catalog"]},
@@ -8863,7 +8919,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/vanilla-salt","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/vanilla-salt","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -8873,7 +8930,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -8992,7 +9049,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ellis-forever-pistachio",
       "facts": {
         "brand": {"value":"Ellis Brooklyn","status":"unverified","sources":["legacy-catalog"]},
@@ -9013,7 +9070,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/forever-pistachio-perfume-mist","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/forever-pistachio-perfume-mist","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9029,7 +9087,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl","concentration"],
-        "unknownFacts": ["releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -9148,7 +9206,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dedcool-mochi-milk",
       "facts": {
         "brand": {"value":"DedCool","status":"unverified","sources":["legacy-catalog"]},
@@ -9165,7 +9223,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/MochiMilk50mlbyDedCool.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/mochi-milk","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/mochi-milk","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9175,7 +9234,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -9294,7 +9353,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "dedcool-mocha-magic",
       "facts": {
         "brand": {"value":"DedCool","status":"unverified","sources":["legacy-catalog"]},
@@ -9315,7 +9374,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/mocha-magic","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/mocha-magic","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9325,7 +9385,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -9444,7 +9504,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "zappas-marshmallow-muff",
       "facts": {
         "brand": {"value":"Marissa Zappas","status":"unverified","sources":["legacy-catalog"]},
@@ -9465,7 +9525,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/marshmallow-muff","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/marshmallow-muff","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9475,7 +9536,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -9594,7 +9655,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "zoologist-toucan",
       "facts": {
         "brand": {"value":"Zoologist","status":"unverified","sources":["legacy-catalog"]},
@@ -9611,7 +9672,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/0403/2605/files/Toucan_60ml_by_Zoologist.jpg?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://ministryofscent.com/products/toucan","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/toucan","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9621,7 +9683,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -9740,7 +9802,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "bp-203-mure-ebene",
       "facts": {
         "brand": {"value":"Bon Parfumeur","status":"unverified","sources":["legacy-catalog"]},
@@ -9761,7 +9823,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/203-raspberry-vanilla-blackberry","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/203-raspberry-vanilla-blackberry","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9777,7 +9840,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -9896,7 +9959,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "astier-mantes-la-jolie",
       "facts": {
         "brand": {"value":"Astier de Villatte","status":"unverified","sources":["legacy-catalog"]},
@@ -9917,7 +9980,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/astier-de-villatte-mantes-la-jolie-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/astier-de-villatte-mantes-la-jolie-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -9933,7 +9997,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10052,7 +10116,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "nishane-hacivat",
       "facts": {
         "brand": {"value":"Nishane","status":"unverified","sources":["legacy-catalog"]},
@@ -10073,7 +10137,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/nishane-hacivat-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/nishane-hacivat-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10089,7 +10154,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10208,7 +10273,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "bdk-gris-charnel",
       "facts": {
         "brand": {"value":"BDK Parfums","status":"unverified","sources":["legacy-catalog"]},
@@ -10225,7 +10290,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.luckyscent.com/products/gris-charnel-by-bdk-parfums","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.luckyscent.com/products/gris-charnel-by-bdk-parfums","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10241,7 +10307,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10356,7 +10422,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "clue-dandelion-butter",
       "facts": {
         "brand": {"value":"Clue","status":"unverified","sources":["legacy-catalog"]},
@@ -10373,7 +10439,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.luckyscent.com/products/dandelion-butter-by-clue","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.luckyscent.com/products/dandelion-butter-by-clue","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10383,7 +10450,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10498,7 +10565,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "sorce-in-dreams-vanilla",
       "facts": {
         "brand": {"value":"Sorce","status":"unverified","sources":["legacy-catalog"]},
@@ -10515,7 +10582,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.luckyscent.com/products/in-dreams-and-fairy-tales-vanilla-by-sorce","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.luckyscent.com/products/in-dreams-and-fairy-tales-vanilla-by-sorce","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10531,7 +10599,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10646,7 +10714,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "em-molecule-01",
       "facts": {
         "brand": {"value":"Escentric Molecules","status":"unverified","sources":["legacy-catalog"]},
@@ -10663,7 +10731,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.luckyscent.com/products/molecule-01-by-escentric-molecules","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.luckyscent.com/products/molecule-01-by-escentric-molecules","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10686,7 +10755,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10801,7 +10870,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ep-bois-imperial",
       "facts": {
         "brand": {"value":"Essential Parfums","status":"unverified","sources":["legacy-catalog"]},
@@ -10818,7 +10887,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://ministryofscent.com/products/bois-imperiale","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/bois-imperiale","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10835,7 +10905,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -10950,7 +11020,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "af-fierce",
       "facts": {
         "brand": {"value":"Abercrombie & Fitch","status":"unverified","sources":["legacy-catalog"]},
@@ -10967,7 +11037,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -10983,7 +11054,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -11097,7 +11168,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "aesop-virere",
       "facts": {
         "brand": {"value":"Aesop","status":"unverified","sources":["legacy-catalog"]},
@@ -11114,7 +11185,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.aesop.com/us/p/fragrance/fresh/vir-re-eau-de-parfum/","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.aesop.com/us/p/fragrance/fresh/vir-re-eau-de-parfum/","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -11130,7 +11202,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -11244,7 +11316,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ck-one",
       "facts": {
         "brand": {"value":"Calvin Klein","status":"unverified","sources":["legacy-catalog"]},
@@ -11261,7 +11333,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -11277,7 +11350,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -11391,7 +11464,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ch-good-girl-blush",
       "facts": {
         "brand": {"value":"Carolina Herrera","status":"unverified","sources":["legacy-catalog"]},
@@ -11408,7 +11481,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
@@ -11417,7 +11491,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -11531,7 +11605,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "diptyque-eau-capitale",
       "facts": {
         "brand": {"value":"Diptyque","status":"unverified","sources":["legacy-catalog"]},
@@ -11552,7 +11626,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-eau-capitale-eau-de-parfum-75ml","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-eau-capitale-eau-de-parfum-75ml","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -11568,7 +11643,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -11687,7 +11762,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "diptyque-eau-papier",
       "facts": {
         "brand": {"value":"Diptyque","status":"unverified","sources":["legacy-catalog"]},
@@ -11708,7 +11783,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -11731,7 +11807,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -11849,7 +11925,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "diptyque-orpheon",
       "facts": {
         "brand": {"value":"Diptyque","status":"unverified","sources":["legacy-catalog"]},
@@ -11870,7 +11946,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-orpheon-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-orpheon-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -11893,7 +11970,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12012,7 +12089,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "diptyque-philosykos",
       "facts": {
         "brand": {"value":"Diptyque","status":"unverified","sources":["legacy-catalog"]},
@@ -12033,7 +12110,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/diptyque-philosykos-eau-de-parfum-75ml","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -12056,7 +12134,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12175,7 +12253,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "disco-lola",
       "facts": {
         "brand": {"value":"Discothèque","status":"unverified","sources":["legacy-catalog"]},
@@ -12192,7 +12270,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.luckyscent.com/products/lola-at-coat-check-by-discotheque","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.luckyscent.com/products/lola-at-coat-check-by-discotheque","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -12208,7 +12287,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12322,7 +12401,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "es-girl-of-now",
       "facts": {
         "brand": {"value":"Elie Saab","status":"unverified","sources":["legacy-catalog"]},
@@ -12339,7 +12418,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
@@ -12348,7 +12428,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12462,7 +12542,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ep-divine-vanille",
       "facts": {
         "brand": {"value":"Essential Parfums","status":"unverified","sources":["legacy-catalog"]},
@@ -12483,7 +12563,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/divine-vanille","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/divine-vanille","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -12500,7 +12581,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12619,7 +12700,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "eldo-ghost-shell",
       "facts": {
         "brand": {"value":"Etat Libre d'Orange","status":"unverified","sources":["legacy-catalog"]},
@@ -12640,7 +12721,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/the-ghost-in-the-shell","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/the-ghost-in-the-shell","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -12650,7 +12732,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12769,7 +12851,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "exnihilo-blue-talisman",
       "facts": {
         "brand": {"value":"Ex Nihilo","status":"unverified","sources":["legacy-catalog"]},
@@ -12790,7 +12872,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/ex-nihilo-blue-talisman-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/ex-nihilo-blue-talisman-extrait-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -12806,7 +12889,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -12925,7 +13008,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "malle-musc-ravageur",
       "facts": {
         "brand": {"value":"Frédéric Malle","status":"unverified","sources":["legacy-catalog"]},
@@ -12950,7 +13033,8 @@
           "value": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-musc-ravageur-eau-de-parfum",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -12973,7 +13057,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -13092,7 +13176,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "malle-portrait-lady",
       "facts": {
         "brand": {"value":"Frédéric Malle","status":"unverified","sources":["legacy-catalog"]},
@@ -13117,7 +13201,8 @@
           "value": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-portrait-of-a-lady-eau-de-parfum",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -13140,7 +13225,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -13259,7 +13344,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "guerlain-shalimar",
       "facts": {
         "brand": {"value":"Guerlain","status":"unverified","sources":["legacy-catalog"]},
@@ -13276,7 +13361,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -13292,7 +13378,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -13406,7 +13492,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "boss-alive",
       "facts": {
         "brand": {"value":"Hugo Boss","status":"unverified","sources":["legacy-catalog"]},
@@ -13423,7 +13509,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://images.hugoboss.com/is/image/boss/hbeu58087617_999_200?$social_sharing$","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://www.hugoboss.com/boss-alive-eau-de-parfum-80ml/hbeu58087617_999.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.hugoboss.com/boss-alive-eau-de-parfum-80ml/hbeu58087617_999.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -13446,7 +13533,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -13564,7 +13651,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "jpg-divine",
       "facts": {
         "brand": {"value":"Jean Paul Gaultier","status":"unverified","sources":["legacy-catalog"]},
@@ -13581,7 +13668,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -13597,7 +13685,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -13711,7 +13799,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "jpg-scandal-absolu",
       "facts": {
         "brand": {"value":"Jean Paul Gaultier","status":"unverified","sources":["legacy-catalog"]},
@@ -13732,7 +13820,8 @@
           "value": "https://www.jeanpaulgaultier.com/us/en/p/range-scandal-pour-homme/scandal-pour-homme-absolu-parfum-concentre-000000000065189840",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -13748,7 +13837,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -13862,7 +13951,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "jm-blackberry-bay",
       "facts": {
         "brand": {"value":"Jo Malone London","status":"unverified","sources":["legacy-catalog"]},
@@ -13879,7 +13968,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
@@ -13888,7 +13978,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14002,7 +14092,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "kayali-eden-apple",
       "facts": {
         "brand": {"value":"Kayali","status":"unverified","sources":["legacy-catalog"]},
@@ -14023,7 +14113,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://us.kayali.com/products/eden-juicy-apple-01","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://us.kayali.com/products/eden-juicy-apple-01","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14033,7 +14124,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14151,7 +14242,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "kilian-angels-share",
       "facts": {
         "brand": {"value":"Kilian Paris","status":"unverified","sources":["legacy-catalog"]},
@@ -14168,7 +14259,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14184,7 +14276,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14298,7 +14390,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lelabo-rose-31",
       "facts": {
         "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
@@ -14319,7 +14411,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.lelabofragrances.com/rose-31.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.lelabofragrances.com/rose-31.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14336,7 +14429,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14453,7 +14546,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lelabo-matcha-26",
       "facts": {
         "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
@@ -14474,7 +14567,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.lelabofragrances.com/th-matcha-26.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.lelabofragrances.com/th-matcha-26.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14484,7 +14578,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14601,7 +14695,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lelabo-another-13",
       "facts": {
         "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
@@ -14622,7 +14716,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.lelabofragrances.com/another-13.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.lelabofragrances.com/another-13.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14639,7 +14734,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14756,7 +14851,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lelabo-the-noir-29",
       "facts": {
         "brand": {"value":"Le Labo","status":"unverified","sources":["legacy-catalog"]},
@@ -14773,7 +14868,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://lelabo.ips.photos/lelabo-java/images/content/45_LARGE_IMAGE_01_17680_64888621.jpg","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://www.lelabofragrances.com/th-noir-29.html","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.lelabofragrances.com/th-noir-29.html","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14790,7 +14886,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -14907,7 +15003,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "loewe-001-woman",
       "facts": {
         "brand": {"value":"Loewe","status":"unverified","sources":["legacy-catalog"]},
@@ -14924,7 +15020,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -14940,7 +15037,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15054,7 +15151,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lush-american-cream",
       "facts": {
         "brand": {"value":"Lush","status":"unverified","sources":["legacy-catalog"]},
@@ -15071,7 +15168,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://www.lush.com/us/en_us/p/american-cream-perfume","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.lush.com/us/en_us/p/american-cream-perfume","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15081,7 +15179,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15195,7 +15293,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "mfk-gentle-fluidity",
       "facts": {
         "brand": {"value":"Maison Francis Kurkdjian","status":"unverified","sources":["legacy-catalog"]},
@@ -15220,7 +15318,8 @@
           "value": "https://zgoperfumery.com/products/maison-francis-kurkdjian-gentle-fluidity-gold-edition-eau-de-parfum",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15243,7 +15342,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15362,7 +15461,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "replica-jazz-club",
       "facts": {
         "brand": {"value":"Maison Margiela","status":"unverified","sources":["legacy-catalog"]},
@@ -15379,7 +15478,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15395,7 +15495,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes"],
-        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15509,7 +15609,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "mp-parisian-musc",
       "facts": {
         "brand": {"value":"Matière Première","status":"unverified","sources":["legacy-catalog"]},
@@ -15530,7 +15630,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/parisian-musc","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/parisian-musc","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15540,7 +15641,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15659,7 +15760,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "miumiu-miutine",
       "facts": {
         "brand": {"value":"Miu Miu","status":"unverified","sources":["legacy-catalog"]},
@@ -15676,7 +15777,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15692,7 +15794,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15806,7 +15908,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "noyz-unmute",
       "facts": {
         "brand": {"value":"Noyz","status":"unverified","sources":["legacy-catalog"]},
@@ -15827,7 +15929,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://noyz.com/products/unmute-vanilla-perfume-fragrance","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://noyz.com/products/unmute-vanilla-perfume-fragrance","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15837,7 +15940,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -15955,7 +16058,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "pdm-delina",
       "facts": {
         "brand": {"value":"Parfums de Marly","status":"unverified","sources":["legacy-catalog"]},
@@ -15976,7 +16079,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/delina","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/delina","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -15993,7 +16097,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -16112,7 +16216,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "pdm-valaya",
       "facts": {
         "brand": {"value":"Parfums de Marly","status":"unverified","sources":["legacy-catalog"]},
@@ -16133,7 +16237,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://ministryofscent.com/products/valaya","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://ministryofscent.com/products/valaya","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -16143,7 +16248,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -16262,7 +16367,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "penhaligons-elisabethan-rose",
       "facts": {
         "brand": {"value":"Penhaligon's","status":"unverified","sources":["legacy-catalog"]},
@@ -16279,7 +16384,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
@@ -16288,7 +16394,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -16402,7 +16508,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "phlur-father-figure",
       "facts": {
         "brand": {"value":"Phlur","status":"unverified","sources":["legacy-catalog"]},
@@ -16419,7 +16525,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://phlur.com/products/father-figure-100ml","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://phlur.com/products/father-figure-100ml","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -16429,7 +16536,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -16543,7 +16650,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "lutens-fille-berlin",
       "facts": {
         "brand": {"value":"Serge Lutens","status":"unverified","sources":["legacy-catalog"]},
@@ -16560,7 +16667,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null}
@@ -16569,7 +16677,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -16683,7 +16791,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "tf-ombre-leather",
       "facts": {
         "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
@@ -16704,7 +16812,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -16727,7 +16836,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -16845,7 +16954,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "tf-fabulous",
       "facts": {
         "brand": {"value":"Tom Ford","status":"unverified","sources":["legacy-catalog"]},
@@ -16866,7 +16975,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -16889,7 +16999,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17007,7 +17117,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "ysl-la-nuit",
       "facts": {
         "brand": {"value":"Yves Saint Laurent","status":"unverified","sources":["legacy-catalog"]},
@@ -17024,7 +17134,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":null,"status":"unknown","sources":[]}
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17040,7 +17151,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","productUrl","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17154,7 +17265,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "byredo-ronml",
       "facts": {
         "brand": {"value":"Byredo","status":"unverified","sources":["legacy-catalog"]},
@@ -17175,7 +17286,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/byredo-rose-of-no-mans-land-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/byredo-rose-of-no-mans-land-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17198,7 +17310,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17317,7 +17429,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "byredo-bal-dafrique",
       "facts": {
         "brand": {"value":"Byredo","status":"unverified","sources":["legacy-catalog"]},
@@ -17338,7 +17450,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://zgoperfumery.com/products/byredo-bal-dafrique-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://zgoperfumery.com/products/byredo-bal-dafrique-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17361,7 +17474,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","perfumers","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","accords","officialDescription"]
+        "unknownFacts": ["concentration","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17480,7 +17593,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "acne-malle",
       "facts": {
         "brand": {"value":"Frédéric Malle","status":"unverified","sources":["legacy-catalog"]},
@@ -17505,7 +17618,8 @@
           "value": "https://zgoperfumery.com/products/editions-de-parfums-frederic-malle-acne-studios-eau-de-parfum",
           "status": "unverified",
           "sources": ["legacy-catalog"]
-        }
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17521,7 +17635,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17640,7 +17754,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "boysmells-coco-cream",
       "facts": {
         "brand": {"value":"Boy Smells","status":"unverified","sources":["legacy-catalog"]},
@@ -17661,7 +17775,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://boysmells.com/products/coco-cream-perfume-50ml","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://boysmells.com/products/coco-cream-perfume-50ml","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17671,7 +17786,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17789,7 +17904,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "commodity-milk-orchid",
       "facts": {
         "brand": {"value":"Commodity","status":"unverified","sources":["legacy-catalog"]},
@@ -17810,7 +17925,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://commodityfragrances.com/products/milk-orchid-expressive","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://commodityfragrances.com/products/milk-orchid-expressive","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17826,7 +17942,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -17944,7 +18060,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "mlm-bois-balincourt",
       "facts": {
         "brand": {"value":"Maison Louis Marie","status":"unverified","sources":["legacy-catalog"]},
@@ -17965,7 +18081,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://maisonlouismarie.com/products/no-04-bois-de-balincourt-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://maisonlouismarie.com/products/no-04-bois-de-balincourt-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -17981,7 +18098,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -18099,7 +18216,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "nest-madagascar-vanilla",
       "facts": {
         "brand": {"value":"Nest New York","status":"unverified","sources":["legacy-catalog"]},
@@ -18120,7 +18237,8 @@
           "status": "unverified",
           "sources": ["legacy-catalog"]
         },
-        "productUrl": {"value":"https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://www.nestnewyork.com/products/madagascar-vanilla-eau-de-parfum-50ml","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -18136,7 +18254,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","releaseYear","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {
@@ -18254,7 +18372,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "sabrina-sweet-tooth",
       "facts": {
         "brand": {"value":"Sabrina Carpenter","status":"unverified","sources":["legacy-catalog"]},
@@ -18271,7 +18389,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":null,"status":"unknown","sources":[]},
-        "productUrl": {"value":"https://sabrinacarpenterfragrances.com/products/sweet-tooth-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://sabrinacarpenterfragrances.com/products/sweet-tooth-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -18294,7 +18413,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","productImage","retail"]
       },
       "catalog": {
         "perfume": {
@@ -18408,7 +18527,7 @@
       }
     },
     {
-      "schemaVersion": "1.0.0",
+      "schemaVersion": "1.1.0",
       "id": "eilish-no2",
       "facts": {
         "brand": {"value":"Billie Eilish","status":"unverified","sources":["legacy-catalog"]},
@@ -18425,7 +18544,8 @@
         "accords": {"value":null,"status":"unknown","sources":[]},
         "officialDescription": {"value":null,"status":"unknown","sources":[]},
         "productImage": {"value":"https://cdn.shopify.com/s/files/1/2171/7009/files/EilishNo2_1.png?width=800","status":"unverified","sources":["legacy-catalog"]},
-        "productUrl": {"value":"https://store.billieeilish.com/products/eilish-no-2-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]}
+        "productUrl": {"value":"https://store.billieeilish.com/products/eilish-no-2-eau-de-parfum","status":"unverified","sources":["legacy-catalog"]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
       },
       "sources": [
         {"id":"legacy-catalog","kind":"legacy-catalog","url":null,"title":"Sillage catalog before schema v1 (data/perfumes.json, js/shop.js)","accessed":null},
@@ -18448,7 +18568,7 @@
         "status": "unverified",
         "verifiedFacts": [],
         "unverifiedFacts": ["brand","name","releaseYear","notes","productImage","productUrl"],
-        "unknownFacts": ["concentration","perfumers","accords","officialDescription"]
+        "unknownFacts": ["concentration","perfumers","accords","officialDescription","retail"]
       },
       "catalog": {
         "perfume": {

@@ -207,6 +207,12 @@ function checkFactValue(id, k, v, err) {
       if (!ok) err(id, "notes must be a list of strings, or an object with top, heart and base lists");
       break;
     }
+    case "retail": {
+      const ok = v && typeof v === "object" && typeof v.amount === "number" && v.amount > 0 && /^[A-Z]{3}$/.test(v.currency || "")
+        && typeof v.sizeMl === "number" && v.sizeMl > 0 && /^\d{4}-\d{2}-\d{2}$/.test(v.checked || "");
+      if (!ok) err(id, "retail must be { amount, currency (like USD), sizeMl, checked (YYYY-MM-DD) }");
+      break;
+    }
     case "productUrl": case "productImage":
       if (!/^https:\/\//.test(v)) err(id, `${k} must start with https://`);
       break;
