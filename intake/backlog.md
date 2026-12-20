@@ -6,7 +6,7 @@ Last updated: 2026-12-20 (batches `2026-12-houses` and `2026-12-backlog`).
 
 The 5 perfumes once held in `2026-12-houses` (Glossier You Doux, Soie, Rêve and Fleur, and By Rosie Jane Rosie) were added on 2026-12-20 after Nadia confirmed they are separate perfumes.
 
-## Proposed in batch `2026-12-backlog` (waiting for approval)
+## Added in batch `2026-12-backlog` (approved 2026-12-20)
 
 - Tom Ford: Noir Extreme, Soleil Neige, Oud Minérale, Café Rose, Electric Cherry, Tuscan Leather, Ébène Fumé, Bois Pacifique, Vanille Fatale, Rose Prick
 - Le Labo: Patchouli 24, Ambrette 9, Ylang 49, Labdanum 18
