@@ -1,0 +1,76 @@
+{
+  "id": "tf-tuscan-leather",
+  "listOrder": 193,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Tuscan Leather",
+    "brand": "Tom Ford",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["bold","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["saffron","raspberry","thyme","olibanum","night blooming jasmine","leather"],
+    "dislikeTags": ["leather"],
+    "blurb": "Smoky leather with a streak of raspberry and saffron, softened by suede and incense."
+  },
+  "card": {"nick":"the leather driving gloves","smells":"a well-worn leather car seat, a crushed raspberry and a thread of incense"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6G501_2000x2000_0.png?v=1797787461"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Tuscan Leather","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["saffron","raspberry","thyme","olibanum","night blooming jasmine","leather","black suede","amberwood"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A raw leather scent: saffron, raspberry and thyme over olibanum, jasmine, leather, suede and amberwood (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6G501_2000x2000_0.png?v=1797787461","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Tuscan Leather Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.7,"sweetness":0.3,"density":0.75,"intensity":0.85,"airiness":0.15,"brightness":0.25,"freshness":0.15,"wetness":0.05},
+    "emotional": {"confidence":0.8,"sensuality":0.6,"mystery":0.45},
+    "olfactory": {"leather":0.85,"spicy":0.45,"fruity":0.3,"resinous":0.35,"amber":0.4,"animalic":0.3},
+    "atmospheric": {"urban":0.55,"night":0.5},
+    "textural": {"velvety":0.55},
+    "narrative": {"rebellion":0.5,"seduction":0.5},
+    "aesthetic": {"opulent":0.55,"grunge":0.35},
+    "semanticDescription": "Saffron, raspberry and thyme over a dense leather and black suede heart, with olibanum, night-blooming jasmine and amberwood: raw, animalic and polished at once.",
+    "palette": ["#4a2c1d","#8c3b3b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

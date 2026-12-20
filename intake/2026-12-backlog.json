@@ -1,0 +1,2416 @@
+{
+  "intakeVersion": 1,
+  "batch": "2026-12-backlog",
+  "createdAt": "2026-12-20",
+  "requestedBy": "Nadia Ingah",
+  "preparedBy": "Nadia Ingah",
+  "request": "Held 5 plus the backlog in intake/backlog.md: the next best-selling current perfumes from Tom Ford, Le Labo, Jo Malone London and Mancera. Limited, archived, set-only and flanker editions left out. Dry run for Nadia's approval.",
+  "vocabularyVersion": "1.0.0",
+  "fragrances": [
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Noir Extreme","url":"https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum"},
+      "id": "tf-noir-extreme",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Noir Extreme",
+        "brand": "Tom Ford",
+        "styles": ["warm-spicy","sweet"],
+        "vibes": ["bold","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["neroli oil","saffron","indian kulfi","rose absolute","sandalwood","vanilla ember"],
+        "dislikeTags": ["vanilla","rose","citrus"],
+        "blurb": "Saffron, neroli and a creamy cardamom-milk dessert accord melting into rose, sandalwood and vanilla."
+      },
+      "card": {"nick":"the late dessert course","smells":"a spiced milk pudding eaten by candlelight in a velvet booth"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T2TL01_2000x2000_0_e50771fe-7090-46b6-baf4-1bc396fd7374.png?v=1797787493"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Noir Extreme","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["neroli oil","saffron","indian kulfi","rose absolute","sandalwood","vanilla ember"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A spiced amber gourmand: neroli and saffron over a milky kulfi accord, rose, sandalwood and vanilla (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T2TL01_2000x2000_0_e50771fe-7090-46b6-baf4-1bc396fd7374.png?v=1797787493",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Noir Extreme Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.85,"sweetness":0.7,"density":0.75,"intensity":0.75,"airiness":0.2,"brightness":0.35,"freshness":0.15,"wetness":0.05},
+        "emotional": {"sensuality":0.75,"confidence":0.7,"comfort":0.45,"mystery":0.4},
+        "olfactory": {"gourmand":0.6,"spicy":0.6,"amber":0.65,"vanilla":0.5,"woody":0.4,"floral":0.25},
+        "atmospheric": {"night":0.7,"nightlife":0.5},
+        "textural": {"creamy":0.65,"velvety":0.6},
+        "narrative": {"seduction":0.7,"celebration":0.35},
+        "aesthetic": {"opulent":0.7,"glamorous":0.55},
+        "semanticDescription": "Saffron and neroli open onto a creamy spiced-milk dessert accord, then rose, sandalwood and a heavy dose of amber and vanilla: rich, warm and made for evenings.",
+        "palette": ["#3b2418","#c08a4a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Soleil Neige","url":"https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum"},
+      "id": "tf-soleil-neige",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Soleil Neige",
+        "brand": "Tom Ford",
+        "styles": ["fresh","floral"],
+        "vibes": ["clean","elegant"],
+        "occasions": ["everyday","event"],
+        "seasons": ["winter","spring"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["bergamot","musk","orange blossom","jasmine grandiflorum","benzoin","cistus labdanum"],
+        "dislikeTags": ["musk","citrus","smoky"],
+        "blurb": "Bergamot and orange blossom glowing over soft musk and a little amber warmth: sunlight on snow."
+      },
+      "card": {"nick":"the cold bright morning on the slopes","smells":"clean white wool and citrus peel in thin, sunlit mountain air"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T35Z01_3000x3000_0_c02f01b7-59c9-428d-8507-ba2ba8afaaf7.png?v=1797787528"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Soleil Neige","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["bergamot","musk","orange blossom","jasmine grandiflorum","benzoin","cistus labdanum"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A bright citrus and musk scent: bergamot and orange blossom with jasmine over benzoin and labdanum (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T35Z01_3000x3000_0_c02f01b7-59c9-428d-8507-ba2ba8afaaf7.png?v=1797787528",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Soleil Neige Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.4,"sweetness":0.35,"density":0.35,"intensity":0.45,"airiness":0.65,"brightness":0.85,"freshness":0.6,"wetness":0.15},
+        "emotional": {"joy":0.65,"calm":0.45,"confidence":0.45,"comfort":0.35},
+        "olfactory": {"citrus":0.6,"white-floral":0.55,"musky":0.5,"amber":0.3,"resinous":0.2},
+        "atmospheric": {"wintry":0.75,"sunlit":0.65},
+        "textural": {"crisp":0.5,"silky":0.45,"sparkling":0.35},
+        "narrative": {"escape":0.55,"celebration":0.4},
+        "aesthetic": {"quiet-luxury":0.6,"sporty":0.3},
+        "semanticDescription": "Whole bergamot and white musk lit by orange blossom and jasmine, softened at the base by benzoin and labdanum: radiant, clean warmth like sun on fresh snow.",
+        "palette": ["#f4efe6","#d9b36a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Oud Minérale","url":"https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum"},
+      "id": "tf-oud-minerale",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Oud Minérale",
+        "brand": "Tom Ford",
+        "styles": ["woody","fresh"],
+        "vibes": ["bold","elegant"],
+        "occasions": ["event","date"],
+        "seasons": ["fall","summer"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["pink peppercorn","oud","styrax","ambergris accord","fir balsam","marine notes"],
+        "dislikeTags": ["oud"],
+        "blurb": "Oud and smoky resin cut with pink pepper and a cold, salty sea breeze."
+      },
+      "card": {"nick":"the stone harbour at dusk","smells":"sea-sprayed rock, pine resin and a curl of incense smoke on a windy shore"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T0RQ01_3000x3000_0_fb6602a2-2321-4be2-9703-7f038d22cbd1.png?v=1797787473"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Oud Minérale","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["pink peppercorn","oud","styrax","ambergris accord","fir balsam","marine notes"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A marine oud: pink peppercorn over oud and styrax, with ambergris, fir balsam and sea notes (summary).","status":"derived","sources":["src"]},
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T0RQ01_3000x3000_0_fb6602a2-2321-4be2-9703-7f038d22cbd1.png?v=1797787473",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Oud Minérale Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.5,"sweetness":0.15,"density":0.6,"intensity":0.7,"airiness":0.4,"brightness":0.35,"freshness":0.45,"wetness":0.5},
+        "emotional": {"mystery":0.65,"confidence":0.6,"solitude":0.45},
+        "olfactory": {"woody":0.65,"aquatic":0.55,"resinous":0.45,"smoky":0.4,"spicy":0.3,"amber":0.35},
+        "atmospheric": {"seaside":0.7,"night":0.35},
+        "textural": {"mineral":0.7,"watery":0.35},
+        "narrative": {"adventure":0.55,"escape":0.45},
+        "aesthetic": {"avant-garde":0.45,"quiet-luxury":0.45},
+        "semanticDescription": "Warm oud and styrax spiked with pink peppercorn and set against marine notes, ambergris and fir balsam: a salty, smoky woody scent with a cool mineral edge.",
+        "palette": ["#2f3d45","#8a7a62"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Café Rose","url":"https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum"},
+      "id": "tf-cafe-rose",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Café Rose",
+        "brand": "Tom Ford",
+        "styles": ["floral","warm-spicy"],
+        "vibes": ["elegant","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["rose essence","rose absolute","ylang ylang","coffee","coriander","patchouli"],
+        "dislikeTags": ["rose","patchouli"],
+        "blurb": "Velvety rose steeped in dark coffee, with ylang, coriander spice and earthy patchouli."
+      },
+      "card": {"nick":"the rose left on the café table","smells":"a crushed red rose beside a fresh espresso in a dim wood-panelled room"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T07I01_3000x3000_0_b465562d-999f-4755-b9bd-4091a5415728.png?v=1797787475"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Café Rose","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["rose essence","rose absolute","ylang ylang","coffee","coriander","patchouli"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A dark rose with coffee: rose essence and absolute, ylang ylang, coffee, coriander and patchouli (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T07I01_3000x3000_0_b465562d-999f-4755-b9bd-4091a5415728.png?v=1797787475",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Café Rose Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.65,"sweetness":0.4,"density":0.6,"intensity":0.6,"airiness":0.25,"brightness":0.3,"freshness":0.2,"wetness":0.1},
+        "emotional": {"romance":0.65,"sensuality":0.6,"mystery":0.45,"nostalgia":0.35},
+        "olfactory": {"rose":0.75,"floral":0.5,"gourmand":0.35,"spicy":0.4,"earthy":0.35,"woody":0.3},
+        "atmospheric": {"urban":0.55,"night":0.5},
+        "textural": {"velvety":0.7,"creamy":0.3},
+        "narrative": {"seduction":0.5,"secret":0.4},
+        "aesthetic": {"dark-academia":0.55,"romantic":0.5},
+        "semanticDescription": "Rose essence and absolute layered with roasted coffee, opulent ylang ylang, coriander and patchouli: a dark, velvety rose with a bittersweet café warmth.",
+        "palette": ["#5a1f2a","#3b2a20"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Electric Cherry","url":"https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum"},
+      "id": "tf-electric-cherry",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Electric Cherry",
+        "brand": "Tom Ford",
+        "styles": ["sweet","floral"],
+        "vibes": ["playful","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["spring","summer"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["morello cherry","pistachio accord","ginger","jasmine sambac absolute","sandalwood accord","ambrettolide"],
+        "dislikeTags": [],
+        "blurb": "Sour morello cherry and zingy ginger over jasmine and a soft, nutty musk."
+      },
+      "card": {"nick":"the cherry with a spark","smells":"a bowl of tart cherries, a slice of fresh ginger and jasmine on warm skin"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T37S01_3000x3000_0.png?v=1797794718"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Electric Cherry","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": ["morello cherry","pistachio accord","ginger","jasmine sambac absolute","sandalwood accord","ambrettolide"],
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A tart cherry floral: morello cherry and ginger with pistachio, jasmine sambac, sandalwood and ambrettolide musk (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T37S01_3000x3000_0.png?v=1797794718","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Electric Cherry Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.55,"sweetness":0.6,"density":0.45,"intensity":0.55,"airiness":0.45,"brightness":0.7,"freshness":0.35,"wetness":0.2},
+        "emotional": {"playfulness":0.7,"sensuality":0.5,"joy":0.5},
+        "olfactory": {"fruity":0.75,"spicy":0.4,"white-floral":0.45,"musky":0.5,"gourmand":0.3,"woody":0.25},
+        "atmospheric": {"nightlife":0.55,"sunlit":0.3},
+        "textural": {"sparkling":0.55,"silky":0.4},
+        "narrative": {"first-love":0.5,"celebration":0.45},
+        "aesthetic": {"coquette":0.55,"pop-kitsch":0.4},
+        "semanticDescription": "Tart morello cherry jolted by Shimoga ginger, then jasmine sambac and a pistachio accord over sandalwood and ambrettolide musk: juicy, bright and flirtatious.",
+        "palette": ["#9e1b32","#f2c7c9"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Tuscan Leather","url":"https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum"},
+      "id": "tf-tuscan-leather",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Tuscan Leather",
+        "brand": "Tom Ford",
+        "styles": ["woody","warm-spicy"],
+        "vibes": ["bold","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["saffron","raspberry","thyme","olibanum","night blooming jasmine","leather"],
+        "dislikeTags": ["leather"],
+        "blurb": "Smoky leather with a streak of raspberry and saffron, softened by suede and incense."
+      },
+      "card": {"nick":"the leather driving gloves","smells":"a well-worn leather car seat, a crushed raspberry and a thread of incense"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6G501_2000x2000_0.png?v=1797787461"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Tuscan Leather","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["saffron","raspberry","thyme","olibanum","night blooming jasmine","leather","black suede","amberwood"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A raw leather scent: saffron, raspberry and thyme over olibanum, jasmine, leather, suede and amberwood (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6G501_2000x2000_0.png?v=1797787461","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Tuscan Leather Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.7,"sweetness":0.3,"density":0.75,"intensity":0.85,"airiness":0.15,"brightness":0.25,"freshness":0.15,"wetness":0.05},
+        "emotional": {"confidence":0.8,"sensuality":0.6,"mystery":0.45},
+        "olfactory": {"leather":0.85,"spicy":0.45,"fruity":0.3,"resinous":0.35,"amber":0.4,"animalic":0.3},
+        "atmospheric": {"urban":0.55,"night":0.5},
+        "textural": {"velvety":0.55},
+        "narrative": {"rebellion":0.5,"seduction":0.5},
+        "aesthetic": {"opulent":0.55,"grunge":0.35},
+        "semanticDescription": "Saffron, raspberry and thyme over a dense leather and black suede heart, with olibanum, night-blooming jasmine and amberwood: raw, animalic and polished at once.",
+        "palette": ["#4a2c1d","#8c3b3b"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Ébène Fumé","url":"https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum"},
+      "id": "tf-ebene-fume",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Ébène Fumé",
+        "brand": "Tom Ford",
+        "styles": ["woody"],
+        "vibes": ["bold","elegant"],
+        "occasions": ["event","everyday"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["palo santo accord","african ebony accord","black pepper","cistus resin absolute","pine tar essence"],
+        "dislikeTags": ["smoky"],
+        "blurb": "Palo santo smoke and dark ebony wood with black pepper and a resinous, leathery hum."
+      },
+      "card": {"nick":"the smouldering palo santo stick","smells":"a dark wooden room where palo santo has just been burned"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TAGG01_2000x2000_0.png?v=1797787525"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Ébène Fumé","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["palo santo accord","african ebony accord","black pepper","cistus resin absolute","pine tar essence"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A smoky woody scent: palo santo and ebony accords with black pepper, cistus and pine tar (summary).","status":"derived","sources":["src"]},
+        "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TAGG01_2000x2000_0.png?v=1797787525","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Ébène Fumé Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.6,"sweetness":0.1,"density":0.65,"intensity":0.7,"airiness":0.25,"brightness":0.2,"freshness":0.2,"wetness":0.05},
+        "emotional": {"calm":0.55,"mystery":0.6,"solitude":0.5},
+        "olfactory": {"smoky":0.75,"woody":0.75,"resinous":0.5,"spicy":0.35,"leather":0.3},
+        "atmospheric": {"domestic":0.4,"night":0.5},
+        "textural": {"velvety":0.4,"mineral":0.3},
+        "narrative": {"ritual":0.75,"sanctuary":0.5},
+        "aesthetic": {"quiet-luxury":0.55,"gothic":0.35},
+        "semanticDescription": "Palo santo smoke over an ebony wood accord, with black pepper, cistus resin and pine tar for a leathery finish: meditative, dark and dry.",
+        "palette": ["#1f1a17","#6b5a48"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Bois Pacifique","url":"https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum"},
+      "id": "tf-bois-pacifique",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Bois Pacifique",
+        "brand": "Tom Ford",
+        "styles": ["woody","warm-spicy"],
+        "vibes": ["clean","elegant"],
+        "occasions": ["everyday","work"],
+        "seasons": ["fall","spring"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["turmeric essence","sandalwood album essence","oakwood absolute","akigalawood","cardamom essence","olibanum essence"],
+        "dislikeTags": [],
+        "blurb": "Cardamom and turmeric warming creamy sandalwood and oak, lifted by a little incense."
+      },
+      "card": {"nick":"the cliffside forest at golden hour","smells":"sun-warmed sandalwood and spice in a breezy coastal forest"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEEX01_3000x3000_0S.png?v=1797787484"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Bois Pacifique","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": ["turmeric essence","sandalwood album essence","oakwood absolute","akigalawood","cardamom essence","olibanum essence"],
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A sunlit spicy wood: turmeric and cardamom over sandalwood, oakwood, akigalawood and olibanum (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEEX01_3000x3000_0S.png?v=1797787484","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Bois Pacifique Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.6,"sweetness":0.2,"density":0.5,"intensity":0.55,"airiness":0.45,"brightness":0.55,"freshness":0.35,"wetness":0.1},
+        "emotional": {"confidence":0.55,"calm":0.5,"joy":0.35},
+        "olfactory": {"woody":0.8,"spicy":0.5,"resinous":0.3,"aromatic":0.25},
+        "atmospheric": {"nature":0.65,"sunlit":0.55},
+        "textural": {"creamy":0.5,"crisp":0.25},
+        "narrative": {"adventure":0.55,"escape":0.4},
+        "aesthetic": {"quiet-luxury":0.55,"coastal":0.35},
+        "semanticDescription": "Turmeric and cardamom brightening sandalwood, oakwood and patchouli-like akigalawood, with olibanum smoothing the base: warm, airy woods in sunlight.",
+        "palette": ["#b9894f","#3e4f4a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Vanille Fatale","url":"https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum"},
+      "id": "tf-vanille-fatale",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Vanille Fatale",
+        "brand": "Tom Ford",
+        "styles": ["sweet","warm-spicy"],
+        "vibes": ["cozy","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["safraleine","frangipani","coffee absolute","mahogany wood accord","roasted barley","vanilla resinoid"],
+        "dislikeTags": ["vanilla","smoky"],
+        "blurb": "Smoky vanilla with roasted coffee and toasted grain over dark wood."
+      },
+      "card": {"nick":"the vanilla with a dark side","smells":"vanilla pods, fresh coffee and toasted barley in a mahogany study"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEA501_2000x2000_0.png?v=1797787498"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Vanille Fatale","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["safraleine","frangipani","coffee absolute","mahogany wood accord","roasted barley","vanilla resinoid"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A dark vanilla: saffron and frangipani with coffee absolute, mahogany wood, roasted barley and vanilla resinoid (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEA501_2000x2000_0.png?v=1797787498","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Vanille Fatale Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.8,"sweetness":0.7,"density":0.75,"intensity":0.7,"airiness":0.15,"brightness":0.2,"freshness":0.1,"wetness":0.05},
+        "emotional": {"sensuality":0.65,"comfort":0.6,"mystery":0.5},
+        "olfactory": {"vanilla":0.8,"gourmand":0.6,"woody":0.45,"spicy":0.3,"floral":0.15},
+        "atmospheric": {"night":0.6,"domestic":0.35},
+        "textural": {"creamy":0.55,"velvety":0.55},
+        "narrative": {"seduction":0.6,"secret":0.4},
+        "aesthetic": {"dark-academia":0.5,"opulent":0.5},
+        "semanticDescription": "Saffron and frangipani over coffee absolute, roasted barley and a mahogany wood accord, centred on rich vanilla resinoid: a dark, toasty vanilla.",
+        "palette": ["#2b1b12","#c89b6a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Tom Ford","name":"Rose Prick","url":"https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum"},
+      "id": "tf-rose-prick",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Rose Prick",
+        "brand": "Tom Ford",
+        "styles": ["floral","warm-spicy"],
+        "vibes": ["elegant","bold"],
+        "occasions": ["event","date"],
+        "seasons": ["spring","fall"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["rose","turmeric extract","indonesian patchouli","sichuan pepper","roasted tonka","tolu balsam"],
+        "dislikeTags": ["vanilla","rose","patchouli"],
+        "blurb": "A garden of roses with a peppery sting, earthy patchouli and a warm tonka finish."
+      },
+      "card": {"nick":"the rose with thorns","smells":"fresh-cut roses, a pinch of tingling pepper and warm caramel underneath"},
+      "shop": {
+        "url": "https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum",
+        "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T92C01_2000x2000_0_f1db4688-216b-414e-9be4-e94baee40e9f.png?v=1797791147"
+      },
+      "facts": {
+        "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+        "name": {"value":"Rose Prick","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["rose","turmeric extract","indonesian patchouli","sichuan pepper","roasted tonka","tolu balsam"],"status":"verified","sources":["src"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A spiced rose: rose with turmeric, Sichuan pepper and patchouli over roasted tonka and tolu balsam (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T92C01_2000x2000_0_f1db4688-216b-414e-9be4-e94baee40e9f.png?v=1797791147",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum",
+          "title": "TOM FORD BEAUTY, Rose Prick Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.55,"sweetness":0.45,"density":0.5,"intensity":0.6,"airiness":0.35,"brightness":0.5,"freshness":0.35,"wetness":0.1},
+        "emotional": {"romance":0.6,"confidence":0.55,"sensuality":0.45},
+        "olfactory": {"rose":0.8,"spicy":0.5,"earthy":0.35,"amber":0.3,"gourmand":0.25},
+        "atmospheric": {"garden":0.65},
+        "textural": {"velvety":0.5,"silky":0.3},
+        "narrative": {"rebellion":0.4,"first-love":0.35},
+        "aesthetic": {"romantic":0.55,"glamorous":0.4},
+        "semanticDescription": "Rose lifted by turmeric and the tingle of Sichuan pepper, grounded with Indonesian patchouli, roasted tonka and tolu balsam: a lush rose with a sharp edge.",
+        "palette": ["#c0405a","#5b3a29"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Le Labo","name":"Patchouli 24","url":"https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml"},
+      "id": "lelabo-patchouli-24",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Patchouli 24",
+        "brand": "Le Labo",
+        "styles": ["woody","warm-spicy"],
+        "vibes": ["bold","cozy"],
+        "occasions": ["everyday","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["patchouli","birch","vanilla"],
+        "dislikeTags": ["vanilla","patchouli"],
+        "blurb": "Birch-tar smoke and leather with hidden patchouli and a soft vanilla finish."
+      },
+      "card": {"nick":"the campfire leather jacket","smells":"a leather jacket that sat by a woodfire, with a sweet vanilla lining"},
+      "shop": {
+        "url": "https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml",
+        "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PP24100__PRODUCT_01--IMG_1200--PATCHOULI24-2010014461.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+        "name": {"value":"Patchouli 24","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": ["patchouli","birch","vanilla"],
+          "status": "verified",
+          "sources": ["src"],
+          "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A smoky leathery scent built around patchouli, dominated by birch tar and calmed with vanilla (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PP24100__PRODUCT_01--IMG_1200--PATCHOULI24-2010014461.jpg",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml",
+          "title": "Le Labo, Patchouli 24 Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.65,"sweetness":0.35,"density":0.7,"intensity":0.75,"airiness":0.15,"brightness":0.2,"freshness":0.1,"wetness":0.05},
+        "emotional": {"mystery":0.6,"confidence":0.55,"comfort":0.4},
+        "olfactory": {"smoky":0.8,"leather":0.6,"earthy":0.4,"vanilla":0.4,"woody":0.4},
+        "atmospheric": {"nature":0.4,"night":0.45},
+        "textural": {"velvety":0.4},
+        "narrative": {"rebellion":0.55,"secret":0.4},
+        "aesthetic": {"grunge":0.55,"dark-academia":0.4},
+        "semanticDescription": "Smoky, leathery birch takes the lead over patchouli, with a touch of vanilla rounding off the darkness: unusual, sensual and hard to place.",
+        "palette": ["#2a201a","#a07850"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+            "brand's own description of the scent",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Le Labo","name":"Ambrette 9","url":"https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml"},
+      "id": "lelabo-ambrette-9",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Ambrette 9",
+        "brand": "Le Labo",
+        "styles": ["fresh"],
+        "vibes": ["clean","playful"],
+        "occasions": ["everyday","work"],
+        "seasons": ["spring","summer"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["ambrette seed","citrus","fruit"],
+        "dislikeTags": ["musk"],
+        "blurb": "Soft natural musk from ambrette seed with a bright citrus and fruit lift."
+      },
+      "card": {"nick":"the clean skin scent","smells":"just-washed skin with a hint of pear and orange peel"},
+      "shop": {
+        "url": "https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml",
+        "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+        "name": {"value":"Ambrette 9","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": ["ambrette seed","citrus","fruit"],
+          "status": "verified",
+          "sources": ["src"],
+          "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A light musky scent based on ambrette seed, kept fresh with citrus and fruit (summary).","status":"derived","sources":["src"]},
+        "productImage": {
+          "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml",
+          "title": "Le Labo, Ambrette 9 Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.4,"sweetness":0.35,"density":0.2,"intensity":0.25,"airiness":0.75,"brightness":0.65,"freshness":0.6,"wetness":0.2},
+        "emotional": {"calm":0.6,"comfort":0.5,"joy":0.4},
+        "olfactory": {"musky":0.75,"citrus":0.4,"fruity":0.4},
+        "atmospheric": {"domestic":0.5,"sunlit":0.35},
+        "textural": {"powdery":0.4,"silky":0.45},
+        "narrative": {"childhood":0.35,"daydream":0.4},
+        "aesthetic": {"minimalist":0.7},
+        "semanticDescription": "Ambrette seed musk worn lightly, freshened with citrus and fruit: soft, clean and close to the skin.",
+        "palette": ["#efe6da","#c9b89a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+            "brand's own description of the scent",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Le Labo","name":"Ylang 49","url":"https://www.lelabofragrances.com/ylang-49-152.html?size=50ml"},
+      "id": "lelabo-ylang-49",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Ylang 49",
+        "brand": "Le Labo",
+        "styles": ["floral","woody"],
+        "vibes": ["elegant","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["spring","summer"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["ylang ylang","gardenia","patchouli","oakmoss","vetiver","sandalwood"],
+        "dislikeTags": ["patchouli"],
+        "blurb": "Lush ylang and Tahitian gardenia sinking into mossy patchouli and woods."
+      },
+      "card": {"nick":"the flowers on the forest path","smells":"a bouquet of creamy tropical flowers carried through a damp, mossy wood"},
+      "shop": {
+        "url": "https://www.lelabofragrances.com/ylang-49-152.html?size=50ml",
+        "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PY49100__PRODUCT_01--IMG_1200--YLANG49--259684974.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+        "name": {"value":"Ylang 49","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": ["ylang ylang","gardenia","patchouli","oakmoss","vetiver","sandalwood","benzoin"],
+          "status": "verified",
+          "sources": ["src"],
+          "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A floral chypre: ylang ylang and gardenia over patchouli, oakmoss, vetiver, sandalwood and benzoin (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {
+          "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PY49100__PRODUCT_01--IMG_1200--YLANG49--259684974.jpg",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.lelabofragrances.com/ylang-49-152.html?size=50ml","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.lelabofragrances.com/ylang-49-152.html?size=50ml",
+          "title": "Le Labo, Ylang 49 Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.6,"sweetness":0.45,"density":0.6,"intensity":0.6,"airiness":0.3,"brightness":0.4,"freshness":0.3,"wetness":0.15},
+        "emotional": {"sensuality":0.6,"romance":0.5,"mystery":0.4},
+        "olfactory": {"white-floral":0.7,"earthy":0.45,"woody":0.45,"resinous":0.3,"floral":0.4},
+        "atmospheric": {"nature":0.55,"garden":0.45},
+        "textural": {"creamy":0.55,"velvety":0.45},
+        "narrative": {"seduction":0.4,"daydream":0.35},
+        "aesthetic": {"vintage":0.55,"romantic":0.45},
+        "semanticDescription": "Tropical gardenia and creamy ylang in full bloom, pulled into darker territory by earthy patchouli, mossy oak and vetiver over a balsamic woody base: a sensual floral chypre.",
+        "palette": ["#e9c46a","#3e5c3a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+            "brand's own description of the scent",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Le Labo","name":"Labdanum 18","url":"https://www.lelabofragrances.com/labdanum-18-138.html?size=50ml"},
+      "id": "lelabo-labdanum-18",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Labdanum 18",
+        "brand": "Le Labo",
+        "styles": ["warm-spicy"],
+        "vibes": ["cozy","sexy"],
+        "occasions": ["everyday","date"],
+        "seasons": ["fall","winter"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["amber","musk"],
+        "dislikeTags": ["musk"],
+        "blurb": "Ambery, musky warmth that hums close to the skin instead of shouting."
+      },
+      "card": {"nick":"the warm skin secret","smells":"warm skin under a cashmere blanket, with a glow of amber"},
+      "shop": {
+        "url": "https://www.lelabofragrances.com/labdanum-18-138.html?size=50ml",
+        "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL18100__PRODUCT_01--IMG_1200--LABDANUM18-1222174597.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+        "name": {"value":"Labdanum 18","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["amber","musk"],"status":"verified","sources":["src"],"note":"Notes named in the brand's product description; Le Labo publishes no pyramid."},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A warm amber and musk scent that stays discreet on the skin despite its concentration (summary).","status":"derived","sources":["src"]},
+        "productImage": {
+          "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL18100__PRODUCT_01--IMG_1200--LABDANUM18-1222174597.jpg",
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "productUrl": {"value":"https://www.lelabofragrances.com/labdanum-18-138.html?size=50ml","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.lelabofragrances.com/labdanum-18-138.html?size=50ml",
+          "title": "Le Labo, Labdanum 18 Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.75,"sweetness":0.4,"density":0.55,"intensity":0.4,"airiness":0.3,"brightness":0.25,"freshness":0.1,"wetness":0.05},
+        "emotional": {"sensuality":0.6,"comfort":0.6,"mystery":0.4},
+        "olfactory": {"amber":0.75,"musky":0.7,"resinous":0.3},
+        "atmospheric": {"domestic":0.5,"night":0.45},
+        "textural": {"velvety":0.55,"powdery":0.3},
+        "narrative": {"secret":0.55,"seduction":0.4},
+        "aesthetic": {"quiet-luxury":0.6,"minimalist":0.35},
+        "semanticDescription": "A dense blend of amber and musk notes that wears quietly, whispering close to the skin: warm, intimate and enigmatic.",
+        "palette": ["#b06a2c","#4a2a1a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+            "brand's own description of the scent",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Jo Malone London","name":"Wild Bluebell","url":"https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne"},
+      "id": "jm-wild-bluebell",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Wild Bluebell",
+        "brand": "Jo Malone London",
+        "styles": ["floral","fresh"],
+        "vibes": ["clean","playful"],
+        "occasions": ["everyday","work"],
+        "seasons": ["spring","summer"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["bluebell","persimmon","white musk"],
+        "dislikeTags": ["musk"],
+        "blurb": "Cool, dewy bluebells and a soft persimmon note over clean white musk."
+      },
+      "card": {"nick":"the shady bluebell wood","smells":"a carpet of wild bluebells in a cool, shaded spring wood"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2H601_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"Wild Bluebell","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["bluebell"],"heart":["persimmon"],"base":["white musk"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A dewy woodland floral: bluebell with green leaves and a touch of clove, persimmon and white musk (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2H601_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+          "title": "Jo Malone London, Wild Bluebell Cologne (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.35,"sweetness":0.4,"density":0.25,"intensity":0.35,"airiness":0.7,"brightness":0.65,"freshness":0.7,"wetness":0.45},
+        "emotional": {"calm":0.55,"joy":0.5,"nostalgia":0.35},
+        "olfactory": {"floral":0.75,"green":0.45,"fruity":0.3,"musky":0.45},
+        "atmospheric": {"nature":0.6,"garden":0.5,"rainy":0.3},
+        "textural": {"watery":0.4,"silky":0.4},
+        "narrative": {"daydream":0.5,"childhood":0.35},
+        "aesthetic": {"cottagecore":0.65,"romantic":0.35},
+        "semanticDescription": "A wild bluebell accord with crisp green leaves and a hint of clove, softened by milky persimmon and powdery white musk: dewy, delicate and calm.",
+        "palette": ["#5f6fb5","#d7e5c9"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Jo Malone London","name":"Mimosa & Cardamom","url":"https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne"},
+      "id": "jm-mimosa-and-cardamom",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Mimosa & Cardamom",
+        "brand": "Jo Malone London",
+        "styles": ["floral","warm-spicy"],
+        "vibes": ["cozy","elegant"],
+        "occasions": ["everyday","work"],
+        "seasons": ["fall","spring"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["cardamom","mimosa","tonka bean"],
+        "dislikeTags": ["vanilla"],
+        "blurb": "Powdery, honeyed mimosa with a fresh cardamom fizz and creamy tonka."
+      },
+      "card": {"nick":"the golden mimosa morning","smells":"sprigs of mimosa in a sunny kitchen, cardamom just ground for tea"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L51C01_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"Mimosa & Cardamom","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["cardamom"],"heart":["mimosa"],"base":["tonka bean"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A warm floral: cardamom over honeyed mimosa, with tonka bean, sandalwood and heliotrope (summary).","status":"derived","sources":["src"]},
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L51C01_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+          "title": "Jo Malone London, Mimosa & Cardamom Cologne (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.55,"sweetness":0.5,"density":0.35,"intensity":0.35,"airiness":0.55,"brightness":0.6,"freshness":0.35,"wetness":0.1},
+        "emotional": {"comfort":0.6,"joy":0.5,"calm":0.45},
+        "olfactory": {"floral":0.65,"spicy":0.4,"gourmand":0.3,"woody":0.3,"vanilla":0.2},
+        "atmospheric": {"domestic":0.55,"sunlit":0.5},
+        "textural": {"powdery":0.6,"creamy":0.35},
+        "narrative": {"homecoming":0.45,"daydream":0.35},
+        "aesthetic": {"romantic":0.45,"cottagecore":0.4},
+        "semanticDescription": "Crushed cardamom brightening honeyed, powdery mimosa, settled on tonka bean, sandalwood and heliotrope: a soft, warm floral glow.",
+        "palette": ["#f2c94c","#b58b5a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {
+        "brand": "Jo Malone London",
+        "name": "English Pear & Sweet Pea",
+        "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne"
+      },
+      "id": "jm-english-pear-and-sweet-pea",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "English Pear & Sweet Pea",
+        "brand": "Jo Malone London",
+        "styles": ["floral","fresh"],
+        "vibes": ["playful","clean"],
+        "occasions": ["everyday","work"],
+        "seasons": ["spring","summer"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["williams pear","sweet pea","white musk"],
+        "dislikeTags": ["musk"],
+        "blurb": "Ripe green pear and pastel sweet pea over a soft, powdery musk."
+      },
+      "card": {"nick":"the orchard in bloom","smells":"a sunny orchard, a basket of ripe pears and a vase of sweet peas"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKKJ01_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"English Pear & Sweet Pea","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["williams pear"],"heart":["sweet pea"],"base":["white musk"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A juicy fruity floral: Williams pear with sweet pea on a white musk base (summary).","status":"derived","sources":["src"]},
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKKJ01_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+          "title": "Jo Malone London, English Pear & Sweet Pea Cologne (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.45,"sweetness":0.55,"density":0.25,"intensity":0.3,"airiness":0.65,"brightness":0.7,"freshness":0.6,"wetness":0.3},
+        "emotional": {"joy":0.65,"playfulness":0.5,"calm":0.35},
+        "olfactory": {"fruity":0.7,"floral":0.6,"musky":0.45,"green":0.25},
+        "atmospheric": {"garden":0.6,"sunlit":0.55},
+        "textural": {"powdery":0.45,"sparkling":0.3},
+        "narrative": {"first-love":0.4,"childhood":0.4},
+        "aesthetic": {"cottagecore":0.55,"coquette":0.4},
+        "semanticDescription": "Juicy Williams pear and garden-fresh sweet pea on a powdery white musk: a sunny, pastel fruity floral.",
+        "palette": ["#c5d86d","#f4c2d7"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Jo Malone London","name":"Silver Birch & Lavender","url":"https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne"},
+      "id": "jm-silver-birch-and-lavender",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Silver Birch & Lavender",
+        "brand": "Jo Malone London",
+        "styles": ["fresh","woody"],
+        "vibes": ["clean","elegant"],
+        "occasions": ["everyday","work"],
+        "seasons": ["spring","fall"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["grapefruit","english lavender","silver birch"],
+        "dislikeTags": ["citrus","lavender"],
+        "blurb": "Cool birch and aromatic lavender with a bitter grapefruit lift."
+      },
+      "card": {"nick":"the forest clearing at dawn","smells":"lavender rubbed between fingers in a cool birch forest at sunrise"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGG901_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"Silver Birch & Lavender","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["grapefruit"],"heart":["english lavender"],"base":["silver birch"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "An aromatic woody scent: grapefruit over English lavender, silver birch and a note of roasted oak (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGG901_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+          "title": "Jo Malone London, Silver Birch & Lavender Cologne (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.35,"sweetness":0.15,"density":0.35,"intensity":0.4,"airiness":0.6,"brightness":0.6,"freshness":0.7,"wetness":0.2},
+        "emotional": {"calm":0.65,"confidence":0.4,"solitude":0.35},
+        "olfactory": {"aromatic":0.65,"woody":0.6,"citrus":0.4,"green":0.3},
+        "atmospheric": {"nature":0.7,"sunlit":0.3},
+        "textural": {"crisp":0.55},
+        "narrative": {"escape":0.45,"sanctuary":0.4},
+        "aesthetic": {"minimalist":0.5,"quiet-luxury":0.35},
+        "semanticDescription": "Grapefruit opening onto English lavender and the cool woody character of silver birch, with roasted oak in the base: fresh, aromatic and invigorating.",
+        "palette": ["#a7a9c9","#c8c6b8"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Jo Malone London","name":"Poppy & Barley","url":"https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne"},
+      "id": "jm-poppy-and-barley",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Poppy & Barley",
+        "brand": "Jo Malone London",
+        "styles": ["floral","fresh"],
+        "vibes": ["playful","clean"],
+        "occasions": ["everyday"],
+        "seasons": ["summer","spring"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["blackcurrant","poppy","barley"],
+        "dislikeTags": [],
+        "blurb": "Juicy blackcurrant and red poppies drifting over soft, musky barley."
+      },
+      "card": {"nick":"the poppy field","smells":"red poppies at the edge of a sunlit barley field"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LA0001_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"Poppy & Barley","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["blackcurrant"],"heart":["poppy"],"base":["barley"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A bright floral: blackcurrant over poppy with rose and violet, settling on soft barley and bran (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LA0001_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+          "title": "Jo Malone London, Poppy & Barley Cologne (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.45,"sweetness":0.45,"density":0.3,"intensity":0.35,"airiness":0.65,"brightness":0.7,"freshness":0.55,"wetness":0.15},
+        "emotional": {"joy":0.65,"playfulness":0.5,"nostalgia":0.3},
+        "olfactory": {"floral":0.65,"fruity":0.5,"musky":0.35,"green":0.3},
+        "atmospheric": {"nature":0.6,"sunlit":0.6},
+        "textural": {"powdery":0.35,"crisp":0.35},
+        "narrative": {"daydream":0.45,"childhood":0.35},
+        "aesthetic": {"cottagecore":0.6,"bohemian":0.3},
+        "semanticDescription": "Crisp blackcurrant over vibrant poppy with rose and violet, resting on a soft, cereal-like barley musk: a lively field floral.",
+        "palette": ["#d64541","#e8d6a0"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Jo Malone London","name":"Honeysuckle & Davana","url":"https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne"},
+      "id": "jm-honeysuckle-and-davana",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Honeysuckle & Davana",
+        "brand": "Jo Malone London",
+        "styles": ["floral"],
+        "vibes": ["playful","elegant"],
+        "occasions": ["everyday","date"],
+        "seasons": ["spring","summer"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["davana","english honeysuckle","moss"],
+        "dislikeTags": [],
+        "blurb": "Honeyed honeysuckle with a licorice-fruity twist of davana and a damp moss base."
+      },
+      "card": {"nick":"the hedgerow after dark","smells":"honeysuckle climbing a garden wall on a warm summer evening"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7JL01_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"Honeysuckle & Davana","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["davana"],"heart":["english honeysuckle"],"base":["moss"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"A green floral: fruity davana over English honeysuckle with rose, settling on moss (summary).","status":"derived","sources":["src"]},
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7JL01_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+          "title": "Jo Malone London, Honeysuckle & Davana Cologne (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.5,"sweetness":0.5,"density":0.3,"intensity":0.35,"airiness":0.6,"brightness":0.6,"freshness":0.5,"wetness":0.25},
+        "emotional": {"romance":0.5,"joy":0.45,"nostalgia":0.4},
+        "olfactory": {"floral":0.7,"fruity":0.35,"green":0.4,"earthy":0.3},
+        "atmospheric": {"garden":0.65,"night":0.3},
+        "textural": {"silky":0.45},
+        "narrative": {"first-love":0.4,"daydream":0.4},
+        "aesthetic": {"cottagecore":0.55,"romantic":0.45},
+        "semanticDescription": "Aromatic, slightly fruity davana opening onto radiant English honeysuckle and rose, cushioned by a mossy, earthy base: a countryside floral.",
+        "palette": ["#f3e3a3","#7a8f5c"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Jo Malone London","name":"Hinoki & Cedarwood","url":"https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense"},
+      "id": "jm-hinoki-and-cedarwood",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Hinoki & Cedarwood",
+        "brand": "Jo Malone London",
+        "styles": ["woody","fresh"],
+        "vibes": ["clean","elegant"],
+        "occasions": ["everyday","work"],
+        "seasons": ["fall","winter"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["aromatic clean accord","hinoki wood","cedarwood"],
+        "dislikeTags": [],
+        "blurb": "Clean aromatic freshness over hinoki and dry cedar."
+      },
+      "card": {"nick":"the forest bath","smells":"a quiet Japanese cedar forest after rain, and a hinoki wood bath"},
+      "shop": {
+        "url": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+        "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKMJ01_1000x1000_0.png"
+      },
+      "facts": {
+        "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+        "name": {"value":"Hinoki & Cedarwood","status":"verified","sources":["src"]},
+        "concentration": {"value":"Cologne Intense","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["aromatic clean accord"],"heart":["hinoki wood"],"base":["cedarwood"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":"An intense woody scent: an aromatic clean accord with hinoki wood and cedarwood (summary).","status":"derived","sources":["src"]},
+        "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKMJ01_1000x1000_0.png","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":228,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+          "title": "Jo Malone London, Hinoki & Cedarwood Cologne Intense (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.5,
+        "dimensions": {"temperature":0.4,"sweetness":0.1,"density":0.5,"intensity":0.55,"airiness":0.5,"brightness":0.45,"freshness":0.6,"wetness":0.3},
+        "emotional": {"calm":0.75,"solitude":0.5,"confidence":0.4},
+        "olfactory": {"woody":0.8,"aromatic":0.5,"green":0.3},
+        "atmospheric": {"nature":0.7},
+        "textural": {"crisp":0.45,"mineral":0.3},
+        "narrative": {"sanctuary":0.65,"ritual":0.45},
+        "aesthetic": {"minimalist":0.6,"quiet-luxury":0.5},
+        "semanticDescription": "A clean aromatic accord meeting hinoki wood and dry cedarwood: intensely fresh, grounding woods with a long trail.",
+        "palette": ["#a68a64","#4e5d4a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Wood Season","url":"https://www.manceraparfums.com/en/woody/151-wood-season.html"},
+      "id": "mancera-wood-season",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Wood Season",
+        "brand": "Mancera",
+        "styles": ["woody","warm-spicy"],
+        "vibes": ["bold","elegant"],
+        "occasions": ["event","date"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["bergamot","marine breeze","balsamic labdanum","mandarin","miraculous rose","tonka beans"],
+        "dislikeTags": ["vanilla","rose","citrus","smoky"],
+        "blurb": "Citrus and spice burst into dark woods, amber and an earthy truffle note."
+      },
+      "card": {"nick":"the forest in autumn","smells":"spiced citrus, mossy bark and warm amber on a cold autumn walk"},
+      "shop": {"url":"https://www.manceraparfums.com/en/woody/151-wood-season.html","img":"https://www.manceraparfums.com/1198-large_square/wood-season.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Wood Season","status":"verified","sources":["src"]},
+        "concentration": {"value":null,"status":"unknown","sources":[]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["bergamot","mandarin","moldavian clary sage","black pepper","cinnamon"],
+            "heart": ["marine breeze","miraculous rose","black truffle"],
+            "base": ["balsamic labdanum","tonka beans","intense amber","oakmoss"]
+          },
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A spiced woody amber: citrus, clary sage, pepper and cinnamon over rose and black truffle, with labdanum, tonka and oakmoss (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/1198-large_square/wood-season.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/woody/151-wood-season.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/woody/151-wood-season.html",
+          "title": "Mancera Paris, Wood Season (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.65,"sweetness":0.3,"density":0.65,"intensity":0.75,"airiness":0.3,"brightness":0.4,"freshness":0.3,"wetness":0.1},
+        "emotional": {"confidence":0.7,"mystery":0.45,"sensuality":0.4},
+        "olfactory": {"woody":0.65,"spicy":0.55,"amber":0.55,"citrus":0.35,"earthy":0.35,"aromatic":0.25},
+        "atmospheric": {"nature":0.5,"night":0.4},
+        "textural": {"velvety":0.4,"crisp":0.25},
+        "narrative": {"adventure":0.5,"seduction":0.35},
+        "aesthetic": {"opulent":0.45,"dark-academia":0.4},
+        "semanticDescription": "Bergamot, mandarin, clary sage, black pepper and cinnamon over a marine breeze, rose and black truffle, then labdanum, tonka, amber and oakmoss: bold, earthy and spiced.",
+        "palette": ["#4a3423","#a6763d"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Royal Vanilla","url":"https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html"},
+      "id": "mancera-royal-vanilla",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Royal Vanilla",
+        "brand": "Mancera",
+        "styles": ["sweet","floral"],
+        "vibes": ["cozy","elegant"],
+        "occasions": ["everyday","date"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["citrus fruits","caramel","amber","rose water","rose petals","white musk"],
+        "dislikeTags": ["rose","musk"],
+        "blurb": "Caramel and powdery florals melting into vanilla, amber and musk."
+      },
+      "card": {"nick":"the velvet vanilla","smells":"warm vanilla, caramel and rose petals in a powder-soft blanket"},
+      "shop": {"url":"https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html","img":"https://www.manceraparfums.com/940-large_square/royal-vanilla.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Royal Vanilla","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["citrus fruits","rose water","pink rhubarb leaves"],
+            "heart": ["caramel","rose petals","violet","orange blossom"],
+            "base": ["amber","white musk","vanilla","patchouli leaves"]
+          },
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A floral vanilla amber: citrus, rose water and rhubarb over caramel and florals, on amber, musk, vanilla and patchouli (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/940-large_square/royal-vanilla.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":170,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html",
+          "title": "Mancera Paris, Royal Vanilla (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.7,"sweetness":0.75,"density":0.6,"intensity":0.65,"airiness":0.25,"brightness":0.4,"freshness":0.15,"wetness":0.05},
+        "emotional": {"comfort":0.65,"romance":0.5,"sensuality":0.5},
+        "olfactory": {"vanilla":0.75,"amber":0.55,"gourmand":0.45,"floral":0.4,"rose":0.3,"musky":0.35},
+        "atmospheric": {"domestic":0.5,"night":0.35},
+        "textural": {"powdery":0.55,"creamy":0.5},
+        "narrative": {"seduction":0.4,"homecoming":0.35},
+        "aesthetic": {"glamorous":0.5,"romantic":0.45},
+        "semanticDescription": "Citrus, rose water and pink rhubarb leading to caramel, rose petals, violet and orange blossom, then amber, white musk, vanilla and patchouli: a powdery, floral vanilla.",
+        "palette": ["#e8c9a0","#a0522d"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Amberful","url":"https://www.manceraparfums.com/en/amber/123-amberful.html"},
+      "id": "mancera-amberful",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Amberful",
+        "brand": "Mancera",
+        "styles": ["warm-spicy","woody"],
+        "vibes": ["cozy","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["pink pepper","woodsy amber","intense amber","japanese yuzu","powdery violet","cedar moss"],
+        "dislikeTags": ["citrus"],
+        "blurb": "Glowing amber warmed with nutmeg and pink pepper, softened by powdery violet."
+      },
+      "card": {"nick":"the amber glow","smells":"a warm amber resin lamp, a pinch of nutmeg and a brush of violet powder"},
+      "shop": {"url":"https://www.manceraparfums.com/en/amber/123-amberful.html","img":"https://www.manceraparfums.com/1058-large_square/amberful.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Amberful","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["pink pepper","japanese yuzu","calabrian bergamot","indian nutmeg"],
+            "heart": ["woodsy amber","powdery violet","sulawesian patchouli"],
+            "base": ["intense amber","cedar moss"]
+          },
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A radiant spiced amber: pink pepper, yuzu, bergamot and nutmeg over amber, violet and patchouli, on amber and cedar moss (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/1058-large_square/amberful.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/amber/123-amberful.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":170,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/amber/123-amberful.html",
+          "title": "Mancera Paris, Amberful (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.8,"sweetness":0.5,"density":0.65,"intensity":0.7,"airiness":0.25,"brightness":0.4,"freshness":0.2,"wetness":0.05},
+        "emotional": {"sensuality":0.6,"comfort":0.55,"confidence":0.5},
+        "olfactory": {"amber":0.85,"spicy":0.5,"woody":0.45,"floral":0.25,"citrus":0.25},
+        "atmospheric": {"night":0.55,"domestic":0.35},
+        "textural": {"velvety":0.55,"powdery":0.35},
+        "narrative": {"seduction":0.5,"ritual":0.3},
+        "aesthetic": {"opulent":0.6,"glamorous":0.4},
+        "semanticDescription": "Peppery yuzu and nutmeg sparkle over a glowing heart of amber, with violet powder and patchouli, finishing on a mossy cedar warmth: radiant and enveloping.",
+        "palette": ["#c06c2b","#5a3a2a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Amber Fever","url":"https://www.manceraparfums.com/en/amber/85-amber-fever.html"},
+      "id": "mancera-amber-fever",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Amber Fever",
+        "brand": "Mancera",
+        "styles": ["sweet","warm-spicy"],
+        "vibes": ["cozy","bold"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["whisky notes","rose petals","oakmoss","tonka bean","indian jasmine","teakwood"],
+        "dislikeTags": ["vanilla","rose"],
+        "blurb": "Whisky, caramel and toasted hazelnut over a woody amber base."
+      },
+      "card": {"nick":"the nightcap","smells":"a glass of whisky, salted caramel and toasted hazelnuts by the fire"},
+      "shop": {"url":"https://www.manceraparfums.com/en/amber/85-amber-fever.html","img":"https://www.manceraparfums.com/958-large_square/amber-fever.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Amber Fever","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["whisky notes","tonka bean","roasted hazelnuts","caramel"],
+            "heart": ["rose petals","indian jasmine","violet"],
+            "base": ["oakmoss","teakwood","white musk","precious amber"]
+          },
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A gourmand amber: whisky, tonka, roasted hazelnut and caramel over rose, jasmine and violet, on oakmoss, teak, musk and amber (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/958-large_square/amber-fever.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/amber/85-amber-fever.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/amber/85-amber-fever.html",
+          "title": "Mancera Paris, Amber Fever (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.8,"sweetness":0.75,"density":0.7,"intensity":0.7,"airiness":0.2,"brightness":0.3,"freshness":0.1,"wetness":0.05},
+        "emotional": {"comfort":0.6,"sensuality":0.55,"confidence":0.5},
+        "olfactory": {"boozy":0.6,"gourmand":0.65,"amber":0.65,"woody":0.4,"floral":0.25},
+        "atmospheric": {"night":0.6,"domestic":0.4},
+        "textural": {"creamy":0.5,"velvety":0.5},
+        "narrative": {"celebration":0.45,"seduction":0.45},
+        "aesthetic": {"opulent":0.55,"dark-academia":0.4},
+        "semanticDescription": "A boozy gourmand: whisky and caramel with toasted hazelnut and tonka, a floral middle of rose and jasmine, drying to mossy teak, musk and rich amber.",
+        "palette": ["#8a4b1f","#d9a05b"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Ombre Tonka","url":"https://www.manceraparfums.com/en/oriental/138-ombre-tonka.html"},
+      "id": "mancera-ombre-tonka",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Ombre Tonka",
+        "brand": "Mancera",
+        "styles": ["sweet","woody"],
+        "vibes": ["cozy","sexy"],
+        "occasions": ["everyday","date"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["pistachio","tonka bean","vanilla pods","bergamot","amberwood","patchouli"],
+        "dislikeTags": ["vanilla","citrus","patchouli"],
+        "blurb": "Creamy tonka and pistachio shaded with patchouli and a hint of oud."
+      },
+      "card": {"nick":"the pistachio patisserie","smells":"a pistachio pastry, almond-sweet tonka and a dark wood shelf"},
+      "shop": {"url":"https://www.manceraparfums.com/en/oriental/138-ombre-tonka.html","img":"https://www.manceraparfums.com/1104-large_square/ombre-tonka.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Ombre Tonka","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["pistachio","bergamot","oud wood"],"heart":["tonka bean","amberwood","rose"],"base":["vanilla pods","patchouli","benzoin"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A creamy tonka scent: pistachio, bergamot and oud over tonka, amberwood and rose, on vanilla, patchouli and benzoin (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/1104-large_square/ombre-tonka.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/oriental/138-ombre-tonka.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/oriental/138-ombre-tonka.html",
+          "title": "Mancera Paris, Ombre Tonka (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.7,"sweetness":0.65,"density":0.6,"intensity":0.6,"airiness":0.25,"brightness":0.35,"freshness":0.15,"wetness":0.05},
+        "emotional": {"comfort":0.65,"sensuality":0.5,"mystery":0.35},
+        "olfactory": {"gourmand":0.6,"vanilla":0.5,"woody":0.5,"earthy":0.35,"resinous":0.3},
+        "atmospheric": {"domestic":0.5,"night":0.35},
+        "textural": {"creamy":0.7,"velvety":0.4},
+        "narrative": {"secret":0.35,"homecoming":0.35},
+        "aesthetic": {"quiet-luxury":0.45,"opulent":0.4},
+        "semanticDescription": "Pistachio, bergamot and oud wood over tonka bean, amberwood and rose, then vanilla pods, patchouli and benzoin: creamy, nutty and softly shadowed.",
+        "palette": ["#9bb07a","#5a3e2b"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Aoud Exclusif","url":"https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html"},
+      "id": "mancera-aoud-exclusif",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Aoud Exclusif",
+        "brand": "Mancera",
+        "styles": ["woody","warm-spicy"],
+        "vibes": ["bold","sexy"],
+        "occasions": ["event","date"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["spices","rose","leather","violet","nepalese oud","patchouli leaves"],
+        "dislikeTags": ["rose","patchouli","oud","leather"],
+        "blurb": "Spice-bright oud and leather over rose and warm amber."
+      },
+      "card": {"nick":"the spice market at night","smells":"a dark spice market, polished leather and burning oud wood"},
+      "shop": {"url":"https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html","img":"https://www.manceraparfums.com/871-large_square/aoud-exclusif.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Aoud Exclusif","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["spices"],"heart":["rose","violet","patchouli leaves"],"base":["leather","nepalese oud","amber","vanilla","white musk"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A spiced oud leather: spices over rose, violet and patchouli, on leather, Nepalese oud, amber, vanilla and musk (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/871-large_square/aoud-exclusif.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html",
+          "title": "Mancera Paris, Aoud Exclusif (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.75,"sweetness":0.4,"density":0.8,"intensity":0.85,"airiness":0.15,"brightness":0.25,"freshness":0.1,"wetness":0.05},
+        "emotional": {"confidence":0.7,"mystery":0.6,"sensuality":0.55},
+        "olfactory": {"woody":0.7,"leather":0.55,"spicy":0.6,"amber":0.5,"rose":0.35,"resinous":0.35},
+        "atmospheric": {"night":0.65,"urban":0.35},
+        "textural": {"velvety":0.55},
+        "narrative": {"adventure":0.45,"seduction":0.45},
+        "aesthetic": {"opulent":0.7,"gothic":0.3},
+        "semanticDescription": "Bright spice gives way to a rosy, violet-tinged patchouli heart, then smoky Nepalese oud, polished leather and amber softened by vanilla and musk: powerful and dark.",
+        "palette": ["#3a1f14","#a04a2a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Black Line","url":"https://www.manceraparfums.com/en/oriental/12-black-line.html"},
+      "id": "mancera-black-line",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Black Line",
+        "brand": "Mancera",
+        "styles": ["woody","warm-spicy"],
+        "vibes": ["bold","elegant"],
+        "occasions": ["event","date"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["spices","amber","indian sandalwood","rose","white musk","leather"],
+        "dislikeTags": ["rose","musk","leather"],
+        "blurb": "Spiced amber and leather drying down to creamy sandalwood."
+      },
+      "card": {"nick":"the starry night","smells":"smoky wood, warm amber and leather under a cold, starry sky"},
+      "shop": {"url":"https://www.manceraparfums.com/en/oriental/12-black-line.html","img":"https://www.manceraparfums.com/892-large_square/black-line.jpg"},
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Black Line","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["spices"],"heart":["amber","rose","leather","patchouli leaves"],"base":["indian sandalwood","white musk"]},
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A smoky woody amber: spices over amber, rose, leather and patchouli, on Indian sandalwood and white musk (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/892-large_square/black-line.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/oriental/12-black-line.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":170,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/oriental/12-black-line.html",
+          "title": "Mancera Paris, Black Line (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.7,"sweetness":0.3,"density":0.7,"intensity":0.75,"airiness":0.2,"brightness":0.25,"freshness":0.15,"wetness":0.05},
+        "emotional": {"mystery":0.6,"confidence":0.6,"sensuality":0.5},
+        "olfactory": {"woody":0.7,"amber":0.6,"spicy":0.55,"leather":0.4,"smoky":0.35,"rose":0.25},
+        "atmospheric": {"night":0.75},
+        "textural": {"velvety":0.55,"creamy":0.3},
+        "narrative": {"secret":0.45,"seduction":0.4},
+        "aesthetic": {"gothic":0.45,"opulent":0.45},
+        "semanticDescription": "Spice first, then a smoky heart of amber, leather and rose with patchouli, drying to creamy sandalwood and soft musk: dark woods under a night sky.",
+        "palette": ["#14161c","#8a6a4a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Nadia Ingah, 2026-12-20: \"Approve all 29\"",
+      "request": {"brand":"Mancera","name":"Vanille Exclusive","url":"https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html"},
+      "id": "mancera-vanille-exclusive",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Vanille Exclusive",
+        "brand": "Mancera",
+        "styles": ["sweet","floral"],
+        "vibes": ["cozy","playful"],
+        "occasions": ["everyday","date"],
+        "seasons": ["spring","summer"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["osmanthus","indian tuberose","vanilla","white peach","jasmine","amber"],
+        "dislikeTags": ["vanilla"],
+        "blurb": "Soft white peach and creamy vanilla with jasmine and osmanthus in a summer garden."
+      },
+      "card": {"nick":"the peach and cream afternoon","smells":"ripe white peaches with whipped cream in a sunny jasmine garden"},
+      "shop": {
+        "url": "https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html",
+        "img": "https://www.manceraparfums.com/930-large_square/vanille-exclusive.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+        "name": {"value":"Vanille Exclusive","status":"verified","sources":["src"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["osmanthus","white peach","brown sugar","whipped cream"],
+            "heart": ["indian tuberose","jasmine","violet"],
+            "base": ["vanilla","amber","sandalwood","precious white musk"]
+          },
+          "status": "verified",
+          "sources": ["src"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A peachy floral vanilla: osmanthus, white peach, brown sugar and whipped cream over tuberose, jasmine and violet, on vanilla, amber, sandalwood and musk (summary).",
+          "status": "derived",
+          "sources": ["src"]
+        },
+        "productImage": {"value":"https://www.manceraparfums.com/930-large_square/vanille-exclusive.jpg","status":"verified","sources":["src"]},
+        "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html","status":"verified","sources":["src"]},
+        "retail": {
+          "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["src"]
+        }
+      },
+      "sources": [
+        {
+          "id": "src",
+          "kind": "official-product-page",
+          "url": "https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html",
+          "title": "Mancera Paris, Vanille Exclusive (official shop, France)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.45,
+        "dimensions": {"temperature":0.6,"sweetness":0.75,"density":0.5,"intensity":0.5,"airiness":0.4,"brightness":0.55,"freshness":0.25,"wetness":0.1},
+        "emotional": {"comfort":0.6,"joy":0.55,"romance":0.45},
+        "olfactory": {"vanilla":0.65,"fruity":0.5,"white-floral":0.5,"gourmand":0.5,"musky":0.3},
+        "atmospheric": {"garden":0.55,"sunlit":0.5},
+        "textural": {"creamy":0.65,"silky":0.4},
+        "narrative": {"daydream":0.55,"first-love":0.35},
+        "aesthetic": {"coquette":0.5,"romantic":0.45},
+        "semanticDescription": "Juicy white peach and sugared cream with apricot-like osmanthus, a heart of tuberose and jasmine, and a soft base of vanilla, sandalwood and musk: peaches and cream in a summer garden.",
+        "palette": ["#f6d1b8","#e9d8a6"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    }
+  ],
+  "applied": {
+    "at": "2026-12-20",
+    "branch": "catalog/2026-12-backlog",
+    "imported": [
+      "tf-noir-extreme",
+      "tf-soleil-neige",
+      "tf-oud-minerale",
+      "tf-cafe-rose",
+      "tf-electric-cherry",
+      "tf-tuscan-leather",
+      "tf-ebene-fume",
+      "tf-bois-pacifique",
+      "tf-vanille-fatale",
+      "tf-rose-prick",
+      "lelabo-patchouli-24",
+      "lelabo-ambrette-9",
+      "lelabo-ylang-49",
+      "lelabo-labdanum-18",
+      "jm-wild-bluebell",
+      "jm-mimosa-and-cardamom",
+      "jm-english-pear-and-sweet-pea",
+      "jm-silver-birch-and-lavender",
+      "jm-poppy-and-barley",
+      "jm-honeysuckle-and-davana",
+      "jm-hinoki-and-cedarwood",
+      "mancera-wood-season",
+      "mancera-royal-vanilla",
+      "mancera-amberful",
+      "mancera-amber-fever",
+      "mancera-ombre-tonka",
+      "mancera-aoud-exclusif",
+      "mancera-black-line",
+      "mancera-vanille-exclusive"
+    ],
+    "skipped": [],
+    "rejected": []
+  }
+}

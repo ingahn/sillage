@@ -1,0 +1,81 @@
+{
+  "id": "mancera-amber-fever",
+  "listOrder": 212,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Amber Fever",
+    "brand": "Mancera",
+    "styles": ["sweet","warm-spicy"],
+    "vibes": ["cozy","bold"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["whisky notes","rose petals","oakmoss","tonka bean","indian jasmine","teakwood"],
+    "dislikeTags": ["vanilla","rose"],
+    "blurb": "Whisky, caramel and toasted hazelnut over a woody amber base."
+  },
+  "card": {"nick":"the nightcap","smells":"a glass of whisky, salted caramel and toasted hazelnuts by the fire"},
+  "shop": {"url":"https://www.manceraparfums.com/en/amber/85-amber-fever.html","img":"https://www.manceraparfums.com/958-large_square/amber-fever.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Amber Fever","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["whisky notes","tonka bean","roasted hazelnuts","caramel"],
+        "heart": ["rose petals","indian jasmine","violet"],
+        "base": ["oakmoss","teakwood","white musk","precious amber"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A gourmand amber: whisky, tonka, roasted hazelnut and caramel over rose, jasmine and violet, on oakmoss, teak, musk and amber (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/958-large_square/amber-fever.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/amber/85-amber-fever.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/amber/85-amber-fever.html",
+      "title": "Mancera Paris, Amber Fever (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.8,"sweetness":0.75,"density":0.7,"intensity":0.7,"airiness":0.2,"brightness":0.3,"freshness":0.1,"wetness":0.05},
+    "emotional": {"comfort":0.6,"sensuality":0.55,"confidence":0.5},
+    "olfactory": {"boozy":0.6,"gourmand":0.65,"amber":0.65,"woody":0.4,"floral":0.25},
+    "atmospheric": {"night":0.6,"domestic":0.4},
+    "textural": {"creamy":0.5,"velvety":0.5},
+    "narrative": {"celebration":0.45,"seduction":0.45},
+    "aesthetic": {"opulent":0.55,"dark-academia":0.4},
+    "semanticDescription": "A boozy gourmand: whisky and caramel with toasted hazelnut and tonka, a floral middle of rose and jasmine, drying to mossy teak, musk and rich amber.",
+    "palette": ["#8a4b1f","#d9a05b"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

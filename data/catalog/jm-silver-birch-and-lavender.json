@@ -1,0 +1,80 @@
+{
+  "id": "jm-silver-birch-and-lavender",
+  "listOrder": 205,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Silver Birch & Lavender",
+    "brand": "Jo Malone London",
+    "styles": ["fresh","woody"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","fall"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["grapefruit","english lavender","silver birch"],
+    "dislikeTags": ["citrus","lavender"],
+    "blurb": "Cool birch and aromatic lavender with a bitter grapefruit lift."
+  },
+  "card": {"nick":"the forest clearing at dawn","smells":"lavender rubbed between fingers in a cool birch forest at sunrise"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGG901_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Silver Birch & Lavender","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["grapefruit"],"heart":["english lavender"],"base":["silver birch"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "An aromatic woody scent: grapefruit over English lavender, silver birch and a note of roasted oak (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGG901_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+      "title": "Jo Malone London, Silver Birch & Lavender Cologne (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.35,"sweetness":0.15,"density":0.35,"intensity":0.4,"airiness":0.6,"brightness":0.6,"freshness":0.7,"wetness":0.2},
+    "emotional": {"calm":0.65,"confidence":0.4,"solitude":0.35},
+    "olfactory": {"aromatic":0.65,"woody":0.6,"citrus":0.4,"green":0.3},
+    "atmospheric": {"nature":0.7,"sunlit":0.3},
+    "textural": {"crisp":0.55},
+    "narrative": {"escape":0.45,"sanctuary":0.4},
+    "aesthetic": {"minimalist":0.5,"quiet-luxury":0.35},
+    "semanticDescription": "Grapefruit opening onto English lavender and the cool woody character of silver birch, with roasted oak in the base: fresh, aromatic and invigorating.",
+    "palette": ["#a7a9c9","#c8c6b8"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

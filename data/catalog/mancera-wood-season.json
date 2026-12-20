@@ -1,0 +1,81 @@
+{
+  "id": "mancera-wood-season",
+  "listOrder": 209,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Wood Season",
+    "brand": "Mancera",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["event","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["bergamot","marine breeze","balsamic labdanum","mandarin","miraculous rose","tonka beans"],
+    "dislikeTags": ["vanilla","rose","citrus","smoky"],
+    "blurb": "Citrus and spice burst into dark woods, amber and an earthy truffle note."
+  },
+  "card": {"nick":"the forest in autumn","smells":"spiced citrus, mossy bark and warm amber on a cold autumn walk"},
+  "shop": {"url":"https://www.manceraparfums.com/en/woody/151-wood-season.html","img":"https://www.manceraparfums.com/1198-large_square/wood-season.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Wood Season","status":"verified","sources":["src"]},
+    "concentration": {"value":null,"status":"unknown","sources":[]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["bergamot","mandarin","moldavian clary sage","black pepper","cinnamon"],
+        "heart": ["marine breeze","miraculous rose","black truffle"],
+        "base": ["balsamic labdanum","tonka beans","intense amber","oakmoss"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A spiced woody amber: citrus, clary sage, pepper and cinnamon over rose and black truffle, with labdanum, tonka and oakmoss (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/1198-large_square/wood-season.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/woody/151-wood-season.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/woody/151-wood-season.html",
+      "title": "Mancera Paris, Wood Season (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.65,"sweetness":0.3,"density":0.65,"intensity":0.75,"airiness":0.3,"brightness":0.4,"freshness":0.3,"wetness":0.1},
+    "emotional": {"confidence":0.7,"mystery":0.45,"sensuality":0.4},
+    "olfactory": {"woody":0.65,"spicy":0.55,"amber":0.55,"citrus":0.35,"earthy":0.35,"aromatic":0.25},
+    "atmospheric": {"nature":0.5,"night":0.4},
+    "textural": {"velvety":0.4,"crisp":0.25},
+    "narrative": {"adventure":0.5,"seduction":0.35},
+    "aesthetic": {"opulent":0.45,"dark-academia":0.4},
+    "semanticDescription": "Bergamot, mandarin, clary sage, black pepper and cinnamon over a marine breeze, rose and black truffle, then labdanum, tonka, amber and oakmoss: bold, earthy and spiced.",
+    "palette": ["#4a3423","#a6763d"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "lelabo-patchouli-24",
+  "listOrder": 198,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Patchouli 24",
+    "brand": "Le Labo",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["bold","cozy"],
+    "occasions": ["everyday","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["patchouli","birch","vanilla"],
+    "dislikeTags": ["vanilla","patchouli"],
+    "blurb": "Birch-tar smoke and leather with hidden patchouli and a soft vanilla finish."
+  },
+  "card": {"nick":"the campfire leather jacket","smells":"a leather jacket that sat by a woodfire, with a sweet vanilla lining"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PP24100__PRODUCT_01--IMG_1200--PATCHOULI24-2010014461.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Patchouli 24","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["patchouli","birch","vanilla"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A smoky leathery scent built around patchouli, dominated by birch tar and calmed with vanilla (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PP24100__PRODUCT_01--IMG_1200--PATCHOULI24-2010014461.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml",
+      "title": "Le Labo, Patchouli 24 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.65,"sweetness":0.35,"density":0.7,"intensity":0.75,"airiness":0.15,"brightness":0.2,"freshness":0.1,"wetness":0.05},
+    "emotional": {"mystery":0.6,"confidence":0.55,"comfort":0.4},
+    "olfactory": {"smoky":0.8,"leather":0.6,"earthy":0.4,"vanilla":0.4,"woody":0.4},
+    "atmospheric": {"nature":0.4,"night":0.45},
+    "textural": {"velvety":0.4},
+    "narrative": {"rebellion":0.55,"secret":0.4},
+    "aesthetic": {"grunge":0.55,"dark-academia":0.4},
+    "semanticDescription": "Smoky, leathery birch takes the lead over patchouli, with a touch of vanilla rounding off the darkness: unusual, sensual and hard to place.",
+    "palette": ["#2a201a","#a07850"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

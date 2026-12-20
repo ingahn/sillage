@@ -1,0 +1,72 @@
+{
+  "id": "tf-ebene-fume",
+  "listOrder": 194,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Ébène Fumé",
+    "brand": "Tom Ford",
+    "styles": ["woody"],
+    "vibes": ["bold","elegant"],
+    "occasions": ["event","everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["palo santo accord","african ebony accord","black pepper","cistus resin absolute","pine tar essence"],
+    "dislikeTags": ["smoky"],
+    "blurb": "Palo santo smoke and dark ebony wood with black pepper and a resinous, leathery hum."
+  },
+  "card": {"nick":"the smouldering palo santo stick","smells":"a dark wooden room where palo santo has just been burned"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TAGG01_2000x2000_0.png?v=1797787525"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Ébène Fumé","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["palo santo accord","african ebony accord","black pepper","cistus resin absolute","pine tar essence"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A smoky woody scent: palo santo and ebony accords with black pepper, cistus and pine tar (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TAGG01_2000x2000_0.png?v=1797787525","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":300,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Ébène Fumé Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.6,"sweetness":0.1,"density":0.65,"intensity":0.7,"airiness":0.25,"brightness":0.2,"freshness":0.2,"wetness":0.05},
+    "emotional": {"calm":0.55,"mystery":0.6,"solitude":0.5},
+    "olfactory": {"smoky":0.75,"woody":0.75,"resinous":0.5,"spicy":0.35,"leather":0.3},
+    "atmospheric": {"domestic":0.4,"night":0.5},
+    "textural": {"velvety":0.4,"mineral":0.3},
+    "narrative": {"ritual":0.75,"sanctuary":0.5},
+    "aesthetic": {"quiet-luxury":0.55,"gothic":0.35},
+    "semanticDescription": "Palo santo smoke over an ebony wood accord, with black pepper, cistus resin and pine tar for a leathery finish: meditative, dark and dry.",
+    "palette": ["#1f1a17","#6b5a48"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

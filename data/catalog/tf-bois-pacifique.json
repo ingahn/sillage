@@ -1,0 +1,76 @@
+{
+  "id": "tf-bois-pacifique",
+  "listOrder": 195,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Bois Pacifique",
+    "brand": "Tom Ford",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","spring"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["turmeric essence","sandalwood album essence","oakwood absolute","akigalawood","cardamom essence","olibanum essence"],
+    "dislikeTags": [],
+    "blurb": "Cardamom and turmeric warming creamy sandalwood and oak, lifted by a little incense."
+  },
+  "card": {"nick":"the cliffside forest at golden hour","smells":"sun-warmed sandalwood and spice in a breezy coastal forest"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEEX01_3000x3000_0S.png?v=1797787484"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Bois Pacifique","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["turmeric essence","sandalwood album essence","oakwood absolute","akigalawood","cardamom essence","olibanum essence"],
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A sunlit spicy wood: turmeric and cardamom over sandalwood, oakwood, akigalawood and olibanum (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEEX01_3000x3000_0S.png?v=1797787484","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Bois Pacifique Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.6,"sweetness":0.2,"density":0.5,"intensity":0.55,"airiness":0.45,"brightness":0.55,"freshness":0.35,"wetness":0.1},
+    "emotional": {"confidence":0.55,"calm":0.5,"joy":0.35},
+    "olfactory": {"woody":0.8,"spicy":0.5,"resinous":0.3,"aromatic":0.25},
+    "atmospheric": {"nature":0.65,"sunlit":0.55},
+    "textural": {"creamy":0.5,"crisp":0.25},
+    "narrative": {"adventure":0.55,"escape":0.4},
+    "aesthetic": {"quiet-luxury":0.55,"coastal":0.35},
+    "semanticDescription": "Turmeric and cardamom brightening sandalwood, oakwood and patchouli-like akigalawood, with olibanum smoothing the base: warm, airy woods in sunlight.",
+    "palette": ["#b9894f","#3e4f4a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

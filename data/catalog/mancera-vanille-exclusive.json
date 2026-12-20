@@ -1,0 +1,81 @@
+{
+  "id": "mancera-vanille-exclusive",
+  "listOrder": 216,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Vanille Exclusive",
+    "brand": "Mancera",
+    "styles": ["sweet","floral"],
+    "vibes": ["cozy","playful"],
+    "occasions": ["everyday","date"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["osmanthus","indian tuberose","vanilla","white peach","jasmine","amber"],
+    "dislikeTags": ["vanilla"],
+    "blurb": "Soft white peach and creamy vanilla with jasmine and osmanthus in a summer garden."
+  },
+  "card": {"nick":"the peach and cream afternoon","smells":"ripe white peaches with whipped cream in a sunny jasmine garden"},
+  "shop": {"url":"https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html","img":"https://www.manceraparfums.com/930-large_square/vanille-exclusive.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Vanille Exclusive","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["osmanthus","white peach","brown sugar","whipped cream"],
+        "heart": ["indian tuberose","jasmine","violet"],
+        "base": ["vanilla","amber","sandalwood","precious white musk"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A peachy floral vanilla: osmanthus, white peach, brown sugar and whipped cream over tuberose, jasmine and violet, on vanilla, amber, sandalwood and musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/930-large_square/vanille-exclusive.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html",
+      "title": "Mancera Paris, Vanille Exclusive (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.6,"sweetness":0.75,"density":0.5,"intensity":0.5,"airiness":0.4,"brightness":0.55,"freshness":0.25,"wetness":0.1},
+    "emotional": {"comfort":0.6,"joy":0.55,"romance":0.45},
+    "olfactory": {"vanilla":0.65,"fruity":0.5,"white-floral":0.5,"gourmand":0.5,"musky":0.3},
+    "atmospheric": {"garden":0.55,"sunlit":0.5},
+    "textural": {"creamy":0.65,"silky":0.4},
+    "narrative": {"daydream":0.55,"first-love":0.35},
+    "aesthetic": {"coquette":0.5,"romantic":0.45},
+    "semanticDescription": "Juicy white peach and sugared cream with apricot-like osmanthus, a heart of tuberose and jasmine, and a soft base of vanilla, sandalwood and musk: peaches and cream in a summer garden.",
+    "palette": ["#f6d1b8","#e9d8a6"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "mancera-aoud-exclusif",
+  "listOrder": 214,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Aoud Exclusif",
+    "brand": "Mancera",
+    "styles": ["woody","warm-spicy"],
+    "vibes": ["bold","sexy"],
+    "occasions": ["event","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["spices","rose","leather","violet","nepalese oud","patchouli leaves"],
+    "dislikeTags": ["rose","patchouli","oud","leather"],
+    "blurb": "Spice-bright oud and leather over rose and warm amber."
+  },
+  "card": {"nick":"the spice market at night","smells":"a dark spice market, polished leather and burning oud wood"},
+  "shop": {"url":"https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html","img":"https://www.manceraparfums.com/871-large_square/aoud-exclusif.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Aoud Exclusif","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["spices"],"heart":["rose","violet","patchouli leaves"],"base":["leather","nepalese oud","amber","vanilla","white musk"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A spiced oud leather: spices over rose, violet and patchouli, on leather, Nepalese oud, amber, vanilla and musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/871-large_square/aoud-exclusif.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":155,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html",
+      "title": "Mancera Paris, Aoud Exclusif (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.75,"sweetness":0.4,"density":0.8,"intensity":0.85,"airiness":0.15,"brightness":0.25,"freshness":0.1,"wetness":0.05},
+    "emotional": {"confidence":0.7,"mystery":0.6,"sensuality":0.55},
+    "olfactory": {"woody":0.7,"leather":0.55,"spicy":0.6,"amber":0.5,"rose":0.35,"resinous":0.35},
+    "atmospheric": {"night":0.65,"urban":0.35},
+    "textural": {"velvety":0.55},
+    "narrative": {"adventure":0.45,"seduction":0.45},
+    "aesthetic": {"opulent":0.7,"gothic":0.3},
+    "semanticDescription": "Bright spice gives way to a rosy, violet-tinged patchouli heart, then smoky Nepalese oud, polished leather and amber softened by vanilla and musk: powerful and dark.",
+    "palette": ["#3a1f14","#a04a2a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

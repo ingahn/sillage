@@ -1,0 +1,76 @@
+{
+  "id": "jm-poppy-and-barley",
+  "listOrder": 206,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Poppy & Barley",
+    "brand": "Jo Malone London",
+    "styles": ["floral","fresh"],
+    "vibes": ["playful","clean"],
+    "occasions": ["everyday"],
+    "seasons": ["summer","spring"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["blackcurrant","poppy","barley"],
+    "dislikeTags": [],
+    "blurb": "Juicy blackcurrant and red poppies drifting over soft, musky barley."
+  },
+  "card": {"nick":"the poppy field","smells":"red poppies at the edge of a sunlit barley field"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LA0001_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Poppy & Barley","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["blackcurrant"],"heart":["poppy"],"base":["barley"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A bright floral: blackcurrant over poppy with rose and violet, settling on soft barley and bran (summary).","status":"derived","sources":["src"]},
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LA0001_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+      "title": "Jo Malone London, Poppy & Barley Cologne (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.45,"sweetness":0.45,"density":0.3,"intensity":0.35,"airiness":0.65,"brightness":0.7,"freshness":0.55,"wetness":0.15},
+    "emotional": {"joy":0.65,"playfulness":0.5,"nostalgia":0.3},
+    "olfactory": {"floral":0.65,"fruity":0.5,"musky":0.35,"green":0.3},
+    "atmospheric": {"nature":0.6,"sunlit":0.6},
+    "textural": {"powdery":0.35,"crisp":0.35},
+    "narrative": {"daydream":0.45,"childhood":0.35},
+    "aesthetic": {"cottagecore":0.6,"bohemian":0.3},
+    "semanticDescription": "Crisp blackcurrant over vibrant poppy with rose and violet, resting on a soft, cereal-like barley musk: a lively field floral.",
+    "palette": ["#d64541","#e8d6a0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

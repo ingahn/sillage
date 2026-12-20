@@ -1,0 +1,81 @@
+{
+  "id": "mancera-amberful",
+  "listOrder": 211,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Amberful",
+    "brand": "Mancera",
+    "styles": ["warm-spicy","woody"],
+    "vibes": ["cozy","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["pink pepper","woodsy amber","intense amber","japanese yuzu","powdery violet","cedar moss"],
+    "dislikeTags": ["citrus"],
+    "blurb": "Glowing amber warmed with nutmeg and pink pepper, softened by powdery violet."
+  },
+  "card": {"nick":"the amber glow","smells":"a warm amber resin lamp, a pinch of nutmeg and a brush of violet powder"},
+  "shop": {"url":"https://www.manceraparfums.com/en/amber/123-amberful.html","img":"https://www.manceraparfums.com/1058-large_square/amberful.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Amberful","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["pink pepper","japanese yuzu","calabrian bergamot","indian nutmeg"],
+        "heart": ["woodsy amber","powdery violet","sulawesian patchouli"],
+        "base": ["intense amber","cedar moss"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A radiant spiced amber: pink pepper, yuzu, bergamot and nutmeg over amber, violet and patchouli, on amber and cedar moss (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/1058-large_square/amberful.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/amber/123-amberful.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":170,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/amber/123-amberful.html",
+      "title": "Mancera Paris, Amberful (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.8,"sweetness":0.5,"density":0.65,"intensity":0.7,"airiness":0.25,"brightness":0.4,"freshness":0.2,"wetness":0.05},
+    "emotional": {"sensuality":0.6,"comfort":0.55,"confidence":0.5},
+    "olfactory": {"amber":0.85,"spicy":0.5,"woody":0.45,"floral":0.25,"citrus":0.25},
+    "atmospheric": {"night":0.55,"domestic":0.35},
+    "textural": {"velvety":0.55,"powdery":0.35},
+    "narrative": {"seduction":0.5,"ritual":0.3},
+    "aesthetic": {"opulent":0.6,"glamorous":0.4},
+    "semanticDescription": "Peppery yuzu and nutmeg sparkle over a glowing heart of amber, with violet powder and patchouli, finishing on a mossy cedar warmth: radiant and enveloping.",
+    "palette": ["#c06c2b","#5a3a2a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "mancera-royal-vanilla",
+  "listOrder": 210,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Royal Vanilla",
+    "brand": "Mancera",
+    "styles": ["sweet","floral"],
+    "vibes": ["cozy","elegant"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["citrus fruits","caramel","amber","rose water","rose petals","white musk"],
+    "dislikeTags": ["rose","musk"],
+    "blurb": "Caramel and powdery florals melting into vanilla, amber and musk."
+  },
+  "card": {"nick":"the velvet vanilla","smells":"warm vanilla, caramel and rose petals in a powder-soft blanket"},
+  "shop": {"url":"https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html","img":"https://www.manceraparfums.com/940-large_square/royal-vanilla.jpg"},
+  "facts": {
+    "brand": {"value":"Mancera","status":"verified","sources":["src"]},
+    "name": {"value":"Royal Vanilla","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["citrus fruits","rose water","pink rhubarb leaves"],
+        "heart": ["caramel","rose petals","violet","orange blossom"],
+        "base": ["amber","white musk","vanilla","patchouli leaves"]
+      },
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A floral vanilla amber: citrus, rose water and rhubarb over caramel and florals, on amber, musk, vanilla and patchouli (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.manceraparfums.com/940-large_square/royal-vanilla.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":170,"currency":"EUR","sizeMl":120,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html",
+      "title": "Mancera Paris, Royal Vanilla (official shop, France)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.7,"sweetness":0.75,"density":0.6,"intensity":0.65,"airiness":0.25,"brightness":0.4,"freshness":0.15,"wetness":0.05},
+    "emotional": {"comfort":0.65,"romance":0.5,"sensuality":0.5},
+    "olfactory": {"vanilla":0.75,"amber":0.55,"gourmand":0.45,"floral":0.4,"rose":0.3,"musky":0.35},
+    "atmospheric": {"domestic":0.5,"night":0.35},
+    "textural": {"powdery":0.55,"creamy":0.5},
+    "narrative": {"seduction":0.4,"homecoming":0.35},
+    "aesthetic": {"glamorous":0.5,"romantic":0.45},
+    "semanticDescription": "Citrus, rose water and pink rhubarb leading to caramel, rose petals, violet and orange blossom, then amber, white musk, vanilla and patchouli: a powdery, floral vanilla.",
+    "palette": ["#e8c9a0","#a0522d"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.manceraparfums.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

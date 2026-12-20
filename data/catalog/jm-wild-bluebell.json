@@ -1,0 +1,80 @@
+{
+  "id": "jm-wild-bluebell",
+  "listOrder": 202,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Wild Bluebell",
+    "brand": "Jo Malone London",
+    "styles": ["floral","fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["bluebell","persimmon","white musk"],
+    "dislikeTags": ["musk"],
+    "blurb": "Cool, dewy bluebells and a soft persimmon note over clean white musk."
+  },
+  "card": {"nick":"the shady bluebell wood","smells":"a carpet of wild bluebells in a cool, shaded spring wood"},
+  "shop": {
+    "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2H601_1000x1000_0.png"
+  },
+  "facts": {
+    "brand": {"value":"Jo Malone London","status":"verified","sources":["src"]},
+    "name": {"value":"Wild Bluebell","status":"verified","sources":["src"]},
+    "concentration": {"value":"Cologne","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["bluebell"],"heart":["persimmon"],"base":["white musk"]},
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A dewy woodland floral: bluebell with green leaves and a touch of clove, persimmon and white musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2H601_1000x1000_0.png","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":175,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+      "title": "Jo Malone London, Wild Bluebell Cologne (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.35,"sweetness":0.4,"density":0.25,"intensity":0.35,"airiness":0.7,"brightness":0.65,"freshness":0.7,"wetness":0.45},
+    "emotional": {"calm":0.55,"joy":0.5,"nostalgia":0.35},
+    "olfactory": {"floral":0.75,"green":0.45,"fruity":0.3,"musky":0.45},
+    "atmospheric": {"nature":0.6,"garden":0.5,"rainy":0.3},
+    "textural": {"watery":0.4,"silky":0.4},
+    "narrative": {"daydream":0.5,"childhood":0.35},
+    "aesthetic": {"cottagecore":0.65,"romantic":0.35},
+    "semanticDescription": "A wild bluebell accord with crisp green leaves and a hint of clove, softened by milky persimmon and powdery white musk: dewy, delicate and calm.",
+    "palette": ["#5f6fb5","#d7e5c9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.jomalone.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

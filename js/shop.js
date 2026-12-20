@@ -1101,6 +1101,122 @@ const SHOP = {
   "by-rosie-jane-rosie": {
     "url": "https://byrosiejane.com/products/rosie-eau-de-parfum",
     "img": "https://cdn.shopify.com/s/files/1/0055/7609/7905/files/Rosie_EDP_01.1.png?v=1748701501"
+  },
+  "tf-noir-extreme": {
+    "url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T2TL01_2000x2000_0_e50771fe-7090-46b6-baf4-1bc396fd7374.png?v=1797787493"
+  },
+  "tf-soleil-neige": {
+    "url": "https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T35Z01_3000x3000_0_c02f01b7-59c9-428d-8507-ba2ba8afaaf7.png?v=1797787528"
+  },
+  "tf-oud-minerale": {
+    "url": "https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T0RQ01_3000x3000_0_fb6602a2-2321-4be2-9703-7f038d22cbd1.png?v=1797787473"
+  },
+  "tf-cafe-rose": {
+    "url": "https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T07I01_3000x3000_0_b465562d-999f-4755-b9bd-4091a5415728.png?v=1797787475"
+  },
+  "tf-electric-cherry": {
+    "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T37S01_3000x3000_0.png?v=1797794718"
+  },
+  "tf-tuscan-leather": {
+    "url": "https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T6G501_2000x2000_0.png?v=1797787461"
+  },
+  "tf-ebene-fume": {
+    "url": "https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TAGG01_2000x2000_0.png?v=1797787525"
+  },
+  "tf-bois-pacifique": {
+    "url": "https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEEX01_3000x3000_0S.png?v=1797787484"
+  },
+  "tf-vanille-fatale": {
+    "url": "https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_TEA501_2000x2000_0.png?v=1797787498"
+  },
+  "tf-rose-prick": {
+    "url": "https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T92C01_2000x2000_0_f1db4688-216b-414e-9be4-e94baee40e9f.png?v=1797791147"
+  },
+  "lelabo-patchouli-24": {
+    "url": "https://www.lelabofragrances.com/patchouli-24-145.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PP24100__PRODUCT_01--IMG_1200--PATCHOULI24-2010014461.jpg"
+  },
+  "lelabo-ambrette-9": {
+    "url": "https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg"
+  },
+  "lelabo-ylang-49": {
+    "url": "https://www.lelabofragrances.com/ylang-49-152.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PY49100__PRODUCT_01--IMG_1200--YLANG49--259684974.jpg"
+  },
+  "lelabo-labdanum-18": {
+    "url": "https://www.lelabofragrances.com/labdanum-18-138.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PL18100__PRODUCT_01--IMG_1200--LABDANUM18-1222174597.jpg"
+  },
+  "jm-wild-bluebell": {
+    "url": "https://www.jomalone.com/product/25946/18848/colognes/wild-bluebell-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L2H601_1000x1000_0.png"
+  },
+  "jm-mimosa-and-cardamom": {
+    "url": "https://www.jomalone.com/product/25946/37444/colognes/mimosa-cardamom-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L51C01_1000x1000_0.png"
+  },
+  "jm-english-pear-and-sweet-pea": {
+    "url": "https://www.jomalone.com/product/25946/118129/colognes/english-pear-sweet-pea-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKKJ01_1000x1000_0.png"
+  },
+  "jm-silver-birch-and-lavender": {
+    "url": "https://www.jomalone.com/product/25946/90184/colognes/silver-birch-lavender-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LGG901_1000x1000_0.png"
+  },
+  "jm-poppy-and-barley": {
+    "url": "https://www.jomalone.com/product/25946/68606/colognes/poppy-barley-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LA0001_1000x1000_0.png"
+  },
+  "jm-honeysuckle-and-davana": {
+    "url": "https://www.jomalone.com/product/25946/59947/colognes/honeysuckle-davana-cologne",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_L7JL01_1000x1000_0.png"
+  },
+  "jm-hinoki-and-cedarwood": {
+    "url": "https://www.jomalone.com/product/25946/127275/colognes/hinoki-cedarwood-cologne-intense",
+    "img": "https://www.jomalone.com/media/export/cms/products/1000x1000/jo_sku_LKMJ01_1000x1000_0.png"
+  },
+  "mancera-wood-season": {
+    "url": "https://www.manceraparfums.com/en/woody/151-wood-season.html",
+    "img": "https://www.manceraparfums.com/1198-large_square/wood-season.jpg"
+  },
+  "mancera-royal-vanilla": {
+    "url": "https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html",
+    "img": "https://www.manceraparfums.com/940-large_square/royal-vanilla.jpg"
+  },
+  "mancera-amberful": {
+    "url": "https://www.manceraparfums.com/en/amber/123-amberful.html",
+    "img": "https://www.manceraparfums.com/1058-large_square/amberful.jpg"
+  },
+  "mancera-amber-fever": {
+    "url": "https://www.manceraparfums.com/en/amber/85-amber-fever.html",
+    "img": "https://www.manceraparfums.com/958-large_square/amber-fever.jpg"
+  },
+  "mancera-ombre-tonka": {
+    "url": "https://www.manceraparfums.com/en/oriental/138-ombre-tonka.html",
+    "img": "https://www.manceraparfums.com/1104-large_square/ombre-tonka.jpg"
+  },
+  "mancera-aoud-exclusif": {
+    "url": "https://www.manceraparfums.com/en/oriental/73-aoud-exclusif.html",
+    "img": "https://www.manceraparfums.com/871-large_square/aoud-exclusif.jpg"
+  },
+  "mancera-black-line": {
+    "url": "https://www.manceraparfums.com/en/oriental/12-black-line.html",
+    "img": "https://www.manceraparfums.com/892-large_square/black-line.jpg"
+  },
+  "mancera-vanille-exclusive": {
+    "url": "https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html",
+    "img": "https://www.manceraparfums.com/930-large_square/vanille-exclusive.jpg"
   }
 };
 

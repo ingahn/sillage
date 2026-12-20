@@ -1,0 +1,80 @@
+{
+  "id": "tf-noir-extreme",
+  "listOrder": 188,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Noir Extreme",
+    "brand": "Tom Ford",
+    "styles": ["warm-spicy","sweet"],
+    "vibes": ["bold","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["fall","winter"],
+    "strength": "strong",
+    "price": "luxury",
+    "notes": ["neroli oil","saffron","indian kulfi","rose absolute","sandalwood","vanilla ember"],
+    "dislikeTags": ["vanilla","rose","citrus"],
+    "blurb": "Saffron, neroli and a creamy cardamom-milk dessert accord melting into rose, sandalwood and vanilla."
+  },
+  "card": {"nick":"the late dessert course","smells":"a spiced milk pudding eaten by candlelight in a velvet booth"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T2TL01_2000x2000_0_e50771fe-7090-46b6-baf4-1bc396fd7374.png?v=1797787493"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Noir Extreme","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["neroli oil","saffron","indian kulfi","rose absolute","sandalwood","vanilla ember"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A spiced amber gourmand: neroli and saffron over a milky kulfi accord, rose, sandalwood and vanilla (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T2TL01_2000x2000_0_e50771fe-7090-46b6-baf4-1bc396fd7374.png?v=1797787493",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":165,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Noir Extreme Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.85,"sweetness":0.7,"density":0.75,"intensity":0.75,"airiness":0.2,"brightness":0.35,"freshness":0.15,"wetness":0.05},
+    "emotional": {"sensuality":0.75,"confidence":0.7,"comfort":0.45,"mystery":0.4},
+    "olfactory": {"gourmand":0.6,"spicy":0.6,"amber":0.65,"vanilla":0.5,"woody":0.4,"floral":0.25},
+    "atmospheric": {"night":0.7,"nightlife":0.5},
+    "textural": {"creamy":0.65,"velvety":0.6},
+    "narrative": {"seduction":0.7,"celebration":0.35},
+    "aesthetic": {"opulent":0.7,"glamorous":0.55},
+    "semanticDescription": "Saffron and neroli open onto a creamy spiced-milk dessert accord, then rose, sandalwood and a heavy dose of amber and vanilla: rich, warm and made for evenings.",
+    "palette": ["#3b2418","#c08a4a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

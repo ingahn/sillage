@@ -1,0 +1,85 @@
+{
+  "id": "lelabo-ambrette-9",
+  "listOrder": 199,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Ambrette 9",
+    "brand": "Le Labo",
+    "styles": ["fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["ambrette seed","citrus","fruit"],
+    "dislikeTags": ["musk"],
+    "blurb": "Soft natural musk from ambrette seed with a bright citrus and fruit lift."
+  },
+  "card": {"nick":"the clean skin scent","smells":"just-washed skin with a hint of pear and orange peel"},
+  "shop": {
+    "url": "https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml",
+    "img": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Le Labo","status":"verified","sources":["src"]},
+    "name": {"value":"Ambrette 9","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": ["ambrette seed","citrus","fruit"],
+      "status": "verified",
+      "sources": ["src"],
+      "note": "Notes named in the brand's product description; Le Labo publishes no pyramid."
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {"value":"A light musky scent based on ambrette seed, kept fresh with citrus and fruit (summary).","status":"derived","sources":["src"]},
+    "productImage": {
+      "value": "https://lelabo.ips.photos/lelabo-java/images/skus/050PA09100__PRODUCT_01--IMG_1200--AMBRETTE9--527619127.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":250,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.lelabofragrances.com/ambrette-9-129.html?size=50ml",
+      "title": "Le Labo, Ambrette 9 Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.45,
+    "dimensions": {"temperature":0.4,"sweetness":0.35,"density":0.2,"intensity":0.25,"airiness":0.75,"brightness":0.65,"freshness":0.6,"wetness":0.2},
+    "emotional": {"calm":0.6,"comfort":0.5,"joy":0.4},
+    "olfactory": {"musky":0.75,"citrus":0.4,"fruity":0.4},
+    "atmospheric": {"domestic":0.5,"sunlit":0.35},
+    "textural": {"powdery":0.4,"silky":0.45},
+    "narrative": {"childhood":0.35,"daydream":0.4},
+    "aesthetic": {"minimalist":0.7},
+    "semanticDescription": "Ambrette seed musk worn lightly, freshened with citrus and fruit: soft, clean and close to the skin.",
+    "palette": ["#efe6da","#c9b89a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official notes named in the product description on www.lelabofragrances.com (checked 2026-12-20)",
+        "brand's own description of the scent",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "tf-electric-cherry",
+  "listOrder": 192,
+  "addedIn": "2026-12-backlog",
+  "listing": {
+    "name": "Electric Cherry",
+    "brand": "Tom Ford",
+    "styles": ["sweet","floral"],
+    "vibes": ["playful","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["morello cherry","pistachio accord","ginger","jasmine sambac absolute","sandalwood accord","ambrettolide"],
+    "dislikeTags": [],
+    "blurb": "Sour morello cherry and zingy ginger over jasmine and a soft, nutty musk."
+  },
+  "card": {"nick":"the cherry with a spark","smells":"a bowl of tart cherries, a slice of fresh ginger and jasmine on warm skin"},
+  "shop": {
+    "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum",
+    "img": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T37S01_3000x3000_0.png?v=1797794718"
+  },
+  "facts": {
+    "brand": {"value":"Tom Ford","status":"verified","sources":["src"]},
+    "name": {"value":"Electric Cherry","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["morello cherry","pistachio accord","ginger","jasmine sambac absolute","sandalwood accord","ambrettolide"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A tart cherry floral: morello cherry and ginger with pistachio, jasmine sambac, sandalwood and ambrettolide musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T37S01_3000x3000_0.png?v=1797794718","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":405,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum",
+      "title": "TOM FORD BEAUTY, Electric Cherry Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.55,"sweetness":0.6,"density":0.45,"intensity":0.55,"airiness":0.45,"brightness":0.7,"freshness":0.35,"wetness":0.2},
+    "emotional": {"playfulness":0.7,"sensuality":0.5,"joy":0.5},
+    "olfactory": {"fruity":0.75,"spicy":0.4,"white-floral":0.45,"musky":0.5,"gourmand":0.3,"woody":0.25},
+    "atmospheric": {"nightlife":0.55,"sunlit":0.3},
+    "textural": {"sparkling":0.55,"silky":0.4},
+    "narrative": {"first-love":0.5,"celebration":0.45},
+    "aesthetic": {"coquette":0.55,"pop-kitsch":0.4},
+    "semanticDescription": "Tart morello cherry jolted by Shimoga ginger, then jasmine sambac and a pistachio accord over sandalwood and ambrettolide musk: juicy, bright and flirtatious.",
+    "palette": ["#9e1b32","#f2c7c9"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-backlog",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes on www.tomfordbeauty.com (checked 2026-12-20)","brand's own description of the scent","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}
