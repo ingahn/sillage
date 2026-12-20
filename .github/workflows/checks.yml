@@ -1,0 +1,27 @@
+# Checks every pull request and every branch push (catalog batches included): the
+# fragrance data, the tests and the production build. Nothing is deployed here; the
+# Deploy workflow runs the same checks again before publishing from main.
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fragrance catalog is valid and generated files are current
+        run: npm run catalog:check
+      - run: npm test
+      - run: npm run build

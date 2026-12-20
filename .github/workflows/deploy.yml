@@ -28,6 +28,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Fails if the fragrance data is invalid or a generated file is out of date
+      - run: npm run catalog:check
       - run: npm test
       - run: npm run build
         env:
