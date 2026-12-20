@@ -639,6 +639,34 @@ function memoryReading(a, lens) {
     </section>`;
 }
 
+// While Claude reads (often about half a minute), show what Sillage is looking at, one step
+// at a time, so the wait doesn't feel stuck. The steps describe the reading; they are not a
+// live progress bar. Returns a stop function; it also stops when the box is replaced.
+const READING_STEP_MS = 5500;
+function readingProgress(box, steps, note = "This usually takes about half a minute.") {
+  if (!box) return () => {};
+  box.innerHTML = `<div class="pick-empty reading-progress">
+    <p class="reading-progress-now" role="status" aria-live="polite"></p>
+    <ol class="reading-steps" aria-hidden="true">${steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+    <p class="reading-progress-note">${esc(note)}</p>
+  </div>`;
+  const now = box.querySelector(".reading-progress-now"), items = [...box.querySelectorAll(".reading-steps li")];
+  let i = 0, timer = null;
+  const show = () => {
+    items.forEach((li, k) => { li.classList.toggle("is-done", k < i); li.classList.toggle("is-now", k === i); });
+    now.textContent = i < steps.length ? `${steps[i]}...` : "Almost there...";
+  };
+  const stop = () => { clearInterval(timer); timer = null; };
+  show();
+  timer = setInterval(() => {
+    if (!now.isConnected) return stop();
+    if (i < steps.length) { i++; show(); } else stop();
+  }, READING_STEP_MS);
+  return stop;
+}
+const MEMORY_STEPS = ["Reading your memory as a whole story", "Finding the feelings in it", "Picturing the place: the light, the air, the weather", "Noticing the textures and scents", "Weighing what matters most", "Choosing three perfumes from the collection"];
+const songSteps = withContext => ["Reading what the song is about", "Finding its feelings", "Imagining the world it builds", ...(withContext ? ["Adding what it means to you"] : []), "Choosing three perfumes from the collection"];
+
 function memoryMessage(text, { retry = false } = {}) {
   const box = document.getElementById("memory-result");
   if (!box) return;
@@ -675,7 +703,7 @@ async function findMemoryScent(text) {
   }
   memoryState.text = memory;
   setMemoryBusy(true);
-  memoryMessage("Reading your memory as a whole story, not word by word. This takes a few seconds.");
+  const stopProgress = readingProgress(box, MEMORY_STEPS);
   try {
     // The matcher loads while Claude reads; nothing for the on-device reader loads yet
     const matcherReady = loadMemoryMatcher();
@@ -720,6 +748,7 @@ async function findMemoryScent(text) {
   } catch (err) {
     memoryMessage("The perfume list didn't load. Check your connection and try again. Your memory is still in the box.", { retry: true });
   } finally {
+    stopProgress();
     setMemoryBusy(false);
   }
 }
@@ -924,7 +953,7 @@ async function findSongScent(form) {
   if (!rec || songState.busy) return;
   const context = form.querySelector("textarea").value.trim();
   setSongBusy(true);
-  songMessage(context ? "Reading the song and what it means to you. This can take a few seconds." : "Reading the song. This can take a few seconds.");
+  const stopProgress = readingProgress(document.getElementById("song-scent"), songSteps(Boolean(context)));
   setDeck({ busy: true });
   try {
     const matcherReady = loadSongCatalog();
@@ -935,6 +964,7 @@ async function findSongScent(form) {
   } catch (err) {
     songMessage(`${esc(err?.message || "Something went wrong reading that song.")}${err?.retryable === false ? "" : " Try again in a moment."}`, { retry: err?.retryable !== false });
   } finally {
+    stopProgress();
     setSongBusy(false);
     setDeck({ busy: false });
   }

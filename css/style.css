@@ -606,6 +606,16 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .memory-form .btn { justify-self: start; }
 .memory-result:not(:empty) { max-width: 860px; margin: 2.4rem auto 0; scroll-margin-top: 1.5rem; }
 .pick-empty { background: var(--tea); padding: 1rem 1.2rem; max-width: 860px; margin: 1.6rem auto 0; }
+.reading-progress-now { font-family: var(--serif); font-size: 1.35rem; color: var(--magenta); margin: 0 0 .8rem; min-height: 1.6em; }
+.reading-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.reading-steps li { position: relative; padding-left: 1.5rem; opacity: .45; transition: opacity .4s ease; }
+.reading-steps li::before { content: ""; position: absolute; left: .2rem; top: .55em; width: .55rem; height: .55rem; border-radius: 50%; border: 1.5px solid var(--viridian); }
+.reading-steps li.is-done { opacity: .75; }
+.reading-steps li.is-done::before { background: var(--viridian); }
+.reading-steps li.is-now { opacity: 1; font-weight: 500; }
+.reading-steps li.is-now::before { background: var(--magenta); border-color: var(--magenta); animation: reading-pulse 1.4s ease-in-out infinite; }
+@keyframes reading-pulse { 50% { transform: scale(1.35); } }
+.reading-progress-note { font-size: .9rem; font-style: italic; opacity: .8; margin: .9rem 0 0; }
 .reader-note { font-size: .9rem; font-style: italic; opacity: .8; margin: 0 0 1rem; }
 .pick-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; margin-top: 1.4rem; }
 .pick-card .rx-head { justify-content: flex-start; }
