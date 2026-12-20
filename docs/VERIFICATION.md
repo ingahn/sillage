@@ -10,7 +10,7 @@ Last full run: Dec 16, 2026, on branch `recovery/2026-12-16` (Phase I of the rec
 |---|---|---|
 | Unit and integration tests (Anthropic API blocked) | `npm test` | 117 of 117 pass |
 | Fragrance database | `node scripts/validate-fragrances.mjs` | 0 errors |
-| Database up to date with its sources | `node scripts/migrate-fragrances.mjs --check` | up to date, 120 fragrances |
+| Generated catalog files up to date and valid | `npm run catalog:check` | Catalog OK, every generated file up to date |
 | Experimental v2 | `node experimental/v2/scripts/validate-profiles.mjs` | 0 errors, 0 warnings |
 | Archived audio code stays unimported | `node --test archive/audio-analysis/tests/` | 4 of 4 pass |
 | Production build | `npm run build` | builds; no rerank endpoint, no v2 data in the bundle |

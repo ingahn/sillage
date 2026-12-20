@@ -12,11 +12,13 @@ Live site: https://ingahn.github.io/sillage/
 - `js/matcher.js`: the quiz's matching logic
 - `js/sketches.js`: black ink line sketches for perfume notes
 - `js/brand.js`: the lily logo and the vintage perfume bottle loader
-- `js/profiles.js`: a nickname and "smells like" line for each perfume on the results cards
-- `js/shop.js`: each perfume's official product page and product photo (perfumes without a photo show the drawn bottle)
+- `js/profiles.js`: a nickname and "smells like" line for each perfume on the results cards (generated)
+- `js/shop.js`: each perfume's official product page and product photo, perfumes without a photo show the drawn bottle (generated)
 - `PHOTOS.md`: the list of site photos to replace, with file names and what to look for
 - `js/app.js`: tabs, quiz flow and results
-- `data/perfumes.json`: the original perfume catalog (the quiz reads it)
+- `data/catalog/`: one record per perfume, the only fragrance data anyone edits. Add perfumes with the intake pipeline in [docs/ADDING-FRAGRANCES.md](docs/ADDING-FRAGRANCES.md)
+- `intake/`: perfume batches being added, with their dry-run reports
+- `data/perfumes.json`: the quiz and library list (generated from `data/catalog/`)
 - `data/fragrances.json`, `data/vocabulary.v1.json`: the fragrance database in schema v1 and its vocabulary, used by Describe a memory and Music match (see `docs/FRAGRANCE-DATA.md`)
 - `js/engine/`: the one recommendation engine for memories and songs (see `docs/RECOMMENDATION-ENGINE.md`); `js/catalog.js` loads its catalog
 - `server/`: the Cloudflare Worker routes for memory reading, Music match and optional reranking
@@ -77,7 +79,7 @@ Every run is logged in the browser (`js/match-log.js`; type `SILLAGE_LOG()` in t
 
 ### The fragrance profiles
 - `js/scent-scales.js`: the shared 0 to 1 scales and what each note family brings
-- `scripts/build-scent-profiles.mjs`: builds `data/scent-profiles.json` (facts kept apart from Sillage's editorial reading; the site doesn't load it, it is the input for the embeddings), `data/scent-embeddings.json` and `data/semantic-anchors.json`. Run `npm run profiles` after changing `data/perfumes.json`, `js/profiles.js` or the scales. Hand corrections go in `data/profile-overrides.json` (optional; create it when you need one).
+- `scripts/build-scent-profiles.mjs`: builds `data/scent-profiles.json` (facts kept apart from Sillage's editorial reading; the site doesn't load it, it is the input for the embeddings), `data/scent-embeddings.json` and `data/semantic-anchors.json`. `npm run catalog:build` runs it, re-embedding only when the catalog or the scales changed. Hand corrections go in `data/profile-overrides.json` (optional; create it when you need one).
 - `tests/analyzers.test.mjs`, `tests/shared-engine.test.mjs`, `tests/engine.test.mjs`: memories with the same words and different meanings, ambiguous and emotionally complex inputs, and the shared engine. `tests/music.test.mjs` covers Music match. Run `npm test`.
 
 ## Run locally

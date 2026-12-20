@@ -1,57 +1,54 @@
-# Fragrance data, schema v1
+# Fragrance data, schema v1.1
 
-Sillage's fragrance database in one standard shape. Describe a memory and Music match score against it through `js/engine/`; the quiz still reads `data/perfumes.json`. This document covers the schema, the vocabulary, how profiles are rated, how the migration works, and how to add a fragrance.
+Sillage's fragrance database in one standard shape. Describe a memory and Music match score against it through `js/engine/`; the quiz reads `data/perfumes.json`. Every file here is built from one record per perfume in `data/catalog/`. This document covers the schema, the vocabulary, how profiles are rated and how the files are built. To add perfumes, follow [ADDING-FRAGRANCES.md](ADDING-FRAGRANCES.md).
 
 ## Files
 
 | File | What it is | Edit by hand? |
 |---|---|---|
-| `data/perfumes.json` | The original catalog and the migration's starting point. The quiz reads it. | Yes, as before |
-| `js/shop.js`, `js/profiles.js` | Product links and photos, results-card nicknames | Yes, as before |
+| `data/catalog/<id>.json` | **The source of truth.** One record per perfume: quiz listing, results card, shop link, facts with sources, profile | Yes, but add new perfumes through the intake pipeline |
+| `intake/<batch>.json` | Proposed perfumes waiting for review, and the history of applied batches | Yes, this is where new perfumes are researched |
 | `data/vocabulary.v1.json` | Every supported attribute and what it means | Only to change the vocabulary (see Versioning) |
-| `data/enrichment/*.json` | Hand-written profiles and fact checks, one file per batch | Yes, this is where profiling happens |
-| `data/fragrances.json` | The combined database in schema v1 | **No.** It is generated |
-| `data/schema/fragrance.v1.schema.json` | JSON Schema for one record | Only with a schema version bump |
-| `scripts/migrate-fragrances.mjs` | Builds `data/fragrances.json` from everything above | |
-| `scripts/validate-fragrances.mjs` | Checks the database | |
-| `scripts/report-profiles.mjs` | Writes `docs/fragrance-profiles-review.md` for review | |
-| `tests/fragrance-data.test.mjs` | Tests run by `npm test` | |
+| `data/schema/fragrance.v1.schema.json` | JSON Schema for one record in `data/fragrances.json` | Only with a schema version bump |
+| `data/fragrances.json` | The combined database in schema v1.1 | **No.** Generated |
+| `data/perfumes.json` | The quiz and library list | **No.** Generated |
+| `js/shop.js`, `js/profiles.js` | Product links and photos; results-card nicknames | **No.** Generated |
+| `data/scent-profiles.json`, `data/scent-embeddings.json`, `data/semantic-anchors.json` | Semantic assets for memory and music matching | **No.** Generated |
+| `docs/fragrance-profiles-review.md` | Every profile in readable form, for review | **No.** Generated |
+| `scripts/catalog/` | The catalog commands: build, check, intake, regression, health | |
+| `scripts/migrate-fragrances.mjs` | Builds `data/fragrances.json` from the records | |
+| `scripts/build-scent-profiles.mjs` | Builds the semantic assets | |
+| `scripts/validate-fragrances.mjs` | Checks the database and the website fields | |
+| `tests/fragrance-data.test.mjs`, `tests/catalog-pipeline.test.mjs` | Tests run by `npm test` | |
 
 `js/catalog.js` loads `data/fragrances.json` and `data/vocabulary.v1.json` for the shared engine. Vocabulary v1 is the canonical vocabulary; do not start another one (a draft v2 is parked in `experimental/v2/`).
 
 ## Commands
 
 ```bash
-node scripts/migrate-fragrances.mjs
+npm run catalog:build
 ```
 
 ```bash
-node scripts/validate-fragrances.mjs
+npm run catalog:check
 ```
 
-```bash
-node scripts/report-profiles.mjs
-```
-
-```bash
-npm test
-```
-
-`migrate-fragrances.mjs --check` fails if `data/fragrances.json` is out of date. `validate-fragrances.mjs --verbose` lists every warning, and `--strict` turns warnings into failures (useful once every fact is verified).
+`catalog:build` rebuilds every generated file from `data/catalog/`. It re-embeds only when something the embeddings depend on changed (each semantic file carries an `inputs` fingerprint), so an unchanged catalog builds in under a second. `catalog:check` fails if any generated file is out of date or invalid; CI runs it before every deploy, without needing the embedding model. `node scripts/validate-fragrances.mjs --verbose` lists every warning, and `--strict` turns warnings into failures. The intake commands are in [ADDING-FRAGRANCES.md](ADDING-FRAGRANCES.md).
 
 ## The schema
 
 Each record in `data/fragrances.json` has seven parts.
 
 ```
-id            stable id, the same one used in perfumes.json, shop.js and profiles.js
+id            stable id, the file name in data/catalog/ and the key everywhere else
 facts         what the brand says: brand, name, concentration, release year, perfumers,
-              notes, accords, official description, product image, product page
+              notes, accords, official description, product image, product page, retail
 sources       where facts came from, each with an id, kind, url and the date it was checked
 verification  a summary: which facts are verified, unverified or unknown
-catalog       the original perfumes.json, shop.js and profiles.js entries, copied unchanged
+catalog       the record's quiz listing, shop link and results card (as in perfumes.json,
+              shop.js and profiles.js)
 profile       Sillage's interpretation: scores, description, palette, confidence, provenance
-schemaVersion "1.0.0"
+schemaVersion "1.1.0"
 ```
 
 ### Facts are kept apart from interpretation
@@ -160,84 +157,60 @@ For the spectrums, 0 is the low end (no sweetness at all, icy cold), not a missi
 | 0.4 to 0.5 | Rated mainly from the note list and the brand's description |
 | below 0.4 | A guess. The validator warns. |
 
-All 120 profiles (batches `sample-v1` and `batch-02`) were drafted by Claude from the catalog notes and general knowledge of published descriptions, without smelling them. None is above 0.7, lesser-known niche fragrances sit at 0.35 to 0.45, and every one is a `draft` until reviewed.
+The first 120 profiles (batches `sample-v1` and `batch-02`, now folded into the records) were drafted by Claude from the catalog notes and general knowledge of published descriptions, without smelling them. None is above 0.7, lesser-known niche fragrances sit at 0.35 to 0.45, and every one is a `draft` until reviewed.
 
 ### Provenance
 
 `provenance` records who rated it, how (`editorial-inference`, `panel-evaluation`, `wear-test` or `imported`), the batch, the date, what the rating was based on, who reviewed it, and which vocabulary version it used.
 
-## Migration
+## How the files are built
 
-`scripts/migrate-fragrances.mjs` is deterministic: the same inputs always give the same file.
+Everything is deterministic: the same records always give the same files.
 
-1. Read `data/perfumes.json`, `js/shop.js`, `js/profiles.js` and the vocabulary.
-2. For each perfume, in the original order and with the original id:
-   - copy its three legacy entries, unchanged, into `catalog`;
-   - make the facts: brand, name and notes from the catalog (`unverified`); concentration from the product name when it says so (`derived`); product page and photo from `shop.js` (`unverified`); everything else `unknown`;
-   - add a `pending` profile with every value `null`.
-3. Apply every file in `data/enrichment/` in name order. A later file overrides an earlier one for the same fact or profile.
-4. In an enrichment profile, a group lists only the attributes that are present; attributes it leaves out become 0, because the rater looked and found none. Writing `null` for a single attribute, or for a whole group, keeps it unevaluated. The five required spectrums must always be written out.
-5. Summarize verification and write `data/fragrances.json`.
+1. Read every record in `data/catalog/`, in `listOrder`.
+2. Write `data/perfumes.json`, `js/shop.js` and `js/profiles.js` from the records' `listing`, `shop` and `card`.
+3. `scripts/migrate-fragrances.mjs` writes `data/fragrances.json`: each record's facts and sources as they are, a verification summary, and the profile expanded to every attribute. In a record's profile, a group lists only the attributes that are present; attributes it leaves out become 0, because the rater looked and found none. Writing `null` for an attribute or a whole group keeps it unevaluated. The five required spectrums must always be written out.
+4. `scripts/build-scent-profiles.mjs` builds the semantic assets with the model the site embeds visitors' words with (`js/embedder.js`). Emotions are scaled across the whole collection, so a new perfume at an extreme can nudge existing perfumes slightly; the intake report shows how much.
+5. Write the review report.
 
-The migration refuses to write if an enrichment file names an id that does not exist, uses an attribute that is not in the vocabulary, leaves out a required spectrum, or was written for a different vocabulary version.
+The build refuses to write if a record uses an attribute that is not in the vocabulary, leaves out a required spectrum, was written for a different vocabulary version, or fails validation.
 
 ## Validation
 
 `scripts/validate-fragrances.mjs` fails (exit code 1) on:
 
 - a missing or repeated id, or two records with the same brand and name
-- any id used by `perfumes.json`, `shop.js` or `profiles.js` that is missing
-- a `catalog.perfume` that no longer matches `data/perfumes.json`
+- any id used by `perfumes.json`, `shop.js` or `profiles.js` that is missing, or any fragrance missing from them
+- website fields the quiz cannot use: styles, vibes, occasions, seasons, strength, price or dislike tags outside the quiz's own options (read from `js/matcher.js`), an empty note list, a missing blurb or results card, a malformed shop link
 - a missing fact, an unsupported status, `unknown` with a value, a value with no status, a citation of a missing source, or `verified` without a dated source URL
 - an implausible year, a non-https URL, or a badly shaped notes list
 - a profile group or attribute that is missing or not in the vocabulary
 - a value that is not a number from 0 to 1 with at most two decimals
 - a pending profile with values, or a draft profile with any `null`
 - a missing description, confidence, provenance, or reviewer (for reviewed profiles)
-- an em dash in the description
+- an em dash in the description or website copy
 - two profiles that are identical
 
-It warns about unverified and unknown facts, pending profiles, profiles at least 98.5% similar, a group scored all zero, and confidence below 0.4.
+It warns about unverified and unknown facts, pending profiles, profiles at least 98.5% similar, a group scored all zero, confidence below 0.4, and perfumes with no product link or photo.
+
+`catalog:check` adds the embeddings: every perfume must have a vector of the right size from the site's model, built from the current catalog.
 
 ## Adding a fragrance
 
-1. Add it to `data/perfumes.json` with a new, permanent id (lowercase words joined by hyphens), and to `js/shop.js` and `js/profiles.js` if it has a product page and a card. The website picks it up as before.
-2. Run the migration. The new fragrance appears with a pending profile.
-3. Profile it in an enrichment file. Add to the current batch, or start a new one such as `data/enrichment/batch-02.json` with the same header fields as `sample-v1.json`:
+Use the intake pipeline: [ADDING-FRAGRANCES.md](ADDING-FRAGRANCES.md). Never add a perfume by editing generated files.
 
-```json
-"brand-new-fragrance": {
-  "facts": {
-    "releaseYear": { "value": 2024, "status": "verified", "sources": ["official-page"] }
-  },
-  "sources": {
-    "official-page": { "kind": "official-product-page", "url": "https://brand.example/product", "accessed": "2026-12-20" }
-  },
-  "profile": {
-    "confidence": 0.6,
-    "dimensions": { "temperature": 0.5, "sweetness": 0.3, "density": 0.4, "intensity": 0.5, "airiness": 0.5, "brightness": 0.5, "freshness": 0.5, "wetness": 0.2 },
-    "emotional": { "calm": 0.6 },
-    "olfactory": { "woody": 0.7 },
-    "atmospheric": { "nature": 0.5 },
-    "textural": { "creamy": 0.4 },
-    "narrative": { "sanctuary": 0.4 },
-    "aesthetic": { "minimalist": 0.6 },
-    "semanticDescription": "One or two sentences on what it smells like and the world it belongs to.",
-    "palette": ["#cfc3ad"]
-  }
-}
-```
+### Verifying a fact on an existing perfume
 
-4. Run the migration, the validator, the review report and `npm test`.
+Open the brand's own product page. If it confirms the fact, edit the perfume's record in `data/catalog/<id>.json`: set the fact's `status` to `verified`, add a source with that URL and today's date as `accessed` (or add `accessed` to the existing `official-page` source), and correct the value if it differs. Then run `npm run catalog:build`.
 
-### Verifying a fact
+### The retail fact
 
-Open the brand's own product page. If it confirms the fact, set the fact's `status` to `verified`, cite a source with that URL and today's date as `accessed`, and correct the value if it differs. The product page that came from `shop.js` is already available as the source id `official-page`; to verify against it, list it under `sources` in the enrichment entry with an `accessed` date.
+Added in schema 1.1.0. Its value is `{ "amount": 165, "currency": "USD", "sizeMl": 75, "checked": "2026-12-20" }`: a full-bottle price seen on a source, and the day it was seen. Prices change, so `checked` matters more than the number. The quiz's price band (`budget` under $60, `mid` $60 to $130, `luxury` above) is worked out from it when the price is in US dollars.
 
 ## Versioning
 
-- `schemaVersion` (now 1.0.0) changes when the record shape changes. Bump the minor version for added optional fields and the major version for anything that breaks readers, and update the migration, the validator and the JSON Schema together.
-- `vocabularyVersion` (now 1.0.0) changes when attributes are added, removed or redefined. Adding an attribute is a minor bump: existing profiles must give it a value (it can be `null` at first, but then the profile is incomplete). Renaming or redefining is a major bump. Enrichment files record the version they were written for, and the migration refuses a mismatch so old ratings are never silently read against new meanings.
+- `schemaVersion` (now 1.1.0; 1.1.0 added the `retail` fact) changes when the record shape changes. Bump the minor version for added optional fields and the major version for anything that breaks readers, and update the migration, the validator and the JSON Schema together.
+- `vocabularyVersion` (now 1.0.0) changes when attributes are added, removed or redefined. Adding an attribute is a minor bump: existing profiles must give it a value (it can be `null` at first, but then the profile is incomplete). Renaming or redefining is a major bump. Every profile records the version it was written for, and the build refuses a mismatch so old ratings are never silently read against new meanings.
 
 ## Experimental: vocabulary v2
 

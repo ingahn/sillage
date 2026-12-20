@@ -101,7 +101,7 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 - **Done when:** the set scores better with no regressions, and no single perfume leads emotionally unrelated memories.
 
 ### P1.3 Fragrance ingestion pipeline
-- **Status:** to do
+- **Status:** done (Dec 20, 2026), going further than planned at Nadia's request. Each perfume is now one record in `data/catalog/`, and every other fragrance file is generated from it. New perfumes go through `intake/` batches: prepare, validate, a dry-run preview with regression and eligibility checks, approval, and an all-or-nothing apply. CI blocks deploys on invalid or stale catalog data. How-to: `docs/ADDING-FRAGRANCES.md`. The five-perfume demonstration batch waits for Nadia's approval.
 - **Now:** adding a perfume means editing 4 places by hand:
   - `data/perfumes.json`
   - `js/shop.js`
@@ -137,7 +137,7 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 ### P2.1 Verify facts and review profiles
 - **Status:** to do
 - **Now:** 0 of 120 fragrances have verified facts. All profiles are drafts. Accords are filled in for 0 of 120, concentration for 9, perfumers for 49.
-- **Files:** `data/enrichment/`
+- **Files:** `data/catalog/` (was `data/enrichment/`, folded into the records in P1.3)
 - **Change:** check each perfume against the brand's own page, fill in accords, and mark profiles reviewed. Only a person marks a profile reviewed.
 - **Depends on:** P1.3. **Complexity:** L. **Paid:** no.
 - **Done when:** the 120 current perfumes are verified and reviewed.
