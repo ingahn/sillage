@@ -1,0 +1,84 @@
+{
+  "id": "diptyque-do-son",
+  "listOrder": 122,
+  "addedIn": "2026-12-demo",
+  "listing": {
+    "name": "Do Son",
+    "brand": "Diptyque",
+    "styles": ["floral"],
+    "vibes": ["elegant","sexy"],
+    "occasions": ["date","event"],
+    "seasons": ["spring","summer"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["tuberose","orange blossom","jasmine","amberwood"],
+    "dislikeTags": [],
+    "blurb": "Tuberose and jasmine carried on a sea breeze at sundown: a white floral that feels like a warm evening by the water."
+  },
+  "card": {"nick":"the seaside dusk","smells":"white flowers drifting in through an open window as the sun goes down over the bay"},
+  "shop": {
+    "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+    "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386"
+  },
+  "facts": {
+    "brand": {"value":"Diptyque","status":"verified","sources":["official"]},
+    "name": {"value":"Do Son","status":"verified","sources":["official"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["tuberose","orange blossom","jasmine","amberwood"],"status":"verified","sources":["official"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A tuberose at dusk with jasmine and orange blossom, inspired by a founder's childhood summers on the Vietnamese coast (summary).",
+      "status": "derived",
+      "sources": ["official"]
+    },
+    "productImage": {
+      "value": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386",
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1","status":"verified","sources":["official"]},
+    "retail": {
+      "value": {"amount":260,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["official"]
+    }
+  },
+  "sources": [
+    {
+      "id": "official",
+      "kind": "official-product-page",
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+      "title": "Diptyque, Do Son Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.55,"sweetness":0.4,"density":0.5,"intensity":0.55,"airiness":0.5,"brightness":0.5,"freshness":0.35,"wetness":0.4},
+    "emotional": {"romance":0.65,"sensuality":0.6,"nostalgia":0.6,"longing":0.4,"calm":0.3},
+    "olfactory": {"white-floral":0.9,"floral":0.7,"aquatic":0.25,"woody":0.25,"amber":0.2},
+    "atmospheric": {"seaside":0.7,"night":0.5,"garden":0.45},
+    "textural": {"creamy":0.5,"silky":0.45,"watery":0.2},
+    "narrative": {"childhood":0.5,"homecoming":0.4,"seduction":0.35,"daydream":0.35},
+    "aesthetic": {"romantic":0.7,"coastal":0.3},
+    "semanticDescription": "Tuberose and jasmine opening in warm evening air off the water, creamy but not heavy, with a faint woody shadow underneath: a white floral built from a memory rather than a bouquet.",
+    "palette": ["#f1ece0","#3d4f5c"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-demo",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official key notes on diptyqueparis.com (checked 2026-12-20)",
+        "brand story (Do Son, a founder's childhood summers by the sea)",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

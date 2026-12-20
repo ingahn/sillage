@@ -1,0 +1,84 @@
+{
+  "id": "replica-under-the-lemon-trees",
+  "listOrder": 124,
+  "addedIn": "2026-12-demo",
+  "listing": {
+    "name": "Replica Under the Lemon Trees",
+    "brand": "Maison Margiela",
+    "styles": ["fresh"],
+    "vibes": ["clean","playful"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","summer"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["kalamansi lime accord","petit grain essence","cardamom essence","green tea extract","cedarwood essence","musks"],
+    "dislikeTags": ["musk"],
+    "blurb": "Sharp lime, green tea and a little cardamom over clean cedar: a summer-afternoon citrus that stays cool rather than sugary."
+  },
+  "card": {"nick":"the long lunch in the shade","smells":"cold green tea with a squeeze of lime, drunk under a tree on a hot afternoon with nowhere to be"},
+  "shop": {
+    "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+    "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80"
+  },
+  "facts": {
+    "brand": {"value":"Maison Margiela","status":"verified","sources":["official"]},
+    "name": {"value":"Replica Under the Lemon Trees","status":"verified","sources":["official"]},
+    "concentration": {"value":"Eau de Toilette","status":"verified","sources":["official"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {
+        "top": ["kalamansi lime accord","petit grain essence","cardamom essence"],
+        "heart": ["coriander essence","mate absolute","green tea extract"],
+        "base": ["cedarwood essence","cistus absolute","musks"]
+      },
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "accords": {"value":["citrus floral"],"status":"verified","sources":["official"]},
+    "officialDescription": {"value":"A bright citrus scent evoking a nap in the shade of lemon trees after a warm summer walk (summary).","status":"derived","sources":["official"]},
+    "productImage": {
+      "value": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80",
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "productUrl": {
+      "value": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "retail": {"value":null,"status":"unknown","sources":[]}
+  },
+  "sources": [
+    {
+      "id": "official",
+      "kind": "official-product-page",
+      "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+      "title": "Maison Margiela, Replica Under the Lemon Trees eau de toilette (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.3,"sweetness":0.15,"density":0.2,"intensity":0.3,"airiness":0.75,"brightness":0.8,"freshness":0.85,"wetness":0.3},
+    "emotional": {"calm":0.65,"joy":0.55,"playfulness":0.35,"nostalgia":0.25},
+    "olfactory": {"citrus":0.9,"green":0.55,"aromatic":0.35,"spicy":0.2,"woody":0.25,"musky":0.15},
+    "atmospheric": {"sunlit":0.8,"garden":0.6,"nature":0.4},
+    "textural": {"sparkling":0.6,"crisp":0.6,"watery":0.25},
+    "narrative": {"escape":0.5,"daydream":0.5,"sanctuary":0.3},
+    "aesthetic": {"minimalist":0.5,"coastal":0.35,"sporty":0.3},
+    "semanticDescription": "Tart lime and petitgrain cooled by green tea and mate, with a dry hint of cardamom and clean cedar underneath: shade on a hot day, more green and bitter than sweet.",
+    "palette": ["#d8e07a","#6f8f5a"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-demo",
+      "createdAt": "2026-12-20",
+      "basis": ["official note pyramid on maisonmargiela.com (checked 2026-12-20)","brand's 'citrus floral' family","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

@@ -122,6 +122,10 @@ const PROFILES = {
   "nest-madagascar-vanilla": { nick: "the vanilla pod", smells: "a split vanilla bean in warm cream" },
   "sabrina-sweet-tooth": { nick: "the candy shop", smells: "a chocolate-dipped marshmallow on a stick" },
   "eilish-no2": { nick: "the gray morning", smells: "palo santo smoke in a quiet room" },
+  "byredo-gypsy-water": { nick: "the morning after the campfire", smells: "a wool jumper that still remembers last night's fire, worn on a cold walk through the pines" },
+  "diptyque-do-son": { nick: "the seaside dusk", smells: "white flowers drifting in through an open window as the sun goes down over the bay" },
+  "diptyque-fleur-de-peau": { nick: "the borrowed shirt", smells: "warm skin under a clean cotton shirt, a little powdery, close enough that only someone near you notices" },
+  "replica-under-the-lemon-trees": { nick: "the long lunch in the shade", smells: "cold green tea with a squeeze of lime, drunk under a tree on a hot afternoon with nowhere to be" },
 };
 
 export { PROFILES };

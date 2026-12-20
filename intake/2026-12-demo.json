@@ -1,0 +1,460 @@
+{
+  "intakeVersion": 1,
+  "batch": "2026-12-demo",
+  "createdAt": "2026-12-20",
+  "requestedBy": "Nadia Ingah",
+  "preparedBy": "Claude (AI draft for Nadia Ingah to review)",
+  "request": "Demonstration of the intake pipeline: five perfumes not yet in the catalog, researched from the brands' own US product pages.",
+  "vocabularyVersion": "1.0.0",
+  "fragrances": [
+    {
+      "decision": "approve",
+      "decisionNote": "Approved by Nadia Ingah in chat on 2026-12-20 (\"Approve all four\").",
+      "request": {"brand":"Byredo","name":"Gypsy Water","url":"https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum"},
+      "id": "byredo-gypsy-water",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Gypsy Water",
+        "brand": "Byredo",
+        "styles": ["woody","fresh"],
+        "vibes": ["clean","cozy"],
+        "occasions": ["everyday","work"],
+        "seasons": ["spring","fall"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["bergamot","juniper berries","pine needle","incense","sandalwood","vanilla"],
+        "dislikeTags": ["vanilla","citrus","smoky"],
+        "blurb": "Pine needles, a thread of incense and soft sandalwood: clean enough for every day, with a campfire somewhere in the distance."
+      },
+      "card": {"nick":"the morning after the campfire","smells":"a wool jumper that still remembers last night's fire, worn on a cold walk through the pines"},
+      "shop": {
+        "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+        "img": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Byredo","status":"verified","sources":["official"]},
+        "name": {"value":"Gypsy Water","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["bergamot","juniper berries","lemon","pepper"],"heart":["incense","orris","pine needle"],"base":["amber","sandalwood","vanilla"]},
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A woody, genderless scent about freedom and a nomadic life outdoors, moving from citrus to smoky woods and a warm base (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {"value":"https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum","status":"verified","sources":["official"]},
+        "retail": {
+          "value": {"amount":235,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["official"]
+        }
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+          "title": "Byredo, Gypsy Water Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.6,
+        "dimensions": {"temperature":0.5,"sweetness":0.25,"density":0.4,"intensity":0.45,"airiness":0.55,"brightness":0.45,"freshness":0.55,"wetness":0.2},
+        "emotional": {"calm":0.6,"solitude":0.5,"nostalgia":0.45,"comfort":0.4,"longing":0.3},
+        "olfactory": {"woody":0.75,"aromatic":0.5,"smoky":0.35,"citrus":0.35,"resinous":0.35,"green":0.3,"vanilla":0.2,"amber":0.2},
+        "atmospheric": {"nature":0.8,"wintry":0.3,"sunlit":0.25,"night":0.2},
+        "textural": {"crisp":0.45,"powdery":0.25,"velvety":0.2},
+        "narrative": {"escape":0.75,"adventure":0.6,"sanctuary":0.3},
+        "aesthetic": {"bohemian":0.8,"minimalist":0.35},
+        "semanticDescription": "Pine needles and juniper over a faint thread of smoke, settling into soft sandalwood and a little vanilla: the clean, restless feeling of waking up outdoors and wanting to keep going.",
+        "palette": ["#6f7d63","#d9cbb2"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official note pyramid on byredo.com (checked 2026-12-20)",
+            "brand's 'Woody, Genderless, Medium Intensity' tags",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Approved by Nadia Ingah in chat on 2026-12-20 (\"Approve all four\").",
+      "request": {"brand":"Diptyque","name":"Do Son","url":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1"},
+      "id": "diptyque-do-son",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Do Son",
+        "brand": "Diptyque",
+        "styles": ["floral"],
+        "vibes": ["elegant","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["spring","summer"],
+        "strength": "moderate",
+        "price": "luxury",
+        "notes": ["tuberose","orange blossom","jasmine","amberwood"],
+        "dislikeTags": [],
+        "blurb": "Tuberose and jasmine carried on a sea breeze at sundown: a white floral that feels like a warm evening by the water."
+      },
+      "card": {"nick":"the seaside dusk","smells":"white flowers drifting in through an open window as the sun goes down over the bay"},
+      "shop": {
+        "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+        "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386"
+      },
+      "facts": {
+        "brand": {"value":"Diptyque","status":"verified","sources":["official"]},
+        "name": {"value":"Do Son","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["tuberose","orange blossom","jasmine","amberwood"],"status":"verified","sources":["official"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A tuberose at dusk with jasmine and orange blossom, inspired by a founder's childhood summers on the Vietnamese coast (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1","status":"verified","sources":["official"]},
+        "retail": {
+          "value": {"amount":260,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["official"]
+        }
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+          "title": "Diptyque, Do Son Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.55,"sweetness":0.4,"density":0.5,"intensity":0.55,"airiness":0.5,"brightness":0.5,"freshness":0.35,"wetness":0.4},
+        "emotional": {"romance":0.65,"sensuality":0.6,"nostalgia":0.6,"longing":0.4,"calm":0.3},
+        "olfactory": {"white-floral":0.9,"floral":0.7,"aquatic":0.25,"woody":0.25,"amber":0.2},
+        "atmospheric": {"seaside":0.7,"night":0.5,"garden":0.45},
+        "textural": {"creamy":0.5,"silky":0.45,"watery":0.2},
+        "narrative": {"childhood":0.5,"homecoming":0.4,"seduction":0.35,"daydream":0.35},
+        "aesthetic": {"romantic":0.7,"coastal":0.3},
+        "semanticDescription": "Tuberose and jasmine opening in warm evening air off the water, creamy but not heavy, with a faint woody shadow underneath: a white floral built from a memory rather than a bouquet.",
+        "palette": ["#f1ece0","#3d4f5c"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official key notes on diptyqueparis.com (checked 2026-12-20)",
+            "brand story (Do Son, a founder's childhood summers by the sea)",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Approved by Nadia Ingah in chat on 2026-12-20 (\"Approve all four\").",
+      "request": {"brand":"Diptyque","name":"Fleur de Peau","url":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1"},
+      "id": "diptyque-fleur-de-peau",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Fleur de Peau",
+        "brand": "Diptyque",
+        "styles": ["floral","warm-spicy"],
+        "vibes": ["clean","sexy","elegant"],
+        "occasions": ["everyday","date"],
+        "seasons": ["fall","winter","spring"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["musk","iris","ambrette","pink peppercorn"],
+        "dislikeTags": ["musk"],
+        "blurb": "Powdery iris and soft musk that sit close to the skin, with a prick of pink pepper: a your-skin-but-better scent."
+      },
+      "card": {"nick":"the borrowed shirt","smells":"warm skin under a clean cotton shirt, a little powdery, close enough that only someone near you notices"},
+      "shop": {
+        "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+        "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406"
+      },
+      "facts": {
+        "brand": {"value":"Diptyque","status":"verified","sources":["official"]},
+        "name": {"value":"Fleur de Peau","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["musk","iris","ambrette","pink peppercorn"],"status":"verified","sources":["official"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A soft musk skin scent with iris, ambrette and pink pepper, inspired by the myth of Eros and Psyche (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1","status":"verified","sources":["official"]},
+        "retail": {
+          "value": {"amount":260,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["official"]
+        }
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+          "title": "Diptyque, Fleur de Peau Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.6,
+        "dimensions": {"temperature":0.55,"sweetness":0.2,"density":0.35,"intensity":0.3,"airiness":0.5,"brightness":0.35,"freshness":0.3,"wetness":0.15},
+        "emotional": {"sensuality":0.75,"comfort":0.6,"romance":0.5,"calm":0.45,"mystery":0.2},
+        "olfactory": {"musky":0.9,"floral":0.45,"spicy":0.25,"animalic":0.15},
+        "atmospheric": {"domestic":0.6,"night":0.3},
+        "textural": {"powdery":0.7,"silky":0.6,"velvety":0.35},
+        "narrative": {"seduction":0.6,"secret":0.5,"ritual":0.3},
+        "aesthetic": {"minimalist":0.6,"quiet-luxury":0.6,"romantic":0.4},
+        "semanticDescription": "Skin warmed by soft musk and dusted with powdery iris, a flicker of pink pepper keeping it awake: intimate, close and quietly sensual, the kind of scent that reads as you rather than perfume.",
+        "palette": ["#e9d9d0","#b89aa0"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official key notes on diptyqueparis.com (checked 2026-12-20)","brand story (a musk skin scent)","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "approve",
+      "decisionNote": "Approved by Nadia Ingah in chat on 2026-12-20 (\"Approve all four\").",
+      "request": {
+        "brand": "Maison Margiela",
+        "name": "Replica Under the Lemon Trees",
+        "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html"
+      },
+      "id": "replica-under-the-lemon-trees",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Replica Under the Lemon Trees",
+        "brand": "Maison Margiela",
+        "styles": ["fresh"],
+        "vibes": ["clean","playful"],
+        "occasions": ["everyday","work"],
+        "seasons": ["spring","summer"],
+        "strength": "light",
+        "price": "luxury",
+        "notes": ["kalamansi lime accord","petit grain essence","cardamom essence","green tea extract","cedarwood essence","musks"],
+        "dislikeTags": ["musk"],
+        "blurb": "Sharp lime, green tea and a little cardamom over clean cedar: a summer-afternoon citrus that stays cool rather than sugary."
+      },
+      "card": {"nick":"the long lunch in the shade","smells":"cold green tea with a squeeze of lime, drunk under a tree on a hot afternoon with nowhere to be"},
+      "shop": {
+        "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+        "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80"
+      },
+      "facts": {
+        "brand": {"value":"Maison Margiela","status":"verified","sources":["official"]},
+        "name": {"value":"Replica Under the Lemon Trees","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Toilette","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["kalamansi lime accord","petit grain essence","cardamom essence"],
+            "heart": ["coriander essence","mate absolute","green tea extract"],
+            "base": ["cedarwood essence","cistus absolute","musks"]
+          },
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "accords": {"value":["citrus floral"],"status":"verified","sources":["official"]},
+        "officialDescription": {
+          "value": "A bright citrus scent evoking a nap in the shade of lemon trees after a warm summer walk (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {
+          "value": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+          "title": "Maison Margiela, Replica Under the Lemon Trees eau de toilette (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.6,
+        "dimensions": {"temperature":0.3,"sweetness":0.15,"density":0.2,"intensity":0.3,"airiness":0.75,"brightness":0.8,"freshness":0.85,"wetness":0.3},
+        "emotional": {"calm":0.65,"joy":0.55,"playfulness":0.35,"nostalgia":0.25},
+        "olfactory": {"citrus":0.9,"green":0.55,"aromatic":0.35,"spicy":0.2,"woody":0.25,"musky":0.15},
+        "atmospheric": {"sunlit":0.8,"garden":0.6,"nature":0.4},
+        "textural": {"sparkling":0.6,"crisp":0.6,"watery":0.25},
+        "narrative": {"escape":0.5,"daydream":0.5,"sanctuary":0.3},
+        "aesthetic": {"minimalist":0.5,"coastal":0.35,"sporty":0.3},
+        "semanticDescription": "Tart lime and petitgrain cooled by green tea and mate, with a dry hint of cardamom and clean cedar underneath: shade on a hot day, more green and bitter than sweet.",
+        "palette": ["#d8e07a","#6f8f5a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": ["official note pyramid on maisonmargiela.com (checked 2026-12-20)","brand's 'citrus floral' family","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "decision": "pending",
+      "decisionNote": null,
+      "request": {
+        "brand": "Yves Saint Laurent",
+        "name": "Libre Eau de Parfum Intense",
+        "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum-intense/306YSL.html"
+      },
+      "id": "ysl-libre-intense",
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Libre Eau de Parfum Intense",
+        "brand": "Yves Saint Laurent",
+        "styles": ["warm-spicy","floral","sweet"],
+        "vibes": ["bold","sexy"],
+        "occasions": ["date","event"],
+        "seasons": ["fall","winter"],
+        "strength": "strong",
+        "price": "luxury",
+        "notes": ["lavender essence","orange blossom","orchid accord","vanilla"],
+        "dislikeTags": ["vanilla","lavender"],
+        "blurb": "Libre turned up for the evening: lavender and orange blossom sunk into a thick layer of warm vanilla."
+      },
+      "card": {"nick":"Libre after dark","smells":"lavender and orange blossom on a velvet jacket, the vanilla getting warmer as the night goes on"},
+      "shop": {
+        "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum-intense/306YSL.html",
+        "img": "https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dw95f79e99/Fragrance/306YSL/306YSL/3614273069557.jpg"
+      },
+      "facts": {
+        "brand": {"value":"Yves Saint Laurent","status":"verified","sources":["official"]},
+        "name": {"value":"Libre Eau de Parfum Intense","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum Intense","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["lavender essence","orange blossom","orchid accord","vanilla"],"status":"verified","sources":["official"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A more sensual take on Libre: French lavender and Moroccan orange blossom with orchid and warm vanilla (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dw95f79e99/Fragrance/306YSL/306YSL/3614273069557.jpg",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {
+          "value": "https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum-intense/306YSL.html",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum-intense/306YSL.html",
+          "title": "YSL Beauty, Libre Eau de Parfum Intense (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.75,"sweetness":0.65,"density":0.7,"intensity":0.75,"airiness":0.25,"brightness":0.35,"freshness":0.15,"wetness":0.1},
+        "emotional": {"confidence":0.75,"sensuality":0.7,"mystery":0.35,"romance":0.4},
+        "olfactory": {"vanilla":0.75,"aromatic":0.55,"floral":0.5,"white-floral":0.4,"amber":0.35},
+        "atmospheric": {"night":0.75,"nightlife":0.55,"urban":0.45},
+        "textural": {"velvety":0.7,"creamy":0.45},
+        "narrative": {"seduction":0.6,"reinvention":0.45,"celebration":0.35,"rebellion":0.25},
+        "aesthetic": {"glamorous":0.75,"opulent":0.45},
+        "semanticDescription": "Aromatic lavender pressed against orange blossom and sunk into dense, warm vanilla: Libre's tension between cool and sweet, pushed darker and heavier for nights out.",
+        "palette": ["#b38a5c","#2b1f2e"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official key notes on yslbeautyus.com (checked 2026-12-20)",
+            "brand's description as a more sensual take on Libre EDP",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null
+        }
+      }
+    }
+  ],
+  "applied": {
+    "at": "2026-12-20",
+    "branch": "catalog/2026-12-demo",
+    "imported": ["byredo-gypsy-water","diptyque-do-son","diptyque-fleur-de-peau","replica-under-the-lemon-trees"],
+    "skipped": [],
+    "rejected": []
+  }
+}

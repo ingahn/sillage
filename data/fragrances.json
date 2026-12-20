@@ -3,7 +3,7 @@
   "vocabularyVersion": "1.0.0",
   "generatedBy": "scripts/migrate-fragrances.mjs",
   "inputs": ["data/catalog/*.json","data/vocabulary.v1.json"],
-  "count": 120,
+  "count": 124,
   "fragrances": [
     {
       "schemaVersion": "1.1.0",
@@ -18679,6 +18679,654 @@
           "batch": "batch-02",
           "createdAt": "2026-12-16",
           "basis": ["catalog note list (unverified)","editor knowledge of published brand descriptions and reviews; not smelled for this rating"],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "byredo-gypsy-water",
+      "facts": {
+        "brand": {"value":"Byredo","status":"verified","sources":["official"]},
+        "name": {"value":"Gypsy Water","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {"top":["bergamot","juniper berries","lemon","pepper"],"heart":["incense","orris","pine needle"],"base":["amber","sandalwood","vanilla"]},
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A woody, genderless scent about freedom and a nomadic life outdoors, moving from citrus to smoky woods and a warm base (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {"value":"https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum","status":"verified","sources":["official"]},
+        "retail": {
+          "value": {"amount":235,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["official"]
+        }
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+          "title": "Byredo, Gypsy Water Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","concentration","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "byredo-gypsy-water",
+          "name": "Gypsy Water",
+          "brand": "Byredo",
+          "styles": ["woody","fresh"],
+          "vibes": ["clean","cozy"],
+          "occasions": ["everyday","work"],
+          "seasons": ["spring","fall"],
+          "strength": "moderate",
+          "price": "luxury",
+          "notes": ["bergamot","juniper berries","pine needle","incense","sandalwood","vanilla"],
+          "dislikeTags": ["vanilla","citrus","smoky"],
+          "blurb": "Pine needles, a thread of incense and soft sandalwood: clean enough for every day, with a campfire somewhere in the distance."
+        },
+        "shop": {
+          "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+          "img": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg"
+        },
+        "card": {"nick":"the morning after the campfire","smells":"a wool jumper that still remembers last night's fire, worn on a cold walk through the pines"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.6,
+        "dimensions": {"temperature":0.5,"sweetness":0.25,"density":0.4,"intensity":0.45,"airiness":0.55,"brightness":0.45,"freshness":0.55,"wetness":0.2},
+        "emotional": {
+          "joy": 0,
+          "melancholy": 0,
+          "nostalgia": 0.45,
+          "romance": 0,
+          "sensuality": 0,
+          "calm": 0.6,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0,
+          "longing": 0.3,
+          "comfort": 0.4,
+          "solitude": 0.5
+        },
+        "olfactory": {
+          "citrus": 0.35,
+          "green": 0.3,
+          "aromatic": 0.5,
+          "aquatic": 0,
+          "fruity": 0,
+          "floral": 0,
+          "white-floral": 0,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0.2,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0.75,
+          "earthy": 0,
+          "resinous": 0.35,
+          "smoky": 0.35,
+          "amber": 0.2,
+          "musky": 0,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0.8,"seaside":0,"domestic":0,"garden":0,"sunlit":0.25,"rainy":0,"night":0.2,"nightlife":0,"wintry":0.3},
+        "textural": {"watery":0,"mineral":0,"powdery":0.25,"creamy":0,"crisp":0.45,"velvety":0.2,"silky":0,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0.75,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0.6,
+          "sanctuary": 0.3,
+          "rebellion": 0,
+          "daydream": 0
+        },
+        "aesthetic": {
+          "minimalist": 0.35,
+          "romantic": 0,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0.8,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Pine needles and juniper over a faint thread of smoke, settling into soft sandalwood and a little vanilla: the clean, restless feeling of waking up outdoors and wanting to keep going.",
+        "palette": ["#6f7d63","#d9cbb2"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-demo",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official note pyramid on byredo.com (checked 2026-12-20)",
+            "brand's 'Woody, Genderless, Medium Intensity' tags",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "diptyque-do-son",
+      "facts": {
+        "brand": {"value":"Diptyque","status":"verified","sources":["official"]},
+        "name": {"value":"Do Son","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["tuberose","orange blossom","jasmine","amberwood"],"status":"verified","sources":["official"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A tuberose at dusk with jasmine and orange blossom, inspired by a founder's childhood summers on the Vietnamese coast (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1","status":"verified","sources":["official"]},
+        "retail": {
+          "value": {"amount":260,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["official"]
+        }
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+          "title": "Diptyque, Do Son Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","concentration","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "diptyque-do-son",
+          "name": "Do Son",
+          "brand": "Diptyque",
+          "styles": ["floral"],
+          "vibes": ["elegant","sexy"],
+          "occasions": ["date","event"],
+          "seasons": ["spring","summer"],
+          "strength": "moderate",
+          "price": "luxury",
+          "notes": ["tuberose","orange blossom","jasmine","amberwood"],
+          "dislikeTags": [],
+          "blurb": "Tuberose and jasmine carried on a sea breeze at sundown: a white floral that feels like a warm evening by the water."
+        },
+        "shop": {
+          "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+          "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386"
+        },
+        "card": {"nick":"the seaside dusk","smells":"white flowers drifting in through an open window as the sun goes down over the bay"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.55,
+        "dimensions": {"temperature":0.55,"sweetness":0.4,"density":0.5,"intensity":0.55,"airiness":0.5,"brightness":0.5,"freshness":0.35,"wetness":0.4},
+        "emotional": {
+          "joy": 0,
+          "melancholy": 0,
+          "nostalgia": 0.6,
+          "romance": 0.65,
+          "sensuality": 0.6,
+          "calm": 0.3,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0,
+          "longing": 0.4,
+          "comfort": 0,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0.25,
+          "fruity": 0,
+          "floral": 0.7,
+          "white-floral": 0.9,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0,
+          "boozy": 0,
+          "woody": 0.25,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0.2,
+          "musky": 0,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0.7,"domestic":0,"garden":0.45,"sunlit":0,"rainy":0,"night":0.5,"nightlife":0,"wintry":0},
+        "textural": {"watery":0.2,"mineral":0,"powdery":0,"creamy":0.5,"crisp":0,"velvety":0,"silky":0.45,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0.4,
+          "childhood": 0.5,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0,
+          "celebration": 0,
+          "seduction": 0.35,
+          "ritual": 0,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0,
+          "rebellion": 0,
+          "daydream": 0.35
+        },
+        "aesthetic": {
+          "minimalist": 0,
+          "romantic": 0.7,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0.3,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Tuberose and jasmine opening in warm evening air off the water, creamy but not heavy, with a faint woody shadow underneath: a white floral built from a memory rather than a bouquet.",
+        "palette": ["#f1ece0","#3d4f5c"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-demo",
+          "createdAt": "2026-12-20",
+          "basis": [
+            "official key notes on diptyqueparis.com (checked 2026-12-20)",
+            "brand story (Do Son, a founder's childhood summers by the sea)",
+            "editor's reading of the notes; not smelled"
+          ],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "diptyque-fleur-de-peau",
+      "facts": {
+        "brand": {"value":"Diptyque","status":"verified","sources":["official"]},
+        "name": {"value":"Fleur de Peau","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":["musk","iris","ambrette","pink peppercorn"],"status":"verified","sources":["official"]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {
+          "value": "A soft musk skin scent with iris, ambrette and pink pepper, inspired by the myth of Eros and Psyche (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1","status":"verified","sources":["official"]},
+        "retail": {
+          "value": {"amount":260,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+          "status": "verified",
+          "sources": ["official"]
+        }
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+          "title": "Diptyque, Fleur de Peau Eau de Parfum (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","concentration","notes","productImage","productUrl","retail"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["releaseYear","perfumers","accords"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "diptyque-fleur-de-peau",
+          "name": "Fleur de Peau",
+          "brand": "Diptyque",
+          "styles": ["floral","warm-spicy"],
+          "vibes": ["clean","sexy","elegant"],
+          "occasions": ["everyday","date"],
+          "seasons": ["fall","winter","spring"],
+          "strength": "light",
+          "price": "luxury",
+          "notes": ["musk","iris","ambrette","pink peppercorn"],
+          "dislikeTags": ["musk"],
+          "blurb": "Powdery iris and soft musk that sit close to the skin, with a prick of pink pepper: a your-skin-but-better scent."
+        },
+        "shop": {
+          "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+          "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406"
+        },
+        "card": {"nick":"the borrowed shirt","smells":"warm skin under a clean cotton shirt, a little powdery, close enough that only someone near you notices"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.6,
+        "dimensions": {"temperature":0.55,"sweetness":0.2,"density":0.35,"intensity":0.3,"airiness":0.5,"brightness":0.35,"freshness":0.3,"wetness":0.15},
+        "emotional": {
+          "joy": 0,
+          "melancholy": 0,
+          "nostalgia": 0,
+          "romance": 0.5,
+          "sensuality": 0.75,
+          "calm": 0.45,
+          "confidence": 0,
+          "mystery": 0.2,
+          "playfulness": 0,
+          "longing": 0,
+          "comfort": 0.6,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0,
+          "green": 0,
+          "aromatic": 0,
+          "aquatic": 0,
+          "fruity": 0,
+          "floral": 0.45,
+          "white-floral": 0,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0.25,
+          "boozy": 0,
+          "woody": 0,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0,
+          "musky": 0.9,
+          "leather": 0,
+          "animalic": 0.15
+        },
+        "atmospheric": {"urban":0,"nature":0,"seaside":0,"domestic":0.6,"garden":0,"sunlit":0,"rainy":0,"night":0.3,"nightlife":0,"wintry":0},
+        "textural": {"watery":0,"mineral":0,"powdery":0.7,"creamy":0,"crisp":0,"velvety":0.35,"silky":0.6,"sparkling":0},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0,
+          "celebration": 0,
+          "seduction": 0.6,
+          "ritual": 0.3,
+          "secret": 0.5,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0,
+          "rebellion": 0,
+          "daydream": 0
+        },
+        "aesthetic": {
+          "minimalist": 0.6,
+          "romantic": 0.4,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0.6,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0,
+          "opulent": 0,
+          "sporty": 0
+        },
+        "semanticDescription": "Skin warmed by soft musk and dusted with powdery iris, a flicker of pink pepper keeping it awake: intimate, close and quietly sensual, the kind of scent that reads as you rather than perfume.",
+        "palette": ["#e9d9d0","#b89aa0"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-demo",
+          "createdAt": "2026-12-20",
+          "basis": ["official key notes on diptyqueparis.com (checked 2026-12-20)","brand story (a musk skin scent)","editor's reading of the notes; not smelled"],
+          "reviewedBy": null,
+          "reviewedAt": null,
+          "vocabularyVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "id": "replica-under-the-lemon-trees",
+      "facts": {
+        "brand": {"value":"Maison Margiela","status":"verified","sources":["official"]},
+        "name": {"value":"Replica Under the Lemon Trees","status":"verified","sources":["official"]},
+        "concentration": {"value":"Eau de Toilette","status":"verified","sources":["official"]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {
+          "value": {
+            "top": ["kalamansi lime accord","petit grain essence","cardamom essence"],
+            "heart": ["coriander essence","mate absolute","green tea extract"],
+            "base": ["cedarwood essence","cistus absolute","musks"]
+          },
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "accords": {"value":["citrus floral"],"status":"verified","sources":["official"]},
+        "officialDescription": {
+          "value": "A bright citrus scent evoking a nap in the shade of lemon trees after a warm summer walk (summary).",
+          "status": "derived",
+          "sources": ["official"]
+        },
+        "productImage": {
+          "value": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "productUrl": {
+          "value": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+          "status": "verified",
+          "sources": ["official"]
+        },
+        "retail": {"value":null,"status":"unknown","sources":[]}
+      },
+      "sources": [
+        {
+          "id": "official",
+          "kind": "official-product-page",
+          "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+          "title": "Maison Margiela, Replica Under the Lemon Trees eau de toilette (US)",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "verification": {
+        "status": "partial",
+        "verifiedFacts": ["brand","name","concentration","notes","accords","productImage","productUrl"],
+        "unverifiedFacts": ["officialDescription"],
+        "unknownFacts": ["releaseYear","perfumers","retail"]
+      },
+      "catalog": {
+        "perfume": {
+          "id": "replica-under-the-lemon-trees",
+          "name": "Replica Under the Lemon Trees",
+          "brand": "Maison Margiela",
+          "styles": ["fresh"],
+          "vibes": ["clean","playful"],
+          "occasions": ["everyday","work"],
+          "seasons": ["spring","summer"],
+          "strength": "light",
+          "price": "luxury",
+          "notes": ["kalamansi lime accord","petit grain essence","cardamom essence","green tea extract","cedarwood essence","musks"],
+          "dislikeTags": ["musk"],
+          "blurb": "Sharp lime, green tea and a little cardamom over clean cedar: a summer-afternoon citrus that stays cool rather than sugary."
+        },
+        "shop": {
+          "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+          "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80"
+        },
+        "card": {"nick":"the long lunch in the shade","smells":"cold green tea with a squeeze of lime, drunk under a tree on a hot afternoon with nowhere to be"}
+      },
+      "profile": {
+        "status": "draft",
+        "confidence": 0.6,
+        "dimensions": {"temperature":0.3,"sweetness":0.15,"density":0.2,"intensity":0.3,"airiness":0.75,"brightness":0.8,"freshness":0.85,"wetness":0.3},
+        "emotional": {
+          "joy": 0.55,
+          "melancholy": 0,
+          "nostalgia": 0.25,
+          "romance": 0,
+          "sensuality": 0,
+          "calm": 0.65,
+          "confidence": 0,
+          "mystery": 0,
+          "playfulness": 0.35,
+          "longing": 0,
+          "comfort": 0,
+          "solitude": 0
+        },
+        "olfactory": {
+          "citrus": 0.9,
+          "green": 0.55,
+          "aromatic": 0.35,
+          "aquatic": 0,
+          "fruity": 0,
+          "floral": 0,
+          "white-floral": 0,
+          "rose": 0,
+          "aldehydic": 0,
+          "gourmand": 0,
+          "vanilla": 0,
+          "spicy": 0.2,
+          "boozy": 0,
+          "woody": 0.25,
+          "earthy": 0,
+          "resinous": 0,
+          "smoky": 0,
+          "amber": 0,
+          "musky": 0.15,
+          "leather": 0,
+          "animalic": 0
+        },
+        "atmospheric": {"urban":0,"nature":0.4,"seaside":0,"domestic":0,"garden":0.6,"sunlit":0.8,"rainy":0,"night":0,"nightlife":0,"wintry":0},
+        "textural": {"watery":0.25,"mineral":0,"powdery":0,"creamy":0,"crisp":0.6,"velvety":0,"silky":0,"sparkling":0.6},
+        "narrative": {
+          "first-love": 0,
+          "heartbreak": 0,
+          "homecoming": 0,
+          "childhood": 0,
+          "coming-of-age": 0,
+          "reinvention": 0,
+          "escape": 0.5,
+          "celebration": 0,
+          "seduction": 0,
+          "ritual": 0,
+          "secret": 0,
+          "farewell": 0,
+          "adventure": 0,
+          "sanctuary": 0.3,
+          "rebellion": 0,
+          "daydream": 0.5
+        },
+        "aesthetic": {
+          "minimalist": 0.5,
+          "romantic": 0,
+          "vintage": 0,
+          "gothic": 0,
+          "glamorous": 0,
+          "coquette": 0,
+          "quiet-luxury": 0,
+          "bohemian": 0,
+          "grunge": 0,
+          "avant-garde": 0,
+          "cottagecore": 0,
+          "dark-academia": 0,
+          "pop-kitsch": 0,
+          "coastal": 0.35,
+          "opulent": 0,
+          "sporty": 0.3
+        },
+        "semanticDescription": "Tart lime and petitgrain cooled by green tea and mate, with a dry hint of cardamom and clean cedar underneath: shade on a hot day, more green and bitter than sweet.",
+        "palette": ["#d8e07a","#6f8f5a"],
+        "provenance": {
+          "method": "editorial-inference",
+          "author": "Claude (AI draft for Nadia Ingah to review)",
+          "batch": "2026-12-demo",
+          "createdAt": "2026-12-20",
+          "basis": ["official note pyramid on maisonmargiela.com (checked 2026-12-20)","brand's 'citrus floral' family","editor's reading of the notes; not smelled"],
           "reviewedBy": null,
           "reviewedAt": null,
           "vocabularyVersion": "1.0.0"

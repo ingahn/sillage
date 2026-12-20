@@ -833,6 +833,22 @@ const SHOP = {
       3.7,
       0.5
     ]
+  },
+  "byredo-gypsy-water": {
+    "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+    "img": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg"
+  },
+  "diptyque-do-son": {
+    "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-do-son-dosonp75cv1",
+    "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-do-son-eau-de-parfum-75ml-dosonp75-1_b654f987-3e56-4fe8-a4f9-6b9f89adca91.jpg?v=1781571386"
+  },
+  "diptyque-fleur-de-peau": {
+    "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+    "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406"
+  },
+  "replica-under-the-lemon-trees": {
+    "url": "https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html",
+    "img": "https://www.maisonmargiela.com/dw/image/v2/AAPK_PRD/on/demandware.static/-/Sites-margiela-master-catalog/default/dwde4d5802/images/large/S33YX0058_S11720_961_F.webp?sw=1024&sfrm=jpg&q=80"
   }
 };
 

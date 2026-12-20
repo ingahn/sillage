@@ -1,0 +1,88 @@
+{
+  "id": "byredo-gypsy-water",
+  "listOrder": 121,
+  "addedIn": "2026-12-demo",
+  "listing": {
+    "name": "Gypsy Water",
+    "brand": "Byredo",
+    "styles": ["woody","fresh"],
+    "vibes": ["clean","cozy"],
+    "occasions": ["everyday","work"],
+    "seasons": ["spring","fall"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["bergamot","juniper berries","pine needle","incense","sandalwood","vanilla"],
+    "dislikeTags": ["vanilla","citrus","smoky"],
+    "blurb": "Pine needles, a thread of incense and soft sandalwood: clean enough for every day, with a campfire somewhere in the distance."
+  },
+  "card": {"nick":"the morning after the campfire","smells":"a wool jumper that still remembers last night's fire, worn on a cold walk through the pines"},
+  "shop": {
+    "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+    "img": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Byredo","status":"verified","sources":["official"]},
+    "name": {"value":"Gypsy Water","status":"verified","sources":["official"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {
+      "value": {"top":["bergamot","juniper berries","lemon","pepper"],"heart":["incense","orris","pine needle"],"base":["amber","sandalwood","vanilla"]},
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A woody, genderless scent about freedom and a nomadic life outdoors, moving from citrus to smoky woods and a warm base (summary).",
+      "status": "derived",
+      "sources": ["official"]
+    },
+    "productImage": {
+      "value": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg",
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "productUrl": {"value":"https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum","status":"verified","sources":["official"]},
+    "retail": {
+      "value": {"amount":235,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["official"]
+    }
+  },
+  "sources": [
+    {
+      "id": "official",
+      "kind": "official-product-page",
+      "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+      "title": "Byredo, Gypsy Water Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.5,"sweetness":0.25,"density":0.4,"intensity":0.45,"airiness":0.55,"brightness":0.45,"freshness":0.55,"wetness":0.2},
+    "emotional": {"calm":0.6,"solitude":0.5,"nostalgia":0.45,"comfort":0.4,"longing":0.3},
+    "olfactory": {"woody":0.75,"aromatic":0.5,"smoky":0.35,"citrus":0.35,"resinous":0.35,"green":0.3,"vanilla":0.2,"amber":0.2},
+    "atmospheric": {"nature":0.8,"wintry":0.3,"sunlit":0.25,"night":0.2},
+    "textural": {"crisp":0.45,"powdery":0.25,"velvety":0.2},
+    "narrative": {"escape":0.75,"adventure":0.6,"sanctuary":0.3},
+    "aesthetic": {"bohemian":0.8,"minimalist":0.35},
+    "semanticDescription": "Pine needles and juniper over a faint thread of smoke, settling into soft sandalwood and a little vanilla: the clean, restless feeling of waking up outdoors and wanting to keep going.",
+    "palette": ["#6f7d63","#d9cbb2"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-demo",
+      "createdAt": "2026-12-20",
+      "basis": [
+        "official note pyramid on byredo.com (checked 2026-12-20)",
+        "brand's 'Woody, Genderless, Medium Intensity' tags",
+        "editor's reading of the notes; not smelled"
+      ],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

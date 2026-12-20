@@ -1,0 +1,80 @@
+{
+  "id": "diptyque-fleur-de-peau",
+  "listOrder": 123,
+  "addedIn": "2026-12-demo",
+  "listing": {
+    "name": "Fleur de Peau",
+    "brand": "Diptyque",
+    "styles": ["floral","warm-spicy"],
+    "vibes": ["clean","sexy","elegant"],
+    "occasions": ["everyday","date"],
+    "seasons": ["fall","winter","spring"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["musk","iris","ambrette","pink peppercorn"],
+    "dislikeTags": ["musk"],
+    "blurb": "Powdery iris and soft musk that sit close to the skin, with a prick of pink pepper: a your-skin-but-better scent."
+  },
+  "card": {"nick":"the borrowed shirt","smells":"warm skin under a clean cotton shirt, a little powdery, close enough that only someone near you notices"},
+  "shop": {
+    "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+    "img": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406"
+  },
+  "facts": {
+    "brand": {"value":"Diptyque","status":"verified","sources":["official"]},
+    "name": {"value":"Fleur de Peau","status":"verified","sources":["official"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["official"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["musk","iris","ambrette","pink peppercorn"],"status":"verified","sources":["official"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A soft musk skin scent with iris, ambrette and pink pepper, inspired by the myth of Eros and Psyche (summary).",
+      "status": "derived",
+      "sources": ["official"]
+    },
+    "productImage": {
+      "value": "https://us.diptyqueparis.com/cdn/shop/files/diptyque-fleur-de-peau-eau-de-parfum-FLEURP75CV1.webp?v=1781571406",
+      "status": "verified",
+      "sources": ["official"]
+    },
+    "productUrl": {"value":"https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1","status":"verified","sources":["official"]},
+    "retail": {
+      "value": {"amount":260,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["official"]
+    }
+  },
+  "sources": [
+    {
+      "id": "official",
+      "kind": "official-product-page",
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1",
+      "title": "Diptyque, Fleur de Peau Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.6,
+    "dimensions": {"temperature":0.55,"sweetness":0.2,"density":0.35,"intensity":0.3,"airiness":0.5,"brightness":0.35,"freshness":0.3,"wetness":0.15},
+    "emotional": {"sensuality":0.75,"comfort":0.6,"romance":0.5,"calm":0.45,"mystery":0.2},
+    "olfactory": {"musky":0.9,"floral":0.45,"spicy":0.25,"animalic":0.15},
+    "atmospheric": {"domestic":0.6,"night":0.3},
+    "textural": {"powdery":0.7,"silky":0.6,"velvety":0.35},
+    "narrative": {"seduction":0.6,"secret":0.5,"ritual":0.3},
+    "aesthetic": {"minimalist":0.6,"quiet-luxury":0.6,"romantic":0.4},
+    "semanticDescription": "Skin warmed by soft musk and dusted with powdery iris, a flicker of pink pepper keeping it awake: intimate, close and quietly sensual, the kind of scent that reads as you rather than perfume.",
+    "palette": ["#e9d9d0","#b89aa0"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-demo",
+      "createdAt": "2026-12-20",
+      "basis": ["official key notes on diptyqueparis.com (checked 2026-12-20)","brand story (a musk skin scent)","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}
