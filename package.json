@@ -16,7 +16,7 @@
     "catalog:apply": "node scripts/catalog/cli.mjs apply",
     "catalog:regress": "node scripts/catalog/cli.mjs regress",
     "catalog:health": "node scripts/catalog/cli.mjs health",
-    "test": "node --import ./tests/setup/no-paid-calls.mjs --test tests/",
+    "test": "node --import ./tests/setup/no-paid-calls.mjs --test \"tests/*.test.mjs\" \"tests/*.test.js\"",
     "test:live": "node --test tests/live/understanding.live.mjs"
   },
   "devDependencies": {
