@@ -3,7 +3,9 @@
 // intake dry run (which builds into a staging folder instead of the repository).
 import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { GENERATED, ROOT, readJSON, loadVocabulary } from "../lib/fragrance-lib.mjs";
+import { GENERATED, ROOT, readJSON, loadVocabulary, stringify } from "../lib/fragrance-lib.mjs";
+
+export const stringifyRecord = r => { const { _file, ...rest } = r; return stringify(rest) + "\n"; };
 import { generateCore } from "./generate.mjs";
 import { buildScentAssets, scentTexts, scentInputsHash, checkScentAssets } from "../build-scent-profiles.mjs";
 import { reportProfiles } from "../report-profiles.mjs";
@@ -93,4 +95,36 @@ export async function staleFiles(records, root = ROOT) {
   if (built.errors.length) return { errors: built.errors, stale: [] };
   const stale = Object.entries(built.files).filter(([rel, text]) => read(root, rel) !== text).map(([rel]) => rel);
   return { errors: [], stale, built };
+}
+
+// Imports new records as one unit. Writes the new record files (never over an existing
+// one) and the regenerated files, checks that no existing record changed, then runs
+// verify (which throws to refuse). On any failure every file is put back as it was.
+// Returns { ok: true, created } or { ok: false, reason }.
+export async function applyTransaction({ root = ROOT, catalogDir = join(root, "data/catalog"), newRecords, files, verify = async () => {} }) {
+  const { createHash } = await import("node:crypto");
+  const { readdirSync, unlinkSync } = await import("node:fs");
+  const hash = p => createHash("sha256").update(readFileSync(p)).digest("hex");
+  const before = Object.fromEntries(readdirSync(catalogDir).filter(f => f.endsWith(".json")).map(f => [f, hash(join(catalogDir, f))]));
+  const backup = Object.fromEntries(Object.keys(files).map(f => [f, read(root, f)]));
+  const created = [];
+  try {
+    for (const r of newRecords) {
+      const path = join(catalogDir, `${r.id}.json`);
+      if (existsSync(path)) throw new Error(`data/catalog/${r.id}.json already exists; records are never overwritten`);
+      writeFileSync(path, stringifyRecord(r));
+      created.push(path);
+    }
+    writeFiles(root, files);
+    for (const [f, h] of Object.entries(before)) if (hash(join(catalogDir, f)) !== h) throw new Error(`existing record ${f} changed`);
+    await verify();
+    return { ok: true, created };
+  } catch (e) {
+    for (const p of created) if (existsSync(p)) unlinkSync(p);
+    for (const [f, t] of Object.entries(backup)) {
+      if (t == null) { if (existsSync(join(root, f))) unlinkSync(join(root, f)); }
+      else writeFileSync(join(root, f), t);
+    }
+    return { ok: false, reason: e.message };
+  }
 }

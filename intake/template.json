@@ -1,0 +1,63 @@
+{
+  "intakeVersion": 1,
+  "batch": "template",
+  "createdAt": "YYYY-MM-DD",
+  "requestedBy": "Nadia Ingah",
+  "preparedBy": "Who prepared this batch",
+  "request": "What was asked for, in a sentence",
+  "vocabularyVersion": "1.0.0",
+  "fragrances": [
+    {
+      "decision": "pending",
+      "decisionNote": null,
+      "request": {"brand":"Brand name","name":"Fragrance name","url":null},
+      "id": null,
+      "aliases": [],
+      "notDuplicateOf": [],
+      "listing": {
+        "name": "Fragrance name",
+        "brand": "Brand name",
+        "styles": [],
+        "vibes": [],
+        "occasions": [],
+        "seasons": [],
+        "strength": null,
+        "price": null,
+        "notes": [],
+        "dislikeTags": [],
+        "blurb": null
+      },
+      "card": {"nick":null,"smells":null},
+      "shop": null,
+      "facts": {
+        "brand": {"value":null,"status":"unknown","sources":[]},
+        "name": {"value":null,"status":"unknown","sources":[]},
+        "concentration": {"value":null,"status":"unknown","sources":[]},
+        "releaseYear": {"value":null,"status":"unknown","sources":[]},
+        "perfumers": {"value":null,"status":"unknown","sources":[]},
+        "notes": {"value":null,"status":"unknown","sources":[]},
+        "accords": {"value":null,"status":"unknown","sources":[]},
+        "officialDescription": {"value":null,"status":"unknown","sources":[]},
+        "productImage": {"value":null,"status":"unknown","sources":[]},
+        "productUrl": {"value":null,"status":"unknown","sources":[]},
+        "retail": {"value":null,"status":"unknown","sources":[]}
+      },
+      "sources": [],
+      "community": null,
+      "profile": {
+        "status": "draft",
+        "confidence": null,
+        "dimensions": {"temperature":null,"sweetness":null,"density":null,"intensity":null,"airiness":null},
+        "emotional": {},
+        "olfactory": {},
+        "atmospheric": {},
+        "textural": {},
+        "narrative": {},
+        "aesthetic": {},
+        "semanticDescription": null,
+        "palette": null,
+        "provenance": {"method":"editorial-inference","author":"Who prepared this batch","createdAt":"YYYY-MM-DD","basis":[],"reviewedBy":null,"reviewedAt":null}
+      }
+    }
+  ]
+}
