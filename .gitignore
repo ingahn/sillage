@@ -12,3 +12,6 @@ dist/
 
 # Catalog intake dry runs (npm run catalog:preview)
 .catalog-staging/
+
+# Review preview build (preview/build.sh)
+dist-preview/

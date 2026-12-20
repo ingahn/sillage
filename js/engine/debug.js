@@ -1,14 +1,12 @@
-// Development-only scoring breakdown. Shown when running `npm run dev` or with
-// ?debug in the URL; never in the normal production page. The numbers are
+// Development-only scoring breakdown. Shown only when running `npm run dev` on your own
+// computer; never in a built site (the live site or a preview). The numbers are
 // internal similarity scores for tuning, not probabilities or match percentages.
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const f = x => (x == null ? "–" : Number(x).toFixed(2));
 
 export function debugEnabled() {
-  const dev = typeof import.meta !== "undefined" && import.meta.env?.DEV === true;
-  const flag = typeof location !== "undefined" && new URLSearchParams(location.search).has("debug");
-  return dev || flag;
+  return typeof import.meta !== "undefined" && import.meta.env?.DEV === true;
 }
 
 const COLS = ["emotional", "atmospheric", "sensory", "textural", "narrative", "olfactory", "semantic"];

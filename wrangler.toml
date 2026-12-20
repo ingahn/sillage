@@ -16,3 +16,17 @@ SONG_DAILY_MAX = "300"
 # one paid Claude call per match; the site also needs the RERANK_API_URL repository variable.
 RERANK_ENABLED = "false"
 RERANK_DAILY_MAX = "800"
+
+# Private review preview (the static site "sillage-preview", preview/wrangler.toml). Deployed as the separate
+# Worker "sillage-memory-preview" with `npx wrangler deploy --env preview`, and its own key via
+# `npx wrangler secret put ANTHROPIC_API_KEY --env preview`. Small daily caps so reviewers can't
+# run up costs or touch the live site's limits. Delete both when the review is over.
+[env.preview]
+name = "sillage-memory-preview"
+
+[env.preview.vars]
+ALLOWED_ORIGINS = "https://sillage-preview.sillage-perfume.workers.dev"
+MEMORY_DAILY_MAX = "25"
+SONG_DAILY_MAX = "20"
+RERANK_ENABLED = "false"
+RERANK_DAILY_MAX = "50"

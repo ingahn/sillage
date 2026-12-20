@@ -150,7 +150,7 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 
 ### P2.3 Recommendation Lab (development page)
 - **Status:** to do
-- **Now:** the scoring table in `js/engine/debug.js` (dev or `?debug`) and the browser-side feedback in `js/match-log.js`. No adjustable weights, confidence view or evaluation runner.
+- **Now:** the scoring table in `js/engine/debug.js` (`npm run dev` only) and the browser-side feedback in `js/match-log.js`. No adjustable weights, confidence view or evaluation runner.
 - **Files:** built on `js/engine/debug.js` and `js/engine/config.js`
 - **Change:** adjustable weights for the session only, a confidence view, a button that runs the evaluation set, and a comparison of two settings.
 - **Depends on:** P1.1. **Complexity:** M. **Paid:** no.

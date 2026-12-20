@@ -17,7 +17,9 @@
     "catalog:regress": "node scripts/catalog/cli.mjs regress",
     "catalog:health": "node scripts/catalog/cli.mjs health",
     "test": "node --import ./tests/setup/no-paid-calls.mjs --test \"tests/*.test.mjs\" \"tests/*.test.js\"",
-    "test:live": "node --test tests/live/understanding.live.mjs"
+    "test:live": "node --test tests/live/understanding.live.mjs",
+    "preview:build": "sh preview/build.sh",
+    "preview:deploy": "sh preview/build.sh && npx -y wrangler@4 deploy --config preview/wrangler.toml"
   },
   "devDependencies": {
     "vite": "^8.4.4"

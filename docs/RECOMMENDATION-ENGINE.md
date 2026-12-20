@@ -39,7 +39,7 @@ It is the only recommendation engine for memories and songs: every reader (Claud
 
 ## Debugging
 
-With `npm run dev`, or `?debug` in the URL, each result ends with a scoring breakdown. It covers:
+With `npm run dev` (never in a built site), each result ends with a scoring breakdown. It covers:
 
 - per-group similarity, coverage and contradiction penalty
 - semantic, numeric, contextual and final scores
