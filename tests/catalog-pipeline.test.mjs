@@ -21,6 +21,7 @@ const records = loadRecords();
 const vocab = loadVocabulary();
 const ctx = { records, vocab, spread: profileSpread(migrate(records, vocab).doc, vocab) };
 const URL1 = "https://example.com/products/quiet-fig";
+const NEXT = Math.max(...records.map(r => r.listOrder)) + 1; // the next free list position
 
 // A complete, valid entry for an invented perfume.
 function entry(over = {}) {
@@ -69,7 +70,7 @@ const hasError = (r, re) => assert.ok(r.errors.some(m => re.test(m)), `expected 
 test("one valid fragrance is ready and builds into a valid catalog", async () => {
   const [r] = check(entry());
   assert.equal(r.status, "ready", r.errors.join("\n"));
-  const rec = entryToRecord(entry(), batchOf(), 121);
+  const rec = entryToRecord(entry(), batchOf(), NEXT);
   const all = [...records, rec];
   assert.deepEqual(checkRecords(all), []);
   const { doc, tables, errors } = generateCore(all, vocab);
@@ -87,8 +88,8 @@ test("several valid fragrances get distinct ids and consecutive list positions",
   const rs = check(a, b);
   assert.deepEqual(rs.map(r => r.status), ["ready", "ready"], rs.flatMap(r => r.errors).join("\n"));
   assert.notEqual(rs[0].id, rs[1].id);
-  const recs = [a, b].map((e, i) => entryToRecord(e, batchOf(), 121 + i));
-  assert.deepEqual(recs.map(r => r.listOrder), [121, 122]);
+  const recs = [a, b].map((e, i) => entryToRecord(e, batchOf(), NEXT + i));
+  assert.deepEqual(recs.map(r => r.listOrder), [NEXT, NEXT + 1]);
 });
 
 test("a perfume already in the catalog is skipped; a flanker waits for a person", () => {
@@ -213,7 +214,7 @@ const snapshot = root => Object.fromEntries([...readdirSync(join(root, "data/cat
 test("a failed import leaves every file exactly as it was", async () => {
   const root = sandbox();
   const before = snapshot(root);
-  const rec = entryToRecord(entry(), batchOf(), 121);
+  const rec = entryToRecord(entry(), batchOf(), NEXT);
   const { files } = generateCore([...records, rec], vocab);
   const res = await applyTransaction({ root, newRecords: [rec], files, verify: async () => { throw new Error("tests failed"); } });
   assert.equal(res.ok, false);
@@ -225,7 +226,7 @@ test("a failed import leaves every file exactly as it was", async () => {
 test("an import never overwrites an existing record", async () => {
   const root = sandbox();
   const before = snapshot(root);
-  const clash = { ...entryToRecord(entry(), batchOf(), 121), id: "glossier-you" };
+  const clash = { ...entryToRecord(entry(), batchOf(), NEXT), id: "glossier-you" };
   const res = await applyTransaction({ root, newRecords: [clash], files: {}, verify: async () => {} });
   assert.equal(res.ok, false);
   assert.match(res.reason, /never overwritten/);
@@ -236,7 +237,7 @@ test("a successful import keeps every existing id and record; importing again do
   const root = sandbox();
   const before = snapshot(root);
   const e = entry();
-  const rec = entryToRecord(e, batchOf(), 121);
+  const rec = entryToRecord(e, batchOf(), NEXT);
   const all = [...records, rec];
   const { files } = generateCore(all, vocab);
   const res = await applyTransaction({ root, newRecords: [rec], files, verify: async () => {} });
@@ -253,7 +254,7 @@ test("a successful import keeps every existing id and record; importing again do
 });
 
 test("a new perfume renders and is reachable by the quiz, memory and music matchers", async () => {
-  const rec = entryToRecord(entry(), batchOf(), 121);
+  const rec = entryToRecord(entry(), batchOf(), NEXT);
   const all = [...records, rec];
   const { doc, tables, files } = generateCore(all, vocab);
   // The generated website modules load and carry the new perfume
