@@ -181,7 +181,7 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 - **Done when:** filters work, and the tab is accessible and works on mobile.
 
 ### P3.2 Logo and palette
-- **Status:** to do
+- **Status:** in progress (Dec 20, 2026). Nadia approved the Botanical Diary direction. Phase A, the shared colors, type and header plus the home page, is on `ux/botanical-diary` and waits for her review. The other pages follow one phase at a time. Rules: `docs/DESIGN-SYSTEM.md`.
 - **Files:** `public/assets/logos/`, `css/style.css`
 - **Change:** apply Nadia's logo files and hex codes.
 - **Depends on:** Nadia's brand files. **Complexity:** S. **Paid:** no.

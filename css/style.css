@@ -304,6 +304,7 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   background: var(--blush);
   border-bottom: 1px solid var(--line);
   padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3rem, 5.5vw, 5rem);
+  overflow: clip; /* decorations never widen the page */
 }
 .hero .wrap {
   display: grid;
@@ -334,7 +335,7 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   transform: rotate(-2.5deg);
 }
 .postcard .photo { aspect-ratio: 669 / 444; height: auto; }
-.collage-lily { position: absolute; right: -2%; bottom: -3%; width: 25%; height: auto; z-index: 3; transform: rotate(14deg); }
+.collage-lily { position: absolute; right: 0; bottom: -3%; width: 25%; height: auto; z-index: 3; transform: rotate(14deg); }
 .collage .tape { width: 92px; height: 24px; }
 .collage-main .tape.tl { top: -10px; left: -14px; transform: rotate(-10deg); }
 .postcard .tape.tr { top: -12px; right: 18px; transform: rotate(6deg); }
@@ -607,8 +608,7 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   .options, .options.compact { grid-template-columns: 1fr; }
   .options.compact { grid-template-columns: repeat(2, 1fr); }
   .note-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .logo-word { font-size: 2.6rem; }
-  .logo-mark .lily { width: 54px; height: 54px; }
+  .logo-mark .lily { width: 50px; height: 50px; }
   .rx-top { grid-template-columns: 1fr; gap: .6rem; padding: 1.2rem 1.2rem 1rem; }
   .rx-bottle { width: 190px; margin: 0 auto; }
   .rx-bottle:not(.has-img) { width: 110px; }
@@ -618,8 +618,11 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   .rx-shop { padding: 1.2rem; }
   .rx-shop .btn { width: 100%; text-align: center; }
   .rx-head { padding: .75rem 1.2rem; }
-  .nav-left, .nav-right { gap: .75rem; }
-  .site-header nav a { font-size: 1rem; }
+  /* All four links fit one row at 375px */
+  .site-header { column-gap: .7rem; }
+  .nav-left, .nav-right { gap: .2rem .7rem; }
+  .site-header nav a { font-size: .95rem; }
+  .logo-word { font-size: 2.4rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
