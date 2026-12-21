@@ -6,7 +6,7 @@ Release-readiness check of the Botanical Diary build before the private preview.
 
 - Redesign phases UX.A, B, D, E, F and G are done and waiting for Nadia's review. UX.C (music) is in progress with two open quality questions (see Known limitations). P1.3 and P1.4 are done.
 - `main` is 23 commits behind this branch and nothing has been pushed or merged. The working tree was clean before the audit.
-- Preview and production stay apart: the preview site (`sillage-preview`, behind Cloudflare Access, `noindex`) builds into `dist-preview/` and calls only the `sillage-memory-preview` Worker, which has its own key, its own origin list and small daily caps (25 memories, 20 songs). The production build in `dist/` contains no preview address and no secrets.
+- Preview and production stay apart: the preview site (`sillage-preview`, `noindex`) builds into `dist-preview/` and calls only the `sillage-memory-preview` Worker, which has its own key, its own origin list and small daily caps (25 memories, 20 songs). The production build in `dist/` contains no preview address and no secrets.
 
 ## 2. Issues found
 
@@ -81,6 +81,10 @@ Every page, loading state, error message, empty state, button, accessibility lab
 - The Library tab is a placeholder.
 - The quiz shows no percentages (Decisions item 1).
 - Live checks: two memories from the P1.4 brief have not run live; P0.3 and P0.4 are still open.
+
+## Preview deployment
+
+Deployed Dec 20, 2026 with Nadia's approval (version `bcea3a2f`). The quiz and live song search work there. The preview is not behind Cloudflare Access: anyone with the link can open it, and Nadia chose to leave it open. Paid readings are limited by the preview Worker's origin check and its small per-instance daily caps.
 
 ## 12. Recommendation
 
