@@ -2,7 +2,7 @@
 // into three perfumes with the shared recommendation engine (js/engine/), on the same
 // catalog as Describe a memory. Nothing here depends on playback: a reading comes from
 // the song library or Claude (server/music/), never from audio.
-import { recommend, fromClaudeSongReading, validateTarget } from "./engine/index.js";
+import { recommend, fromClaudeSongReading, validateTarget, matchPercent } from "./engine/index.js";
 import { reasonsFor, lensMultipliers } from "./memory-match.js";
 import { getLens } from "./interpretation.js";
 import { sonicKnown } from "./song-interpretation-schema.js";
@@ -65,7 +65,7 @@ export function matchSong(catalog, { song = null, personal = null }, { lens: len
     picks: result.picks.map(p => {
       const item = catalog.byId.get(p.id);
       const reasons = [...reasonsFor(pseudo, item, 3), ...narrativeReasons(target, item)].slice(0, 4);
-      return { ...p, score: p.final, reasons };
+      return { ...p, score: p.final, percent: matchPercent(p.absolute), reasons };
     }),
   };
 }

@@ -233,6 +233,8 @@ function assemble(target, catalog, base, ranked, rerankInfo, roles) {
         perfume: it.perfume,
         profile: { editorial: it.editorial, v1: it.profile },
         final: r3(p.row.final), roleScore: r3(p.roleScore),
+        // The perfume's own score against the target, not relative to the leader
+        absolute: r3(p.row.score),
         sims: candidates.find(c => c.id === p.row.id).sims,
         notes: noteLines(p.row),
         reason: p.row.reason ?? null,
@@ -241,6 +243,12 @@ function assemble(target, catalog, base, ranked, rerankInfo, roles) {
     }),
   };
 }
+
+// A match percentage: the engine's absolute score for one perfume (profile similarity
+// times coverage, minus contradiction penalties), as a whole number from 0 to 100. Never
+// the leader-relative score, which always gives the top pick 100, and never rescaled.
+// It says how closely a perfume's profile matches the reading, not a probability.
+export const matchPercent = score => Math.round(Math.max(0, Math.min(1, Number(score) || 0)) * 100);
 
 // Score relative to the leader; falls back to the raw score when the leader is not positive
 export const relative = (s, top) => (top > 0 ? s / top : s);
