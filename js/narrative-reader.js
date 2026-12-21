@@ -35,7 +35,7 @@ const FEELINGS = [
 const EVENTS = [
   { label: "the end of a relationship", re: /\b(broke up|break ?up|breakup|ended things|end(ed|ing)? (a |the |my |our )?(situationship|relationship|things)|situationship|dumped|ghosted|divorce|my ex\b)/,
     e: { melancholy: .85, longing: .65, solitude: .6, calm: .15 }, intensity: .75, temp: -.15, significance: 1 },
-  { label: "a loss", re: /\b(funeral|passed away|died|death|lost my|losing my|grave|last time i saw|hospice)\b/,
+  { label: "a loss", re: /\b(funeral|passed away|died|death|lost my|losing my|grave|last time i saw|hospice|last voicemail|last (text|message|call|letter) from)\b/,
     e: { melancholy: .9, longing: .75, nostalgia: .55, solitude: .35 }, intensity: .85, temp: -.15, significance: 1 },
   { label: "falling for someone", re: /\b(first kiss|kissed|fell in love|first date|our first|proposed|proposal|said i love you)\b/,
     e: { romance: .95, joy: .6, sensuality: .35, playfulness: .25 }, intensity: .7, temp: .2, significance: .95 },
@@ -50,6 +50,9 @@ const EVENTS = [
     e: { calm: .65, confidence: .75, joy: .5, melancholy: .1 }, intensity: .65, temp: .05, significance: .9 },
   { label: "leaving", re: /\b(moved away|moving away|moving out|moved out|left home|leaving for|last day|said goodbye|saying goodbye|farewell)\b/,
     e: { longing: .7, nostalgia: .65, melancholy: .5, confidence: .2 }, intensity: .6, temp: -.05, significance: .85 },
+  // A keepsake: an object that holds a person ("my dad's old leather jacket", "still smells like him")
+  { label: "a keepsake", re: /\b(still smells? (like|of)|still has (his|her|their) (smell|scent)|\w+'s old (\w+ )?(jacket|sweater|coat|shirt|hoodie|scarf|cardigan|watch|blanket|room|car))\b/,
+    e: { nostalgia: .8, longing: .6, comfort: .55, melancholy: .25 }, intensity: .55, temp: .1, significance: .8 },
   { label: "a homecoming", re: /\b(came back home|coming home after|reunited|reunion|saw (her|him|them) again|flew home|back home for)\b/,
     e: { joy: .7, comfort: .75, nostalgia: .55, romance: .1 }, intensity: .6, temp: .15, significance: .8 },
   { label: "a celebration", re: /\b(party|birthday|concert|festival|prom|celebrat\w*|new year)\b/, e: { joy: .85, playfulness: .75, confidence: .3 }, intensity: .65, temp: .1, significance: .7 },

@@ -7,7 +7,10 @@
 import { analyzeMemory, makeClient, AnalysisError } from "./analyze.js";
 
 export const LIMITS = {
-  minChars: 12,
+  // Only an empty or near-empty box is turned away here: "Grandma's kitchen" or "Old jacket"
+  // is a memory. Whether there is enough to read is the reader's judgment, not a length.
+  minChars: 3,
+  minLetters: 3,
   maxChars: 800,          // the textarea allows 600; a little slack for pasted text
   maxBodyBytes: 4096,
   perClientWindowMs: 10 * 60_000,
@@ -112,8 +115,8 @@ export function createHandler({ env = {}, client, limiter, log = line => console
     if (!body || typeof body.memory !== "string") return withCors(fail("invalid_input", "Describe a memory to read.", 400));
     const memory = cleanMemory(body.memory);
     if (memory.length > LIMITS.maxChars) return withCors(fail("too_long", "That memory is too long. Keep it under 600 characters.", 413));
-    if (memory.length < LIMITS.minChars || (memory.match(/\p{L}/gu) || []).length < 8) {
-      return withCors(fail("too_short", "Tell us a little more: where you were, who was there, what it felt like.", 400));
+    if (memory.length < LIMITS.minChars || (memory.match(/\p{L}/gu) || []).length < LIMITS.minLetters) {
+      return withCors(fail("too_short", "Tell us about a moment. A few words is enough.", 400));
     }
 
     const gate = limiter.check(clientKey);

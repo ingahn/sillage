@@ -88,7 +88,7 @@ These hold for every phase:
 
 ### Decisions waiting on Nadia
 0. **Product photos in results.** Off since UX.E. Turning them back on is one flag, but first Nadia decides which brand images Sillage may show (the catalog marks most photo addresses unverified, and none has the brand's permission on record).
-1. **Percentages beyond music.** The amendment asks for them in Music match. Describe a memory uses the same engine, so showing them there too would be consistent and cheap. The quiz uses a different matcher whose scores aren't on the same scale, so a quiz percentage would need its own honest definition. Recommendation: music in UX.C, memory in UX.E if Nadia agrees, quiz not until that definition exists.
+1. **Percentages beyond music.** Memory decided Dec 20, 2026: Nadia asked for them in the Memory Finder brief, so Describe a memory shows them (P1.4). The quiz is still open. The amendment asks for them in Music match. Describe a memory uses the same engine, so showing them there too would be consistent and cheap. The quiz uses a different matcher whose scores aren't on the same scale, so a quiz percentage would need its own honest definition. Recommendation: music in UX.C, memory in UX.E if Nadia agrees, quiz not until that definition exists.
 2. **Playback services.** Decided Dec 20, 2026: Spotify and YouTube. Apple Music would need its terms checked first.
 3. **MusicBrainz credit.** Recommendation: keep one short credit on the music page and in About, and remove the rest from the flow.
 
@@ -199,7 +199,13 @@ These hold for every phase:
 - **Done when:** one command takes a template entry to a validated, matchable perfume with a review report.
 
 ### P1.4 Short but meaningful memories
-- **Status:** to do
+- **Status:** done in code (Dec 20, 2026), waiting for Nadia's review and the 4 live checks (billed, not run). Went further at Nadia's request: the Memory Finder now shows results first for any memory with something to read, and asks for more only when there is nothing to interpret.
+  - Server gate: only near-empty text (under 3 letters) is turned away; the old 12-character and 8-letter minimum rejected "Old jacket". The prompt has a new "Every kind of memory counts" section (objects, smells, places, atmospheres and fragments are memories; infer feelings, never facts; too_vague only for text with nothing in it) and reads an added "How it felt:" line as the visitor's own feeling.
+  - Page: no three-word minimum. Three internal levels (`readingConfidence` in `js/memory-analysis-schema.js`, from the reading's own confidences, never shown): high shows results directly, moderate adds a short framing line, low adds a gentler one. Moderate and low readings whose feeling was inferred get an optional "Want to make these matches more personal?" panel after the results (eight feelings or the visitor's own words), asked once at most; it reads the memory again through the same server reader.
+  - Memory results now show match percentages from the engine's absolute score, exactly as Music match does (Decisions, item 1).
+  - Fallback: people and smells count as evidence, short specific memories are read, keepsake ("still smells like", "my dad's old jacket") and loss ("last voicemail") cues were added.
+  - Copy: no checklists of details; the heading is "Here's what your memory evokes".
+  - Tests: `tests/memory-gentle.test.mjs`, with mocked readings for ten memories (no paid calls).
 - **Now:**
   - The on-device fallback turns away "My dad's old leather jacket that still smells like him." and "Her perfume on my pillow.".
   - It misreads "The last voicemail from my grandmother." as cozy childhood.

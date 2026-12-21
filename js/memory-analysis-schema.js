@@ -50,9 +50,9 @@ const phase = description => obj({
 }, description);
 
 export const ANALYSIS_SPEC = obj({
-  status: oneOf(STATUSES, "analyzed for a real memory or moment. not_a_memory when the text is not describing an experience (for example only instructions, questions or gibberish). too_vague when there is too little to interpret."),
+  status: oneOf(STATUSES, "analyzed for any memory, moment, object, place, person, smell, routine, atmosphere or imagined scene, however short. not_a_memory when the text describes no experience at all (for example only instructions, questions or gibberish). too_vague only when there is nothing to interpret (for example \"a memory\" or \"idk\")."),
   status_reason: str(240, "One short sentence explaining the status."),
-  reading: str(320, "One or two warm sentences in the second person that reflect the memory back, as interpreted. No perfume names, no brands, no notes, no recommendations, no claims about feelings the memory does not support."),
+  reading: str(320, "One or two warm sentences in the second person that reflect the memory back, as interpreted. No perfume names, no brands, no notes, no recommendations. Inferred feelings are phrased as what the memory evokes, not as facts about the visitor."),
   central_event: obj({
     summary: str(240, "What happened, at its core."),
     significance: str(320, "Why it matters within the memory."),
@@ -240,6 +240,30 @@ export function validateAnalysis(raw) {
     if (!usable.length) return { ok: false, errors: ["analysis has no usable target dimensions"], warnings };
   }
   return { ok: true, value, warnings };
+}
+
+/* ---------- how sure the reading is ---------- */
+
+// How firmly a validated reading stands, kept apart from how well any perfume fits it.
+// Derived from the reading's own confidences, so it needs nothing extra from Claude:
+//   high      the memory states or clearly carries its feeling and gives plenty to match
+//   moderate  a reasonable reading with some inference; results come with a softer framing
+//   low       a short or open memory; results still come first, with an optional way to
+//             make them more personal
+// Only a reading with no usable target at all fails validation (above), which is what
+// turns a genuinely empty memory into a request for more.
+export const CONFIDENCE_LEVELS = ["high", "moderate", "low"];
+
+export function readingConfidence(a) {
+  if (!a || a.status !== "analyzed") return "low";
+  const t = a.target;
+  const usable = [...t.emotions, ...t.textures, ...t.atmospheres, ...t.sensory, ...t.accords].filter(x => x.confidence >= MIN_CONFIDENCE);
+  const emotions = t.emotions.filter(x => x.confidence >= MIN_CONFIDENCE);
+  const primary = a.primary_emotion.confidence;
+  const centered = !!a.central_event.summary && a.central_event.confidence >= 0.7;
+  if (primary < 0.5 || usable.length < 4 || !emotions.length) return "low";
+  if (primary >= 0.7 && centered && usable.length >= 6 && emotions.length >= 2) return "high";
+  return "moderate";
 }
 
 /* ---------- shared with the song interpretation schema ---------- */

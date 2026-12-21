@@ -13,7 +13,8 @@ import { FEELINGS, withFeelings } from "./song-feelings.js";
 import { embedsFor } from "./music-links.js";
 import { isSensitive } from "./song-interpretation-schema.js";
 import { LENSES, DEFAULT_LENS } from "./interpretation.js";
-import { requestAnalysis } from "./memory-client.js";
+import { requestAnalysis, withFeeling, REFINE_FEELINGS, FEELING_MAX } from "./memory-client.js";
+import { readingConfidence } from "./memory-analysis-schema.js";
 import { canFallBack, localReaderSupported, judgeLocalReading } from "./memory-fallback.js";
 
 const main = document.getElementById("main");
@@ -306,7 +307,7 @@ function about() {
           <p class="lede">Sillage (see-yahzh) began as a French sailing word for the wake behind a boat. In perfume, it is the trail of scent you leave in a room after you have gone.</p>
           <p>Most of us don't choose perfume from a list of notes. We choose it because something smells like a person, a city or a year of our lives. Sillage starts there. Instead of asking who a perfume is "for", it asks about the moments you love, the memories you keep and the songs that stay with you, because anyone can wear any of them.</p>
           <p>There are three ways in. The quiz asks seventeen questions about ordinary pleasures and turns your answers into a scent profile. Describe a memory reads a moment in your own words and looks for the feeling, the place and the textures in it. Music match does the same with what a song is known to be about and what it means to you. All three end with three real perfumes and the reasons they were chosen.</p>
-          <p>Every perfume in Sillage has a profile: an editorial reading of how it feels, drafted from the brand's own notes and description and marked as a draft until a person reviews it. Those readings are interpretations, not measurements, and the percentages on Music match show how closely a perfume's profile matches a reading, not a scientific probability.</p>
+          <p>Every perfume in Sillage has a profile: an editorial reading of how it feels, drafted from the brand's own notes and description and marked as a draft until a person reviews it. Those readings are interpretations, not measurements, and the percentages on Music match and Describe a memory show how closely a perfume's profile matches a reading, not a scientific probability.</p>
           <p>Sillage is a portfolio project. I built it as a student of Business Analytics and International Business at the University of San Francisco, because I love fragrance and the stories brands tell with it. It isn't affiliated with any perfume brand or retailer.</p>
           <p class="signature">Nadia Ingah</p>
         </article>
@@ -473,7 +474,8 @@ const SAY = {
     rate_limited: "That's a lot of memories in a short time. Try again in a few minutes.",
     timeout: "That took longer than it should have.",
     offline: "We couldn't connect. Check your connection.",
-    declined: "We couldn't find a way into this memory. Try describing it a little differently.",
+    declined: "This one is hard for us to read. Try telling it a little differently.",
+    too_short: "Tell us about a moment. A few words is enough.",
     too_long: "That's a little long. Keep it under 600 characters.",
     unavailable: "Describe a memory isn't available here right now.",
     forbidden_origin: "Describe a memory isn't available here right now.",
@@ -776,7 +778,7 @@ function readingPanel(kind, a, context, result = {}) {
 // fragrance database, weighted by the chosen lens. The memory text is held only while a reading is in progress or offered for
 // retry. It is never stored or logged.
 
-const memoryState = { text: "", busy: false };
+const memoryState = { text: "", base: "", busy: false };
 const MEMORY_KICKER = { overall: "Closest match", emotional: "The feeling", atmospheric: "The setting" };
 const MEMORY_ACCENT = { overall: "magenta", emotional: "cyclamen", atmospheric: "viridian" };
 const BASIS_WORD = { explicit: "you said", inferred: "our reading" };
@@ -803,7 +805,15 @@ function memoryWhy(pick) {
 }
 
 // What Claude read in the memory, stated plainly
-function memoryReading(a, lens) {
+// How the reading is framed, by how firmly it stands (js/memory-analysis-schema.js,
+// readingConfidence). The level itself is never shown.
+const MEMORY_FRAMING = {
+  high: "",
+  moderate: "Some of this is our reading between the lines, so the matches follow the feeling your words suggest.",
+  low: "You gave us a glimpse, so this is a gentle first reading. The matches follow what your words most likely evoke.",
+};
+
+function memoryReading(a, lens, level = "high") {
   const feel = [a.primary_emotion, ...a.secondary_emotions.filter(e => e.confidence >= 0.4)].map(e => FEEL_WORD[e.emotion] || e.emotion);
   const rows = [];
   rows.push(`<div><dt>feels like</dt><dd><strong>${esc(feel[0])}</strong>${feel.length > 1 ? `, with ${esc(list([...new Set(feel.slice(1))]))}` : ""}. ${esc(a.primary_emotion.description)}</dd></div>`);
@@ -817,8 +827,9 @@ function memoryReading(a, lens) {
   const open = a.open_interpretations.map(o => o.interpretation);
   return `
     <section class="reading" aria-labelledby="memory-reading">
-      <h3 id="memory-reading">What we read</h3>
+      <h3 id="memory-reading">Here's what your memory evokes</h3>
       <p class="reading-lede">${esc(a.reading)}${lens?.reading ? ` ${esc(lens.reading)}` : ""}</p>
+      ${MEMORY_FRAMING[level] ? `<p class="reading-frame">${esc(MEMORY_FRAMING[level])}</p>` : ""}
       <dl class="rx-rows reading-rows">${rows.join("")}</dl>
       <details>
         <summary>How we got there</summary>
@@ -857,6 +868,41 @@ function readingProgress(box, steps, note = "This usually takes about half a min
 const MEMORY_STEPS = ["Reading your memory as a whole story", "Finding the feelings in it", "Picturing the place: the light, the air, the weather", "Noticing the textures and scents", "Weighing what matters most", "Choosing three perfumes from the collection"];
 const songSteps = withContext => ["Reading what the song is about", "Finding its feelings", "Imagining the world it builds", ...(withContext ? ["Adding what it means to you"] : []), "Choosing three perfumes from the collection"];
 
+// "Want to make these matches more personal?" Offered after the results, never before
+// them, and only when the reading had to infer the feeling: if the memory already says how
+// it felt, there is nothing to ask. Pick a feeling or say it in your own words; the memory
+// is read again with that line added (js/memory-client.js, withFeeling).
+function needsRefine(a, level) {
+  if (level === "high") return false;
+  return !(a.primary_emotion.basis === "explicit" && a.primary_emotion.confidence >= 0.7);
+}
+
+function refinePanel(level) {
+  return `
+    <form class="memory-refine" data-form="memory-feel" aria-labelledby="refine-title">
+      <h3 id="refine-title">Want to make these matches more personal?</h3>
+      <p>${level === "low" ? "A little more context could make these matches even more personal." : "If the feeling was different from what we read, tell us and we'll look again."} <span class="fine">(optional)</span></p>
+      <fieldset>
+        <legend class="visually-hidden">How did it feel?</legend>
+        <ul class="feel-chips" role="list">${REFINE_FEELINGS.map(f => `
+          <li><label class="feel-chip"><input type="radio" name="refine-feel" value="${esc(f)}"><span>${esc(f)}</span></label></li>`).join("")}
+        </ul>
+      </fieldset>
+      <label for="refine-words">Or describe the feeling in your own words</label>
+      <input id="refine-words" type="text" maxlength="${FEELING_MAX}" autocomplete="off" placeholder="Relieved, but a little lost">
+      <p class="feel-error" role="alert"></p>
+      <button class="btn" type="submit">Refine my matches</button>
+    </form>`;
+}
+
+function refineMemory(form) {
+  const chosen = form.querySelector('input[name="refine-feel"]:checked')?.value || "";
+  const words = form.querySelector("#refine-words").value.trim();
+  if (!chosen && !words) { form.querySelector(".feel-error").textContent = "Pick a feeling, or describe it in a few words."; return; }
+  if (!memoryState.base) return;
+  findMemoryScent(withFeeling(memoryState.base, [chosen, words].filter(Boolean).join(". ")), { refining: true });
+}
+
 function memoryMessage(text, { retry = false } = {}) {
   const box = document.getElementById("memory-result");
   if (!box) return;
@@ -883,14 +929,16 @@ function loadMemoryMatcher() {
   return memoryMatcher;
 }
 
-async function findMemoryScent(text) {
+async function findMemoryScent(text, { refining = false } = {}) {
   if (memoryState.busy) return;
   const box = document.getElementById("memory-result");
   const memory = text.trim();
-  if (memory.split(/\s+/).length < 3) {
-    memoryMessage("Tell us a little more: what happened, where you were, how it felt. A sentence or two is plenty.");
+  // No word minimum: "Grandma's kitchen" is a memory. Only an empty box is turned away.
+  if ((memory.match(/\p{L}/gu) || []).length < 3) {
+    memoryMessage("Tell us about a moment. A place, an object, a person or a feeling is enough.");
     return;
   }
+  if (!refining) memoryState.base = "";
   memoryState.text = memory;
   setMemoryBusy(true);
   const stopProgress = readingProgress(box, MEMORY_STEPS);
@@ -914,21 +962,28 @@ async function findMemoryScent(text) {
     if (analysis.status !== "analyzed") {
       memoryState.text = "";
       memoryMessage(analysis.status === "too_vague"
-        ? "We need a little more to go on. Add where you were, who was there, the weather or how it felt."
-        : "That doesn't read like a memory yet. Describe a moment: where you were, what happened and how it felt.");
+        ? "We'd love a little more to go on. A place, an object, a person or a feeling is enough, in a few words or many."
+        : "We couldn't find a moment in that yet. Try a place, an object, a person or a feeling, in a few words or many.");
       return;
     }
     const lens = LENSES.memory.find(l => l.id === chosenLens("memory")) || LENSES.memory[0];
     const result = matcher.match(analysis, lens.weights);
     const picks = result.picks;
-    if (!picks.length) { memoryMessage("We read your memory but couldn't match it to a scent. Try adding a little more detail.", { retry: true }); return; }
+    if (!picks.length) { memoryMessage("We couldn't find a close match for this one yet. A few words about how it felt might help.", { retry: true }); return; }
     memoryState.text = "";
+    const level = readingConfidence(analysis);
+    // Asked once at most: a refined reading is never followed by the same question again
+    const refine = !refining && needsRefine(analysis, level);
+    // Held in the page only while the refinement is offered, like the text in the box. Never stored.
+    memoryState.base = refine ? memory : "";
     box.innerHTML = `
-      ${memoryReading(analysis, lens)}
+      ${memoryReading(analysis, lens, level)}
       ${overviewFor(picks.map(pk => pk.perfume), i => MEMORY_KICKER[picks[i].role])}
       <div class="pick-trio">
-        ${picks.map(pk => pickCard(pk.perfume, MEMORY_KICKER[pk.role], memoryWhy(pk), MEMORY_ACCENT[pk.role])).join("")}
+        ${picks.map(pk => pickCard(pk.perfume, MEMORY_KICKER[pk.role], memoryWhy(pk), MEMORY_ACCENT[pk.role], "", pk.percent)).join("")}
       </div>
+      <p class="fine pct-note">Each percentage shows how closely that perfume's profile matches our reading of your memory. It's a guide, not a scientific measure.</p>
+      ${refine ? refinePanel(level) : ""}
       <div class="pick-actions">
         <button class="text-link" data-act="memory-new">Describe a different memory</button>
       </div>
@@ -962,9 +1017,9 @@ async function readMemoryLocally(memory, box) {
   if (!verdict.ok) {
     if (verdict.reason === "too_vague") {
       memoryState.text = "";
-      memoryMessage("We need a little more to go on. Add where you were, who was there, the weather or how it felt.");
+      memoryMessage("We'd love a little more to go on. A place, an object, a person or a feeling is enough, in a few words or many.");
     } else if (verdict.reason === "no_center") {
-      memoryMessage("We couldn't quite tell what happened in this memory. Add what happened and how it felt, or try again in a moment.", { retry: true });
+      memoryMessage("We couldn't quite tell what this memory turns on. A few words about how it felt would help, or try again in a moment.", { retry: true });
     } else memoryMessage(bothFailed, { retry: true });
     return;
   }
@@ -1449,6 +1504,7 @@ main.addEventListener("submit", e => {
   if (!form) return;
   e.preventDefault();
   if (form.dataset.form === "memory") findMemoryScent(form.querySelector("textarea").value);
+  if (form.dataset.form === "memory-feel") refineMemory(form);
   if (form.dataset.form === "music") searchMusic(form.querySelector("input").value.trim());
   if (form.dataset.form === "song-scent") findSongScent(form);
   if (form.dataset.form === "song-feel") findFeelingScent(form);
@@ -1460,7 +1516,7 @@ main.addEventListener("click", e => {
   const a = act.dataset.act;
   if (a === "memory-retry" && memoryState.text) findMemoryScent(memoryState.text);
   if (a === "memory-new") {
-    memoryState.text = "";
+    memoryState.text = ""; memoryState.base = "";
     document.getElementById("memory-result").innerHTML = "";
     const t = document.getElementById("memory-text");
     t.value = "";

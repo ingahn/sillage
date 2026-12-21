@@ -6,7 +6,7 @@
 // fromClaudeMemoryAnalysis keeps the reading's confidence: items under the minimum
 // count for nothing, inferred items count less than stated ones, no single item may
 // dominate its group, and anything the reading did not mention stays unknown.
-import { buildCatalog, recommend, fromClaudeMemoryAnalysis, validateTarget } from "./engine/index.js";
+import { buildCatalog, recommend, fromClaudeMemoryAnalysis, validateTarget, matchPercent } from "./engine/index.js";
 import { NOTE_LEXICON, WORDS } from "./scent-scales.js";
 import { MIN_CONFIDENCE } from "./memory-analysis-schema.js";
 
@@ -68,7 +68,8 @@ export function rankMemory(catalog, analysis, { lens = {} } = {}) {
 // The shared engine's result for a validated analysis: the same object Music match gets
 // (engine "sillage-engine/1": weights, candidates, picks...). Each of the three distinct picks,
 // in the order overall, emotional, atmospheric, also carries score (its final score) and
-// reasons (what it answers in the reading). Deterministic.
+// reasons (what it answers in the reading) and percent, from the engine's absolute score
+// exactly as Music match computes it (never the leader-relative score). Deterministic.
 export function matchMemory(catalog, analysis, { lens = {} } = {}) {
   const target = fromClaudeMemoryAnalysis(catalog.vocab, analysis);
   const errors = validateTarget(catalog.vocab, target);
@@ -77,6 +78,6 @@ export function matchMemory(catalog, analysis, { lens = {} } = {}) {
   return {
     ...result,
     reader: "claude",
-    picks: result.picks.map(p => ({ ...p, score: p.final, reasons: reasonsFor(analysis, catalog.byId.get(p.id)) })),
+    picks: result.picks.map(p => ({ ...p, score: p.final, percent: matchPercent(p.absolute), reasons: reasonsFor(analysis, catalog.byId.get(p.id)) })),
   };
 }

@@ -86,8 +86,10 @@ export async function analyzeMemory(text, anchors, { useModel = true } = {}) {
 
   // How much there is to go on
   const words = nar.clean.split(/\s+/).length;
-  const evidence = (nar.event ? 2 : 0) + nar.lexHits + nar.places.length + nar.weather.length;
-  const ambiguous = words < 6 || evidence === 0;
+  // People and smells count as evidence too: "my dad's old leather jacket" is short but
+  // specific. A short memory needs some evidence; a longer one can rest on the semantic read.
+  const evidence = (nar.event ? 2 : 0) + nar.lexHits + nar.places.length + nar.weather.length + nar.company.length + Object.keys(nar.notes).length;
+  const ambiguous = words < 3 || (evidence === 0 && (words < 6 || !vector));
   if (ambiguous) EMOTIONS.forEach(k => { emotions[k] = round(emotions[k] * .6); });
 
   // Contradictions and complexity (only when there is enough to read)

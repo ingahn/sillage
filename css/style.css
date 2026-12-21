@@ -1151,3 +1151,12 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 @media (max-width: 860px) {
   .hero-frame { max-width: 270px; order: -1; }
 }
+
+/* ---------- Describe a memory: the optional refinement after results ---------- */
+.reading-frame { margin: -.4rem 0 1rem; color: var(--viridian); font-style: italic; }
+.memory-refine { margin-top: clamp(1.6rem, 4vw, 2.4rem); padding: clamp(1rem, 3vw, 1.6rem); background: var(--blush); border: 1px solid var(--line); }
+.memory-refine h3 { margin: 0 0 .4rem; }
+.memory-refine > p { margin: 0; }
+.memory-refine fieldset { border: 0; margin: .4rem 0 0; padding: 0; min-width: 0; }
+.memory-refine label[for="refine-words"] { display: block; font-weight: 500; }
+.memory-refine input[type="text"] { width: 100%; max-width: 32rem; margin: .4rem 0 .2rem; font: inherit; padding: .7rem .9rem; border: 1px solid var(--magenta); background: var(--ivory); color: var(--plum); }

@@ -60,7 +60,8 @@ test("input validation: method, content type, size and length", async () => {
   assert.equal((await handle(post({ memory: MEMORY }, { "content-type": "text/plain" }))).status, 415);
   assert.equal((await handle(post("{not json"))).status, 400);
   assert.equal((await handle(post({ memory: 42 }))).status, 400);
-  assert.equal((await handle(post({ memory: "rain" }))).status, 400);
+  // A single word with imagery ("rain") now goes to the reader; only near-empty text is refused here
+  assert.equal((await handle(post({ memory: "ok" }))).status, 400);
   assert.equal((await handle(post({ memory: "!!!! ???? 1234 5678" }))).status, 400);
   assert.equal((await handle(post({ memory: "a ".repeat(LIMITS.maxChars) }))).status, 413);
   assert.equal((await handle(post({ memory: "x".repeat(LIMITS.maxBodyBytes + 10) }))).status, 413);

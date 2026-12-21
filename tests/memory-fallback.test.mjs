@@ -122,3 +122,16 @@ test("the gate turns away a local reading with no center", () => {
   // A scene or a mood with nothing that happened is fine
   assert.deepEqual(judgeLocalReading({ ...base, input: "sitting on the beach at sunset watching the waves" }), { ok: true });
 });
+
+test("the on-device reader accepts short but specific memories and still asks on empty ones", { timeout: 120000 }, async () => {
+  const anchors = J("semantic-anchors.json").anchors;
+  for (const text of ["My dad's old leather jacket.", "Her perfume on my pillow.", "My grandmother's kitchen.", "The last day of summer."]) {
+    const a = await analyzeMemory(text, anchors);
+    assert.deepEqual(judgeLocalReading(a), { ok: true }, text);
+  }
+  const jacket = await analyzeMemory("My dad's old leather jacket that still smells like him.", anchors);
+  assert.equal(jacket.centralEvent?.label, "a keepsake");
+  const voicemail = await analyzeMemory("The last voicemail from my grandmother.", anchors);
+  assert.equal(voicemail.centralEvent?.label, "a loss");
+  assert.equal(judgeLocalReading(await analyzeMemory("rain bus", anchors)).ok, false);
+});

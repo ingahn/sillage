@@ -39,3 +39,15 @@ export async function requestAnalysis(text, { url = API_URL, fetchImpl = globalT
   if (!checked.ok) throw new MemoryError("invalid_output", "The reading came back incomplete.", true);
   return checked.value;
 }
+
+// The optional refinement after a first set of results: the visitor picks or types how
+// the memory felt, and the same server reader reads the memory again with that line added
+// (server/memory-analysis/prompt.js, "A feeling the visitor adds"). Nothing is stored.
+export const REFINE_FEELINGS = ["Bittersweet", "Comforting", "Romantic", "Nostalgic", "Melancholic", "Liberating", "Exciting", "Peaceful"];
+export const FEELING_MAX = 120;
+
+export function withFeeling(memory, feeling) {
+  const f = String(feeling || "").replace(/\s+/g, " ").trim().slice(0, FEELING_MAX);
+  const base = String(memory || "").replace(/\n+How it felt:[^\n]*$/i, "").trim();
+  return f ? `${base}\n\nHow it felt: ${f}` : base;
+}
