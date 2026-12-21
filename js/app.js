@@ -415,22 +415,35 @@ function memoryForm() {
   return `
         <form class="memory-form" data-form="memory">
           <label for="memory-text">Your memory</label>
-          <textarea id="memory-text" rows="4" maxlength="600" required
-            placeholder="Rainy afternoons in my grandma's kitchen, cinnamon cookies in the oven and a stack of old books on the table"></textarea>
-          ${lensPicker("memory")}
+          <textarea id="memory-text" class="journal-lines" rows="5" maxlength="600" required aria-describedby="memory-privacy"
+            placeholder="The bus ride home on a rainy day after saying goodbye to someone I cared about..."></textarea>
+          ${lensPicker("memory", DEFAULT_LENS, "What should we focus on?")}
           <button class="btn" type="submit">Find its scent</button>
-          <p class="fine privacy-line">Your memory is used for this match only and is never saved.</p>
+          <p class="fine privacy-line" id="memory-privacy">Your memory is used for this match only. Sillage never saves it.</p>
         </form>`;
 }
+
+// Examples of what a memory can be: objects, people, ordinary moments, big events.
+// Plain text on purpose: they suggest, they don't fill the box.
+const MEMORY_PROMPTS = ["A familiar sweater.", "A rainy evening.", "The first night in a new city.", "A kitchen that smelled of oranges.", "Someone's coat on a winter platform."];
 
 function memoryPage() {
   return `
     <section class="memory-page dots" aria-labelledby="mem-title">
       <div class="wrap">
-        <div class="paper-card memory-card">
-          <h1 id="mem-title" tabindex="-1">Describe a memory</h1>
-          <p class="lede">A place, a person, a particular evening. Tell us about a moment that stayed with you, and discover the fragrances that capture how it felt.</p>
-          ${memoryForm()}
+        <div class="journal-sheet">
+          <span class="tape tl" aria-hidden="true"></span><span class="tape pink tr" aria-hidden="true"></span>
+          <div class="journal-main">
+            <h1 id="mem-title" tabindex="-1">Describe a memory</h1>
+            <p class="lede">A place, a person, a particular evening. Tell us about a moment that stayed with you, and discover the fragrances that capture how it felt.</p>
+            ${memoryForm()}
+          </div>
+          <aside class="journal-aside" aria-labelledby="mem-prompts">
+            <h2 id="mem-prompts">Need a starting point?</h2>
+            <p>${MEMORY_PROMPTS.map(esc).join(" ")}</p>
+            <p class="fine">Anything works: an object, a person, an ordinary afternoon or a day that changed everything.</p>
+            <img class="journal-lily" src="assets/logos/lily-320.png" width="320" height="320" alt="">
+          </aside>
         </div>
         <div class="memory-result" id="memory-result" aria-live="polite"></div>
       </div>
@@ -514,10 +527,10 @@ function feedbackBox(runId, id) {
 }
 
 // Optional: which part of the input should count the most. Overall is the default.
-function lensPicker(kind, current = DEFAULT_LENS) {
+function lensPicker(kind, current = DEFAULT_LENS, legend = "Read it for") {
   return `
             <fieldset class="lens-picker" data-lens-kind="${kind}">
-              <legend>Read it for <span class="fine">(optional)</span></legend>
+              <legend>${esc(legend)} <span class="fine">(optional)</span></legend>
               <div class="lens-options">${LENSES[kind].map(l => `
                 <label class="lens-option"><input type="radio" name="lens-${kind}" value="${l.id}"${l.id === current ? " checked" : ""}>
                   <span><strong>${esc(l.label)}</strong><small>${esc(l.hint)}</small></span></label>`).join("")}
