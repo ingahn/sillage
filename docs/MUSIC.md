@@ -64,7 +64,7 @@ There is no genre fallback. A song Sillage doesn't know is never given a generic
 | innocence to sensuality | | `emotional.playfulness`, `narrative.first-love` or `emotional.sensuality`, `narrative.seduction` |
 | comfort to tension | | `emotional.comfort`, `narrative.sanctuary` or `emotional.mystery`, `narrative.secret` |
 | brightness to melancholy | `dimensions.brightness` | `emotional.joy` or `emotional.melancholy` |
-| intimacy to expansiveness | | `emotional.solitude`, `atmospheric.domestic` or `atmospheric.nature`, `atmospheric.seaside` |
+| intimacy to expansiveness | | `emotional.solitude`, `atmospheric.domestic` on the intimate side; nothing on the expansive side, since a big sound or a crowd doesn't mean the outdoors (changed Dec 20, 2026) |
 | nostalgia to immediacy | | `emotional.nostalgia` (immediacy has no attribute) |
 
 Changing the version means cached version 1 readings are read again on next use. The library's version 1 profiles are still accepted and score exactly as before; they gain poles only when a person drafts them.
@@ -98,7 +98,22 @@ Results always say which kind they are: "Based on what's known about this song",
 
 Each of the three perfumes shows a percentage: the engine's absolute score for that perfume against the reading (profile similarity times coverage, minus contradiction penalties), rounded and kept between 0 and 100 (`matchPercent` in `js/engine/index.js`). It is never the leader-relative score, which would always give the top pick 100%, and never rescaled. A note under the picks says it shows how closely each profile matches the reading and is a guide, not a scientific measure.
 
-On the nine library songs the top pick lands between 52% and 78%. A reading built only from chosen feelings is sparse, so a perfume can fit it completely: "Falling in love" alone gives its top pick 100%. `tests/match-percent.test.mjs` checks that every shown percentage comes from that perfume's own absolute score.
+On the nine library songs the top pick lands between 52% and 78%. In the live check of Dec 20, 2026, eight new readings scored lower (31% to 66%) for two reasons in the engine, both fixed. Avoiding a narrow accord such as oud counted against every woody perfume; now it counts only against perfumes that family clearly dominates. And readings listed up to 16 things to avoid; now only the five most severe count. The new readings' top picks now land between 45% and 66%:
+
+| Song | Before | After |
+| --- | --- | --- |
+| Here Comes the Sun | 66% | 66% |
+| Hurt | 55% | 55% |
+| Liability | 49% | 54% |
+| Green Light | 45% | 50% |
+| Hey Ya! | 57% | 64% |
+| Dancing On My Own | 43% | 45% |
+| Comme des enfants | 46% | 50% |
+| No Surprises | 44% | 56% (library profile: 73%) |
+
+The gap that remains is real: songs about loneliness in a crowd or a night out have few close perfumes in the catalog. No percentage was raised by rescaling.
+
+A reading built only from chosen feelings is sparse, so a perfume can fit it completely: "Falling in love" alone gives its top pick 100%. `tests/match-percent.test.mjs` checks that every shown percentage comes from that perfume's own absolute score.
 
 ## Explanations
 

@@ -27,6 +27,13 @@ const ACCORD_FAMILY = {
   "spicy": "spicy", "aquatic": "aquatic",
 };
 
+// Accords narrower than their family. Avoiding one (say oud) must not count against every
+// perfume in the family (every woody scent): it counts only against perfumes the family
+// clearly dominates. Found in the live check of Dec 20, 2026, where "avoid oud" took 12
+// points off a soft paper-and-musk scent.
+const NARROW_ACCORDS = new Set(["oud", "conifer", "tea", "green fig", "tobacco", "coffee", "chocolate", "milky", "coconut", "nutty", "dark fruit", "soft floral", "aquatic floral"]);
+const accordAvoid = (it, severity) => ({ path: `olfactory.${ACCORD_FAMILY[it.accord]}`, severity, label: it.reason, ...(NARROW_ACCORDS.has(it.accord) ? { direction: "high" } : {}) });
+
 // Memory analyzer events mapped onto narrative archetypes (strength 0 to 1)
 const EVENT_NARRATIVE = {
   "the end of a relationship": { heartbreak: .9, farewell: .5 },
@@ -188,7 +195,7 @@ export function fromClaudeMemoryAnalysis(vocab, a) {
   for (const it of av.atmospheres || []) avoid.push({ path: `atmospheric.${it.dimension}`, severity: it.severity, label: it.reason });
   for (const it of av.textures || []) { const [g, k] = TEXTURE_HOME[it.dimension] || ["textural", it.dimension]; avoid.push({ path: `${g}.${k}`, severity: it.severity, label: it.reason }); }
   for (const it of av.accords || []) if (it.accord === "powdery") avoid.push({ path: "textural.powdery", severity: it.severity, label: it.reason });
-  else if (ACCORD_FAMILY[it.accord]) avoid.push({ path: `olfactory.${ACCORD_FAMILY[it.accord]}`, severity: it.severity, label: it.reason });
+  else if (ACCORD_FAMILY[it.accord]) avoid.push(accordAvoid(it, it.severity));
   for (const it of av.sensory || []) if (it.dimension in groups.dimensions) avoid.push({ path: `dimensions.${it.dimension}`, direction: it.direction, severity: it.severity, label: it.reason });
 
   const named = (t.accords || []).some(it => it.basis === "explicit" && it.weight >= NAMED_NOTES.namedThreshold);
@@ -239,7 +246,7 @@ export const POLE_MAP = {
   "innocence-sensuality": { low: [["emotional", "playfulness"], ["narrative", "first-love"]], high: [["emotional", "sensuality"], ["narrative", "seduction"]] },
   "comfort-tension": { low: [["emotional", "comfort"], ["narrative", "sanctuary"]], high: [["emotional", "mystery"], ["narrative", "secret"]] },
   "brightness-melancholy": { scale: [["dimensions", "brightness", v => 1 - v]], low: [["emotional", "joy"]], high: [["emotional", "melancholy"]] },
-  "intimacy-expansiveness": { low: [["emotional", "solitude"], ["atmospheric", "domestic"]], high: [["atmospheric", "nature"], ["atmospheric", "seaside"]] },
+  "intimacy-expansiveness": { low: [["emotional", "solitude"], ["atmospheric", "domestic"]] },
   "nostalgia-immediacy": { low: [["emotional", "nostalgia"]] },
 };
 // Poles count a little less than the reading's own target items, which name things directly
@@ -294,7 +301,7 @@ function readingItems(reading, layerWeight, basisDiscount) {
   for (const it of av.textures || []) { const [g, k] = TEXTURE_HOME[it.dimension] || ["textural", it.dimension]; avoid.push({ path: `${g}.${k}`, severity: it.severity * layerWeight, label: it.reason }); }
   for (const it of av.accords || []) {
     if (it.accord === "powdery") avoid.push({ path: "textural.powdery", severity: it.severity * layerWeight, label: it.reason });
-    else if (ACCORD_FAMILY[it.accord]) avoid.push({ path: `olfactory.${ACCORD_FAMILY[it.accord]}`, severity: it.severity * layerWeight, label: it.reason });
+    else if (ACCORD_FAMILY[it.accord]) avoid.push(accordAvoid(it, it.severity * layerWeight));
   }
   for (const it of av.sensory || []) avoid.push({ path: `dimensions.${it.dimension}`, direction: it.direction, severity: it.severity * layerWeight, label: it.reason });
   return { items: out, avoid };

@@ -74,7 +74,10 @@ export const CONTRADICTIONS = [
 export const SPECTRUM_CLASH_MARGIN = .2;
 // Input-specific avoid lists (from a reading that names what would clash): penalty =
 // avoidImportance x severity x fragrance strength (or distance past the clash side).
-export const AVOID = { importance: .5, sideThreshold: .65 }; // both sides must be at least this far from 0.5, on opposite sides
+// maxItems: only the most severe avoid items count, so a long list of small dislikes can't
+// drag down every perfume (the live check of Dec 20, 2026 found song readings listing up to
+// 16, which cut every match by up to 12 points). Ties keep the reading's own order.
+export const AVOID = { importance: .5, sideThreshold: .65, maxItems: 5 }; // both sides must be at least this far from 0.5, on opposite sides
 
 export const RERANK = {
   shortlist: 20,

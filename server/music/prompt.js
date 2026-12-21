@@ -51,7 +51,7 @@ Sensory spectrums (${SENSORY_TARGETS.join(", ")}), where value is where the frag
 Guidance:
 - Translate the song's emotional identity and its world into scent: how it feels, its air, light, temperature and texture. Let the emotional identity shape the emotions and narratives; let the atmosphere shape atmospheres, textures and sensory values.
 - Keep the profile focused: a few strong, well supported dimensions beat many weak ones. Only set sensory scales you have a reason to set.
-- avoid lists what would contradict the song. Leave it empty rather than padding it.
+- avoid lists what would contradict the song: at most five items, the clearest clashes. Leave it empty rather than padding it.
 - identity is one sentence; interpretation is two or three sentences of original editorial writing, specific to this song.`;
 
 const clip = (s, n) => String(s ?? "").replace(/[<>]/g, "").slice(0, n);

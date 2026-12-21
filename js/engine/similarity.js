@@ -103,7 +103,9 @@ export function contradictionPenalty(target, profile, rules = CONTRADICTIONS) {
     if (amount > 0) hits.push({ id: r.id, label: r.label, amount });
   }
   // Things this particular input says would clash
-  for (const av of target.avoid || []) {
+  const strongest = (target.avoid || []).map((av, i) => ({ av, i }))
+    .sort((a, b) => (b.av.severity ?? 0) - (a.av.severity ?? 0) || a.i - b.i).slice(0, AVOID.maxItems ?? Infinity).map(x => x.av);
+  for (const av of strongest) {
     const f = get(profile, av.path);
     if (!isNum(f) || !isNum(av.severity)) continue;
     let strength;
