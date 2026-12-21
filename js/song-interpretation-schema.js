@@ -5,21 +5,39 @@
 //
 // What a reading may rest on, and how each claim says so (basis):
 //   metadata   facts from MusicBrainz (title, artist, release, year, length)
-//   editorial  widely documented knowledge about the song, as the interpreter knows it
+//   editorial  widely documented knowledge about the song, as the interpreter knows it,
+//              including what its words are widely understood to be about
 //   inferred   the interpreter's own reading of what the song implies
-// Nothing here comes from audio (Sillage never processes any) or from lyrics (Sillage
-// has no licensed lyrics source). Unknowns stay unknown: a claim the interpreter can't
-// support is marked known: false and carries no weight.
+// Nothing here comes from audio (Sillage never processes any) or from lyric text (Sillage
+// has no licensed lyrics source): lyrical themes are described only when they are widely
+// documented, always in the interpreter's own words. Unknowns stay unknown: a claim the
+// interpreter can't support is marked known: false and carries no weight.
+//
+// Version 2 (Dec 20, 2026, UX.C) added the ten emotional poles, documented lyrical themes
+// and the emotional contrast. Version 1 readings (the song library) are still accepted:
+// upgradeReading() gives them the new fields, empty, so they score exactly as before.
 import { EMOTIONS, TEXTURES, ATMOSPHERES, ACCORDS } from "./scent-scales.js";
 import { SENSORY_TARGETS, RELATIONS, str, num, bool, oneOf, list, obj, dedupe, checkSpec, toJsonSchema } from "./memory-analysis-schema.js";
 
-export const SCHEMA_VERSION = 1;
-export const INTERPRETATION_VERSION = "song-reading/1";
+export const SCHEMA_VERSION = 2;
+export const INTERPRETATION_VERSION = "song-reading/2";
+export const SUPPORTED_SCHEMA_VERSIONS = [1, 2];
+export const SUPPORTED_INTERPRETATION_VERSIONS = ["song-reading/1", "song-reading/2"];
 export const SONG_STATUSES = ["interpreted", "insufficient_knowledge"];
 export const SONG_BASES = ["metadata", "editorial", "inferred"];
 export const KNOWLEDGE_LEVELS = ["well_known", "partial", "unfamiliar"];
 // The narrative archetypes of the fragrance vocabulary (data/vocabulary.v1.json, checked by a test)
 export const NARRATIVES = ["first-love", "heartbreak", "homecoming", "childhood", "coming-of-age", "reinvention", "escape", "celebration", "seduction", "ritual", "secret", "farewell", "adventure", "sanctuary", "rebellion", "daydream"];
+
+// The ten emotional poles a song is placed on before it is scored. 0 is fully the first
+// pole, 1 fully the second, 0.5 neither. js/engine/target.js (POLE_MAP) turns each into
+// vocabulary v1 attributes, as written down in docs/MUSIC.md.
+export const POLES = [
+  ["warmth", "coolness"], ["softness", "intensity"], ["airiness", "density"], ["sweetness", "bitterness"],
+  ["familiarity", "mystery"], ["innocence", "sensuality"], ["comfort", "tension"], ["brightness", "melancholy"],
+  ["intimacy", "expansiveness"], ["nostalgia", "immediacy"],
+];
+export const POLE_IDS = POLES.map(([a, b]) => `${a}-${b}`);
 
 // No claim may sit above these, whatever the interpreter says: a model's confidence is
 // not evidence. A partly known song is capped lower still.
@@ -71,6 +89,23 @@ export const SONG_SPEC = obj({
   intensity: obj({ value: num("Emotional intensity."), description: str(200, "Why."), confidence }),
   contradictions: list(obj({ description: str(200, "Two things the song holds at once."), basis, confidence }), 3, "Emotional contradictions."),
   themes: list(obj({ theme: str(80, "Short theme name."), description: str(200, "How it shows up, in your words."), basis, confidence }), 5, "Narrative themes."),
+  lyrical_themes: list(obj({
+    theme: str(80, "Short theme name."),
+    description: str(200, "What the song's words are widely understood to be about, in your own words. Never quote, paraphrase line by line or invent lyrics."),
+    basis, confidence,
+  }), 4, "What the song's words are widely documented to be about. Only editorial basis is kept: leave this empty if you don't reliably know."),
+  emotional_contrast: obj({
+    known: bool("true only if the song holds a documented contrast between its surface and what lies under it."),
+    surface: str(160, "How the song presents itself, for example bright and danceable. Empty when known is false."),
+    undercurrent: str(160, "What lies under it, for example a sad story. Empty when known is false."),
+    basis, confidence,
+  }, "A contrast between how the song sounds or presents and what it carries, such as bright production around a sad story."),
+  poles: list(obj({
+    pole: oneOf(POLE_IDS, "Which pole pair."),
+    value: num("0 is fully the first word of the pair, 1 fully the second, 0.5 neither."),
+    basis, confidence,
+    reason: str(200, "Which part of your reading places it here, in a short phrase. Never quote lyrics."),
+  }), 10, "Where the song sits between each pair of poles. Leave out a pair you have no reason to place."),
   interpersonal: claim("Who the song is addressed to or about, and the dynamic between them."),
   progression: claim("How the song moves emotionally from start to end, only if reliably known."),
   atmosphere: claim("The world the song creates: place, light, time of day, air."),
@@ -140,8 +175,18 @@ function capConfidence(value, caps) {
 
 export const MIN_CONFIDENCE = .2;
 
+// A version 1 reading, given the version 2 fields with nothing in them
+export function upgradeReading(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return raw;
+  const out = { ...raw };
+  if (!("lyrical_themes" in out)) out.lyrical_themes = [];
+  if (!("emotional_contrast" in out)) out.emotional_contrast = { known: false, surface: "", undercurrent: "", basis: "inferred", confidence: 0 };
+  if (!("poles" in out)) out.poles = [];
+  return out;
+}
+
 export function validateSongReading(raw) {
-  const res = checkSpec(SONG_SPEC, raw, "reading");
+  const res = checkSpec(SONG_SPEC, upgradeReading(raw), "reading");
   if (!res.ok) return res;
   const warnings = res.warnings;
   let value = scrubStrings(res.value);
@@ -158,6 +203,16 @@ export function validateSongReading(raw) {
     if (!c.known) { c.description = ""; c.confidence = 0; }
   }
 
+  // Lyrical themes are kept only when widely documented, never guessed from a title
+  const guessed = value.lyrical_themes.filter(x => x.basis !== "editorial");
+  if (guessed.length) {
+    value.lyrical_themes = value.lyrical_themes.filter(x => x.basis === "editorial");
+    warnings.push("dropped lyrical themes that weren't documented");
+  }
+  const ec = value.emotional_contrast;
+  if (!ec.known) { ec.surface = ""; ec.undercurrent = ""; ec.confidence = 0; }
+  value.poles = dedupe(value.poles, "pole", x => x.confidence);
+
   const t = value.target, a = value.avoid;
   const strength = x => x.weight * x.confidence;
   t.emotions = dedupe(t.emotions, "dimension", strength);
@@ -170,7 +225,7 @@ export function validateSongReading(raw) {
   a.accords = dedupe(a.accords, "accord", x => x.severity);
 
   if (value.status === "interpreted") {
-    const usable = [...t.emotions, ...t.narratives, ...t.textures, ...t.atmospheres, ...t.sensory, ...t.accords].filter(x => x.confidence >= MIN_CONFIDENCE);
+    const usable = [...t.emotions, ...t.narratives, ...t.textures, ...t.atmospheres, ...t.sensory, ...t.accords, ...value.poles].filter(x => x.confidence >= MIN_CONFIDENCE);
     if (!usable.length) return { ok: false, errors: ["reading has no usable target dimensions"], warnings };
   }
   return { ok: true, value, warnings };

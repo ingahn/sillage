@@ -14,7 +14,8 @@ Recommendations never depend on part C. A visitor can find a scent without openi
 
 - **No audio handling.** Sillage never hosts, streams, downloads, caches, proxies, fingerprints or analyzes third-party audio. This includes Apple and iTunes previews. Do not bring back `itunes.apple.com`, `previewUrl`, `AudioContext`, `decodeAudioData`, `<audio>` or `new Audio(`. The old audio code is kept in `archive/audio-analysis/` for a future source that explicitly allows analysis, and production code must never import it.
 - **No lyric text.** Never scrape Genius, AZLyrics, Musixmatch or any lyrics site, never store, quote, reproduce or invent lyrics, and never send full lyrics to an AI. Licensed lyrics are a possible future option whose terms must allow retrieval, automated analysis, sending to the reader and storage, and which needs Nadia's approval and a purchase decision.
-- **Changed by Nadia on Dec 20, 2026, to be built in UX.C** (`docs/ROADMAP.md`): readings may draw on a song's established lyrical themes and story, never on lyric text Sillage doesn't have, and never claiming to have read lyrics or listened. An official Spotify, Apple Music or YouTube player may load when the visitor presses Play, only for a recording MusicBrainz links to that service, after its embed terms are checked. Until UX.C ships, the code below still describes the current behavior.
+- **Lyrical themes, not lyric text** (Nadia, Dec 20, 2026): readings may describe what a song's words are widely understood to be about, in Sillage's own words (basis `editorial`). They never quote, store or invent lyrics, and never claim to have read lyrics or listened.
+- **Players** (planned in UX.C, waiting on Nadia's choice of services): an official Spotify, Apple Music or YouTube player may load when the visitor presses Play, only for a recording MusicBrainz links to that service, after its embed terms are checked and recorded here.
 - **No cover art.** Cover Art Archive images stay copyrighted by their owners, so the site draws its own artwork from the brand palette.
 - `tests/music.test.mjs` fails the build if any of these patterns appear in `js/`, `server/` or `index.html`.
 
@@ -45,9 +46,29 @@ Requests go through the Worker (or the Vite dev server), never straight from the
 
 There is no genre fallback. A song Sillage doesn't know is never given a generic "indie" or "pop" profile.
 
-**What Claude is told** (`server/music/prompt.js`). It gets only MusicBrainz facts (title, artist, release, year, version, length), wrapped as data. It must not claim to have listened, quote lyrics, or invent instrumentation. Every claim carries a basis (`metadata`, `editorial` or `inferred`) and a confidence, anything unknown stays unknown, and an unfamiliar song returns `insufficient_knowledge`.
+**What Claude is told** (`server/music/prompt.js`). It gets only MusicBrainz facts (title, artist, release, year, version, length), wrapped as data, and no lyric text. It may draw on what is widely documented about the song: what its words are about, its story, emotional movement and contrasts, romantic dynamics, energy and atmosphere, and instrumentation where reliably known. Song meaning outweighs genre, artist, popularity and tempo. It must not claim to have listened or read lyrics, quote, paraphrase line by line or invent lyrics, or invent instrumentation. Every claim carries a basis (`metadata`, `editorial` or `inferred`) and a confidence, anything unknown stays unknown, and an unfamiliar song returns `insufficient_knowledge`.
 
-**What the server enforces** (`js/song-interpretation-schema.js`). Confidence is capped by how well Claude knows the song (an unfamiliar song can't make editorial or inferred claims at all). Claims marked unknown are emptied. Quotations over five words are removed. A reading with no usable target is refused.
+**Reading version 2** (`song-reading/2`, Dec 20, 2026) adds three fields:
+- `lyrical_themes`: what the words are widely understood to be about. Only `editorial` entries are kept.
+- `emotional_contrast`: a documented surface and undercurrent, such as bright production around a sad story.
+- `poles`: where the song sits on ten pairs, from 0 (the first word) to 1 (the second). The engine maps them into vocabulary v1 (`POLE_MAP` in `js/engine/target.js`), at 0.8 of the weight of the reading's own target items:
+
+| Pole | Sets | When it clearly leans (more than 0.2 from the middle) |
+|---|---|---|
+| warmth to coolness | `dimensions.temperature` | |
+| softness to intensity | `dimensions.intensity` | |
+| airiness to density | `dimensions.airiness`, `dimensions.density` | |
+| sweetness to bitterness | `dimensions.sweetness` | |
+| familiarity to mystery | | `emotional.comfort` or `emotional.mystery` |
+| innocence to sensuality | | `emotional.playfulness`, `narrative.first-love` or `emotional.sensuality`, `narrative.seduction` |
+| comfort to tension | | `emotional.comfort`, `narrative.sanctuary` or `emotional.mystery`, `narrative.secret` |
+| brightness to melancholy | `dimensions.brightness` | `emotional.joy` or `emotional.melancholy` |
+| intimacy to expansiveness | | `emotional.solitude`, `atmospheric.domestic` or `atmospheric.nature`, `atmospheric.seaside` |
+| nostalgia to immediacy | | `emotional.nostalgia` (immediacy has no attribute) |
+
+Changing the version means cached version 1 readings are read again on next use. The library's version 1 profiles are still accepted and score exactly as before; they gain poles only when a person drafts them.
+
+**What the server enforces** (`js/song-interpretation-schema.js`). Confidence is capped by how well Claude knows the song (an unfamiliar song can't make editorial or inferred claims at all). Claims marked unknown are emptied. Lyrical themes that aren't `editorial` are dropped. Quotations over five words are removed. A reading with no usable target is refused.
 
 **Personal association.** The optional "What does this song mean to you?" box (up to 400 characters) is read like a memory, by the same Claude reader. It is never cached, stored or logged, and it never changes the song's own profile. It only adds a second layer to the match.
 

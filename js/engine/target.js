@@ -224,6 +224,44 @@ export const SONG_LAYER_WEIGHTS = {
   personal: { song: .5, personal: 1 },
 };
 
+// The ten emotional poles of a song reading (js/song-interpretation-schema.js POLES) in
+// vocabulary v1. A pole's value runs from 0 (the first word) to 1 (the second).
+//   scale: a sensory dimension placed directly on the spectrum
+//   low / high: attributes the song carries when it leans clearly to one side, as strongly
+//   as it leans. Innocence, tension, intimacy and immediacy have no attribute of their own
+//   in v1, so they are expressed through the rows below (immediacy adds nothing).
+export const POLE_MAP = {
+  "warmth-coolness": { scale: [["dimensions", "temperature", v => 1 - v]] },
+  "softness-intensity": { scale: [["dimensions", "intensity", v => v]] },
+  "airiness-density": { scale: [["dimensions", "airiness", v => 1 - v], ["dimensions", "density", v => v]] },
+  "sweetness-bitterness": { scale: [["dimensions", "sweetness", v => 1 - v]] },
+  "familiarity-mystery": { low: [["emotional", "comfort"]], high: [["emotional", "mystery"]] },
+  "innocence-sensuality": { low: [["emotional", "playfulness"], ["narrative", "first-love"]], high: [["emotional", "sensuality"], ["narrative", "seduction"]] },
+  "comfort-tension": { low: [["emotional", "comfort"], ["narrative", "sanctuary"]], high: [["emotional", "mystery"], ["narrative", "secret"]] },
+  "brightness-melancholy": { scale: [["dimensions", "brightness", v => 1 - v]], low: [["emotional", "joy"]], high: [["emotional", "melancholy"]] },
+  "intimacy-expansiveness": { low: [["emotional", "solitude"], ["atmospheric", "domestic"]], high: [["atmospheric", "nature"], ["atmospheric", "seaside"]] },
+  "nostalgia-immediacy": { low: [["emotional", "nostalgia"]] },
+};
+// Poles count a little less than the reading's own target items, which name things directly
+export const POLE_WEIGHT = .8;
+// A side only counts once the song clearly leans that way
+export const POLE_LEAN_MIN = .2;
+const POLE_GROUP = { dimensions: "sensory", emotional: "emotional", narrative: "narrative", atmospheric: "atmospheric" };
+
+function poleItems(poles, conf) {
+  const out = [];
+  for (const p of poles || []) {
+    const map = POLE_MAP[p.pole];
+    if (!map || (p.confidence ?? 0) < MIN_ITEM_CONFIDENCE) continue;
+    const v = clamp01(p.value), c = conf(p) * POLE_WEIGHT;
+    for (const [g, k, f] of map.scale || []) out.push({ group: POLE_GROUP[g], g, k, value: clamp01(f(v)), conf: c, weight: 1 });
+    const lean = Math.abs(v - .5) * 2;
+    if (lean < POLE_LEAN_MIN) continue;
+    for (const [g, k] of (v < .5 ? map.low : map.high) || []) out.push({ group: POLE_GROUP[g], g, k, value: r3(lean), conf: c, weight: lean });
+  }
+  return out;
+}
+
 function readingItems(reading, layerWeight, basisDiscount) {
   const out = [];
   const t = reading.target || {};
@@ -248,6 +286,7 @@ function readingItems(reading, layerWeight, basisDiscount) {
     if ((s.confidence ?? 0) < MIN_ITEM_CONFIDENCE) continue;
     out.push({ group: "sensory", g: "dimensions", k: s.dimension, value: clamp01(s.value), conf: itemConf(s) * layerWeight, weight: 1 });
   }
+  out.push(...poleItems(reading.poles, p => itemConf(p) * layerWeight));
   const avoid = [];
   const av = reading.avoid || {};
   for (const it of av.emotions || []) avoid.push({ path: `emotional.${it.dimension}`, severity: it.severity * layerWeight, label: it.reason });
