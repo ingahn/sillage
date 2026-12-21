@@ -45,7 +45,7 @@ With `npm run dev` (never in a built site), each result ends with a scoring brea
 - semantic, numeric, contextual and final scores
 - numeric versus final rank
 
-These are internal scores for tuning. They are not probabilities or match percentages, and visitors never see them.
+These are internal scores for tuning. They are not probabilities or match percentages, and visitors never see them. UX.C (`docs/ROADMAP.md`) will show Music match visitors one number per pick: the absolute engine score as a percentage, labeled as profile alignment and not a probability. The rest of the breakdown stays internal.
 
 ## Turning on the reranker
 

@@ -12,6 +12,85 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 4. Ingestion (P1.3), then the evaluation set (P1.1), then quality fixes (P1.2 and P1.4) measured against that set.
 5. P2, then P3.
 
+On Dec 20, 2026 Nadia moved the Botanical Diary redesign (the UX section below) ahead of the remaining P0 to P3 work. Its phases run one at a time, each waiting for her approval.
+
+## UX: Botanical Diary redesign and music amendments
+
+The one implementation plan for the redesign. It combines Nadia's approved brief (Dec 20, 2026) with her amendments of the same day, which win wherever the two disagree. The brief's design studies are reference material kept outside the repository. Visual rules: `docs/DESIGN-SYSTEM.md`. Branch: `ux/botanical-diary` (based on `preview/review-build`). Nothing is pushed, merged or deployed without Nadia's approval, no billed call runs without it, and each phase stops for her review.
+
+These hold for every phase:
+- One engine, one vocabulary, one catalog loader. The quiz keeps `js/matcher.js`; songs and memories keep `js/engine/` and vocabulary v1. No new reader or engine.
+- Photos only from Nadia or with a recorded license, after her pick. No AI-generated photos, no crops of the design studies.
+- **Voice.** Visitor-facing writing reads like a curated fragrance magazine or a personal botanical diary: intimate, thoughtful, sensory, understated, concise. No filler, no marketing gloss, no artificial enthusiasm, no technical jargon, no em dashes.
+- **No provider names in the experience.** Pages, loading and error states, empty states and accessibility labels never mention Claude, Anthropic, AI, language models or APIs. Uncertainty is said plainly ("We don't know this song well enough yet"). Accurate disclosures stay: the About page and privacy notes say that memories and song notes are sent to an outside AI service to be read and are not stored. Nothing claims a person reviewed something no person reviewed.
+
+### UX.A Design system and home page
+- **Status:** done, waiting for Nadia's review (Dec 20, 2026). Commits `ca386b7` and `5239f22`.
+- Colors, Playfair Display headings, ivory header without the announcement strip, one-row mobile nav, the hero with Nadia's two photos, the three discovery cards, and the restyled home sections.
+
+### UX.B Quiz, plus the site-wide voice and copy audit
+- **Status:** to do. Starts after Nadia approves UX.A.
+- **Copy audit (all pages, text only).** List every visitor-facing string (home, quiz, music, memory, results, library, loader, errors, empty states, tooltips, aria labels, mobile-only text) with its file and line, then rewrite it in the Sillage voice. Known strings to change:
+  - `js/app.js`: "An interpretation written by Claude for Sillage. It hasn't been reviewed by a person." and the "new interpretation" variant
+  - `js/app.js` and `js/interpretation.js`: "never uses lyrics" and "Sillage uses no lyrics" (wrong under the new lyrics policy, see UX.C)
+  - `js/app.js`: repeated MusicBrainz mentions in the search flow ("Looking up ... on MusicBrainz", "From MusicBrainz"); keep one short credit on the music page and in the About credits
+  - `js/app.js`: "Loading the reading model. It's about 25 MB..." (keep the size and privacy facts, drop the jargon)
+  - the music page's long explanation of the matching method
+  The rest of each page's visual work stays in its own phase.
+- **Quiz look.** Design study 02: question count and a progress bar from real quiz state, large Playfair questions, ivory answer cards with a visible selected state, Back and Next, optional photo beside the question only where it doesn't favor an answer.
+- **Quiz content** (its own commit, with tests and the mapping written down):
+  - Q6 "Pick your high school job." becomes "It's 6 p.m. and the entire evening is yours. Where do you disappear to?" with the six approved answers, mapped to existing quiz dimensions.
+  - Q12 occasions cover everyday, romantic dates, nightlife, quiet evenings, special occasions and wearing it for yourself.
+  - Q14 becomes the projection question ("How much space do you want your fragrance to take up?"). If `js/matcher.js` can't tell projection from longevity, stop and report the gap before changing scoring.
+  - Q2 keeps the current playlist songs.
+
+### UX.C Music match: interpretation, fallback, playback and match percentages
+- **Status:** to do. After UX.B. Each part below is its own commit.
+- **Look.** Design study 03: Nadia's record player on a polka-dot paper backdrop, search first, a compact panel for the chosen recording, "What does this song mean to you?" (optional), the main action near the song, listening links secondary.
+- **Lyrics policy (replaces "no lyrics").** The reading draws on what is established about the song: its lyrical themes and story, emotional progression and contrasts, romantic dynamics, energy and atmosphere, instrumentation only where reliably known, sensory imagery, and the visitor's own interpretation. Song meaning outweighs genre, artist, popularity and tempo. Still never: scraping lyric sites, storing lyrics, quoting or reproducing lyrics, inventing lyrics, or claiming to have listened or to have read lyrics Sillage never had. A licensed lyrics source is a separate proposal: its terms must allow retrieval, automated analysis, sending to the reader and storage, and it needs Nadia's approval and budget first.
+- **Emotion to scent.** No single word decides a perfume (a song about roses doesn't mean a rose perfume, heartbreak doesn't mean dark woods, same artist doesn't mean same picks). The reading first places the song on these poles, then the engine scores it. Each pole maps to vocabulary v1:
+
+  | Pole | Vocabulary v1 |
+  |---|---|
+  | warmth to coolness | `dimensions.temperature` |
+  | softness to intensity | `dimensions.intensity` |
+  | airiness to density | `dimensions.airiness`, `dimensions.density` |
+  | sweetness to bitterness | `dimensions.sweetness` |
+  | familiarity to mystery | `emotional.comfort` against `emotional.mystery` |
+  | innocence to sensuality | `emotional.sensuality`, `emotional.playfulness`, `narrative.first-love`, `narrative.seduction` |
+  | comfort to tension | `emotional.comfort`, `narrative.sanctuary` against `emotional.mystery`, `narrative.secret` |
+  | brightness to melancholy | `dimensions.brightness`, `emotional.joy` against `emotional.melancholy` |
+  | intimacy to expansiveness | `emotional.solitude`, `atmospheric.domestic` against `atmospheric.nature`, `atmospheric.seaside` (no direct attribute) |
+  | nostalgia to immediacy | `emotional.nostalgia` (no direct attribute for immediacy) |
+
+  Innocence, tension, intimacy and immediacy have no attribute of their own in v1. They are expressed through the rows above. Adding attributes would change the vocabulary and needs a separate approved plan.
+- **Reader changes.** `server/music/prompt.js` and `js/song-interpretation-schema.js` gain the dimensions above, a field for emotional contrast (for example bright production around a sad story), and a basis for lyrical themes ("editorial" when widely documented). The schema version goes up, so older cached readings are read again on next use. Library profiles keep working. Checking the new reader against real songs means billed calls (about 6 to 10, extending P0.3) and waits for Nadia's go-ahead.
+- **When a song isn't known well.** Instead of ending, ask (optional) "What does this song make you feel?". The visitor can pick several of: Falling in love, Quiet longing, Bittersweet nostalgia, Unrequited love, Comfort and familiarity, Romantic tension, Heartbreak, Moving on, Dreaminess, Freedom, Sensuality, Melancholy, and/or write a few words. Each choice is a fixed mapping to v1 emotions and narratives (written down and tested), used as the visitor's layer of the target. Results say which kind they are: "Based on what's known about this song" or "Inspired by how this song feels to you". No genre fallback.
+- **Listening and playback.** An official player from the streaming service (Spotify, Apple Music or YouTube embed), shown only when MusicBrainz links that exact recording to the service, and only after the visitor presses Play, so nothing from the service loads before. Sillage never touches the audio: no previews, no `<audio>`, no `AudioContext`, no analysis, and the banned-pattern test stays. Each service's embed terms are checked and recorded in `docs/MUSIC.md` before its player ships. The record player stays an illustration and never pretends to play. Listening links stay as they are.
+- **Match percentages.** Each of the three perfumes shows a percentage computed from the engine's absolute score for that perfume (profile similarity times coverage, minus contradiction penalties). Never the leader-relative score, which would always give the top pick 100%, and never rescaled to look higher. Labeled as how closely the perfume's profile matches the song's, with a short note that it isn't a scientific probability. Expect modest numbers; Nadia sees fixture examples before it ships.
+- **Explanations.** Each pick gets one concise explanation linking the song's emotional identity to that perfume's real notes and character, different for each of the three picks.
+
+### UX.D Describe a memory
+- **Status:** to do. After UX.C.
+- Design study 04: the journal sheet on polka dots, the wide labeled text box, the four lenses as cards, the optional inspiration panel, and the privacy line. Same reader, fallback and refusal behavior. No percentages here unless Nadia extends them (see Decisions).
+
+### UX.E Results
+- **Status:** to do. After UX.D.
+- Design studies 05 and 06, as one responsive layout for every source: the three picks at a glance, then a featured top match and expandable details. No product photos unless verified and permitted; no fake bottles. Music results carry the UX.C percentages.
+
+### UX.F Fragrance notes
+- **Status:** to do. After UX.E.
+- Design study 07 with Nadia's existing doodles. A note browser over the canonical catalog only after Nadia approves its data source and filters; otherwise the illustrated gallery only. The library stays honestly unfinished.
+
+### UX.G About, secondary pages and final pass
+- **Status:** to do. Last.
+- About as a founder's letter, with the accurate data and privacy disclosures (which outside services read memories and songs, and that nothing is stored). Footer, loader, errors and empty states. The full checks at 375, 390, tablet, 1280 and 1440, plus keyboard, contrast and reduced motion.
+
+### Decisions waiting on Nadia
+1. **Percentages beyond music.** The amendment asks for them in Music match. Describe a memory uses the same engine, so showing them there too would be consistent and cheap. The quiz uses a different matcher whose scores aren't on the same scale, so a quiz percentage would need its own honest definition. Recommendation: music in UX.C, memory in UX.E if Nadia agrees, quiz not until that definition exists.
+2. **Playback services.** Which embeds to offer first. Recommendation: Spotify and YouTube, which publish embed terms; Apple Music next.
+3. **MusicBrainz credit.** Recommendation: keep one short credit on the music page and in About, and remove the rest from the flow.
+
 ## P0: Production safety and broken functionality
 
 ### P0.1 Refuse requests from other origins
@@ -181,7 +260,7 @@ Statuses: **to do**, **in progress**, **done**. Update a task's status in the sa
 - **Done when:** filters work, and the tab is accessible and works on mobile.
 
 ### P3.2 Logo and palette
-- **Status:** in progress (Dec 20, 2026). Nadia approved the Botanical Diary direction. Phase A, the shared colors, type and header plus the home page, is on `ux/botanical-diary` and waits for her review. The other pages follow one phase at a time. Rules: `docs/DESIGN-SYSTEM.md`.
+- **Status:** in progress (Dec 20, 2026). Nadia approved the Botanical Diary direction. Carried out through the UX section above (UX.A done, waiting for review). Rules: `docs/DESIGN-SYSTEM.md`.
 - **Files:** `public/assets/logos/`, `css/style.css`
 - **Change:** apply Nadia's logo files and hex codes.
 - **Depends on:** Nadia's brand files. **Complexity:** S. **Paid:** no.

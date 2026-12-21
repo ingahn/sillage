@@ -27,7 +27,7 @@ These are the single sources of truth. Extend them; do not build alongside them.
 - **Fragrance data:** `data/catalog/<id>.json`, one record per perfume, is the only source. `data/perfumes.json`, `js/shop.js`, `js/profiles.js`, `data/fragrances.json` (schema v1.1), `data/scent-*.json`, `data/semantic-anchors.json` and `docs/fragrance-profiles-review.md` are generated from it by `npm run catalog:build`. Never edit generated files by hand. See `docs/FRAGRANCE-DATA.md`.
 - **Catalog loading:** `js/catalog.js`, one cached catalog for every reader.
 - **Memory readers:** Claude on the server (`server/memory-analysis/`) is primary. The on-device reader (`js/analyze-memory.js`) is a lazy fallback, used only when the server can't answer, and it never matches on keywords alone (`js/memory-fallback.js`).
-- **Song readers:** the song library (`data/song-profiles.json`), then Claude, then the visitor's own words. No audio, no genre fallback. See `docs/MUSIC.md`.
+- **Song readers:** the song library (`data/song-profiles.json`), then Claude, then the visitor's own words or feelings (the "What does this song make you feel?" choices, planned in UX.C). No audio analysis, no genre fallback. See `docs/MUSIC.md`.
 - **Contextual reranking:** optional and off by default. It needs `RERANK_ENABLED = "true"` on the Worker and the `RERANK_API_URL` repository variable. See `docs/RECOMMENDATION-ENGINE.md`.
 - **Experimental:** the v2 vocabulary and the 20 draft experiential profiles live in `experimental/v2/`. Nothing the site runs may read them until the migration plan in `experimental/v2/README.md` is approved and carried out. Their catalog facts are unverified and must never be shown as official brand information.
 
@@ -47,7 +47,9 @@ These are the single sources of truth. Extend them; do not build alongside them.
 - Tests never make paid calls. `npm test` blocks the Anthropic API (`tests/setup/no-paid-calls.mjs`) and uses fake clients. `npm run test:live` calls Claude and is billed: run it only when asked.
 - Never commit credentials or `.env` files. The API key lives only on the server (`wrangler secret put ANTHROPIC_API_KEY` or `ant auth login` locally).
 - Never store or log a visitor's memory text. Logs keep status, timing and length buckets only.
-- Never reintroduce audio processing (no previews, `AudioContext` or `<audio>`), lyrics scraping or Cover Art Archive images. The old audio code lives in `archive/audio-analysis/` and must not be imported.
+- Never reintroduce audio processing (no previews, `AudioContext` or `<audio>`), lyrics scraping or Cover Art Archive images. The old audio code lives in `archive/audio-analysis/` and must not be imported. Allowed since Nadia's Dec 20, 2026 amendment: song readings that draw on a song's established lyrical themes (never quoting, storing or inventing lyrics), and an official streaming-service player that loads only when the visitor presses Play (planned in UX.C).
+- Visitor-facing text never names Claude, Anthropic, AI, language models or APIs; accurate disclosures live on the About page. Write in the Sillage voice (`docs/ROADMAP.md`, UX section).
+- The redesign plan is the UX section of `docs/ROADMAP.md`; the visual rules are in `docs/DESIGN-SYSTEM.md`.
 - Song and fragrance profiles are never marked reviewed except by a person.
 
 ## Tech

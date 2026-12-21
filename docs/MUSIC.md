@@ -12,8 +12,9 @@ Recommendations never depend on part C. A visitor can find a scent without openi
 
 ## Rules that must not change
 
-- **No audio.** Sillage never hosts, streams, downloads, caches, proxies, fingerprints or analyzes third-party audio. This includes Apple and iTunes previews. Do not bring back `itunes.apple.com`, `previewUrl`, `AudioContext`, `decodeAudioData`, `<audio>` or `new Audio(`. The old audio code is kept in `archive/audio-analysis/` for a future source that explicitly allows analysis, and production code must never import it.
-- **No lyrics.** Never scrape Genius, AZLyrics, Musixmatch or any lyrics site, never store lyrics, and never send full lyrics to an AI. Licensed lyrics are a possible future option that needs Nadia's approval and a purchase decision.
+- **No audio handling.** Sillage never hosts, streams, downloads, caches, proxies, fingerprints or analyzes third-party audio. This includes Apple and iTunes previews. Do not bring back `itunes.apple.com`, `previewUrl`, `AudioContext`, `decodeAudioData`, `<audio>` or `new Audio(`. The old audio code is kept in `archive/audio-analysis/` for a future source that explicitly allows analysis, and production code must never import it.
+- **No lyric text.** Never scrape Genius, AZLyrics, Musixmatch or any lyrics site, never store, quote, reproduce or invent lyrics, and never send full lyrics to an AI. Licensed lyrics are a possible future option whose terms must allow retrieval, automated analysis, sending to the reader and storage, and which needs Nadia's approval and a purchase decision.
+- **Changed by Nadia on Dec 20, 2026, to be built in UX.C** (`docs/ROADMAP.md`): readings may draw on a song's established lyrical themes and story, never on lyric text Sillage doesn't have, and never claiming to have read lyrics or listened. An official Spotify, Apple Music or YouTube player may load when the visitor presses Play, only for a recording MusicBrainz links to that service, after its embed terms are checked. Until UX.C ships, the code below still describes the current behavior.
 - **No cover art.** Cover Art Archive images stay copyrighted by their owners, so the site draws its own artwork from the brand palette.
 - `tests/music.test.mjs` fails the build if any of these patterns appear in `js/`, `server/` or `index.html`.
 
