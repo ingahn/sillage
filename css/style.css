@@ -576,7 +576,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .matches h2 { margin-bottom: 1.8rem; text-align: center; }
 
 /* Result cards, set up like a prescription card */
-.rx-list { display: grid; gap: 2.4rem; max-width: 860px; margin: 0 auto; }
+.rx-list { display: grid; gap: 2.4rem; max-width: 1180px; margin: 0 auto; }
 .rx-card { --accent: var(--cyclamen); background: var(--paper); }
 .rx-card[data-accent="viridian"] { --accent: var(--viridian); }
 .rx-card[data-accent="magenta"] { --accent: var(--magenta); }
@@ -916,7 +916,39 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .reading details, .behind { margin-top: .6rem; }
 .reading summary, .behind summary { cursor: pointer; color: var(--viridian); font-weight: 500; letter-spacing: .03em; }
 .reading details p { margin: .7rem 0 0; line-height: 1.55; }
-.pick-trio { display: grid; gap: 2rem; }
+/* ---------- Results (UX.E): the three at a glance, then the top match featured ---------- */
+.match-overview { max-width: 1180px; margin: 0 auto 2.4rem; }
+.match-overview ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+.mo-card { display: flex; flex-direction: column; gap: .25rem; background: var(--paper); border: 1px solid color-mix(in srgb, var(--cyclamen) 45%, var(--paper)); padding: 1.1rem 1.3rem 1rem; }
+.mo-card.is-top { background: var(--fairy); border: 2px solid var(--magenta); }
+.mo-label { font-size: .85rem; letter-spacing: .05em; color: var(--viridian); }
+.mo-card.is-top .mo-label { color: var(--magenta); font-weight: 600; }
+.mo-brand { color: var(--plum, var(--ink)); font-size: .95rem; margin-top: .4rem; }
+.mo-name { font-family: var(--serif); font-size: clamp(1.5rem, 2.4vw, 1.9rem); line-height: 1.1; color: var(--magenta); }
+.mo-line { font-size: .98rem; color: var(--ink); }
+.mo-jump { margin-top: auto; padding-top: .7rem; align-self: flex-start; }
+.pick-trio { display: grid; gap: 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.pick-trio > .rx-card:first-child { grid-column: 1 / -1; }
+.pick-trio > .rx-card:first-child .rx-rows > div { grid-template-columns: 190px 1fr; }
+.pick-trio > .rx-card:not(:first-child) .rx-top { grid-template-columns: 76px 1fr; gap: 1.1rem; }
+.pick-trio > .rx-card:not(:first-child) .rx-name { font-size: clamp(2rem, 3.4vw, 2.6rem); }
+.pick-trio > .rx-card:not(:first-child) .rx-rows > div { grid-template-columns: 1fr; gap: .3rem; }
+.rx-mark { color: var(--accent); width: 100%; max-width: 150px; }
+.rx-mark .sketch { width: 100%; height: auto; display: block; }
+.rx-name:focus { outline: none; }
+.rx-name:focus-visible { outline: 3px solid var(--cyclamen); outline-offset: 4px; }
+.rx-more { margin: 0 1.8rem; border-top: 1px solid var(--fairy); }
+.rx-more summary { cursor: pointer; padding: .9rem 0; color: var(--accent); font-weight: 500; letter-spacing: .04em; width: fit-content; }
+.rx-more summary:focus-visible { outline: 3px solid var(--cyclamen); outline-offset: 2px; }
+.rx-more .rx-rows { margin: 0; }
+.rx-shop .text-link { font-size: 1rem; }
+@media (max-width: 860px) {
+  .match-overview ol { grid-template-columns: 1fr; }
+  .pick-trio { grid-template-columns: 1fr; }
+  .pick-trio > .rx-card:first-child .rx-rows > div { grid-template-columns: 1fr; }
+  .rx-mark { max-width: 96px; }
+  .rx-more { margin: 0 1.2rem; }
+}
 .fit-check { margin: 0 1.8rem; padding: 1rem 0; border-top: 1px solid var(--fairy); }
 .fit-check p { margin: 0 0 .6rem; color: var(--accent); font-weight: 500; letter-spacing: .04em; }
 .fit-buttons { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }

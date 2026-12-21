@@ -1,7 +1,7 @@
 // Sillage app: tab routing, quiz flow, results and the bottle loader.
 import "../css/style.css";
 import perfumeData from "../data/perfumes.json";
-import { noteSketch } from "./sketches.js";
+import { noteSketch, NOTE_MAP } from "./sketches.js";
 import { lily, bottle } from "./brand.js";
 import { findMatches, cap } from "./matcher.js";
 import { PHOTO, QUESTIONS, buildAnswers, VIBE_WORDS } from "./quiz.js";
@@ -377,6 +377,12 @@ main.addEventListener("click", e => {
   if (act.dataset.act === "next") next();
   if (act.dataset.act === "reload") location.reload();
   if (act.dataset.act === "back") { state.index--; renderQuiz(true); window.scrollTo({ top: 0 }); }
+  if (act.dataset.act === "jump") {
+    const card = document.getElementById(`card-${act.dataset.target}`);
+    card?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    card?.querySelector(".rx-name")?.focus({ preventScroll: true });
+    return;
+  }
   if (act.dataset.act === "retake") { state.index = 0; state.picks = {}; sessionStorage.removeItem("sillage-picks"); location.hash = "#/quiz"; }
 });
 
@@ -451,10 +457,38 @@ function memoryPage() {
 }
 
 // One perfume, with why it was picked and a way to say whether it fits
+// The three picks at a glance, before the details. Same for every source.
+function matchOverview(items) {
+  return `
+    <nav class="match-overview" aria-label="Your three matches at a glance">
+      <ol role="list">${items.map(({ p, label, line }, i) => `
+        <li class="mo-card${i === 0 ? " is-top" : ""}">
+          <span class="mo-label">${esc(label)}</span>
+          <span class="mo-brand">${esc(p.brand)}</span>
+          <span class="mo-name">${esc(p.name)}</span>
+          ${line ? `<span class="mo-line">${esc(line)}</span>` : ""}
+          <button class="text-link mo-jump" data-act="jump" data-target="${esc(p.id)}">View fragrance<span class="visually-hidden">: ${esc(p.name)}</span></button>
+        </li>`).join("")}
+      </ol>
+    </nav>`;
+}
+const overviewFor = (picks, kicker) => matchOverview(picks.map((p, i) => ({ p, label: i === 0 ? "Top match" : "Also recommended", line: (PROFILES[p.id] || {}).nick || kicker(i) })));
+
+// The longer facts sit behind a toggle so the reason comes first
+const moreRows = rows => `
+      <details class="rx-more">
+        <summary>More about this fragrance</summary>
+        <dl class="rx-rows">${rows}</dl>
+      </details>`;
+const shopLink = p => `
+      <footer class="rx-shop">
+        <a class="text-link" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${shopFor(p).url.includes("google.com/search") ? "Search for it" : `See it at ${esc(sellerFor(p))}`}<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </footer>`;
+
 function pickCard(p, kicker, why, accent = "magenta", feedback = "", percent = null) {
   const prof = PROFILES[p.id] || { nick: "", smells: p.blurb };
   return `
-    <article class="rx-card pick-card" data-accent="${accent}" aria-labelledby="pick-${p.id}">
+    <article class="rx-card pick-card" id="card-${p.id}" data-accent="${accent}" aria-labelledby="pick-${p.id}">
       <header class="rx-head"><span>${esc(kicker)}</span>${percent == null ? "" : `<span class="match-pct">${percent}% match</span>`}</header>
       <div class="rx-top">
         ${bottleShot(p)}
@@ -473,12 +507,10 @@ function pickCard(p, kicker, why, accent = "magenta", feedback = "", percent = n
           <ul class="note-row">${p.notes.map(n => `<li>${noteSketch(n)}${esc(n)}</li>`).join("")}</ul>
         </dd></div>
         <div><dt>smells like</dt><dd>${esc(prof.smells)}</dd></div>
-        <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.</dd></div>
       </dl>
+      ${moreRows(`<div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.</dd></div>`)}
       ${feedback}
-      <footer class="rx-shop">
-        <a class="btn" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">Shop at ${esc(sellerFor(p))}<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </footer>
+      ${shopLink(p)}
     </article>`;
 }
 
@@ -605,6 +637,7 @@ async function renderMatch(box, kind, analysis, E, lensId = DEFAULT_LENS) {
   box.innerHTML = `
     ${analysis.reader === "local" ? LOCAL_NOTE : ""}
     ${interpretationPanel(kind, c, runId)}
+    ${overviewFor(result.picks.map(pk => pk.perfume), i => c.picks[i].kicker)}
     <div class="pick-trio">
       ${result.picks.map((pk, i) => pickCard(pk.perfume, c.picks[i].kicker, c.picks[i], accents[i], feedbackBox(runId, pk.id))).join("")}
     </div>
@@ -816,6 +849,7 @@ async function findMemoryScent(text) {
     memoryState.text = "";
     box.innerHTML = `
       ${memoryReading(analysis, lens)}
+      ${overviewFor(picks.map(pk => pk.perfume), i => MEMORY_KICKER[picks[i].role])}
       <div class="pick-trio">
         ${picks.map(pk => pickCard(pk.perfume, MEMORY_KICKER[pk.role], memoryWhy(pk), MEMORY_ACCENT[pk.role])).join("")}
       </div>
@@ -1307,6 +1341,7 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
       </div>
       <p class="fine">The link between a song and a perfume is our interpretation. The notes are each perfume's own.</p>
     </section>
+    ${overviewFor(result.picks.map(pk => pk.perfume), i => SONG_KICKER[result.picks[i].role] || "")}
     <div class="pick-trio">
       ${result.picks.map(pk => pickCard(pk.perfume, SONG_KICKER[pk.role] || "A match", songWhy(pk, rec, song, personal), SONG_ACCENT[pk.role] || "magenta", "", pk.percent)).join("")}
     </div>
@@ -1414,7 +1449,16 @@ function sellerFor(p) {
   return SELLERS[host] || p.brand;
 }
 
+// Product photos stay off until Nadia confirms which brand images Sillage may show
+// (docs/ROADMAP.md, UX.E). Until then a result shows its own note drawing, never a
+// stand-in bottle that could pass for the real product.
+const SHOW_PRODUCT_PHOTOS = false;
+function noteMark(p) {
+  const n = p.notes.find(x => NOTE_MAP[x.toLowerCase()]) || p.notes[0];
+  return n ? `<div class="rx-mark" aria-hidden="true">${noteSketch(n)}</div>` : "";
+}
 function bottleShot(p) {
+  if (!SHOW_PRODUCT_PHOTOS) return noteMark(p);
   const { img, crop } = shopFor(p);
   const zoom = crop ? ` class="zoomed" style="width:${crop[0]}%;left:${crop[1]}%;top:${crop[2]}%"` : "";
   if (!img) return `<div class="rx-bottle">${bottle("still")}</div>`;
@@ -1429,16 +1473,15 @@ function resultCard(m, i) {
   const p = m.perfume;
   const prof = PROFILES[p.id] || { nick: "", smells: p.blurb };
   return `
-    <article class="rx-card" data-accent="${ACCENTS[i]}" aria-labelledby="m-${p.id}">
+    <article class="rx-card" id="card-${p.id}" data-accent="${ACCENTS[i]}" aria-labelledby="m-${p.id}">
       <header class="rx-head">
         <span>${RANKS[i]}</span>
-        <span>${m.score}% match</span>
       </header>
       <div class="rx-top">
         ${bottleShot(p)}
         <div>
           <p class="rx-brand">${esc(p.brand)}</p>
-          <h3 class="rx-name" id="m-${p.id}"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(sellerFor(p))} (opens in a new tab)</span></a></h3>
+          <h3 class="rx-name" id="m-${p.id}" tabindex="-1"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(sellerFor(p))} (opens in a new tab)</span></a></h3>
           ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
         </div>
       </div>
@@ -1446,15 +1489,13 @@ function resultCard(m, i) {
         <div><dt>notes of</dt><dd>
           <ul class="note-row">${p.notes.map(n => `<li>${noteSketch(n)}${esc(n)}</li>`).join("")}</ul>
         </dd></div>
-        <div><dt>smells like</dt><dd>${esc(prof.smells)}</dd></div>
-        <div><dt>best for</dt><dd>${esc(bestFor(p))}</dd></div>
         <div><dt>why it's yours</dt><dd>${esc(tidyReason(m.reason))}</dd></div>
-        <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.${inBudget(p, shownBudget) ? "" : " A little over your budget, so start with a sample."}</dd></div>
+        <div><dt>smells like</dt><dd>${esc(prof.smells)}</dd></div>
       </dl>
+      ${moreRows(`<div><dt>best for</dt><dd>${esc(bestFor(p))}</dd></div>
+        <div><dt>the details</dt><dd>A ${STRENGTH_WORDS[p.strength]} trail. Full bottles run ${PRICE_WORDS[p.price]}.${inBudget(p, shownBudget) ? "" : " A little over your budget, so start with a sample."}</dd></div>`)}
       <p class="rx-tip">${esc(m.tip)}</p>
-      <footer class="rx-shop">
-        <a class="btn" href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">Shop at ${esc(sellerFor(p))}<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </footer>
+      ${shopLink(p)}
     </article>`;
 }
 
@@ -1504,7 +1545,8 @@ async function results() {
     <section class="matches" aria-labelledby="matches-title">
       <div class="wrap">
         <h2 id="matches-title">Your three matches</h2>
-        <div class="rx-list">
+        ${overviewFor(top.map(m => m.perfume), () => "")}
+        <div class="rx-list pick-trio">
           ${top.map(resultCard).join("")}
         </div>
       </div>
@@ -1521,7 +1563,7 @@ async function results() {
           </div>
         </div>
         <ul class="more-list">
-          ${runners.map(m => `<li><strong>${esc(m.perfume.name)}</strong>${esc(m.perfume.brand)}, ${m.score}% match${inBudget(m.perfume, shownBudget) ? "" : ", a little over budget"}</li>`).join("")}
+          ${runners.map(m => `<li><strong>${esc(m.perfume.name)}</strong>${esc(m.perfume.brand)}${inBudget(m.perfume, shownBudget) ? "" : ", a little over budget"}</li>`).join("")}
         </ul>
       </div>
     </section>`;

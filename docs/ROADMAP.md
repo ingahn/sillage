@@ -75,7 +75,7 @@ These hold for every phase:
 - Design study 04: the journal sheet on polka dots, the wide labeled text box, the four lenses as cards, the optional inspiration panel, and the privacy line. Same reader, fallback and refusal behavior. No percentages here unless Nadia extends them (see Decisions).
 
 ### UX.E Results
-- **Status:** to do. After UX.D.
+- **Status:** done (Dec 20, 2026), waiting for Nadia's review. Every source (quiz, memory, music) now opens with the three picks at a glance (Top match, then Also recommended, each with a "View fragrance" button that moves to its card), then the top match as a wide featured card and the other two side by side; one column on phones. Each card leads with the reason and notes; the longer details sit behind "More about this fragrance", and the shop link is a quiet text link. The quiz no longer shows its own percentage, which was on a different scale and unexplained (Decisions, item 1); music keeps its engine percentages. Product photos are off (`SHOW_PRODUCT_PHOTOS` in `js/app.js`) and the drawn stand-in bottle is gone: each card shows one of its own note drawings instead. Ranking is unchanged.
 - Design studies 05 and 06, as one responsive layout for every source: the three picks at a glance, then a featured top match and expandable details. No product photos unless verified and permitted; no fake bottles. Music results carry the UX.C percentages.
 
 ### UX.F Fragrance notes
@@ -87,6 +87,7 @@ These hold for every phase:
 - About as a founder's letter, with the accurate data and privacy disclosures (which outside services read memories and songs, and that nothing is stored). Footer, loader, errors and empty states. The full checks at 375, 390, tablet, 1280 and 1440, plus keyboard, contrast and reduced motion.
 
 ### Decisions waiting on Nadia
+0. **Product photos in results.** Off since UX.E. Turning them back on is one flag, but first Nadia decides which brand images Sillage may show (the catalog marks most photo addresses unverified, and none has the brand's permission on record).
 1. **Percentages beyond music.** The amendment asks for them in Music match. Describe a memory uses the same engine, so showing them there too would be consistent and cheap. The quiz uses a different matcher whose scores aren't on the same scale, so a quiz percentage would need its own honest definition. Recommendation: music in UX.C, memory in UX.E if Nadia agrees, quiz not until that definition exists.
 2. **Playback services.** Decided Dec 20, 2026: Spotify and YouTube. Apple Music would need its terms checked first.
 3. **MusicBrainz credit.** Recommendation: keep one short credit on the music page and in About, and remove the rest from the flow.
