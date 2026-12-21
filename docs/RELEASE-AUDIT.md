@@ -49,7 +49,7 @@ Checked at 375, 1024, 1280 and 1440 wide: no horizontal scroll on any page, one 
 
 ## 7. Broken or missing assets
 
-- Product photos: 189 of 202 shop entries have a brand-hosted photo address; none is verified or permitted on record. All are hidden until Nadia decides.
+- Product photos: 189 of 202 shop entries have a brand-hosted photo address, and 96 of those addresses are checked against the brand's page, but none has the brand's permission on record. All are hidden until Nadia decides.
 - No photo address: `mj-daisy`, `gucci-bloom`, `bdk-gris-charnel`, `clue-dandelion-butter`, `sorce-in-dreams-vanilla`, `em-molecule-01`, `ep-bois-imperial`, `aesop-virere`, `disco-lola`, `jpg-scandal-absolu`, `lush-american-cream`, `phlur-father-figure`, `sabrina-sweet-tooth`.
 - Quiz photos are Unsplash images loaded from Unsplash; the home page photos are local.
 - The on-device reader's engine file (26 MB) is left out of the preview build because of Cloudflare's file limit, so on the preview a failed reading shows "try again" instead of the device fallback.

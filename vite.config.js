@@ -36,6 +36,13 @@ function api(env) {
   };
 }
 
+// The site's full address for link previews (index.html, og: tags), which must be absolute.
+// The GitHub Pages address by default; preview/build.sh sets SITE_URL to the preview's.
+const siteUrl = () => ({
+  name: "sillage-site-url",
+  transformIndexHtml: html => html.replaceAll("__SITE_URL__", (process.env.SITE_URL || "https://ingahn.github.io/sillage").replace(/\/$/, "")),
+});
+
 // "./" keeps every link relative, so the built site works at
 // https://ingahn.github.io/sillage/ as well as on Netlify or locally.
 export default defineConfig(({ mode }) => ({
@@ -43,5 +50,5 @@ export default defineConfig(({ mode }) => ({
   // The reading model library loads only when the on-device memory reader is needed
   build: { assetsDir: "bundle", chunkSizeWarningLimit: 600 },
   server: { port: 5173, strictPort: true },
-  plugins: [api(loadEnv(mode, process.cwd(), ""))],
+  plugins: [api(loadEnv(mode, process.cwd(), "")), siteUrl()],
 }));

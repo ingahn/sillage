@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")/.."
 API=https://sillage-memory-preview.sillage-perfume.workers.dev
-VITE_MEMORY_API_URL="$API/api/analyze-memory" VITE_MUSIC_API_URL="$API/api/music" \
+SITE_URL=https://sillage-preview.sillage-perfume.workers.dev VITE_MEMORY_API_URL="$API/api/analyze-memory" VITE_MUSIC_API_URL="$API/api/music" \
   npx vite build --outDir dist-preview --emptyOutDir
 printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > dist-preview/_headers
 printf 'User-agent: *\nDisallow: /\n' > dist-preview/robots.txt
