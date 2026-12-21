@@ -170,7 +170,7 @@ These hold for every phase:
 - **Done when:** a free script reports the hit rate and the over-recommended perfumes.
 
 ### P1.2 Emotional fit and repeated perfumes
-- **Status:** to do
+- **Status:** in progress (Dec 20, 2026). At Nadia's request, after the live preview check: picks 2 and 3 now need 80% of the top score, and a song's third pick can come from its meaning (`docs/MUSIC.md`, Matching). Measured on the free check set, not a labeled one; the labeled set (P1.1) is still the real test.
 - **Now:** The Ghost in the Shell is a genuine fit for the breakup memory. It also leads emotionally unrelated memories, because the setting, sensory, texture and scent channels together outweigh emotion (about 0.32 of the score). Other causes:
   - pick 3 is always chosen on the setting
   - the engine ignores fragrance profile confidence

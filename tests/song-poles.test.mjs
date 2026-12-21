@@ -116,3 +116,17 @@ test("the reader is told about lyrics honestly", () => {
   assert.match(SONG_SYSTEM_PROMPT, /No single word decides a perfume/);
   for (const id of POLE_IDS) assert.ok(SONG_SYSTEM_PROMPT.includes(id.replace("-", " to ")), id);
 });
+
+test("picks 2 and 3 are strong overall matches, not one-channel outliers", () => {
+  for (const p of J("song-profiles.json").profiles) {
+    const r = matchSong(catalog, { song: p.reading });
+    const top = r.candidates[0].final;
+    const taken = new Set([r.picks[0].id]);
+    for (const pick of r.picks.slice(1)) {
+      // When nothing else clears the floor, the strongest remaining perfume is taken instead
+      const next = r.candidates.find(c => !taken.has(c.id));
+      assert.ok(pick.final >= .8 * top - 1e-9 || (pick.belowFloor && pick.id === next.id), `${p.title}: ${pick.id} scores ${pick.final} against a top of ${top}`);
+      taken.add(pick.id);
+    }
+  }
+});

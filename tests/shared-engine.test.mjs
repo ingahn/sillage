@@ -35,7 +35,10 @@ test("every experiential reader scores with the shared engine and the same resul
     assert.equal(r.engine, "sillage-engine/1", `${name} runs on js/engine/`);
     assert.equal(r.useGenre, false, `${name}: genre never ranks`);
     for (const key of ["kind", "weights", "candidates", "picks", "total", "excluded", "rerank"]) assert.ok(key in r, `${name} result has ${key}`);
-    assert.deepEqual(r.picks.map(p => p.role), ["overall", "emotional", "atmospheric"], `${name} roles`);
+    // Songs may fill the third place from the song's meaning instead of its world (js/song-match.js)
+    const third = name.startsWith("song") ? ["atmospheric", "narrative"] : ["atmospheric"];
+    assert.deepEqual(r.picks.slice(0, 2).map(p => p.role), ["overall", "emotional"], `${name} roles`);
+    assert.ok(third.includes(r.picks[2].role), `${name} third role is ${third.join(" or ")}`);
     assert.equal(new Set(r.picks.map(p => p.id)).size, 3, `${name}: three distinct picks`);
     r.picks.forEach(p => {
       assert.ok(canonicalIds.has(p.id), `${name}: ${p.id} is in data/fragrances.json`);

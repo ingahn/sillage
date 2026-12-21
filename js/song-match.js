@@ -8,8 +8,10 @@ import { getLens } from "./interpretation.js";
 import { sonicKnown } from "./song-interpretation-schema.js";
 
 // Pick 2 and 3 per lens. Roles name the engine's score groups (js/engine/index.js).
+// Overall: pick 3 may come from the song's meaning (narrative) as well as its world, since
+// meaning outweighs setting (docs/MUSIC.md); a club setting alone shouldn't choose it.
 const ROLES = {
-  overall: [{ role: "emotional", lenses: ["emotional"] }, { role: "atmospheric", lenses: ["atmospheric", "sensory", "textural"] }],
+  overall: [{ role: "emotional", lenses: ["emotional"] }, { role: "atmospheric", lenses: ["narrative", "atmospheric", "sensory", "textural"] }],
   narrative: [{ role: "emotional", lenses: ["emotional"] }, { role: "narrative", lenses: ["narrative"] }],
   sonic: [{ role: "atmospheric", lenses: ["atmospheric", "sensory", "textural"] }, { role: "emotional", lenses: ["emotional"] }],
   personal: [{ role: "emotional", lenses: ["emotional"] }, { role: "atmospheric", lenses: ["atmospheric", "sensory", "textural"] }],
@@ -65,7 +67,9 @@ export function matchSong(catalog, { song = null, personal = null }, { lens: len
     picks: result.picks.map(p => {
       const item = catalog.byId.get(p.id);
       const reasons = [...reasonsFor(pseudo, item, 3), ...narrativeReasons(target, item)].slice(0, 4);
-      return { ...p, score: p.final, percent: matchPercent(p.absolute), reasons };
+      // A world pick chosen for the song's meaning is labeled and explained as the story
+      const role = p.role === "atmospheric" && p.lens === "narrative" ? "narrative" : p.role;
+      return { ...p, role, score: p.final, percent: matchPercent(p.absolute), reasons };
     }),
   };
 }

@@ -88,7 +88,8 @@ export const RERANK = {
 };
 
 export const PICKS = {
-  relevanceFloor: .7,       // picks 2 and 3 must score at least this share of the top final score
+  relevanceFloor: .8,       // picks 2 and 3 must score at least this share of the top final score (.7 until
+                            // Dec 20, 2026: it let 10th to 13th-ranked perfumes in on one channel alone)
   diversity: .15,           // penalty x profile similarity to picks already chosen
   sameBrand: .02,           // a nudge, not a rule
   roleMix: .55,             // role score = roleMix x lens similarity + (1 - roleMix) x final

@@ -138,6 +138,8 @@ A lens that has nothing to lead with (no association, sound not documented, no k
 
 `js/song-match.js` turns the readings into one engine target (`fromClaudeSongReading` in `js/engine/target.js`) and runs the shared engine in `js/engine/`. The song layer counts 1 and the personal layer 0.6, or 0.5 and 1 under the Personal association lens. Unknown sound is left out rather than scored as zero, so a song isn't penalized for it. Explanations name the song and the perfume's real notes. Picks 2 and 3 follow the readings the lens puts next.
 
+Since Dec 20, 2026, picks 2 and 3 must score at least 80% of the top match (it was 70%, which let perfumes ranked as low as 13th in on one channel). Under the overall lens the third pick can come from the song's meaning as well as its world, and is then labeled "The story", so a setting such as a club stage can't choose it alone. Checked on every library song, the twelve feelings and the memory fixtures: the picks moved closer to the top of the ranking (average rank 3.8 to 3.4), the lowest pick went from 40% to 43%, and memory picks didn't change. Pink Pony Club's third pick moved from 1 Million to YSL Libre; its second, Boss Alive, stays, because the catalog has few perfumes that read as joyful, playful and defiant at once (P2.2).
+
 ## C. Listening links
 
 `js/music-links.js`.
