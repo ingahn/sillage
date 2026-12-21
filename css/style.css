@@ -1015,6 +1015,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .pick-trio > .rx-card:not(:first-child) .rx-rows > div { grid-template-columns: 1fr; gap: .3rem; }
 .rx-mark { color: var(--accent); width: 100%; max-width: 150px; }
 .rx-mark .sketch { width: 100%; height: auto; display: block; }
+.rx-mark .bottle { width: 100%; height: auto; display: block; }
 .rx-name:focus { outline: none; }
 .rx-name:focus-visible { outline: 3px solid var(--cyclamen); outline-offset: 4px; }
 .rx-more { margin: 0 1.8rem; border-top: 1px solid var(--fairy); }

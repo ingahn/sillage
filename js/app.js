@@ -451,12 +451,12 @@ main.addEventListener("click", e => {
     document.querySelectorAll('[data-act="note"]').forEach(b => b.setAttribute("aria-pressed", String(b === act)));
     const box = document.getElementById("note-detail");
     box.innerHTML = noteDetail(n);
-    if (matchMedia("(max-width: 860px)").matches) box.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+    if (matchMedia("(max-width: 860px)").matches) box.scrollIntoView({ behavior: motion(), block: "nearest" });
     return;
   }
   if (act.dataset.act === "jump") {
     const card = document.getElementById(`card-${act.dataset.target}`);
-    card?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    card?.scrollIntoView({ behavior: motion(), block: "start" });
     card?.querySelector(".rx-name")?.focus({ preventScroll: true });
     return;
   }
@@ -494,6 +494,9 @@ const SAY = {
   },
 };
 const say = (kind, err) => SAY[kind][err?.code] || SAY[kind].default;
+
+// Scrolling to results honors reduced motion
+const motion = () => (matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
 
 function memoryForm() {
   return `
@@ -572,7 +575,7 @@ function pickCard(p, kicker, why, accent = "magenta", feedback = "", percent = n
         ${bottleShot(p)}
         <div>
           <p class="rx-brand">${esc(p.brand)}</p>
-          <h3 class="rx-name" id="pick-${p.id}" tabindex="-1"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(sellerFor(p))} (opens in a new tab)</span></a></h3>
+          <h3 class="rx-name" id="pick-${p.id}" tabindex="-1"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> ${esc(linkWhere(p))}</span></a></h3>
           ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
         </div>
       </div>
@@ -823,7 +826,8 @@ function memoryReading(a, lens, level = "high") {
   if (a.progression) rows.push(`<div><dt>it moves</dt><dd>${esc(a.progression)}</dd></div>`);
   const mixed = a.secondary_emotions.filter(e => e.relation !== "complements" && e.confidence >= 0.4);
   if (mixed.length) rows.push(`<div><dt>holds both</dt><dd>${esc(list(mixed.map(e => `${FEEL_WORD[a.primary_emotion.emotion]} and ${FEEL_WORD[e.emotion]}`)))}</dd></div>`);
-  const details = a.details.map(d => `"${d.phrase}": ${d.interpretation} (${BASIS_WORD[d.basis]}${d.basis === "inferred" ? `, ${Math.round(d.confidence * 100)}% sure` : ""})`);
+  // How firmly each detail was read stays internal: the basis is said in words, never as a number
+  const details = a.details.map(d => `"${d.phrase}": ${d.interpretation} (${BASIS_WORD[d.basis]})`);
   const open = a.open_interpretations.map(o => o.interpretation);
   return `
     <section class="reading" aria-labelledby="memory-reading">
@@ -990,7 +994,7 @@ async function findMemoryScent(text, { refining = false } = {}) {
       ${engineBreakdown(matcher.debug, result, matcher.catalog)}`;
     box.querySelector(".reading h3")?.setAttribute("tabindex", "-1");
     box.querySelector(".reading h3")?.focus({ preventScroll: true });
-    box.scrollIntoView({ behavior: "smooth", block: "start" });
+    box.scrollIntoView({ behavior: motion(), block: "start" });
   } catch (err) {
     memoryMessage("The perfume list didn't load. Check your connection and try again. Your memory is still in the box.", { retry: true });
   } finally {
@@ -1031,7 +1035,7 @@ async function readMemoryLocally(memory, box) {
       <button class="text-link" data-act="memory-new">Describe a different memory</button>
     </div>`);
   box.querySelector(".interpretation h3")?.focus({ preventScroll: true });
-  box.scrollIntoView({ behavior: "smooth", block: "start" });
+  box.scrollIntoView({ behavior: motion(), block: "start" });
 }
 
 /* ---------- Music match ---------- */
@@ -1479,7 +1483,7 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
     <p class="fine pct-note">Each percentage shows how closely that perfume's profile matches our reading${song ? " of the song" : ""}${personal ? (song ? " and what it means to you" : " of how the song feels to you") : ""}. It's a guide, not a scientific measure.</p>
     ${songReadingPanel(rec, song, personal, canonical, result)}
     ${engineBreakdown(matcher.debug, result, matcher.catalog)}`;
-  if (focus) { box.querySelector("#song-title")?.focus({ preventScroll: true }); box.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  if (focus) { box.querySelector("#song-title")?.focus({ preventScroll: true }); box.scrollIntoView({ behavior: motion(), block: "start" }); }
 }
 
 async function relensSong(lensId) {
@@ -1576,24 +1580,24 @@ function shopFor(p) {
 }
 
 const SELLERS = { "ministryofscent.com": "Ministry of Scent", "zgoperfumery.com": "ZGO Perfumery", "luckyscent.com": "Luckyscent" };
+// Hidden link text after a perfume's name: where the link goes
+const linkWhere = p => (shopFor(p).url.includes("google.com/search") ? "(web search, opens in a new tab)" : `at ${sellerFor(p)} (opens in a new tab)`);
 function sellerFor(p) {
   const host = shopFor(p).url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
   return SELLERS[host] || p.brand;
 }
 
 // Product photos stay off until Nadia confirms which brand images Sillage may show
-// (docs/ROADMAP.md, UX.E). Until then a result shows its own note drawing, never a
-// stand-in bottle that could pass for the real product.
+// (docs/ROADMAP.md, Decisions item 0). Until then, and whenever a perfume has no photo,
+// the card shows the Sillage loader bottle (Nadia's pre-launch brief, Dec 20, 2026).
+// Note drawings belong to the notes row only, never in the product's place.
 const SHOW_PRODUCT_PHOTOS = false;
-function noteMark(p) {
-  const n = p.notes.find(x => NOTE_MAP[x.toLowerCase()]) || p.notes[0];
-  return n ? `<div class="rx-mark" aria-hidden="true">${noteSketch(n)}</div>` : "";
-}
+const bottleMark = () => `<div class="rx-mark rx-placeholder" aria-hidden="true">${bottle("still")}</div>`;
 function bottleShot(p) {
-  if (!SHOW_PRODUCT_PHOTOS) return noteMark(p);
+  if (!SHOW_PRODUCT_PHOTOS) return bottleMark();
   const { img, crop } = shopFor(p);
   const zoom = crop ? ` class="zoomed" style="width:${crop[0]}%;left:${crop[1]}%;top:${crop[2]}%"` : "";
-  if (!img) return `<div class="rx-bottle">${bottle("still")}</div>`;
+  if (!img) return bottleMark();
   return `<div class="rx-bottle has-img">
           <img${zoom} src="${esc(img)}" alt="A bottle of ${esc(p.brand)} ${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer"
             onerror="this.parentNode.classList.remove('has-img')">
@@ -1613,7 +1617,7 @@ function resultCard(m, i) {
         ${bottleShot(p)}
         <div>
           <p class="rx-brand">${esc(p.brand)}</p>
-          <h3 class="rx-name" id="m-${p.id}" tabindex="-1"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> at ${esc(sellerFor(p))} (opens in a new tab)</span></a></h3>
+          <h3 class="rx-name" id="m-${p.id}" tabindex="-1"><a href="${esc(shopFor(p).url)}" target="_blank" rel="noopener">${esc(p.name)}<span class="visually-hidden"> ${esc(linkWhere(p))}</span></a></h3>
           ${prof.nick ? `<p class="rx-nick">${esc(prof.nick)}</p>` : ""}
         </div>
       </div>
