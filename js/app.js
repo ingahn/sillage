@@ -44,6 +44,18 @@ function polaroid(id, alt, caption, { tape = "", w = 700 } = {}) {
   return `<figure class="polaroid">${tape ? `<span class="tape ${tape}" aria-hidden="true"></span>` : ""}${img(id, alt, w)}<figcaption>${esc(caption)}</figcaption></figure>`;
 }
 
+// The botanical repeat (css: --pat-botanical-img) is drawn from Sillage's own doodles:
+// a sprig and lily of the valley on a 132 by 60 tile, in sage, with no ink filter so it stays light.
+function botanicalTile() {
+  const inner = name => sketch(name).replace(/^[\s\S]*?<g[^>]*>/, "").replace(/<\/g><\/svg>\s*$/, "");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 60" width="132" height="60">`
+    + `<g fill="none" stroke="#97A273" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">`
+    + `<g transform="translate(4 4) scale(.4)">${inner("sprig")}</g>`
+    + `<g transform="translate(70 8) scale(.36) rotate(14 60 60)">${inner("bells")}</g></g></svg>`;
+  return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+}
+document.documentElement.style.setProperty("--pat-botanical-img", botanicalTile());
+
 // Brand marks in the header, footer and loader
 document.querySelectorAll(".logo-mark").forEach(el => { el.innerHTML = lily(); });
 loader.querySelector(".loader-bottle").innerHTML = bottle();
@@ -107,7 +119,7 @@ function home() {
         <div class="collage">
           <span class="collage-dots" aria-hidden="true"></span>
           <figure class="collage-main">
-            <span class="tape tl" aria-hidden="true"></span>
+            <span class="tape ribbon tl" aria-hidden="true"></span>
             <img class="photo" src="assets/photos/flower-market.jpg" width="735" height="874" alt="Shelves of pink, white and red peonies wrapped in paper at a flower market">
           </figure>
           <figure class="postcard">
@@ -220,9 +232,10 @@ function notesPage() {
         <img class="notes-lily" src="assets/logos/lily-320.png" width="320" height="320" alt="">
       </div>
     </section>
+    <div class="pat pat-botanical pat-band wide" aria-hidden="true"></div>
     <section class="notes-gallery">
       <div class="wrap">
-        <ul class="ng-grid" role="list">${NOTE_GALLERY.map(n => `
+        <ul class="ng-grid pat pat-gingham" role="list">${NOTE_GALLERY.map(n => `
           <li><button class="ng-tile" data-act="note" data-key="${esc(n.key)}" aria-pressed="${n === first}" aria-controls="note-detail">
             <span class="note-tile">${sketch(n.key)}</span><span class="ng-name">${esc(n.label)}</span></button></li>`).join("")}
         </ul>
@@ -244,7 +257,7 @@ function music() {
     <section class="music-page" aria-labelledby="music-title">
       <div class="wrap">
         <div class="deck-wrap">
-          <figure class="deck-frame" aria-hidden="true">
+          <figure class="deck-frame pat pat-tartan" aria-hidden="true">
             <span class="tape tl"></span>
             <div class="deck-mat">
               <div class="deck" id="deck">
@@ -284,6 +297,7 @@ function about() {
     <section class="about-banner">
       <img src="${src("1669824428398-0aba1ba03321", 1800)}" alt="Sunlight sparkling across deep blue sea water">
     </section>
+    <div class="pat pat-plaid pat-band" aria-hidden="true"></div>
     <section class="page about-page">
       <div class="wrap">
         <article class="letter" aria-labelledby="about-title">
@@ -312,6 +326,15 @@ function about() {
 
 /* ---------- Quiz ---------- */
 
+// The panel behind the question photo changes by chapter, always in this order:
+// rose dots, sage gingham, spring plaid, then rose dots again for the last questions.
+// The same pattern runs along the top of the page, so photo-less questions follow it too.
+function quizPattern(i) {
+  if (i >= 5 && i < 10) return { band: "pat-gingham", panel: "pat pat-gingham", tape: "gingham" };
+  if (i >= 10 && i < 14) return { band: "pat-plaid", panel: "pat pat-plaid", tape: "plaid" };
+  return { band: "pat-rose-dots", panel: "", tape: "" };
+}
+
 function quizScreen() {
   const q = QUESTIONS[state.index];
   const photo = shownPhoto(q);
@@ -326,6 +349,7 @@ function quizScreen() {
 
   return `
     <section class="quiz" aria-labelledby="q-title">
+      <div class="quiz-band pat ${quizPattern(state.index).band} pat-band" aria-hidden="true"></div>
       <div class="wrap quiz-wrap${photo ? "" : " no-photo"}">
         <div class="quiz-main">
           <div class="progress-row">
@@ -354,8 +378,8 @@ function quizScreen() {
         </div>
         ${photo ? `
         <figure class="q-photo" aria-hidden="true">
-          <span class="q-dots"></span>
-          <span class="tape tl"></span>
+          <span class="q-dots ${quizPattern(state.index).panel}"></span>
+          <span class="tape ${quizPattern(state.index).tape} tl"></span>
           <img class="photo" src="${src(photo, 760)}" alt="" width="760" height="950">
           ${lily("q-lily")}
         </figure>` : ""}
@@ -487,10 +511,10 @@ const MEMORY_PROMPTS = ["A familiar sweater.", "A rainy evening.", "The first ni
 
 function memoryPage() {
   return `
-    <section class="memory-page dots" aria-labelledby="mem-title">
+    <section class="memory-page pat pat-ribbon" aria-labelledby="mem-title">
       <div class="wrap">
         <div class="journal-sheet">
-          <span class="tape tl" aria-hidden="true"></span><span class="tape pink tr" aria-hidden="true"></span>
+          <span class="tape gingham tl" aria-hidden="true"></span><span class="tape pink tr" aria-hidden="true"></span>
           <div class="journal-main">
             <h1 id="mem-title" tabindex="-1">Describe a memory</h1>
             <p class="lede">A place, a person, a particular evening. Tell us about a moment that stayed with you, and discover the fragrances that capture how it felt.</p>
@@ -1588,7 +1612,7 @@ async function results() {
           <p class="lede">${esc(top[0].perfume.name)} by ${esc(top[0].perfume.brand)} is your closest match. Here's what your answers added up to.</p>
           <p class="profile">You lean <strong>${styles}</strong> with a <strong>${VIBE_WORDS[answers.vibe]}</strong> mood. You'll wear it for <strong>${OCCASION_WORDS[answers.occasion]}</strong>, mostly in <strong>${answers.season}</strong>, with a <strong>${STRENGTH_WORDS[answers.strength]}</strong> trail and a budget of <strong>${PRICE_WORDS[answers.budget]}</strong>.</p>
         </div>
-        ${polaroid(family.photo, family.alt, family.name.toLowerCase(), { tape: "pink tl" })}
+        <div class="hero-frame"><span class="frame-pat pat pat-sage-dots" aria-hidden="true"></span>${polaroid(family.photo, family.alt, family.name.toLowerCase(), { tape: "pink tl" })}</div>
       </div>
     </section>
 

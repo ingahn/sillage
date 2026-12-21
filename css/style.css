@@ -13,6 +13,7 @@
   --viridian: #447A5F;  /* supporting labels */
   --ivory: #FFFCF8;     /* main surface */
   --plum: #30252B;      /* body text */
+  --sage: #97A273;      /* supporting green for patterns (gingham, ribbon pin lines, sage dots) */
 
   /* Tints for surfaces, states and hairlines */
   --blush: #FDF1F5;          /* hero and soft section bands */
@@ -108,6 +109,77 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   background-size: 26px 26px;
 }
 
+/* ---------- Pattern system ----------
+   Decorative surfaces only: never behind body text, inputs, quiz options or result
+   explanations. One dominant pattern per composition. Every pattern is built from the
+   brand tokens above; to retune one, change its four variables here.
+   Use: class="pat pat-<name>" on a backdrop, or "tape <name>" for a washi strip. */
+:root {
+  --sage-soft: color-mix(in srgb, var(--sage) 50%, var(--tea-soft));
+  --tea-soft: color-mix(in srgb, var(--tea) 62%, var(--ivory));
+  --sage-pin: color-mix(in srgb, var(--sage) 55%, var(--ivory));
+  --raspberry: color-mix(in srgb, var(--cyclamen) 78%, var(--magenta));
+
+  /* 1. Rose polka dots: the original */
+  --pat-rose-dots-bg: var(--fairy);
+  --pat-rose-dots-img: radial-gradient(var(--ivory) 18%, transparent 19%);
+  --pat-rose-dots-size: 26px 26px;
+  --pat-rose-dots-pos: 0 0;
+
+  /* 2. Vintage ribbon stripes: tea green and ivory, a fine sage pin line */
+  --pat-ribbon-bg: var(--ivory);
+  --pat-ribbon-img: repeating-linear-gradient(90deg, var(--tea-soft) 0 20px, var(--sage-pin) 20px 21px, var(--ivory) 21px 33px, var(--sage-pin) 33px 34px);
+  --pat-ribbon-size: auto;
+  --pat-ribbon-pos: 0 0;
+
+  /* 3. Sage gingham */
+  --pat-gingham-bg: var(--ivory);
+  --pat-gingham-img: linear-gradient(90deg, color-mix(in srgb, var(--sage) 28%, transparent) 50%, transparent 50%), linear-gradient(color-mix(in srgb, var(--sage) 28%, transparent) 50%, transparent 50%);
+  --pat-gingham-size: 22px 22px;
+  --pat-gingham-pos: 0 0;
+
+  /* 4. Raspberry tartan: wide magenta checks, thin ivory threads */
+  --pat-tartan-bg: color-mix(in srgb, var(--raspberry) 62%, var(--fairy));
+  --pat-tartan-img:
+    linear-gradient(90deg, transparent 0 62%, color-mix(in srgb, var(--ivory) 70%, transparent) 62% 66%, transparent 66%),
+    linear-gradient(transparent 0 62%, color-mix(in srgb, var(--ivory) 70%, transparent) 62% 66%, transparent 66%),
+    linear-gradient(90deg, color-mix(in srgb, var(--magenta) 28%, transparent) 0 38%, transparent 38%),
+    linear-gradient(color-mix(in srgb, var(--magenta) 28%, transparent) 0 38%, transparent 38%);
+  --pat-tartan-size: 48px 48px;
+  --pat-tartan-pos: 0 0;
+
+  /* 5. Spring picnic plaid: diagonal pink and tea green on ivory */
+  --pat-plaid-bg: var(--ivory);
+  --pat-plaid-img:
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--fairy) 75%, transparent) 0 12px, transparent 12px 30px),
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--tea) 60%, transparent) 0 12px, transparent 12px 30px);
+  --pat-plaid-size: auto;
+  --pat-plaid-pos: 0 0;
+
+  /* 6. Sage dots: ivory dots on soft sage */
+  --pat-sage-dots-bg: var(--sage-soft);
+  --pat-sage-dots-img: radial-gradient(var(--ivory) 17%, transparent 18%);
+  --pat-sage-dots-size: 24px 24px;
+  --pat-sage-dots-pos: 0 0;
+
+  /* 7. Botanical repeat: Sillage's own sprig and leaf doodles, set from js/app.js */
+  --pat-botanical-bg: var(--ivory);
+  --pat-botanical-img: none;
+  --pat-botanical-size: 132px 60px;
+  --pat-botanical-pos: 0 0;
+}
+.pat { background-repeat: repeat; }
+.pat-rose-dots, .pat.pat-rose-dots { background-color: var(--pat-rose-dots-bg); background-image: var(--pat-rose-dots-img); background-size: var(--pat-rose-dots-size); background-position: var(--pat-rose-dots-pos); }
+.pat-ribbon, .pat.pat-ribbon { background-color: var(--pat-ribbon-bg); background-image: var(--pat-ribbon-img); background-size: var(--pat-ribbon-size); background-position: var(--pat-ribbon-pos); }
+.pat-gingham, .pat.pat-gingham { background-color: var(--pat-gingham-bg); background-image: var(--pat-gingham-img); background-size: var(--pat-gingham-size); background-position: var(--pat-gingham-pos); }
+.pat-tartan, .pat.pat-tartan { background-color: var(--pat-tartan-bg); background-image: var(--pat-tartan-img); background-size: var(--pat-tartan-size); background-position: var(--pat-tartan-pos); }
+.pat-plaid, .pat.pat-plaid { background-color: var(--pat-plaid-bg); background-image: var(--pat-plaid-img); background-size: var(--pat-plaid-size); background-position: var(--pat-plaid-pos); }
+.pat-sage-dots, .pat.pat-sage-dots { background-color: var(--pat-sage-dots-bg); background-image: var(--pat-sage-dots-img); background-size: var(--pat-sage-dots-size); background-position: var(--pat-sage-dots-pos); }
+.pat-botanical, .pat.pat-botanical { background-color: var(--pat-botanical-bg); background-image: var(--pat-botanical-img); background-size: var(--pat-botanical-size); background-position: var(--pat-botanical-pos); }
+/* A thin patterned band between sections, like a ribbon laid across the page */
+.pat-band { height: 22px; border-block: 1px solid var(--line); }
+.pat-band.wide { height: 44px; }
+
 /* ---------- Photos: framed like postage stamps and polaroids ---------- */
 
 .photo { width: 100%; height: auto; object-fit: cover; display: block; background: var(--fairy); }
@@ -138,6 +210,12 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   z-index: 3;
 }
 .tape.pink { background: repeating-linear-gradient(90deg, var(--cyclamen) 0 10px, var(--fairy) 10px 14px); }
+/* Miniature washi versions of the patterns */
+.tape.gingham { background-color: var(--ivory); background-image: var(--pat-gingham-img); background-size: 10px 10px; }
+.tape.ribbon { background: repeating-linear-gradient(90deg, var(--tea) 0 9px, var(--sage) 9px 10px, var(--ivory) 10px 15px, var(--sage) 15px 16px); }
+.tape.plaid { background: repeating-linear-gradient(45deg, var(--fairy) 0 6px, transparent 6px 14px), repeating-linear-gradient(-45deg, color-mix(in srgb, var(--tea) 80%, transparent) 0 6px, transparent 6px 14px), var(--ivory); }
+.tape.sage-dots { background: radial-gradient(var(--ivory) 22%, transparent 24%) 0 0 / 9px 9px, var(--sage-soft); }
+.tape.tartan { background-color: var(--pat-tartan-bg); background-image: var(--pat-tartan-img); background-size: 22px 22px; }
 .tape.tl { top: -12px; left: -18px; transform: rotate(-24deg); }
 .tape.tr { top: -10px; right: -20px; transform: rotate(28deg); }
 .tape.br { bottom: -10px; right: -16px; transform: rotate(-18deg); }
@@ -394,16 +472,12 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .journal-aside h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); margin: 0 0 .8rem; }
 .journal-aside p { margin: 0 0 .8rem; max-width: 22em; }
 .journal-lily { position: absolute; right: 4%; bottom: 0; width: 120px; height: auto; transform: rotate(12deg); pointer-events: none; }
-/* Notebook lines: faint, drawn on the text's own line height so they never cross a word */
+/* The memory field: a plain ivory field with the magenta border, no ruled lines */
 textarea.journal-lines, .memory-form textarea.journal-lines {
-  --lh: 1.9rem;
-  line-height: var(--lh); padding: calc(var(--lh) * .35) 1.1rem;
-  background-color: var(--paper);
-  background-image: linear-gradient(to bottom, transparent calc(var(--lh) - 1px), color-mix(in srgb, var(--fairy) 80%, var(--paper)) calc(var(--lh) - 1px));
-  background-size: 100% var(--lh); background-position: 0 calc(var(--lh) * .35); background-attachment: local;
-  resize: vertical; min-height: calc(var(--lh) * 5.7);
+  line-height: 1.7; padding: .8rem 1.1rem;
+  background: var(--paper);
+  resize: vertical; min-height: 10.5rem;
 }
-.memory-form textarea.journal-lines { line-height: var(--lh); padding: calc(var(--lh) * .35) 1.1rem; min-height: calc(var(--lh) * 5.7); }
 .memory-form .lens-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 860px) {
   .journal-sheet { grid-template-columns: 1fr; }
@@ -1057,4 +1131,23 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
   .note-detail h2 { margin-top: 0; font-size: 1.9rem; }
   .note-detail p { margin: 0 0 .5rem; font-size: .98rem; }
   .ng-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---------- Where the patterns go ---------- */
+/* Quiz: the panel behind the question photo follows a fixed sequence of chapters */
+.q-photo .q-dots.pat-gingham, .q-photo .q-dots.pat-plaid { background-size: var(--pat-gingham-size); }
+.q-photo .q-dots.pat-plaid { background-size: auto; }
+/* Memory: results sit on ivory, never on the ribbon stripes */
+.memory-page .memory-result:not(:empty) { background: var(--ivory); padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); }
+/* Results: a small sage-dot panel framing the hero photo, nothing behind the text */
+.hero-frame { position: relative; justify-self: center; width: 100%; max-width: 400px; padding: 0 0 1.6rem 1.6rem; }
+.hero-frame .frame-pat { position: absolute; left: 0; bottom: 0; width: 82%; height: 46%; }
+.result-hero .hero-frame .polaroid { position: relative; z-index: 1; }
+/* Quiz: the chapter band across the top of the page */
+.quiz { padding-top: 0; }
+.quiz-band { margin-bottom: clamp(1.8rem, 4vw, 3rem); border-top: 0; }
+/* Notes: gingham shows only in the gutters between ivory tiles */
+.ng-grid.pat { padding: .8rem; border: 1px solid var(--line); }
+@media (max-width: 860px) {
+  .hero-frame { max-width: 270px; order: -1; }
 }

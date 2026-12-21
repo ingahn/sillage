@@ -71,7 +71,7 @@ These hold for every phase:
 - **Explanations.** Each pick gets one concise explanation linking the song's emotional identity to that perfume's real notes and character, different for each of the three picks.
 
 ### UX.D Describe a memory
-- **Status:** done (Dec 20, 2026), waiting for Nadia's review. The form sits on an ivory journal sheet taped onto the polka dots, with faint notebook lines drawn on the text's own line height, the four lenses as a two-by-two grid of cards (one column on small phones) under "What should we focus on? (optional)", and a "Need a starting point?" panel of plain-text examples with the original lily. No photo: the bus-window photo in the study isn't one of Nadia's approved assets. The reader, fallback, refusals, 600-character limit and privacy behavior are unchanged.
+- **Status:** done (Dec 20, 2026), waiting for Nadia's review. The form sits on an ivory journal sheet taped onto the polka dots (now ribbon stripes), with a plain ivory writing field (the notebook lines were removed at Nadia's request on Dec 20), the four lenses as a two-by-two grid of cards (one column on small phones) under "What should we focus on? (optional)", and a "Need a starting point?" panel of plain-text examples with the original lily. No photo: the bus-window photo in the study isn't one of Nadia's approved assets. The reader, fallback, refusals, 600-character limit and privacy behavior are unchanged.
 - Design study 04: the journal sheet on polka dots, the wide labeled text box, the four lenses as cards, the optional inspiration panel, and the privacy line. Same reader, fallback and refusal behavior. No percentages here unless Nadia extends them (see Decisions).
 
 ### UX.E Results

@@ -67,6 +67,34 @@ All four families load from Google Fonts under the SIL Open Font License, in the
 
 Small rotations are for photos only, never for text. Decorations are `aria-hidden` or have empty alt text, and must not cover text or controls.
 
+## Pattern system
+
+Seven seamless patterns, all CSS built from the brand tokens (no images of fabric, no texture, noise, gloss or shadows). Each one has four variables in `css/style.css` (`--pat-<name>-bg`, `-img`, `-size`, `-pos`), so a pattern is retuned in one place. Use `class="pat pat-<name>"` on a decorative surface, `pat-band` for a thin ribbon between sections, and `tape <name>` for a washi strip.
+
+| Pattern | Class | Tape | Built from |
+|---|---|---|---|
+| Rose polka dots (the original) | `pat-rose-dots` | `tape pink` | fairy pink, ivory dots |
+| Vintage ribbon stripes | `pat-ribbon` | `tape ribbon` | soft tea green and ivory, fine sage pin lines |
+| Sage gingham | `pat-gingham` | `tape gingham` | translucent sage over ivory |
+| Raspberry tartan | `pat-tartan` | `tape tartan` | cyclamen deepened with magenta, magenta checks, ivory threads |
+| Spring picnic plaid | `pat-plaid` | `tape plaid` | diagonal fairy pink and tea green on ivory |
+| Sage dots | `pat-sage-dots` | `tape sage-dots` | soft sage, ivory dots |
+| Botanical repeat | `pat-botanical` | | the sprig and lily of the valley doodles, in sage, drawn by `botanicalTile()` in `js/app.js` |
+
+Where they go (one dominant pattern per composition):
+
+| Page | Pattern |
+|---|---|
+| Home | Unchanged rose dots and pink tape; the main photo's tape is now the green ribbon |
+| Quiz | A band under the header and the panel behind the photo follow fixed chapters: questions 1 to 5 and 15 to 17 rose dots, 6 to 10 sage gingham, 11 to 14 spring plaid. Never random, never per answer |
+| Music match | Raspberry tartan as the paper behind the record player |
+| Describe a memory | Ribbon stripes around the ivory journal sheet, a gingham tape |
+| Results | Ivory hero; a small sage-dot panel behind the photo only. Nothing behind explanations |
+| Fragrance notes | A botanical band under the heading; gingham shows only in the gutters between ivory tiles |
+| About | One plaid band under the banner photo |
+
+Patterns never sit behind body text, inputs, quiz options or recommendation explanations, and are always `aria-hidden`.
+
 ## Photography
 
 - Authentic photographs with recorded permission only. No AI-generated photos, no images cropped from the design studies, no scraped images, no blanket color filters.
