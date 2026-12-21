@@ -182,7 +182,7 @@ function underConstruction({ photo, alt, caption, title, body, list }) {
       <div class="wrap">
         ${polaroid(photo, alt, caption, { tape: "tl" })}
         <div>
-          <p class="construction">${lily()}<span><strong>Under construction.</strong> This tab is still being built.</span></p>
+          <p class="construction">${lily()}<span><strong>Still being written.</strong> This page isn't finished yet.</span></p>
           <h1>${title}</h1>
           ${body}
           <ul class="plan-list">${list.map(i => `<li>${i}</li>`).join("")}</ul>
@@ -209,11 +209,11 @@ function music() {
             <div class="platter"><div class="record"><div class="record-label">${lily()}</div></div></div>
             <div class="tonearm"><span class="arm"></span><span class="head"></span></div>
           </div>
-          <p class="now-playing" id="now-playing">Search a song to see its details.</p>
+          <p class="now-playing" id="now-playing">Search for a song to begin.</p>
         </div>
         <div>
           <h1 id="music-title" tabindex="-1">What does your song smell like?</h1>
-          <p class="lede">Search any song and pick the exact recording. Sillage reads what the song is about, how it feels and the world it builds, adds what it means to you if you like, then picks three perfumes that song would wear.</p>
+          <p class="lede">Find a recording you love and discover fragrances that capture its mood, atmosphere and meaning.</p>
           <form class="music-form" data-form="music" role="search">
             <label for="song">Song, artist or album</label>
             <div class="search-row">
@@ -221,7 +221,7 @@ function music() {
               <button class="btn" type="submit">Search</button>
             </div>
           </form>
-          <p class="fine">Song details come from MusicBrainz, the open music encyclopedia. Sillage doesn't play, download or analyze any audio, and never uses lyrics.</p>
+          <p class="fine">Song details come from <a href="https://musicbrainz.org" target="_blank" rel="noopener noreferrer">MusicBrainz<span class="visually-hidden"> (opens in a new tab)</span></a>. Listening happens on the services themselves.</p>
         </div>
       </div>
     </section>
@@ -248,6 +248,8 @@ function about() {
           <h2>Credits</h2>
           <p>The quiz owes a lot to the internet's nosiest fragrance quizzes, the ones that taught us a question about your group chat can say more about your perfume than any note list, and to the personality quizzes we all took a little too seriously.</p>
           <p>Photos come from <a href="https://unsplash.com">Unsplash</a>, except the flower market and the Miho Museum cherry blossoms on the home page, which belong to their photographers. Song details come from <a href="https://musicbrainz.org">MusicBrainz</a> (CC0 data), and listening links go to the services themselves. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
+          <h2>How your words are handled</h2>
+          <p>When you describe a memory or tell us what a song means to you, your words are sent to an outside AI service that reads them for that one match. Sillage doesn't store them, and they never appear in our logs. Readings of songs are Sillage's own interpretations; unless a reading says it was reviewed, no person has checked it.</p>
           <a class="btn" href="#/quiz">Take the quiz</a>
         </div>
       </div>
@@ -261,34 +263,47 @@ function quizScreen() {
   const total = QUESTIONS.length;
   const pick = state.picks[q.id];
   const selected = i => q.multi ? (pick || []).includes(i) : pick === i;
+  const answered = q.multi ? Boolean(pick?.length) : pick !== undefined;
   const short = q.options.every(o => o.label.length < 14);
-  const tape = ["tl", "pink tr", "br"][state.index % 3];
-  const frame = state.index % 2
-    ? polaroid(q.photo, q.alt, q.caption, { tape })
-    : stamp(q.photo, q.alt, { tape, w: 700 });
+  const done = Math.round((state.index / total) * 100);
+  const last = state.index === total - 1;
+  const type = q.multi ? "checkbox" : "radio";
 
   return `
-    <section class="quiz">
-      <div class="wrap">
-        <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${state.index}">
-          <span style="width:${(state.index / total) * 100}%"></span>
-        </div>
-        <div class="progress-row">
-          <span>Question ${state.index + 1} of ${total}</span>
-          ${state.index > 0 ? `<button class="text-link" data-act="back">Back</button>` : ""}
-        </div>
-        <div class="q-layout fade-in">
-          ${frame}
-          <div class="q-text">
-            <h2 id="q-title" tabindex="-1">${esc(q.question)}</h2>
-            ${q.aside ? `<p class="q-aside">${esc(q.aside)}</p>` : ""}
-            <ul class="options ${short ? "compact" : ""}" role="list" aria-labelledby="q-title">
+    <section class="quiz" aria-labelledby="q-title">
+      <div class="wrap quiz-wrap">
+        <div class="quiz-main">
+          <div class="progress-row">
+            <span class="progress-count">Question ${state.index + 1} of ${total}</span>
+            <span class="progress-done">${done}% complete</span>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${state.index}" aria-valuetext="${state.index} of ${total} answered">
+            <span style="width:${done}%"></span>
+          </div>
+          <fieldset class="q-fieldset fade-in" aria-labelledby="q-title"${q.aside ? ` aria-describedby="q-aside"` : ""}>
+            <h1 class="q-title" id="q-title" tabindex="-1">${esc(q.question)}</h1>
+            ${q.aside ? `<p class="q-aside" id="q-aside">${esc(q.aside)}</p>` : ""}
+            <ul class="options ${short ? "compact" : ""}" role="list">
               ${q.options.map((o, i) => `
-                <li><button class="option" data-opt="${i}" aria-pressed="${selected(i)}">${esc(o.label)}</button></li>`).join("")}
+              <li><label class="option">
+                <input type="${type}" name="q-${esc(q.id)}" value="${i}" data-opt="${i}"${selected(i) ? " checked" : ""}>
+                <span class="option-mark" aria-hidden="true"></span>
+                <span class="option-label">${esc(o.label)}</span>
+              </label></li>`).join("")}
             </ul>
-            ${q.multi ? `<button class="btn q-next" data-act="next" ${pick && pick.length ? "" : "disabled"}>${state.index === total - 1 ? "See my matches" : "Next"}</button>` : ""}
+          </fieldset>
+          <div class="q-nav">
+            ${state.index > 0 ? `<button class="btn ghost" type="button" data-act="back">Back</button>` : "<span></span>"}
+            <button class="btn" type="button" data-act="next"${answered ? "" : " disabled"}>${last ? "See my matches" : "Next question"}</button>
           </div>
         </div>
+        ${q.photo ? `
+        <figure class="q-photo" aria-hidden="true">
+          <span class="q-dots"></span>
+          <span class="tape tl"></span>
+          <img class="photo" src="${src(q.photo, 760)}" alt="" width="760" height="950">
+          ${lily("q-lily")}
+        </figure>` : ""}
       </div>
     </section>`;
 }
@@ -315,13 +330,13 @@ function choose(i) {
       pick = pick.includes(i) ? pick.filter(p => p !== i) : [...pick, i];
     }
     state.picks[q.id] = pick;
-    renderQuiz(false);
-    main.querySelector(`[data-opt="${i}"]`)?.focus();
-    return;
-  }
-  state.picks[q.id] = i;
-  main.querySelectorAll(".option").forEach(b => b.setAttribute("aria-pressed", b.dataset.opt == i));
-  setTimeout(next, 260);
+  } else state.picks[q.id] = i;
+  // Keep the inputs in step (an exclusive choice clears the others) without redrawing,
+  // so focus stays where the visitor is
+  const now = state.picks[q.id];
+  main.querySelectorAll(".options input").forEach(inp => { inp.checked = q.multi ? now.includes(Number(inp.value)) : now === Number(inp.value); });
+  const nextBtn = main.querySelector('[data-act="next"]');
+  if (nextBtn) nextBtn.disabled = q.multi ? !now.length : false;
 }
 
 async function next() {
@@ -336,18 +351,50 @@ async function next() {
   }
 }
 
+main.addEventListener("change", e => {
+  const opt = e.target.closest(".quiz [data-opt]");
+  if (opt) choose(Number(opt.dataset.opt));
+});
+
 main.addEventListener("click", e => {
-  const opt = e.target.closest("[data-opt]");
-  if (opt) return choose(Number(opt.dataset.opt));
   const act = e.target.closest("[data-act]");
   if (!act) return;
   if (act.dataset.act === "next") next();
   if (act.dataset.act === "reload") location.reload();
-  if (act.dataset.act === "back") { state.index--; renderQuiz(true); }
+  if (act.dataset.act === "back") { state.index--; renderQuiz(true); window.scrollTo({ top: 0 }); }
   if (act.dataset.act === "retake") { state.index = 0; state.picks = {}; sessionStorage.removeItem("sillage-picks"); location.hash = "#/quiz"; }
 });
 
 /* ---------- Describe a memory + Music match ---------- */
+
+// What visitors read when something goes wrong. Keyed by the error codes from
+// js/memory-client.js, js/music-client.js and server/; the technical messages behind
+// them stay in the code and logs. Written in the Sillage voice: plain, calm, no jargon.
+const SAY = {
+  memory: {
+    busy: "A lot of memories are being read right now. Try again in a minute.",
+    rate_limited: "That's a lot of memories in a short time. Try again in a few minutes.",
+    timeout: "That took longer than it should have.",
+    offline: "We couldn't connect. Check your connection.",
+    declined: "We couldn't find a way into this memory. Try describing it a little differently.",
+    too_long: "That's a little long. Keep it under 600 characters.",
+    unavailable: "Describe a memory isn't available here right now.",
+    forbidden_origin: "Describe a memory isn't available here right now.",
+    default: "Something went wrong while we were reading your memory.",
+  },
+  music: {
+    rate_limited: "That's a lot of songs in a short time. Try again in a few minutes.",
+    timeout: "That took longer than it should have.",
+    offline: "We couldn't connect. Check your connection.",
+    search_unavailable: "Song search isn't responding right now.",
+    lookup_unavailable: "We couldn't load this song just now.",
+    not_found: "We couldn't find that recording.",
+    invalid_input: "Try typing that a different way.",
+    too_long: "That's a little long. Keep your words under 400 characters.",
+    default: "Something went wrong with that song.",
+  },
+};
+const say = (kind, err) => SAY[kind][err?.code] || SAY[kind].default;
 
 function memoryForm() {
   return `
@@ -357,6 +404,7 @@ function memoryForm() {
             placeholder="Rainy afternoons in my grandma's kitchen, cinnamon cookies in the oven and a stack of old books on the table"></textarea>
           ${lensPicker("memory")}
           <button class="btn" type="submit">Find its scent</button>
+          <p class="fine privacy-line">Your memory is used for this match only and is never saved.</p>
         </form>`;
 }
 
@@ -366,7 +414,7 @@ function memoryPage() {
       <div class="wrap">
         <div class="paper-card memory-card">
           <h1 id="mem-title" tabindex="-1">Describe a memory</h1>
-          <p class="lede">Tell us about a moment that stayed with you: what happened, where you were, who was there, how it felt. Sillage reads it as a whole story and finds three perfumes it smells like. Your words are read once to find your match and never saved.</p>
+          <p class="lede">A place, a person, a particular evening. Tell us about a moment that stayed with you, and discover the fragrances that capture how it felt.</p>
           ${memoryForm()}
         </div>
         <div class="memory-result" id="memory-result" aria-live="polite"></div>
@@ -433,7 +481,7 @@ function loadLocalEngine() {
 const modelWarm = { done: false };
 async function warmModel(box) {
   if (modelWarm.done) return;
-  box.innerHTML = `<p class="pick-empty">Loading the reading model. It's about 25 MB and runs on your device, so your words never leave it. This only happens the first time.</p>`;
+  box.innerHTML = `<p class="pick-empty">Getting ready to read this on your device. It's a one-time download of about 25 MB, and your words stay with you.</p>`;
   try { const { loadEmbedder } = await import("./embedder.js"); await loadEmbedder(); modelWarm.done = true; }
   catch (err) { /* the analyzers fall back to the narrative reader alone */ }
 }
@@ -501,7 +549,7 @@ function interpretationPanel(kind, c, runId) {
         <span>Read it for:</span>
         ${LENSES[kind].map(l => `<button class="chip" data-act="relens" data-kind="${kind}" data-lens="${l.id}" aria-pressed="${l.id === c.lens.id}">${esc(l.label)}</button>`).join("")}
       </div>
-      <p class="fine">Connections between feelings, places and notes are Sillage's artistic interpretation. The notes, accords and strength of each perfume come from our fragrance database.</p>
+      <p class="fine">The link between a moment and a perfume is our interpretation. The notes and strength are each perfume's own.</p>
       ${readingCheck(runId, kind)}
     </section>`;
 }
@@ -511,7 +559,7 @@ const engineBreakdown = (debug, result, catalog) =>
   debug.debugEnabled() ? debug.renderBreakdown(result, Object.fromEntries(catalog.items.map(it => [it.id, it.name]))) : "";
 
 // Shown above a memory reading made on the device because the Claude reader didn't answer
-const LOCAL_NOTE = `<p class="reader-note" role="note">Read on your device, because our online reader wasn't available just now. This reading is simpler. Send the memory again later for the full one.</p>`;
+const LOCAL_NOTE = `<p class="reader-note" role="note">We read this one on your device, so it's a simpler reading than usual. Try again later for the full one.</p>`;
 
 // Last analysis per kind, so a different reading reranks without reading the input again
 const lastMatch = {};
@@ -719,7 +767,7 @@ async function findMemoryScent(text) {
       if (!canFallBack(err)) {
         const retry = err?.retryable !== false;
         if (!retry) memoryState.text = "";
-        memoryMessage(`${err?.message || "Something went wrong reading that memory."}${retry ? " Your memory is still in the box, so you can try again." : ""}`, { retry });
+        memoryMessage(`${say("memory", err)}${retry ? " Your memory is still in the box, so you can try again." : ""}`, { retry });
         return;
       }
       await readMemoryLocally(memory, box);
@@ -761,9 +809,9 @@ async function findMemoryScent(text) {
 // The Claude reader didn't answer. Read the memory on this device with the same shared
 // engine, and only show a match when the reading is good enough (js/memory-fallback.js).
 async function readMemoryLocally(memory, box) {
-  const bothFailed = "We couldn't read your memory right now: our online reader isn't answering and this device couldn't read it either. Your memory is still in the box, so you can try again in a moment.";
+  const bothFailed = "We couldn't read your memory just now. It's still in the box, so you can try again in a moment.";
   if (!localReaderSupported()) { memoryMessage(bothFailed, { retry: true }); return; }
-  memoryMessage("Our online reader isn't answering, so we're reading this one on your device instead.");
+  memoryMessage("This is taking a different route: we're reading your memory on your device instead.");
   let E, reader;
   try { [E, reader] = await Promise.all([loadLocalEngine(), import("./analyze-memory.js")]); }
   catch (err) { memoryMessage(bothFailed, { retry: true }); return; }
@@ -778,7 +826,7 @@ async function readMemoryLocally(memory, box) {
       memoryState.text = "";
       memoryMessage("We need a little more to go on. Add where you were, who was there, the weather or how it felt.");
     } else if (verdict.reason === "no_center") {
-      memoryMessage("Our online reader isn't available just now, and on this device we couldn't tell what happened in this memory. Try again in a moment, or add what happened and how it felt.", { retry: true });
+      memoryMessage("We couldn't quite tell what happened in this memory. Add what happened and how it felt, or try again in a moment.", { retry: true });
     } else memoryMessage(bothFailed, { retry: true });
     return;
   }
@@ -838,10 +886,10 @@ async function searchMusic(term) {
   if (term.trim().length < 2) { listBox.innerHTML = `<p class="pick-empty">Type a song title, an artist or both.</p>`; return; }
   document.getElementById("song-match").innerHTML = "";
   songState.recording = null;
-  setDeck({ busy: true, tones: null, line: `Looking up "${esc(term)}" on MusicBrainz...` });
+  setDeck({ busy: true, tones: null, line: `Looking for "${esc(term)}"...` });
   listBox.innerHTML = `<p class="pick-empty" role="status">Searching...</p>`;
   try {
-    const { results, source, notice } = await MUSIC.searchSongs(term);
+    const { results, source } = await MUSIC.searchSongs(term);
     songState.results = results;
     if (!results.length) {
       setDeck({ busy: false, line: "No songs found. Try the title and the artist." });
@@ -852,7 +900,7 @@ async function searchMusic(term) {
     setDeck({ busy: false, line: "Pick the recording you mean." });
     listBox.innerHTML = `
       <h2 class="song-head" tabindex="-1">Which recording?</h2>
-      ${notice ? `<p class="reader-note" role="note">${esc(notice)}</p>` : ""}
+      ${source === "library" ? `<p class="reader-note" role="note">Song search isn't available right now, so these come from Sillage's own song library.</p>` : ""}
       ${several ? `<p class="fine song-hint">Some songs have more than one recording, such as live versions or remixes. Each one is listed with what sets it apart.</p>` : ""}
       <ul class="song-list">${results.map((s, i) => `
         <li><button class="song" data-act="pick-song" data-i="${i}">
@@ -860,13 +908,12 @@ async function searchMusic(term) {
           <span><strong>${esc(s.title)}</strong>${esc(s.artist)}${s.release ? `, ${esc(s.release.title)}` : ""}${s.year ? ` (${esc(s.year)})` : ""}
             ${s.version ? `<em class="song-version">${esc(s.version.label)}</em>` : ""}${songLength(s.lengthMs) ? `<small> ${songLength(s.lengthMs)}</small>` : ""}</span>
         </button></li>`).join("")}
-      </ul>
-      <p class="fine">Song details from <a href="https://musicbrainz.org" target="_blank" rel="noopener noreferrer">MusicBrainz<span class="visually-hidden"> (opens in a new tab)</span></a>, the open music encyclopedia.</p>`;
+      </ul>`;
     listBox.querySelector(".song-head")?.focus({ preventScroll: true });
   } catch (err) {
     if (err?.name === "AbortError") return;
-    setDeck({ busy: false, line: "Song search didn't answer." });
-    listBox.innerHTML = `<p class="pick-empty">${esc(err?.message || "Song search didn't respond.")} Check your connection and try again in a moment.</p>`;
+    setDeck({ busy: false, line: "Search didn't respond." });
+    listBox.innerHTML = `<p class="pick-empty">${esc(say("music", err))} Try again in a moment.</p>`;
   }
 }
 
@@ -878,10 +925,10 @@ function listeningSection(rec) {
   return `
     <section class="listen-links" aria-labelledby="listen-h">
       <h3 id="listen-h">Listen elsewhere</h3>
-      <p class="fine">Sillage doesn't play music. These open the song on another service in a new tab, and you don't need them to find a scent.</p>
+      <p class="fine">Each opens in a new tab. You don't need to listen to find its scent.</p>
       ${direct.length ? `<ul class="listen-list" aria-label="Track pages">${direct.map(item).join("")}</ul>` : ""}
       ${search.length ? `<ul class="listen-list" aria-label="Searches">${search.map(item).join("")}</ul>` : ""}
-      <p class="fine">${direct.length ? "Track pages are linked to this exact recording in MusicBrainz. " : "MusicBrainz has no track pages for this recording yet. "}${search.length ? "Searches look the song up by title and artist, so a service may show another version or not carry it." : ""}</p>
+      ${search.length ? `<p class="fine">${direct.length ? "Track pages open this exact recording. " : ""}Searches look the song up by title and artist, so a service may show another version or not carry it.</p>` : ""}
     </section>`;
 }
 
@@ -896,7 +943,7 @@ async function pickSong(i) {
   try { rec = await MUSIC.getRecording(pick.mbid); }
   catch (err) {
     setDeck({ busy: false, line: "That didn't load." });
-    box.innerHTML = `<p class="pick-empty">${esc(err?.message || "The song details didn't load.")} Try again in a moment.</p>
+    box.innerHTML = `<p class="pick-empty">${esc(say("music", err))} Try again in a moment.</p>
       <div class="pick-actions"><button class="text-link" data-act="song-new">Search another song</button></div>`;
     return;
   }
@@ -914,7 +961,6 @@ async function pickSong(i) {
           <p class="listen-artist">${esc(rec.artist)}</p>
           ${meta ? `<p class="listen-meta">${meta}</p>` : ""}
           ${rec.version ? `<p class="listen-meta">Version: ${esc(rec.version.label)}</p>` : ""}
-          <p class="fine">Details from <a href="https://musicbrainz.org/recording/${esc(rec.mbid)}" target="_blank" rel="noopener noreferrer">MusicBrainz<span class="visually-hidden"> (opens in a new tab)</span></a>${rec.source === "library" ? ", saved in Sillage's library" : ""}.</p>
         </div>
       </div>
       ${listeningSection(rec)}
@@ -923,7 +969,7 @@ async function pickSong(i) {
         ${lensPicker("song")}
         <label for="song-context">What does this song mean to you? <span class="fine">(optional)</span></label>
         <textarea id="song-context" rows="3" maxlength="400" placeholder="It reminds me of driving through the city at night after losing someone I cared about."></textarea>
-        <p class="fine">Your words are read for this match only and never saved. No lyrics needed.</p>
+        <p class="fine">Your words are used for this match only and are never saved.</p>
         <button class="btn" type="submit">Find its scent</button>
       </form>
     </article>
@@ -967,7 +1013,7 @@ async function findSongScent(form) {
     songState.canonical = canonical; songState.personal = personal; songState.offline = offline;
     await renderSongScent(await matcherReady, chosenLens("song"), { focus: true });
   } catch (err) {
-    songMessage(`${esc(err?.message || "Something went wrong reading that song.")}${err?.retryable === false ? "" : " Try again in a moment."}`, { retry: err?.retryable !== false });
+    songMessage(`${esc(say("music", err))}${err?.retryable === false ? "" : " Try again in a moment."}`, { retry: err?.retryable !== false });
   } finally {
     stopProgress();
     setSongBusy(false);
@@ -998,18 +1044,19 @@ function songPalette(COLORS, song, personal) {
 }
 const WORDS_FOR = { domestic: "indoors", nightlife: "a night out", night: "after dark", sunlit: "sunlight", wintry: "winter air", urban: "the city" };
 
+// Where a song's reading comes from, said plainly. Only a person marks a reading reviewed.
 const SOURCE_NOTE = {
   reviewed: "Reviewed by Sillage.",
-  library: "A saved Sillage interpretation, not yet reviewed by a person.",
-  cached: "An interpretation written by Claude for Sillage. It hasn't been reviewed by a person.",
-  generated: "A new interpretation written by Claude for Sillage. It hasn't been reviewed by a person.",
+  library: "From Sillage's song library. Not yet reviewed by a person.",
+  cached: "Sillage's own reading of this song. Not yet reviewed by a person.",
+  generated: "Sillage's own reading of this song. Not yet reviewed by a person.",
 };
-const BASIS_NOTE = { metadata: "from MusicBrainz", editorial: "as documented", inferred: "our reading" };
+const BASIS_NOTE = { metadata: "on record", editorial: "widely documented", inferred: "our reading" };
 
 function songReadingPanel(rec, song, personal, canonical, result) {
   const rows = [];
   const facts = [rec.release ? `${rec.release.title}${rec.year ? ` (${rec.year})` : ""}` : rec.year, songLength(rec.lengthMs), rec.version?.label].filter(Boolean);
-  rows.push(`<div><dt>the facts</dt><dd>${esc(rec.title)} by ${esc(rec.artist)}${facts.length ? `, ${esc(facts.join(", "))}` : ""}. From MusicBrainz.</dd></div>`);
+  rows.push(`<div><dt>the facts</dt><dd>${esc(rec.title)} by ${esc(rec.artist)}${facts.length ? `, ${esc(facts.join(", "))}` : ""}.</dd></div>`);
   if (song) {
     const sec = song.secondary_emotions.filter(e => e.confidence >= .4).map(e => FEEL(e.emotion));
     rows.push(`<div><dt>feels like</dt><dd><strong>${esc(FEEL(song.primary_emotion.emotion))}</strong>${sec.length ? `, with ${esc(list(sec))}` : ""}. ${esc(song.primary_emotion.description)}</dd></div>`);
@@ -1018,7 +1065,7 @@ function songReadingPanel(rec, song, personal, canonical, result) {
     if (song.progression.known) rows.push(`<div><dt>it moves</dt><dd>${esc(song.progression.description)}</dd></div>`);
     if (song.atmosphere.known) rows.push(`<div><dt>its world</dt><dd>${esc(song.atmosphere.description)}</dd></div>`);
     const sonic = ["texture", "instrumentation", "vocals"].filter(k => song.sonic[k].known).map(k => `${song.sonic[k].description} (${BASIS_NOTE[song.sonic[k].basis]})`);
-    rows.push(`<div><dt>the sound</dt><dd>${sonic.length ? esc(sonic.join(" ")) : "Not known. We haven't heard this recording and its sound isn't reliably documented, so the sound doesn't count in this match."}</dd></div>`);
+    rows.push(`<div><dt>the sound</dt><dd>${sonic.length ? esc(sonic.join(" ")) : "Not documented well enough to use, so the sound doesn't count in this match."}</dd></div>`);
     if (song.contradictions.length) rows.push(`<div><dt>holds both</dt><dd>${esc(song.contradictions.map((c, i) => { const d = c.description.replace(/\.$/, ""); return i && !/^I\b/.test(d) ? d[0].toLowerCase() + d.slice(1) : d; }).join("; "))}</dd></div>`);
   }
   if (personal) rows.push(`<div><dt>for you</dt><dd>${esc(personal.reading)}</dd></div>`);
@@ -1031,7 +1078,7 @@ function songReadingPanel(rec, song, personal, canonical, result) {
         <summary>How we got there</summary>
         ${song ? `<p><strong>How well we know it:</strong> ${esc(song.knowledge.note)}</p>` : ""}
         ${unknowns.length ? `<p><strong>Not known, so left out rather than guessed:</strong> ${esc(list([...new Set(unknowns)]))}.</p>` : ""}
-        <p>Facts from MusicBrainz are kept apart from interpretation. Documented details count for more than our own reading, and nothing here comes from the audio or the lyrics: Sillage uses neither.${personal ? " Your association adds to this match only; it doesn't change the song's own reading." : ""}</p>
+        <p>Facts are kept apart from interpretation, and well-documented details count for more than our own reading. We don't listen to recordings or read their lyrics.${personal ? " Your association adds to this match only; it doesn't change the song's own reading." : ""}</p>
         ${canonical?.source && SOURCE_NOTE[canonical.source] ? `<p>${esc(SOURCE_NOTE[canonical.source])}</p>` : ""}
       </details>
     </section>`;
@@ -1045,7 +1092,7 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
   const song = canonical?.reading?.status === "interpreted" ? canonical.reading : null;
   const personal = p?.status === "analyzed" ? p.analysis : null;
   const notes = [];
-  if (songState.offline) notes.push("Our online reader isn't available right now, so this comes from Sillage's saved song library.");
+  if (songState.offline) notes.push("Our song readings aren't available right now, so this one comes from Sillage's own library.");
   if (p && !personal) notes.push(p.status === "too_short" || p.status === "too_vague"
     ? "Your words were a little short to read on their own, so this match uses the song alone. Add where you were or how it felt to bring them in."
     : p.status === "not_a_memory" || p.status === "declined" ? "We couldn't read your words as a personal association, so this match uses the song alone."
@@ -1056,7 +1103,7 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
     box.innerHTML = `${notes.map(n => `<p class="reader-note" role="note">${esc(n)}</p>`).join("")}
       <div class="pick-empty song-unknown">
         <p><strong>${unknown ? `We don't know "${esc(rec.title)}" well enough to interpret it honestly.` : `We can't read "${esc(rec.title)}" right now.`}</strong></p>
-        <p>${unknown ? "Rather than guess from its title or genre, we'd like to hear from you. Tell us what the song means to you above, and we'll find a scent for that." : "Our song reader isn't available and this song isn't in Sillage's library yet. You can describe what it means to you above, or try again in a moment."}</p>
+        <p>${unknown ? "Rather than guess from its title or genre, we'd like to hear from you. Tell us what the song means to you above, and we'll find a scent for that." : "We can't read this song right now, and it isn't in Sillage's library yet. Tell us what it means to you above, or try again in a moment."}</p>
       </div>
       ${unknown ? "" : `<div class="pick-actions"><button class="btn" data-act="song-retry">Try again</button></div>`}`;
     document.getElementById("song-context")?.focus();
@@ -1094,7 +1141,7 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
         <span>Read it for:</span>
         ${LENSES.song.map(l => `<button class="chip" data-act="song-lens" data-lens="${l.id}" aria-pressed="${l.id === result.lens}">${esc(l.label)}</button>`).join("")}
       </div>
-      <p class="fine">Connections between a song, a feeling and a perfume are Sillage's artistic interpretation. Each perfume's notes come from our fragrance database.</p>
+      <p class="fine">The link between a song and a perfume is our interpretation. The notes are each perfume's own.</p>
     </section>
     <div class="pick-trio">
       ${result.picks.map(pk => pickCard(pk.perfume, SONG_KICKER[pk.role] || "A match", songWhy(pk, rec, song, personal), SONG_ACCENT[pk.role] || "magenta")).join("")}

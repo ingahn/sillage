@@ -61,7 +61,7 @@ test("a song lens that has nothing to lead with says so and falls back", () => {
   for (const k of ["texture", "instrumentation", "vocals"]) reading.sonic[k] = { known: false, description: "", basis: "inferred", confidence: 0 };
   const sonic = lensFor("sonic", { song: reading, personal: null });
   assert.equal(sonic.lens.id, "overall");
-  assert.match(sonic.limited, /won't invent/);
+  assert.match(sonic.limited, /isn't documented well enough/);
   // No association yet: the personal lens can't lead
   assert.match(lensFor("personal", { song: reading, personal: null }).limited, /what the song means to you/);
   const cat = buildCatalog(J("fragrances.json"), J("vocabulary.v1.json"), { perfumes });

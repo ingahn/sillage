@@ -50,15 +50,15 @@ export const LENSES = {
       id: "narrative", label: "Meaning and narrative", hint: "What the song is about",
       weights: { narrative: 2.2, emotions: 1.2, atmospheres: .7, textures: .7, sensory: .6, notes: .8 },
       secondary: ["emotional", "semantic"],
-      reading: "Read for its meaning and story. Sillage uses no lyrics, so this is our own interpretation of what the song is about, in our words.",
+      reading: "Read for its meaning and story, in our own words.",
       limited: "We don't know enough about this song's story to lead with it, so the reading stays balanced.",
     },
     {
       id: "sonic", label: "Sound and atmosphere", hint: "Its texture and the world it builds",
       weights: { atmospheres: 1.8, textures: 1.7, sensory: 1.4, emotions: .7, narrative: .5, notes: 1 },
       secondary: ["atmospheric", "emotional"],
-      reading: "Read for its sound and atmosphere as they are documented, not measured: Sillage never listens to or analyzes the audio.",
-      limited: "We haven't heard this recording and its sound isn't reliably documented, so we won't invent it. The reading stays balanced.",
+      reading: "Read for its sound and atmosphere, as they are documented rather than measured.",
+      limited: "This recording's sound isn't documented well enough to lead with, so the reading stays balanced.",
     },
     {
       id: "personal", label: "Personal association", hint: "What it means to you",

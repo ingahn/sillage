@@ -215,7 +215,7 @@ function pickInterpretation(pick, analysis, kind, ref) {
   } else {
     const c = p.notes.slice(0, 2);
     line = kind === "song"
-      ? `${p.name} follows the title's meaning, since the lyrics themselves aren't available to us. Read that way, "${songTitle(analysis)}" sits close to the character of its ${list(c)}${texLine ? `, where ${texLine}` : ""}.`
+      ? `${p.name} follows the song's meaning. Read that way, "${songTitle(analysis)}" sits close to the character of its ${list(c)}${texLine ? `, where ${texLine}` : ""}.`
       : `${p.name} is the freer translation. Taken as one whole story rather than a set of details, ${ref} sits close to the character of its ${list(c)}${texLine ? `, where ${texLine}` : ""}${ed.nickname ? `; we think of it as ${ed.nickname}` : ""}.`;
   }
   if (named.length) line += ` The ${list(named)} you mentioned ${verb(named, "is one of its listed notes", "are among its listed notes")}.`;

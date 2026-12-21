@@ -41,9 +41,9 @@ export async function analyzeMemory(text, anchors, { useModel = true } = {}) {
       };
       sem = { emotions: pool("emotions"), atmospheres: pool("atmospheres"), textures: pool("textures"), spread: semanticScores(vector, anchors.emotions).spread };
     } catch (err) {
-      missing.push("semantic model (it didn't load, so only the narrative reader was used)");
+      missing.push("a reading of the memory as a whole (it didn't load, so only its details were used)");
     }
-  } else missing.push("semantic model (turned off)");
+  } else missing.push("a reading of the memory as a whole (turned off)");
 
   // Emotions: the central event first, then named feelings, then the semantic read
   const parts = [];

@@ -429,45 +429,78 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .cta-block p { margin: 0 auto 1.8rem; max-width: 30em; }
 .cta-block .lily { width: 76px; height: 76px; margin: 0 auto .8rem; transform: rotate(14deg); }
 
-/* ---------- Quiz ---------- */
+/* ---------- Quiz (design study 02) ---------- */
 
-.quiz { padding: clamp(1.8rem, 4vw, 3rem) 0 clamp(3.5rem, 6vw, 5rem); }
-.progress { height: 8px; background: var(--fairy); margin-bottom: .7rem; }
-.progress span { display: block; height: 100%; background: var(--cyclamen); transition: width .3s ease; }
-.progress-row {
-  display: flex; justify-content: space-between; align-items: center;
-  font-size: .98rem; margin-bottom: clamp(1.5rem, 4vw, 2.6rem); min-height: 2rem;
-}
-.q-layout {
+.quiz { padding: clamp(1.8rem, 4vw, 3rem) 0 var(--section); }
+.quiz-wrap {
   display: grid;
-  grid-template-columns: minmax(240px, 400px) 1fr;
-  gap: clamp(1.8rem, 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, .95fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
   align-items: start;
 }
-.q-layout .stamp-wrap { transform: rotate(-2deg); }
-.q-layout .polaroid { transform: rotate(2deg); }
-.q-text h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); }
-.q-aside { font-size: 1.08rem; margin-top: -.3rem; color: var(--viridian); font-weight: 500; }
+.progress-row {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  font-size: var(--fs-small); margin-bottom: .55rem;
+}
+.progress-count { color: var(--viridian); font-weight: 500; font-size: 1.02rem; }
+.progress-done { color: var(--muted); }
+.progress { height: 4px; background: var(--line); margin-bottom: clamp(1.6rem, 3.5vw, 2.4rem); }
+.progress span { display: block; height: 100%; background: var(--magenta); transition: width .3s ease; }
+
+.q-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.q-title { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.4rem); line-height: 1.14; margin: 0 0 .5em; }
+.q-title:focus { outline: none; }
+.q-aside { margin: -.6rem 0 1.2rem; color: var(--viridian); font-weight: 500; }
 
 .options {
-  list-style: none; margin: 1.4rem 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem;
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem;
 }
-.options.compact { grid-template-columns: repeat(3, 1fr); }
+.options.compact { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .option {
-  width: 100%; height: 100%;
-  text-align: left;
-  font: 400 1.03rem/1.4 var(--sans);
-  color: var(--ink);
-  background: var(--fairy);
-  border: 0; border-radius: 0;
-  padding: 1.05rem 1.15rem;
+  position: relative;
+  display: flex; align-items: flex-start; gap: .8rem;
+  height: 100%;
+  font: 400 1.03rem/1.45 var(--sans);
+  color: var(--plum);
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  padding: 1rem 1.1rem;
+  min-height: 3.5rem;
   cursor: pointer;
-  transition: background .15s ease, color .15s ease, transform .15s ease;
+  transition: background .15s ease, border-color .15s ease;
 }
-.option:hover { background: var(--tea); transform: translateY(-2px); }
-.option[aria-pressed="true"] { background: var(--magenta); color: #fff; }
-.q-next { margin-top: 1.6rem; }
+.option input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.option-mark {
+  flex: none; width: 1.1rem; height: 1.1rem; margin-top: .18em;
+  border: 1.5px solid var(--magenta); border-radius: 50%; background: var(--ivory);
+}
+.option input[type="checkbox"] + .option-mark { border-radius: 2px; }
+.option:hover { border-color: var(--cyclamen); background: var(--blush); }
+/* Selected: pink fill, magenta border and a filled mark, so it never relies on color alone */
+.option:has(input:checked) { background: var(--fairy); border-color: var(--magenta); box-shadow: inset 0 0 0 1px var(--magenta); }
+.option input:checked + .option-mark { background: var(--magenta); box-shadow: inset 0 0 0 3px var(--ivory); }
+.option input[type="checkbox"]:checked + .option-mark {
+  box-shadow: none;
+  background: var(--magenta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.6 9.6 3.6' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 85% no-repeat;
+}
+.option:has(input:focus-visible) { outline: 3px solid var(--viridian); outline-offset: 2px; }
+
+.q-nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 2rem; }
+.btn.ghost { background: transparent; color: var(--magenta); box-shadow: inset 0 0 0 1px var(--line); }
+.btn.ghost:hover { background: var(--blush); box-shadow: inset 0 0 0 1px var(--magenta); }
+
+/* The photo beside the question: framed, taped, on a small dot panel. Decorative. */
+.q-photo { position: relative; margin: 2.6rem 0 0; padding: 0 1.4rem 1.6rem 0; }
+.q-photo .photo { position: relative; z-index: 1; aspect-ratio: 4 / 5; height: auto; background: var(--fairy); border: 10px solid var(--ivory); outline: 1px solid var(--line); transform: rotate(1.5deg); }
+.q-dots {
+  position: absolute; right: 0; bottom: 0; width: 88%; height: 34%;
+  background-color: var(--fairy);
+  background-image: radial-gradient(var(--cyclamen) 1.6px, transparent 2px);
+  background-size: 18px 18px; background-position: 6px 6px;
+}
+.q-photo .tape.tl { top: -12px; left: 18px; transform: rotate(-6deg); }
+.q-photo .q-lily { position: absolute; z-index: 2; right: -6px; bottom: -14px; width: 26%; height: auto; transform: rotate(14deg); }
 
 .fade-in { animation: fade .35s ease both; }
 @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
@@ -595,9 +628,9 @@ a { color: var(--magenta); text-underline-offset: 3px; }
   .site-header nav a { font-size: 1.08rem; }
   .hero .wrap, .name-block .wrap, .result-hero .wrap, .page .wrap, .more .wrap { grid-template-columns: 1fr; }
   .collage { max-width: 480px; justify-self: center; }
-  .q-layout { grid-template-columns: 1fr; }
-  .q-layout .stamp-wrap, .q-layout .polaroid { max-width: 240px; }
-  .q-layout .stamp .photo { aspect-ratio: 1; }
+  /* On phones the question comes first and the photo steps aside */
+  .quiz-wrap { grid-template-columns: 1fr; }
+  .q-photo { display: none; }
   .result-hero .polaroid { max-width: 270px; order: -1; }
   .page .stamp-wrap, .page .polaroid { max-width: 270px; justify-self: start; }
   .footer-grid { grid-template-columns: 1fr; }
@@ -605,8 +638,9 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 
 @media (max-width: 560px) {
   body { font-size: 1rem; }
-  .options, .options.compact { grid-template-columns: 1fr; }
-  .options.compact { grid-template-columns: repeat(2, 1fr); }
+  .options { grid-template-columns: 1fr; }
+  .options.compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .q-nav .btn { padding-inline: 1.4rem; }
   .note-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .logo-mark .lily { width: 50px; height: 50px; }
   .rx-top { grid-template-columns: 1fr; gap: .6rem; padding: 1.2rem 1.2rem 1rem; }
