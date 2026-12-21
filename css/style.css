@@ -748,6 +748,19 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .lens-more[open] summary { margin-bottom: .6rem; }
 .scent-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1rem 2rem; margin: .4rem 0 .4rem; }
 
+/* Official players, loaded only on request. Nothing is drawn over them. */
+.players { margin-top: .9rem; }
+.player-buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+.player-btn { font-size: .95rem; padding: .55rem 1rem; }
+.player-btn[aria-pressed="true"] { background: var(--blush); box-shadow: inset 0 0 0 1px var(--magenta); }
+.player { margin-top: .8rem; }
+.player iframe { display: block; width: 100%; border: 0; }
+.player-spotify iframe { height: 152px; border-radius: 12px; }
+/* YouTube asks for at least 200 by 200 pixels, and recommends 480 by 270 for 16:9 */
+.player-youtube iframe { aspect-ratio: 16 / 9; height: auto; min-height: 200px; min-width: 200px; }
+.player-note { font-size: .85rem !important; color: var(--muted) !important; margin: .5rem 0 0 !important; }
+.player-note a { color: var(--magenta); }
+
 /* Listening links: secondary, plainly external */
 .listen-links { margin: 0; }
 .listen-label { margin: 0; font-size: .85rem; color: var(--muted); }

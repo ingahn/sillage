@@ -1,5 +1,7 @@
-// External listening links: the only way Sillage "plays" music. Sillage never streams,
-// downloads, embeds or analyzes audio; it sends the visitor to a service they choose.
+// External listening links, and the official players of two services. Sillage never
+// streams, downloads, hosts or analyzes audio: a link sends the visitor to a service they
+// choose, and an official Spotify or YouTube player (embedFor below) loads from that
+// service only when the visitor presses its button, for the exact recording MusicBrainz links.
 // Shared by the server (server/music/) and the browser (js/app.js), which both validate.
 //
 // Two kinds of link, always kept apart:
@@ -81,4 +83,34 @@ export function listeningLinks({ title, artist, relations = [], direct = null })
   const has = new Set(verified.map(l => l.platform === "youtube" ? "youtubeMusic" : l.platform));
   const search = searchLinks(title, artist).filter(l => !has.has(l.platform) && safeListeningUrl(l.url));
   return [...verified, ...search];
+}
+
+// The official player for a direct link, or null. Only Spotify and YouTube (Nadia, Dec 20,
+// 2026; their embed terms are recorded in docs/MUSIC.md), only for a recording-specific link
+// MusicBrainz gave us, never for a search. The ids come from the link itself, never guessed.
+// No autoplay: the visitor starts playback in the service's own controls.
+export const EMBEDS = {
+  spotify: { service: "Spotify", host: "https://open.spotify.com", kind: "spotify" },
+  youtube: { service: "YouTube", host: "https://www.youtube-nocookie.com", kind: "youtube" },
+};
+export function embedFor(link) {
+  if (!link || link.kind !== "direct") return null;
+  const hit = platformOf(link.url);
+  if (!hit || !PLATFORMS[hit.id].direct(hit.url)) return null;
+  if (hit.id === "spotify") {
+    const id = hit.url.pathname.match(/track\/([A-Za-z0-9]{22})/)?.[1];
+    return id ? { ...EMBEDS.spotify, id, src: `${EMBEDS.spotify.host}/embed/track/${id}` } : null;
+  }
+  if (hit.id === "youtube" || hit.id === "youtubeMusic") {
+    const id = hit.url.searchParams.get("v");
+    return /^[\w-]{11}$/.test(id || "") ? { ...EMBEDS.youtube, id, src: `${EMBEDS.youtube.host}/embed/${id}` } : null;
+  }
+  return null;
+}
+
+// At most one player per service for a recording, Spotify first
+export function embedsFor(links = []) {
+  const out = new Map();
+  for (const l of links) { const e = embedFor(l); if (e && !out.has(e.kind)) out.set(e.kind, e); }
+  return ["spotify", "youtube"].map(k => out.get(k)).filter(Boolean);
 }

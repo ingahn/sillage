@@ -9,6 +9,7 @@ import { PROFILES } from "./profiles.js";
 import { SHOP } from "./shop.js";
 import * as MUSIC from "./music-client.js";
 import { FEELINGS, withFeelings } from "./song-feelings.js";
+import { embedsFor } from "./music-links.js";
 import { LENSES, DEFAULT_LENS } from "./interpretation.js";
 import { requestAnalysis } from "./memory-client.js";
 import { canFallBack, localReaderSupported, judgeLocalReading } from "./memory-fallback.js";
@@ -258,6 +259,7 @@ function about() {
           <p>Photos come from <a href="https://unsplash.com">Unsplash</a>, except the flower market and the Miho Museum cherry blossoms on the home page, which belong to their photographers. Song details come from <a href="https://musicbrainz.org">MusicBrainz</a> (CC0 data), and listening links go to the services themselves. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
           <h2>How your words are handled</h2>
           <p>When you describe a memory or tell us what a song means to you, your words are sent to an outside AI service that reads them for that one match. Sillage doesn't store them, and they never appear in our logs. Readings of songs are Sillage's own interpretations; unless a reading says it was reviewed, no person has checked it.</p>
+          <p>On Music match, a Spotify or YouTube player appears only when you press "Listen here". It loads from that service, which may set cookies, and plays in the service's own player. Sillage never receives or analyzes the audio.</p>
           <a class="btn" href="#/quiz">Take the quiz</a>
         </div>
       </div>
@@ -944,6 +946,46 @@ async function searchMusic(term) {
   }
 }
 
+// Official players (Spotify, YouTube), only for the exact recording MusicBrainz links to
+// that service. Nothing from the service loads until the visitor presses its button, and
+// the player doesn't start by itself. Sillage never touches the audio. Terms: docs/MUSIC.md.
+function playerButtons(rec) {
+  const embeds = embedsFor(rec.links);
+  if (!embeds.length) return "";
+  return `
+    <div class="players" data-mbid="${esc(rec.mbid)}">
+      <div class="player-buttons" role="group" aria-label="Listen on this page">
+        ${embeds.map(e => `<button class="btn ghost player-btn" type="button" data-act="load-player" data-kind="${esc(e.kind)}" aria-pressed="false">Listen here with ${esc(e.service)}</button>`).join("")}
+      </div>
+      <div class="player-slot"></div>
+    </div>`;
+}
+
+const PLAYER_NOTE = {
+  spotify: `Playing from Spotify, in Spotify's own player. Spotify may set cookies once it loads.`,
+  youtube: `Playing from YouTube, in YouTube's own player. YouTube may set cookies once it loads. <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service<span class="visually-hidden"> (opens in a new tab)</span></a>`,
+};
+
+function loadPlayer(btn) {
+  const wrap = btn.closest(".players");
+  const rec = songState.recording;
+  if (!wrap || !rec) return;
+  const embed = embedsFor(rec.links).find(e => e.kind === btn.dataset.kind);
+  const slot = wrap.querySelector(".player-slot");
+  const open = btn.getAttribute("aria-pressed") === "true";
+  wrap.querySelectorAll(".player-btn").forEach(b => b.setAttribute("aria-pressed", "false"));
+  slot.innerHTML = "";
+  if (open || !embed) return; // pressing the open service again closes its player
+  btn.setAttribute("aria-pressed", "true");
+  slot.innerHTML = `
+    <div class="player player-${esc(embed.kind)}">
+      <iframe src="${esc(embed.src)}" title="${esc(rec.title)} by ${esc(rec.artist)}, ${esc(embed.service)} player"
+        loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+        allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <p class="fine player-note">${PLAYER_NOTE[embed.kind]} <button class="text-link" type="button" data-act="close-player">Close the player</button></p>`;
+}
+
 // Listening links, kept quiet beside the main action. Only links the recording supports.
 function listeningLinks(rec) {
   const links = rec.links || [];
@@ -988,6 +1030,7 @@ async function pickSong(i) {
       </div>
       <button class="text-link change-rec" type="button" data-act="song-change">Change recording</button>
     </div>
+    ${playerButtons(rec)}
     <form class="song-scent-form" data-form="song-scent">
       <label for="song-context">What does this song mean to you? <span class="optional">(optional)</span></label>
       <textarea id="song-context" rows="2" maxlength="400" placeholder="A feeling, a memory, or why you chose it..."></textarea>
@@ -1290,6 +1333,13 @@ main.addEventListener("click", e => {
   if (a === "read-fit") recordReading(act);
   if (a === "song-lens") relensSong(act.dataset.lens);
   if (a === "song-retry") { const f = document.querySelector('[data-form="song-scent"]'); if (f) findSongScent(f); }
+  if (a === "load-player") loadPlayer(act);
+  if (a === "close-player") {
+    const wrap = act.closest(".players");
+    wrap.querySelector(".player-slot").innerHTML = "";
+    wrap.querySelectorAll(".player-btn").forEach(b => b.setAttribute("aria-pressed", "false"));
+    wrap.querySelector(".player-btn")?.focus();
+  }
   if (a === "song-change") {
     // Back to the recordings from the last search, or to the search box
     clearSong({ keepList: true });

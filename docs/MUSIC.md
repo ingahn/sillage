@@ -7,6 +7,7 @@ A visitor searches for a song, picks the exact recording, and Sillage suggests t
 | A. Discovery | Finds and identifies recordings through MusicBrainz | `server/music/musicbrainz.js`, `server/music/recordings.js` |
 | B. Interpretation | Sillage's own reading of the song: curated profiles first, then Claude | `data/song-profiles.json`, `js/song-library.js`, `server/music/interpret.js`, `js/song-interpretation-schema.js` |
 | C. Listening | Links out to Spotify, Apple Music, YouTube Music and others | `js/music-links.js` |
+| D. Official players | Spotify's or YouTube's own player, on request, for the exact recording | `embedFor` in `js/music-links.js`, `loadPlayer` in `js/app.js` |
 
 Recommendations never depend on part C. A visitor can find a scent without opening any link.
 
@@ -15,7 +16,7 @@ Recommendations never depend on part C. A visitor can find a scent without openi
 - **No audio handling.** Sillage never hosts, streams, downloads, caches, proxies, fingerprints or analyzes third-party audio. This includes Apple and iTunes previews. Do not bring back `itunes.apple.com`, `previewUrl`, `AudioContext`, `decodeAudioData`, `<audio>` or `new Audio(`. The old audio code is kept in `archive/audio-analysis/` for a future source that explicitly allows analysis, and production code must never import it.
 - **No lyric text.** Never scrape Genius, AZLyrics, Musixmatch or any lyrics site, never store, quote, reproduce or invent lyrics, and never send full lyrics to an AI. Licensed lyrics are a possible future option whose terms must allow retrieval, automated analysis, sending to the reader and storage, and which needs Nadia's approval and a purchase decision.
 - **Lyrical themes, not lyric text** (Nadia, Dec 20, 2026): readings may describe what a song's words are widely understood to be about, in Sillage's own words (basis `editorial`). They never quote, store or invent lyrics, and never claim to have read lyrics or listened.
-- **Players** (planned in UX.C, waiting on Nadia's choice of services): an official Spotify, Apple Music or YouTube player may load when the visitor presses Play, only for a recording MusicBrainz links to that service, after its embed terms are checked and recorded here.
+- **Official players** (Nadia chose Spotify and YouTube on Dec 20, 2026): a service's own player loads only when the visitor presses "Listen here", only for the recording MusicBrainz links to that service. See "D. Official players" below.
 - **No cover art.** Cover Art Archive images stay copyrighted by their owners, so the site draws its own artwork from the brand palette.
 - `tests/music.test.mjs` fails the build if any of these patterns appear in `js/`, `server/` or `index.html`.
 
@@ -126,7 +127,32 @@ A lens that has nothing to lead with (no association, sound not documented, no k
 - **Search links** are built from title and artist and are labeled "Search", with a note that a service may show another version or not carry the song. Track ids are never guessed.
 - Only HTTPS links to approved domains are allowed: Spotify, Apple Music, YouTube, YouTube Music, Bandcamp, SoundCloud, Deezer and TIDAL. Links open in a new tab with `rel="noopener noreferrer"`.
 - They sit as quiet "Listening links" beside the "Find its scent" button, never as large tiles. Search links are marked "(search)".
-- No player, no autoplay and no play buttons. Service names are plain text, not logos.
+- Service names are plain text, not logos. The only players are the official ones in D.
+
+## D. Official players
+
+Spotify and YouTube only, chosen by Nadia on Dec 20, 2026.
+
+- **When.** Only for a direct link MusicBrainz lists for this exact recording: a Spotify track, or a YouTube or YouTube Music video. Never for a search link, and ids are never guessed (`embedFor`). If a recording has neither, there is no button.
+- **How.** A "Listen here with Spotify" or "with YouTube" button under the chosen recording. Nothing from the service loads before it is pressed. The player is the service's own iframe (`open.spotify.com/embed/track/<id>`, `www.youtube-nocookie.com/embed/<id>`), with no autoplay: the visitor starts playback in the service's controls. Pressing the button again, or "Close the player", removes it. One player at a time.
+- **Sillage never touches the audio.** The player runs inside the service's frame. The audio ban and its test stay as they are, and `tests/music-players.test.mjs` checks there is one iframe, built only on the visitor's click, never autoplaying.
+- **Disclosure.** A note under each player says it is that service's player and may set cookies, and the About page says the same.
+
+### Terms checked on Dec 20, 2026
+
+| | Spotify | YouTube |
+|---|---|---|
+| Pages | [Embeds](https://developer.spotify.com/documentation/embeds), [Widget Terms](https://developer.spotify.com/documentation/embeds/terms) (v2.0, effective May 27, 2014), [Developer Terms](https://developer.spotify.com/personal/documentation/terms) (updated Dec 8, 2026), [Design guidelines](https://developer.spotify.com/documentation/design) | [Required Minimum Functionality](https://developers.google.com/youtube/terms/required-minimum-functionality), [Developer Policies](https://developers.google.com/youtube/terms/developer-policies), [Player parameters](https://developers.google.com/youtube/player_parameters) |
+| Key or registration | The Embeds page describes pasting the embed from Spotify; using embeds means accepting the Developer Terms. Whether the plain embed needs an account is not stated. | The embedded player "does not require authorization" (Developer Policies III.D.2). |
+| Don't alter or cover it | Show it as Spotify provides it, without alteration, and don't obscure it (Widget Terms IV.3). | No overlays or other elements in front of any part of the player, and no changes beyond the documented API (RMF). |
+| Size | No minimum stated. We use Spotify's compact 152 px height. | At least 200 by 200 px; 480 by 270 recommended for 16:9. Ours is 16:9 at the column's width, never under 200 px. |
+| Autoplay | Not addressed. We don't autoplay. | Autoplay rules apply only to players that autoplay. Ours doesn't. |
+| Identification | | The player must receive the Referer header; the iframe uses `strict-origin-when-cross-origin`. |
+| Privacy | Spotify sets cookies, and the site must disclose its practices (Widget Terms III.1, V.6). Done in the player note and on About. | Privacy-enhanced mode (`youtube-nocookie.com`) avoids setting a cookie when the embed loads, but we don't claim it stops all data going to Google. Notes say the service may set cookies. |
+| Attribution | Spotify's own player shows its branding; we add no logos and no co-branding, and imply no endorsement. | The player note links YouTube's Terms of Service (the Developer Policies ask API clients to). |
+| Non-commercial | The only commercial limit found is on the Play Button, not the embed. Sillage is non-commercial either way. | Not addressed. |
+
+Before adding Apple Music or another service, check its embed terms the same way and record them here.
 
 ## Song library
 
