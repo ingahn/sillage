@@ -29,7 +29,7 @@ These hold for every phase:
 - Colors, Playfair Display headings, ivory header without the announcement strip, one-row mobile nav, the hero with Nadia's two photos, the three discovery cards, and the restyled home sections.
 
 ### UX.B Quiz, plus the site-wide voice and copy audit
-- **Status:** to do. Starts after Nadia approves UX.A.
+- **Status:** done, waiting for Nadia's review (Dec 20, 2026). Copy and quiz look in `6f1ad45`; quiz content in its own commit after it. Every copy change is listed in `docs/COPY-AUDIT.md`, and the quiz mapping is in `docs/QUIZ.md`. Q14 finding: the catalog's `strength` field already records projection, and there is no longevity field, so the new question scores what it asks; its two widest answers share the matcher's "strong" level. Visitors now see Sillage wording for errors, chosen by error code, while the server's technical messages stay for diagnostics.
 - **Copy audit (all pages, text only).** List every visitor-facing string (home, quiz, music, memory, results, library, loader, errors, empty states, tooltips, aria labels, mobile-only text) with its file and line, then rewrite it in the Sillage voice. Known strings to change:
   - `js/app.js`: "An interpretation written by Claude for Sillage. It hasn't been reviewed by a person." and the "new interpretation" variant
   - `js/app.js` and `js/interpretation.js`: "never uses lyrics" and "Sillage uses no lyrics" (wrong under the new lyrics policy, see UX.C)

@@ -271,7 +271,7 @@ function quizScreen() {
 
   return `
     <section class="quiz" aria-labelledby="q-title">
-      <div class="wrap quiz-wrap">
+      <div class="wrap quiz-wrap${q.photo ? "" : " no-photo"}">
         <div class="quiz-main">
           <div class="progress-row">
             <span class="progress-count">Question ${state.index + 1} of ${total}</span>
@@ -311,7 +311,7 @@ function quizScreen() {
 // Warm the browser cache with the next question's photo
 function preloadNext() {
   const n = QUESTIONS[state.index + 1];
-  if (n) new Image().src = src(n.photo, 700);
+  if (n?.photo) new Image().src = src(n.photo, 760);
 }
 
 function renderQuiz(focusQuestion) {

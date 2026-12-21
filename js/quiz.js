@@ -76,16 +76,18 @@ const QUESTIONS = [
     ],
   },
   {
-    id: "job", photo: "1621693129587-48dd0d0aa740", caption: "first paycheck",
-    alt: "A hand holding a cup of pink ice cream against a pink wall",
-    question: "Pick your high school job.",
+    // Q6. Replaced the high school job question (Dec 20, 2026). No photo: a single
+    // scene would favor one answer. Each answer spreads over a style, a vibe and a
+    // season or occasion, so no one word decides the match (mapping: docs/QUIZ.md).
+    id: "evening", photo: null,
+    question: "It's 6 p.m. and the entire evening is yours. Where do you disappear to?",
     options: [
-      { label: "Scooping ice cream at the stand by the pier", adds: { sweet: 2, playful: 1, summer: 1 } },
-      { label: "Lifeguarding at the town pool", adds: { fresh: 3, bold: 1 } },
-      { label: "Wrapping bouquets at the corner flower shop", adds: { floral: 3, spring: 1 } },
-      { label: "Steaming milk at the coffee shop everyone studies at", adds: { "warm-spicy": 2, cozy: 1 } },
-      { label: "Folding sweaters at a boutique that plays jazz all day", adds: { elegant: 2, clean: 1 } },
-      { label: "Picking strawberries at the farm down the road", adds: { fresh: 1, sweet: 1, playful: 1, summer: 1 } },
+      { label: "A quiet bookstore, browsing until closing.", adds: { woody: 2, cozy: 1, fall: 1 } },
+      { label: "An intimate wine bar with someone I love.", adds: { "warm-spicy": 2, sexy: 1, date: 1 } },
+      { label: "A botanical garden just before sunset.", adds: { floral: 2, fresh: 1, spring: 1 } },
+      { label: "A little bakery or café with something sweet.", adds: { sweet: 2, cozy: 1, playful: 1 } },
+      { label: "The beach, watching the light disappear.", adds: { fresh: 2, clean: 1, summer: 1 } },
+      { label: "A crowded dance floor where I can forget everything.", adds: { bold: 2, "warm-spicy": 1, event: 1 } },
     ],
   },
   {
@@ -167,6 +169,10 @@ const QUESTIONS = [
       { label: "Sharing an elevator on the way to a big meeting", adds: { work: 4, clean: 1 } },
       { label: "Across a candlelit table on a first date", adds: { date: 4, sexy: 1 } },
       { label: "Hugging everyone hello at a wedding", adds: { event: 4, elegant: 1 } },
+      // Q12 additions (Dec 20, 2026): nightlife, a quiet evening, and wearing it for yourself
+      { label: "Shouting over the music on a crowded night out", adds: { event: 4, bold: 1 } },
+      { label: "Curled up at home on a quiet evening, when they lean in close", adds: { everyday: 2, date: 2, cozy: 1 } },
+      { label: "Nowhere. I wear it for me, and I'm the one who notices.", adds: { everyday: 4, clean: 1 } },
     ],
   },
   {
@@ -181,13 +187,17 @@ const QUESTIONS = [
     ],
   },
   {
+    // Q14 asks about projection, how far the scent reaches, which is what the catalog's
+    // strength field records (docs/FRAGRANCE-DATA.md). Not longevity. The matcher has three
+    // levels, so the two widest answers both ask for "strong".
     id: "strength", photo: "1648389917269-b190e73d5404", caption: "lingering", sets: "strength",
     alt: "Soft folds of sage green fabric",
-    question: "Someone hugs you hello. How long should your scent stay on their sweater?",
+    question: "How much space do you want your fragrance to take up?",
     options: [
-      { label: "It shouldn't. It's just for me.", value: "light" },
-      { label: "Long enough that they lean in a little", value: "moderate" },
-      { label: "They text me \"what are you wearing??\" the next day", value: "strong" },
+      { label: "Something intimate that stays close to my skin.", value: "light" },
+      { label: "Something noticeable when someone comes closer.", value: "moderate" },
+      { label: "Something that leaves a beautiful trail.", value: "strong" },
+      { label: "Something people remember even after I've left.", value: "strong" },
     ],
   },
   {
