@@ -206,13 +206,19 @@ function music() {
     <section class="music-page" aria-labelledby="music-title">
       <div class="wrap">
         <div class="deck-wrap">
-          <div class="deck" id="deck" aria-hidden="true">
-            <div class="platter"><div class="record"><div class="record-label">${lily()}</div></div></div>
-            <div class="tonearm"><span class="arm"></span><span class="head"></span></div>
-          </div>
+          <figure class="deck-frame" aria-hidden="true">
+            <span class="tape tl"></span>
+            <div class="deck-mat">
+              <div class="deck" id="deck">
+                <div class="platter"><div class="record"><div class="record-label">${lily()}</div></div></div>
+                <div class="tonearm"><span class="arm"></span><span class="head"></span></div>
+              </div>
+            </div>
+            <img class="deck-lily" src="assets/logos/lily-320.png" width="320" height="320" alt="">
+          </figure>
           <p class="now-playing" id="now-playing">Search for a song to begin.</p>
         </div>
-        <div>
+        <div class="music-side">
           <h1 id="music-title" tabindex="-1">What does your song smell like?</h1>
           <p class="lede">Find a recording you love and discover fragrances that capture its mood, atmosphere and meaning.</p>
           <form class="music-form" data-form="music" role="search">
@@ -222,14 +228,15 @@ function music() {
               <button class="btn" type="submit">Search</button>
             </div>
           </form>
-          <p class="fine">Song details come from <a href="https://musicbrainz.org" target="_blank" rel="noopener noreferrer">MusicBrainz<span class="visually-hidden"> (opens in a new tab)</span></a>. Listening happens on the services themselves.</p>
+          <div id="song-list" aria-live="polite"></div>
+          <div id="song-match" aria-live="polite"></div>
+          <p class="fine music-credit">Song details come from <a href="https://musicbrainz.org" target="_blank" rel="noopener noreferrer">MusicBrainz<span class="visually-hidden"> (opens in a new tab)</span></a>. Listening happens on the services themselves.</p>
         </div>
       </div>
     </section>
     <section class="music-results">
       <div class="wrap">
-        <div id="song-list" aria-live="polite"></div>
-        <div id="song-match" aria-live="polite"></div>
+        <div class="song-scent" id="song-scent" aria-live="polite"></div>
       </div>
     </section>`;
 }
@@ -886,24 +893,11 @@ function setDeck({ busy, tones, line }) {
   if (line !== undefined) document.getElementById("now-playing").innerHTML = line;
 }
 
-async function searchMusic(term) {
+function renderSongList(source) {
   const listBox = document.getElementById("song-list");
-  if (term.trim().length < 2) { listBox.innerHTML = `<p class="pick-empty">Type a song title, an artist or both.</p>`; return; }
-  document.getElementById("song-match").innerHTML = "";
-  songState.recording = null;
-  setDeck({ busy: true, tones: null, line: `Looking for "${esc(term)}"...` });
-  listBox.innerHTML = `<p class="pick-empty" role="status">Searching...</p>`;
-  try {
-    const { results, source } = await MUSIC.searchSongs(term);
-    songState.results = results;
-    if (!results.length) {
-      setDeck({ busy: false, line: "No songs found. Try the title and the artist." });
-      listBox.innerHTML = `<p class="pick-empty">We couldn't find that song. Try the title and the artist together, like "No Surprises by Radiohead".</p>`;
-      return;
-    }
-    const several = results.some(r => r.hasOtherVersions);
-    setDeck({ busy: false, line: "Pick the recording you mean." });
-    listBox.innerHTML = `
+  const results = songState.results;
+  const several = results.some(r => r.hasOtherVersions);
+  listBox.innerHTML = `
       <h2 class="song-head" tabindex="-1">Which recording?</h2>
       ${source === "library" ? `<p class="reader-note" role="note">Song search isn't available right now, so these come from Sillage's own song library.</p>` : ""}
       ${several ? `<p class="fine song-hint">Some songs have more than one recording, such as live versions or remixes. Each one is listed with what sets it apart.</p>` : ""}
@@ -914,7 +908,35 @@ async function searchMusic(term) {
             ${s.version ? `<em class="song-version">${esc(s.version.label)}</em>` : ""}${songLength(s.lengthMs) ? `<small> ${songLength(s.lengthMs)}</small>` : ""}</span>
         </button></li>`).join("")}
       </ul>`;
-    listBox.querySelector(".song-head")?.focus({ preventScroll: true });
+  listBox.querySelector(".song-head")?.focus({ preventScroll: true });
+}
+
+// Back to a blank search, or (keep: true) back to the list of recordings
+function clearSong({ keepList = false } = {}) {
+  document.getElementById("song-match").innerHTML = "";
+  document.getElementById("song-scent").innerHTML = "";
+  if (!keepList) document.getElementById("song-list").innerHTML = "";
+  songState.recording = songState.canonical = songState.personal = null;
+  songState.feelings = [];
+}
+
+async function searchMusic(term) {
+  const listBox = document.getElementById("song-list");
+  if (term.trim().length < 2) { listBox.innerHTML = `<p class="pick-empty">Type a song title, an artist or both.</p>`; return; }
+  clearSong();
+  setDeck({ busy: true, tones: null, line: `Looking for "${esc(term)}"...` });
+  listBox.innerHTML = `<p class="pick-empty" role="status">Searching...</p>`;
+  try {
+    const { results, source } = await MUSIC.searchSongs(term);
+    songState.results = results;
+    songState.source = source;
+    if (!results.length) {
+      setDeck({ busy: false, line: "No songs found. Try the title and the artist." });
+      listBox.innerHTML = `<p class="pick-empty">We couldn't find that song. Try the title and the artist together, like "No Surprises by Radiohead".</p>`;
+      return;
+    }
+    setDeck({ busy: false, line: "Pick the recording you mean." });
+    renderSongList(source);
   } catch (err) {
     if (err?.name === "AbortError") return;
     setDeck({ busy: false, line: "Search didn't respond." });
@@ -922,19 +944,18 @@ async function searchMusic(term) {
   }
 }
 
-function listeningSection(rec) {
+// Listening links, kept quiet beside the main action. Only links the recording supports.
+function listeningLinks(rec) {
   const links = rec.links || [];
+  if (!links.length) return "";
   const direct = links.filter(l => l.kind === "direct"), search = links.filter(l => l.kind === "search");
-  const item = l => `<li><a class="listen-link ${l.kind}" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">
-      <span>${esc(l.name)}</span><small>${l.kind === "direct" ? "Track page" : "Search"}</small><span class="visually-hidden"> (opens in a new tab)</span></a></li>`;
+  const item = l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.name)}${l.kind === "search" ? `<span class="listen-kind"> (search)</span>` : ""}<span class="visually-hidden"> (opens in a new tab)</span></a></li>`;
   return `
-    <section class="listen-links" aria-labelledby="listen-h">
-      <h3 id="listen-h">Listen elsewhere</h3>
-      <p class="fine">Each opens in a new tab. You don't need to listen to find its scent.</p>
-      ${direct.length ? `<ul class="listen-list" aria-label="Track pages">${direct.map(item).join("")}</ul>` : ""}
-      ${search.length ? `<ul class="listen-list" aria-label="Searches">${search.map(item).join("")}</ul>` : ""}
-      ${search.length ? `<p class="fine">${direct.length ? "Track pages open this exact recording. " : ""}Searches look the song up by title and artist, so a service may show another version or not carry it.</p>` : ""}
-    </section>`;
+    <div class="listen-links">
+      <p class="listen-label" id="listen-h">Listening links</p>
+      <ul class="listen-list" aria-labelledby="listen-h">${[...direct, ...search].map(item).join("")}</ul>
+      ${search.length ? `<p class="fine listen-note">${direct.length ? "Track pages open this exact recording. " : ""}A search may find another version.</p>` : ""}
+    </div>`;
 }
 
 async function pickSong(i) {
@@ -942,6 +963,7 @@ async function pickSong(i) {
   if (!pick) return;
   const box = document.getElementById("song-match");
   document.getElementById("song-list").innerHTML = "";
+  document.getElementById("song-scent").innerHTML = "";
   setDeck({ busy: true, tones: toneFor(pick.mbid), line: `Getting the details for <strong>${esc(pick.title)}</strong>...` });
   box.innerHTML = `<p class="pick-empty" role="status">Getting the details for "${esc(pick.title)}"...</p>`;
   let rec;
@@ -949,40 +971,37 @@ async function pickSong(i) {
   catch (err) {
     setDeck({ busy: false, line: "That didn't load." });
     box.innerHTML = `<p class="pick-empty">${esc(say("music", err))} Try again in a moment.</p>
-      <div class="pick-actions"><button class="text-link" data-act="song-new">Search another song</button></div>`;
+      <div class="pick-actions"><button class="text-link" data-act="song-change">Choose another recording</button></div>`;
     return;
   }
   songState.recording = rec;
   songState.canonical = songState.personal = null;
   songState.feelings = [];
   setDeck({ busy: false, line: `Selected: <strong>${esc(rec.title)}</strong> by ${esc(rec.artist)}` });
-  const meta = [rec.release?.title, rec.year, songLength(rec.lengthMs)].filter(Boolean).map(esc).join(" · ");
+  const meta = [rec.release?.title, rec.year, songLength(rec.lengthMs), rec.version?.label].filter(Boolean).map(esc).join(" · ");
   box.innerHTML = `
-    <article class="listen-card" aria-labelledby="listen-title">
-      <div class="listen-top">
-        ${songArt(rec.mbid, [], "listen-art")}
-        <div>
-          <p class="interp-kicker">Your song</p>
-          <h2 id="listen-title" tabindex="-1">${esc(rec.title)}</h2>
-          <p class="listen-artist">${esc(rec.artist)}</p>
-          ${meta ? `<p class="listen-meta">${meta}</p>` : ""}
-          ${rec.version ? `<p class="listen-meta">Version: ${esc(rec.version.label)}</p>` : ""}
-        </div>
+    <div class="song-chosen">
+      <div>
+        <h2 id="listen-title" tabindex="-1">${esc(rec.title)}</h2>
+        <p class="listen-artist">${esc(rec.artist)}</p>
+        ${meta ? `<p class="listen-meta">${meta}</p>` : ""}
       </div>
-      ${listeningSection(rec)}
-      <form class="song-scent-form" data-form="song-scent">
-        <h3>Find its scent</h3>
-        ${lensPicker("song")}
-        <label for="song-context">What does this song mean to you? <span class="fine">(optional)</span></label>
-        <textarea id="song-context" rows="3" maxlength="400" placeholder="It reminds me of driving through the city at night after losing someone I cared about."></textarea>
-        <p class="fine">Your words are used for this match only and are never saved.</p>
+      <button class="text-link change-rec" type="button" data-act="song-change">Change recording</button>
+    </div>
+    <form class="song-scent-form" data-form="song-scent">
+      <label for="song-context">What does this song mean to you? <span class="optional">(optional)</span></label>
+      <textarea id="song-context" rows="2" maxlength="400" placeholder="A feeling, a memory, or why you chose it..."></textarea>
+      <p class="fine">Your words are used for this match only and are never saved.</p>
+      <div class="scent-row">
         <button class="btn" type="submit">Find its scent</button>
-      </form>
-    </article>
-    <div class="song-scent" id="song-scent" aria-live="polite"></div>
-    <div class="pick-actions"><button class="text-link" data-act="song-new">Search another song</button></div>`;
+        ${listeningLinks(rec)}
+      </div>
+      <details class="lens-more">
+        <summary>Read it a particular way</summary>
+        ${lensPicker("song")}
+      </details>
+    </form>`;
   box.querySelector("#listen-title")?.focus({ preventScroll: true });
-  box.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 let songCatalog = null;
@@ -1190,7 +1209,6 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
   const palette = songPalette(matcher.colors, song, personal);
   const tones = toneFor(rec.mbid, palette);
   setDeck({ tones });
-  document.querySelector(".listen-art")?.setAttribute("style", `--c1:${tones[0]};--c2:${tones[1]}`);
   const lens = LENSES.song.find(l => l.id === result.appliedLens);
   const feelTags = song ? [song.primary_emotion.emotion, ...song.secondary_emotions.filter(e => e.confidence >= .4).map(e => e.emotion)] : [personal.primary_emotion.emotion, ...personal.secondary_emotions.filter(e => e.confidence >= .4).map(e => e.emotion)];
   const airTags = (song || personal).target.atmospheres.filter(a => a.confidence >= .3).map(a => WORDS_FOR[a.dimension] || a.dimension);
@@ -1272,14 +1290,12 @@ main.addEventListener("click", e => {
   if (a === "read-fit") recordReading(act);
   if (a === "song-lens") relensSong(act.dataset.lens);
   if (a === "song-retry") { const f = document.querySelector('[data-form="song-scent"]'); if (f) findSongScent(f); }
-  if (a === "song-new") {
-    document.getElementById("song-match").innerHTML = "";
-    songState.recording = songState.canonical = songState.personal = null;
-    songState.feelings = [];
-    setDeck({ busy: false, tones: null, line: "Search for a song to begin." });
-    const input = document.getElementById("song");
-    input.value = "";
-    input.focus();
+  if (a === "song-change") {
+    // Back to the recordings from the last search, or to the search box
+    clearSong({ keepList: true });
+    setDeck({ busy: false, tones: null, line: songState.results.length ? "Pick the recording you mean." : "Search for a song to begin." });
+    if (songState.results.length) renderSongList(songState.source);
+    else document.getElementById("song").focus();
   }
 });
 

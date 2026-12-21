@@ -125,6 +125,7 @@ A lens that has nothing to lead with (no association, sound not documented, no k
 - **Track pages** come from the recording's MusicBrainz streaming relationships and point at that exact recording.
 - **Search links** are built from title and artist and are labeled "Search", with a note that a service may show another version or not carry the song. Track ids are never guessed.
 - Only HTTPS links to approved domains are allowed: Spotify, Apple Music, YouTube, YouTube Music, Bandcamp, SoundCloud, Deezer and TIDAL. Links open in a new tab with `rel="noopener noreferrer"`.
+- They sit as quiet "Listening links" beside the "Find its scent" button, never as large tiles. Search links are marked "(search)".
 - No player, no autoplay and no play buttons. Service names are plain text, not logos.
 
 ## Song library
