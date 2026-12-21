@@ -83,7 +83,7 @@ These hold for every phase:
 - Design study 07 with Nadia's existing doodles. A note browser over the canonical catalog only after Nadia approves its data source and filters; otherwise the illustrated gallery only. The library stays honestly unfinished.
 
 ### UX.G About, secondary pages and final pass
-- **Status:** to do. Last.
+- **Status:** done (Dec 20, 2026), waiting for Nadia's review. About is now a founder's letter signed by Nadia, followed by "How your words are handled", which names the outside services accurately (Cloudflare for Sillage's server, Claude by Anthropic for readings, Hugging Face for the on-device fallback model, MusicBrainz, and the Spotify and YouTube players), and the credits. The footer links the new notes gallery. Contrast pass: cards with the light cyclamen accent now use plum and magenta for their text (cyclamen stays a fill), and lens hints and note-panel labels use darker text. Checked on every page at 375, 390, 768, 1280 and 1440: no horizontal scroll or out-of-bounds elements, one h1 per page, no unlabeled buttons or links, no images without alt text. Smooth scrolling added in these phases honors reduced motion.
 - About as a founder's letter, with the accurate data and privacy disclosures (which outside services read memories and songs, and that nothing is stored). Footer, loader, errors and empty states. The full checks at 375, 390, tablet, 1280 and 1440, plus keyboard, contrast and reduced motion.
 
 ### Decisions waiting on Nadia

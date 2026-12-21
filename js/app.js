@@ -286,19 +286,26 @@ function about() {
     </section>
     <section class="page about-page">
       <div class="wrap">
-        <div>
-          <h1>About Sillage</h1>
-          <p class="lede">Sillage (see-yahzh) started as a French sailing word for the wake behind a boat. In perfume, it means the trail of scent you leave in a room after you're gone.</p>
-          <p>Like the best fragrance houses, Sillage treats every scent as a memory: a place, a season, a feeling. The quiz asks about the moments you love instead of who a perfume is "for", because anyone can wear any of them.</p>
-          <p>Sillage is a portfolio project by Nadia Ingah, a Business Analytics and International Business student at the University of San Francisco who loves fragrance and the stories brands tell with it.</p>
+        <article class="letter" aria-labelledby="about-title">
+          <p class="kicker">A letter from the founder</p>
+          <h1 id="about-title" tabindex="-1">About Sillage</h1>
+          <p class="lede">Sillage (see-yahzh) began as a French sailing word for the wake behind a boat. In perfume, it is the trail of scent you leave in a room after you have gone.</p>
+          <p>Most of us don't choose perfume from a list of notes. We choose it because something smells like a person, a city or a year of our lives. Sillage starts there. Instead of asking who a perfume is "for", it asks about the moments you love, the memories you keep and the songs that stay with you, because anyone can wear any of them.</p>
+          <p>There are three ways in. The quiz asks seventeen questions about ordinary pleasures and turns your answers into a scent profile. Describe a memory reads a moment in your own words and looks for the feeling, the place and the textures in it. Music match does the same with what a song is known to be about and what it means to you. All three end with three real perfumes and the reasons they were chosen.</p>
+          <p>Every perfume in Sillage has a profile: an editorial reading of how it feels, drafted from the brand's own notes and description and marked as a draft until a person reviews it. Those readings are interpretations, not measurements, and the percentages on Music match show how closely a perfume's profile matches a reading, not a scientific probability.</p>
+          <p>Sillage is a portfolio project. I built it as a student of Business Analytics and International Business at the University of San Francisco, because I love fragrance and the stories brands tell with it. It isn't affiliated with any perfume brand or retailer.</p>
+          <p class="signature">Nadia Ingah</p>
+        </article>
+        <section class="about-facts" aria-labelledby="privacy-title">
+          <h2 id="privacy-title">How your words are handled</h2>
+          <p>When you describe a memory or tell us what a song means to you, your words go to Sillage's server, which runs on Cloudflare, and from there to Claude, a language model made by Anthropic, which reads them for that one match. Sillage doesn't store your words, and its logs keep only the status, timing and rough length of a request. Anthropic handles requests under its own terms.</p>
+          <p>If that service can't answer, Describe a memory can read your memory on your own device instead, with a small language model your browser downloads from Hugging Face. Your words stay on your device for that reading.</p>
+          <p>Song search uses MusicBrainz. Readings of songs are Sillage's own interpretations; unless a reading says it was reviewed, no person has checked it. A Spotify or YouTube player appears only when you press "Listen here". It loads from that service, which may set cookies, and plays in the service's own player. Sillage never receives or analyzes the audio.</p>
           <h2>Credits</h2>
           <p>The quiz owes a lot to the internet's nosiest fragrance quizzes, the ones that taught us a question about your group chat can say more about your perfume than any note list, and to the personality quizzes we all took a little too seriously.</p>
-          <p>Photos come from <a href="https://unsplash.com">Unsplash</a>, except the flower market and the Miho Museum cherry blossoms on the home page, which belong to their photographers. Song details come from <a href="https://musicbrainz.org">MusicBrainz</a> (CC0 data), and listening links go to the services themselves. Perfume details are summarized for discovery, and Sillage isn't affiliated with any brand listed here.</p>
-          <h2>How your words are handled</h2>
-          <p>When you describe a memory or tell us what a song means to you, your words are sent to an outside AI service that reads them for that one match. Sillage doesn't store them, and they never appear in our logs. Readings of songs are Sillage's own interpretations; unless a reading says it was reviewed, no person has checked it.</p>
-          <p>On Music match, a Spotify or YouTube player appears only when you press "Listen here". It loads from that service, which may set cookies, and plays in the service's own player. Sillage never receives or analyzes the audio.</p>
+          <p>Photos come from <a href="https://unsplash.com">Unsplash</a>, except the flower market and the Miho Museum cherry blossoms on the home page, which belong to their photographers. Song details come from <a href="https://musicbrainz.org">MusicBrainz</a> (CC0 data), and listening links go to the services themselves. The note drawings are Sillage's own. Perfume details are summarized from each brand's own pages for discovery.</p>
           <a class="btn" href="#/quiz">Take the quiz</a>
-        </div>
+        </section>
       </div>
     </section>`;
 }

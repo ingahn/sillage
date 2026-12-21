@@ -577,12 +577,13 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 
 /* Result cards, set up like a prescription card */
 .rx-list { display: grid; gap: 2.4rem; max-width: 1180px; margin: 0 auto; }
-.rx-card { --accent: var(--cyclamen); background: var(--paper); }
-.rx-card[data-accent="viridian"] { --accent: var(--viridian); }
-.rx-card[data-accent="magenta"] { --accent: var(--magenta); }
+/* --accent fills shapes; --accent-ink is the text version (cyclamen is too light for text) */
+.rx-card { --accent: var(--cyclamen); --accent-ink: var(--magenta); --head-ink: var(--plum); background: var(--paper); }
+.rx-card[data-accent="viridian"] { --accent: var(--viridian); --accent-ink: var(--viridian); --head-ink: #fff; }
+.rx-card[data-accent="magenta"] { --accent: var(--magenta); --accent-ink: var(--magenta); --head-ink: #fff; }
 .rx-head {
   display: flex; justify-content: space-between; gap: 1rem;
-  background: var(--accent); color: #fff;
+  background: var(--accent); color: var(--head-ink);
   padding: .85rem 1.6rem;
   font-weight: 500; font-size: 1.05rem; letter-spacing: .03em;
 }
@@ -601,10 +602,10 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
   text-decoration-thickness: 3px;
   text-underline-offset: 12px;
 }
-.rx-nick { margin: .9rem 0 0; font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--accent); }
+.rx-nick { margin: .9rem 0 0; font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--accent-ink); }
 .rx-rows { margin: 0 1.8rem; }
 .rx-rows > div { display: grid; grid-template-columns: 150px 1fr; gap: 1rem; padding: 1.05rem 0; border-top: 1px solid var(--fairy); }
-.rx-rows dt { color: var(--accent); font-weight: 500; letter-spacing: .08em; padding-top: .1rem; }
+.rx-rows dt { color: var(--accent-ink); font-weight: 500; letter-spacing: .08em; padding-top: .1rem; }
 .rx-rows dd { margin: 0; font-size: 1.1rem; }
 .rx-rows .note-row { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); }
 .rx-rows .note-row .sketch { width: 52px; }
@@ -615,7 +616,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .rx-bottle img { display: block; width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; filter: brightness(1.04) contrast(1.04); }
 .rx-bottle img.zoomed { position: absolute; max-width: none; height: auto; }
 .rx-name a { color: inherit; text-decoration: none; }
-.rx-name a:hover, .rx-name a:focus-visible { color: var(--accent); }
+.rx-name a:hover, .rx-name a:focus-visible { color: var(--accent-ink); }
 .rx-bottle.has-img .bottle, .rx-bottle:not(.has-img) img { display: none; }
 .note-row {
   list-style: none; margin: 0; padding: 0;
@@ -734,7 +735,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .memory-form textarea { resize: vertical; min-height: 7.5rem; }
 .memory-form textarea:focus, .music-form input:focus { outline: 3px solid var(--cyclamen); outline-offset: 2px; }
 .memory-form .btn { justify-self: start; }
-.memory-result:not(:empty) { max-width: 860px; margin: 2.4rem auto 0; scroll-margin-top: 1.5rem; }
+.memory-result:not(:empty) { max-width: 1180px; margin: 2.4rem auto 0; scroll-margin-top: 1.5rem; }
 .pick-empty { background: var(--tea); padding: 1rem 1.2rem; max-width: 860px; margin: 1.6rem auto 0; }
 .reading-progress-now { font-family: var(--serif); font-size: 1.35rem; color: var(--magenta); margin: 0 0 .8rem; min-height: 1.6em; }
 .reading-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
@@ -756,6 +757,11 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 
 .about-banner img { display: block; width: 100%; height: clamp(220px, 36vw, 460px); object-fit: cover; }
 .about-page .wrap { grid-template-columns: 1fr; max-width: 780px; }
+.letter { background: var(--paper); padding: clamp(1.4rem, 4vw, 2.6rem) 0 1rem; }
+.letter h1:focus { outline: none; }
+.letter p { font-size: 1.12rem; line-height: 1.75; }
+.signature { font-family: var(--script); font-size: 2.4rem !important; color: var(--magenta); margin: 1.4rem 0 0; line-height: 1.2 !important; }
+.about-facts { border-top: 1px solid var(--fairy); padding-top: 1.6rem; margin-top: 1.4rem; }
 
 /* ---------- Music match: the record (an illustration, not a player) ---------- */
 
@@ -938,7 +944,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .rx-name:focus { outline: none; }
 .rx-name:focus-visible { outline: 3px solid var(--cyclamen); outline-offset: 4px; }
 .rx-more { margin: 0 1.8rem; border-top: 1px solid var(--fairy); }
-.rx-more summary { cursor: pointer; padding: .9rem 0; color: var(--accent); font-weight: 500; letter-spacing: .04em; width: fit-content; }
+.rx-more summary { cursor: pointer; padding: .9rem 0; color: var(--accent-ink); font-weight: 500; letter-spacing: .04em; width: fit-content; }
 .rx-more summary:focus-visible { outline: 3px solid var(--cyclamen); outline-offset: 2px; }
 .rx-more .rx-rows { margin: 0; }
 .rx-shop .text-link { font-size: 1rem; }
@@ -950,7 +956,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
   .rx-more { margin: 0 1.2rem; }
 }
 .fit-check { margin: 0 1.8rem; padding: 1rem 0; border-top: 1px solid var(--fairy); }
-.fit-check p { margin: 0 0 .6rem; color: var(--accent); font-weight: 500; letter-spacing: .04em; }
+.fit-check p { margin: 0 0 .6rem; color: var(--accent-ink); font-weight: 500; letter-spacing: .04em; }
 .fit-buttons { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
 .chip { font: inherit; font-size: .95rem; padding: .5rem 1rem; border: 1px solid var(--accent, var(--magenta)); background: transparent; color: var(--ink); border-radius: 999px; cursor: pointer; }
 .chip:hover, .chip:focus-visible { background: var(--fairy); }
@@ -976,7 +982,7 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .lens-option span { display: block; height: 100%; padding: .75rem 1rem .8rem; background: color-mix(in srgb, var(--fairy) 45%, var(--paper)); border-bottom: 3px solid transparent; transition: background .15s ease, border-color .15s ease; }
 .lens-option:hover span { border-bottom-color: var(--cyclamen); }
 .lens-option strong { display: block; font-family: var(--serif); font-size: 1.3rem; font-weight: 600; line-height: 1.1; color: var(--magenta); }
-.lens-option small { display: block; margin-top: .3rem; font-size: .78rem; letter-spacing: .05em; color: var(--viridian); line-height: 1.4; }
+.lens-option small { display: block; margin-top: .3rem; font-size: .78rem; letter-spacing: .05em; color: var(--muted); line-height: 1.4; }
 .lens-option input:checked + span { background: var(--magenta); border-bottom-color: var(--cyclamen); }
 .lens-option input:checked + span strong { color: var(--paper); }
 .lens-option input:checked + span small { color: var(--fairy); }
@@ -1036,11 +1042,11 @@ textarea.journal-lines, .memory-form textarea.journal-lines {
 .ng-tile[aria-pressed="true"] { border: 2px solid var(--magenta); background: var(--fairy); }
 .ng-tile[aria-pressed="true"] .ng-name { font-weight: 600; }
 .note-detail { position: sticky; top: 6rem; background: color-mix(in srgb, var(--fairy) 35%, var(--paper)); border: 1px solid var(--line); padding: 1.4rem 1.5rem 1.6rem; }
-.nd-kicker { margin: 0 0 .7rem; color: var(--viridian); font-weight: 500; letter-spacing: .04em; }
+.nd-kicker { margin: 0 0 .7rem; color: var(--magenta); font-weight: 500; letter-spacing: .04em; }
 .nd-art { background: var(--fairy); display: grid; place-items: center; aspect-ratio: 5 / 4; color: var(--ink); }
 .nd-art .sketch { width: 42%; }
 .note-detail h2 { margin: 1rem 0 .4rem; font-size: clamp(2rem, 3.4vw, 2.6rem); }
-.nd-accord { color: var(--viridian); font-size: .98rem; }
+.nd-accord { color: var(--muted); font-size: .98rem; }
 .notes-foot { margin-top: 1.6rem; }
 @media (max-width: 860px) {
   .notes-gallery .wrap:first-child { grid-template-columns: 1fr; }
