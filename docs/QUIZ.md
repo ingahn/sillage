@@ -57,6 +57,10 @@ The matcher has four occasions. Nightlife shares "event" with special occasions,
 
 The catalog has no separate longevity field, so the quiz no longer asks about it. Telling "a beautiful trail" apart from "remembered after I've left" would need a longevity field in the catalog, researched per perfume through `docs/ADDING-FRAGRANCES.md`. That is not planned.
 
+## Photos
+
+A photo appears beside a question only when it doesn't picture one of the answers. Eight photos did, so they are kept in `js/quiz.js` with a `photoFavors` note but not shown: Q1 (meadow, backyard grass), Q5 (flower buckets, armful of flowers), Q7 (pressed flower, bouquet flower), Q8 (strawberry cakes, strawberry shortcake), Q9 (lemon trees, Amalfi Coast), Q12 (set table, date and wedding), Q13 (cherry blossoms, spring) and Q17 (dried roses, rose). Questions without a photo are centered. On phones no quiz photo is shown, so the answers come first. Replacing a hidden photo with a neutral one is a photo change and needs Nadia's approval.
+
 ## Tests
 
 `tests/quiz-content.test.mjs` checks the approved wording, that every answer uses existing tallies at a modest weight, that Q12 reaches all four occasions, that Q14 is ordered from closest to farthest, and, across simulated quiz takers, that every result has three distinct matches, that results stay varied, that the projection answer moves matches toward that strength, and that the evening question moves results at least as much as the one it replaced. `tests/quiz-songs.test.mjs` guards Q2. Neither makes network or paid calls.

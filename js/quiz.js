@@ -9,12 +9,15 @@
 import { PLAYLIST_SONGS, PLAYLIST_NONE } from "./quiz-songs.js";
 
 // Unsplash photo ids (free license), picked for their natural pinks and greens.
+// A photo that shows one of the answers is kept here but not shown (photoFavors says
+// which answer it favors), so the picture never nudges the choice. See docs/QUIZ.md.
 const PHOTO = id => `https://images.unsplash.com/photo-${id}`;
 
 const QUESTIONS = [
   {
     id: "afternoon", photo: "1627773185401-e6294a7f3aea", caption: "4:07pm, somewhere green",
     alt: "A pink wildflower in a grassy meadow at golden hour",
+    photoFavors: "the meadow points at lying in the backyard grass",
     question: "Think back to being fourteen. School just let out. Where are you headed?",
     options: [
       { label: "Lying in the backyard grass, still in my school socks", adds: { fresh: 2, clean: 1, summer: 1 } },
@@ -65,6 +68,7 @@ const QUESTIONS = [
   {
     id: "flea", photo: "1773394343096-48fb46b7ea06", caption: "saturday market haul",
     alt: "Buckets of pink flowers at a market stall",
+    photoFavors: "the flower buckets point at the armful of flowers",
     question: "Someone hands you $25 at a flea market. What do you come home with?",
     options: [
       { label: "A used book with a mysterious inscription on the first page", adds: { woody: 2, cozy: 1 } },
@@ -93,6 +97,7 @@ const QUESTIONS = [
   {
     id: "diary", photo: "1560790671-b76ca4de55ef", caption: "kept it, obviously",
     alt: "A single pressed pink flower on a pale background",
+    photoFavors: "the pressed flower points at the bouquet flower",
     question: "You open an old diary. What's pressed between the pages?",
     options: [
       { label: "A flower from a bouquet I wasn't supposed to keep", adds: { floral: 3 } },
@@ -106,6 +111,7 @@ const QUESTIONS = [
   {
     id: "dessert", photo: "1530648672449-81f6c723e2f1", caption: "worth it",
     alt: "Pink frosted cakes topped with strawberries and blueberries",
+    photoFavors: "the strawberry cakes point at strawberry shortcake",
     question: "Pick the dessert you'd fight a stranger for.",
     options: [
       { label: "Crème brûlée, cracked with the back of a spoon", adds: { sweet: 2, elegant: 1 } },
@@ -121,6 +127,7 @@ const QUESTIONS = [
   {
     id: "trip", photo: "1741293281305-9610afd143d5", caption: "wish you were here",
     alt: "Lemon trees full of ripe lemons",
+    photoFavors: "the lemon trees point at the Amalfi Coast",
     question: "Someone else is paying for your dream trip. Where are you going?",
     options: [
       { label: "The Amalfi Coast, lemons on every surface", adds: { fresh: 3, summer: 2 } },
@@ -163,6 +170,7 @@ const QUESTIONS = [
   {
     id: "occasion", photo: "1642267877584-1fcb61638cc4", caption: "the moment",
     alt: "A table set with pink glasses, napkins and flowers",
+    photoFavors: "the set table points at the date and the wedding",
     question: "Picture the moment someone notices your perfume. Where are you?",
     options: [
       { label: "Leaning over to borrow a pen before class starts", adds: { everyday: 4 } },
@@ -178,6 +186,7 @@ const QUESTIONS = [
   {
     id: "season", photo: "1774803681031-f4c13577df65", caption: "forever, please",
     alt: "Pink cherry blossoms in soft light",
+    photoFavors: "the cherry blossoms point at spring",
     question: "Pick a season to live in forever.",
     options: [
       { label: "Spring: windows open, everything starting over", adds: { spring: 4 } },
@@ -240,6 +249,7 @@ const QUESTIONS = [
   {
     id: "dislikes", photo: "1576536175883-e8e04e3943d4", caption: "hard pass", sets: "dislikes", multi: true,
     alt: "Dried roses and leaves on a pale pink background",
+    photoFavors: "the dried roses point at rose",
     question: "Which notes make you want to leave the room?",
     aside: "Pick as many as you want. We'll keep them away from you.",
     options: [

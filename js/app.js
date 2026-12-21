@@ -260,6 +260,7 @@ function about() {
 
 function quizScreen() {
   const q = QUESTIONS[state.index];
+  const photo = shownPhoto(q);
   const total = QUESTIONS.length;
   const pick = state.picks[q.id];
   const selected = i => q.multi ? (pick || []).includes(i) : pick === i;
@@ -271,7 +272,7 @@ function quizScreen() {
 
   return `
     <section class="quiz" aria-labelledby="q-title">
-      <div class="wrap quiz-wrap${q.photo ? "" : " no-photo"}">
+      <div class="wrap quiz-wrap${photo ? "" : " no-photo"}">
         <div class="quiz-main">
           <div class="progress-row">
             <span class="progress-count">Question ${state.index + 1} of ${total}</span>
@@ -297,11 +298,11 @@ function quizScreen() {
             <button class="btn" type="button" data-act="next"${answered ? "" : " disabled"}>${last ? "See my matches" : "Next question"}</button>
           </div>
         </div>
-        ${q.photo ? `
+        ${photo ? `
         <figure class="q-photo" aria-hidden="true">
           <span class="q-dots"></span>
           <span class="tape tl"></span>
-          <img class="photo" src="${src(q.photo, 760)}" alt="" width="760" height="950">
+          <img class="photo" src="${src(photo, 760)}" alt="" width="760" height="950">
           ${lily("q-lily")}
         </figure>` : ""}
       </div>
@@ -309,9 +310,12 @@ function quizScreen() {
 }
 
 // Warm the browser cache with the next question's photo
+// A photo is shown only when it doesn't picture one of the answers (js/quiz.js)
+const shownPhoto = q => (q && q.photo && !q.photoFavors) ? q.photo : null;
+
 function preloadNext() {
-  const n = QUESTIONS[state.index + 1];
-  if (n?.photo) new Image().src = src(n.photo, 760);
+  const next = shownPhoto(QUESTIONS[state.index + 1]);
+  if (next) new Image().src = src(next, 760);
 }
 
 function renderQuiz(focusQuestion) {
