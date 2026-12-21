@@ -507,6 +507,23 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .fade-in { animation: fade .35s ease both; }
 @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
+/* "What does this song make you feel?" */
+.song-unknown { margin-top: 1.5rem; padding: clamp(1.2rem, 3vw, 2rem); background: var(--blush); border: 1px solid var(--line); }
+.song-unknown h3 { font-size: var(--fs-h3); margin: 0 0 .4rem; }
+.song-unknown h3:focus { outline: none; }
+.song-feel fieldset { border: 0; margin: 1rem 0 0; padding: 0; min-width: 0; }
+.song-feel legend { font: 500 1.05rem/1.4 var(--sans); color: var(--plum); padding: 0; }
+.feel-chips { list-style: none; margin: .7rem 0 1.2rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.feel-chip { position: relative; display: inline-flex; align-items: center; gap: .45rem; padding: .55rem .95rem; background: var(--ivory); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; font-size: .97rem; }
+.feel-chip input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.feel-chip:hover { border-color: var(--cyclamen); }
+.feel-chip:has(input:checked) { background: var(--fairy); border-color: var(--magenta); box-shadow: inset 0 0 0 1px var(--magenta); }
+.feel-chip:has(input:checked) span::before { content: "\2713\00a0"; color: var(--magenta); font-weight: 600; }
+.feel-chip:has(input:focus-visible) { outline: 3px solid var(--viridian); outline-offset: 2px; }
+.song-feel textarea { width: 100%; margin-top: .4rem; font: inherit; padding: .7rem .9rem; border: 1px solid var(--magenta); background: var(--ivory); color: var(--plum); }
+.song-feel label[for="feel-words"] { display: block; font-weight: 500; }
+.feel-error { color: var(--magenta-dark); font-weight: 500; min-height: 1px; margin: .4rem 0; }
+
 /* ---------- Results ---------- */
 
 .result-hero { padding: clamp(3rem, 6vw, 5rem) 0 clamp(3.5rem, 7vw, 5.5rem); }
@@ -699,6 +716,8 @@ a { color: var(--magenta); text-underline-offset: 3px; }
 .reader-note { font-size: .9rem; font-style: italic; opacity: .8; margin: 0 0 1rem; }
 .pick-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; margin-top: 1.4rem; }
 .pick-card .rx-head { justify-content: flex-start; }
+.pick-card .rx-head .match-pct { margin-left: auto; font-variant-numeric: tabular-nums; }
+.pct-note { margin-top: 1rem; }
 
 /* ---------- About ---------- */
 

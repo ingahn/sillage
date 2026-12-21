@@ -72,6 +72,37 @@ Changing the version means cached version 1 readings are read again on next use.
 
 **Personal association.** The optional "What does this song mean to you?" box (up to 400 characters) is read like a memory, by the same Claude reader. It is never cached, stored or logged, and it never changes the song's own profile. It only adds a second layer to the match.
 
+## When a song isn't known well
+
+If the reader doesn't know the song (`insufficient_knowledge`) or can't be reached, the page asks "What does this song make you feel?" The visitor can pick any of twelve feelings and, optionally, add a few words. Feelings alone need no network call: `js/song-feelings.js` turns them into the visitor's layer of the match with a fixed mapping onto vocabulary v1 (the strongest mention of an attribute wins, plus 0.05 for each other feeling that shares it; confidence 0.8, basis explicit). Words, if given, are read like an association and the feelings join them. The result is labeled "Inspired by how this song feels to you", never presented as a reading of the song. There is still no genre fallback.
+
+| Feeling | Emotions | Narratives |
+|---|---|---|
+| Falling in love | romance .9, joy .6, playfulness .4 | first-love .8 |
+| Quiet longing | longing .9, solitude .5, calm .4 | daydream .4 |
+| Bittersweet nostalgia | nostalgia .9, melancholy .5, comfort .3 | homecoming .4 |
+| Unrequited love | longing .8, romance .6, melancholy .5 | secret .5 |
+| Comfort and familiarity | comfort .9, calm .6, nostalgia .3 | homecoming .6, sanctuary .5 |
+| Romantic tension | romance .7, sensuality .6, mystery .6 | seduction .6, secret .4 |
+| Heartbreak | melancholy .9, longing .6 | heartbreak .9, farewell .4 |
+| Moving on | confidence .7, joy .4, melancholy .3 | reinvention .8, farewell .5 |
+| Dreaminess | calm .6, mystery .4, playfulness .3 | daydream .9 |
+| Freedom | joy .7, confidence .6, playfulness .4 | escape .8, adventure .6 |
+| Sensuality | sensuality .9, romance .5, confidence .4 | seduction .7 |
+| Melancholy | melancholy .9, solitude .5, calm .3 | |
+
+Results always say which kind they are: "Based on what's known about this song", "Based on what's known about this song, and how it feels to you", or "Inspired by how this song feels to you".
+
+## Match percentages
+
+Each of the three perfumes shows a percentage: the engine's absolute score for that perfume against the reading (profile similarity times coverage, minus contradiction penalties), rounded and kept between 0 and 100 (`matchPercent` in `js/engine/index.js`). It is never the leader-relative score, which would always give the top pick 100%, and never rescaled. A note under the picks says it shows how closely each profile matches the reading and is a guide, not a scientific measure.
+
+On the nine library songs the top pick lands between 52% and 78%. A reading built only from chosen feelings is sparse, so a perfume can fit it completely: "Falling in love" alone gives its top pick 100%. `tests/match-percent.test.mjs` checks that every shown percentage comes from that perfume's own absolute score.
+
+## Explanations
+
+Each pick leads with a different side of the song, by its role: the closest match with the song's overall feeling (or its documented emotional contrast), the feeling pick with its secondary emotions, the atmosphere pick with the world it builds, the story pick with its documented lyrical theme. Then it names that perfume's own notes and character. The three never repeat each other.
+
 ## Lenses
 
 | Lens | Leads with |

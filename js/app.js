@@ -8,6 +8,7 @@ import { PHOTO, QUESTIONS, buildAnswers, VIBE_WORDS } from "./quiz.js";
 import { PROFILES } from "./profiles.js";
 import { SHOP } from "./shop.js";
 import * as MUSIC from "./music-client.js";
+import { FEELINGS, withFeelings } from "./song-feelings.js";
 import { LENSES, DEFAULT_LENS } from "./interpretation.js";
 import { requestAnalysis } from "./memory-client.js";
 import { canFallBack, localReaderSupported, judgeLocalReading } from "./memory-fallback.js";
@@ -427,11 +428,11 @@ function memoryPage() {
 }
 
 // One perfume, with why it was picked and a way to say whether it fits
-function pickCard(p, kicker, why, accent = "magenta", feedback = "") {
+function pickCard(p, kicker, why, accent = "magenta", feedback = "", percent = null) {
   const prof = PROFILES[p.id] || { nick: "", smells: p.blurb };
   return `
     <article class="rx-card pick-card" data-accent="${accent}" aria-labelledby="pick-${p.id}">
-      <header class="rx-head"><span>${esc(kicker)}</span></header>
+      <header class="rx-head"><span>${esc(kicker)}</span>${percent == null ? "" : `<span class="match-pct">${percent}% match</span>`}</header>
       <div class="rx-top">
         ${bottleShot(p)}
         <div>
@@ -656,7 +657,7 @@ function reasonPhrases(reasons) {
   const notes = [...new Set(of("accords").flatMap(r => r.notes.length ? r.notes.slice(0, 2) : [`${r.word} notes`]))];
   if (notes.length) out.push(list(notes.slice(0, 3)));
   if (of("emotions").length) out.push(`a sense of ${list(of("emotions").map(r => r.word))}`);
-  if (of("textures").length) out.push(`a ${of("textures").map(r => r.word).join(", ")} texture`);
+  if (of("textures").length) { const tx = of("textures").map(r => r.word).join(", "); out.push(`${/^[aeiou]/i.test(tx) ? "an" : "a"} ${tx} texture`); }
   if (of("atmospheres").length) out.push(`the air of ${list(of("atmospheres").map(r => r.word))}`);
   return out;
 }
@@ -856,7 +857,7 @@ async function readMemoryLocally(memory, box) {
 const SONG_KICKER = { overall: "Closest match", emotional: "The feeling", atmospheric: "The atmosphere", narrative: "The story" };
 const SONG_ACCENT = { overall: "magenta", emotional: "cyclamen", atmospheric: "viridian", narrative: "viridian" };
 const BRAND_TONES = ["#832D51", "#EA6993", "#F8CAE4", "#CFDD9D", "#447A5F"];
-const songState = { results: [], recording: null, canonical: null, personal: null, busy: false, offline: false };
+const songState = { results: [], recording: null, canonical: null, personal: null, feelings: [], busy: false, offline: false };
 
 const hashOf = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 // Original artwork: two of Sillage's own colors, picked from the recording ID (or the
@@ -953,6 +954,7 @@ async function pickSong(i) {
   }
   songState.recording = rec;
   songState.canonical = songState.personal = null;
+  songState.feelings = [];
   setDeck({ busy: false, line: `Selected: <strong>${esc(rec.title)}</strong> by ${esc(rec.artist)}` });
   const meta = [rec.release?.title, rec.year, songLength(rec.lengthMs)].filter(Boolean).map(esc).join(" · ");
   box.innerHTML = `
@@ -1026,19 +1028,30 @@ async function findSongScent(form) {
 }
 
 const FEEL = e => FEEL_WORD[e] || e;
-// Why a perfume answers this song: the song's interpreted identity, then the perfume's own notes and character
+// Why a perfume answers this song. Each pick leads with a different side of the song (its
+// overall feeling, its emotion, its world or its story, by the pick's role), then names that
+// perfume's own notes and character, so the three explanations never repeat each other.
 function songWhy(pick, rec, song, personal) {
-  const name = pick.perfume.name;
+  const name = pick.perfume.name, t = `"${rec.title}"`;
   const of = g => pick.reasons.filter(r => r.group === g);
   const phrases = reasonPhrases(pick.reasons);
+  if (!of("accords").length) phrases.unshift(`its ${list(pick.perfume.notes.slice(0, 2))}`);
   if (of("narratives").length) { const w = of("narratives")[0].word; phrases.push(`the shape of ${/^[aeiou]/i.test(w) ? "an" : "a"} ${w} story`); }
-  const feel = song ? [song.primary_emotion.emotion, ...song.secondary_emotions.filter(e => e.confidence >= .4).map(e => e.emotion)] : [personal.primary_emotion.emotion];
-  const theme = song?.themes.find(t => t.confidence >= .4)?.theme;
-  const ref = song
-    ? `"${rec.title}" reads as ${list([...new Set(feel)].slice(0, 2).map(FEEL))}${theme ? `, a song about ${theme.toLowerCase()}` : ""}${personal ? `, and for you it carries ${FEEL(personal.primary_emotion.emotion)}` : ""}.`
-    : `What "${rec.title}" means to you reads as ${FEEL(personal.primary_emotion.emotion)}.`;
-  const lead = { overall: "answers it with", emotional: "carries that feeling with", atmospheric: "holds its atmosphere with", narrative: "follows its story with" }[pick.role] || "answers it with";
-  return phrases.length ? `${ref} ${name} ${lead} ${list(phrases)}.` : `${ref} ${name} sits closest to that reading as a whole.`;
+  const layer = song || personal;
+  const feel = [...new Set([layer.primary_emotion.emotion, ...layer.secondary_emotions.filter(e => e.confidence >= .4).map(e => e.emotion)])].map(FEEL);
+  const contrast = song?.emotional_contrast?.known ? song.emotional_contrast : null;
+  const story = song?.lyrical_themes?.[0]?.theme || song?.themes.find(x => x.confidence >= .4)?.theme;
+  const air = layer.target.atmospheres.filter(x => x.confidence >= .3).map(x => WORDS_FOR[x.dimension] || x.dimension);
+  const lower = x => x.charAt(0).toLowerCase() + x.slice(1);
+  const chosen = personal?.feelings?.map(id => FEELINGS.find(f => f.id === id)?.label.toLowerCase()).filter(Boolean) || [];
+  let lead;
+  if (pick.role === "emotional") lead = `The feeling comes first: ${list(feel.slice(1, 3).length ? feel.slice(1, 3) : feel.slice(0, 1))}${!song && chosen.length ? `, as you said it feels` : ""}.`;
+  else if (pick.role === "atmospheric") lead = air.length ? `The world ${t} builds: ${list(air.slice(0, 2))}.` : (song ? `The air around ${t}, more than its story.` : `The same feeling, read as a place rather than a mood.`);
+  else if (pick.role === "narrative") lead = story ? `The story underneath: ${lower(story)}.` : `What ${t} is about, as we read it.`;
+  else if (song) lead = contrast ? `${t} is ${lower(contrast.surface.replace(/\.$/, ""))} on the surface and ${lower(contrast.undercurrent.replace(/\.$/, ""))} underneath.` : `${t} reads as ${list(feel.slice(0, 2))}${story ? `, a song about ${lower(story)}` : ""}.`;
+  else lead = chosen.length ? `For you, ${t} feels like ${list(chosen)}.` : `What ${t} means to you reads as ${feel[0]}.`;
+  const verb = { overall: "answers it with", emotional: "carries that with", atmospheric: "holds that air with", narrative: "follows it with" }[pick.role] || "answers it with";
+  return `${lead} ${name} ${verb} ${list(phrases.slice(0, 3))}.`;
 }
 
 function songPalette(COLORS, song, personal) {
@@ -1073,6 +1086,7 @@ function songReadingPanel(rec, song, personal, canonical, result) {
     if (song.contradictions.length) rows.push(`<div><dt>holds both</dt><dd>${esc(song.contradictions.map((c, i) => { const d = c.description.replace(/\.$/, ""); return i && !/^I\b/.test(d) ? d[0].toLowerCase() + d.slice(1) : d; }).join("; "))}</dd></div>`);
   }
   if (personal) rows.push(`<div><dt>for you</dt><dd>${esc(personal.reading)}</dd></div>`);
+  if (personal?.feelings?.length && personal.layer !== "feelings") rows.push(`<div><dt>you chose</dt><dd>${esc(list(personal.feelings.map(id => FEELINGS.find(f => f.id === id)?.label.toLowerCase()).filter(Boolean)))}</dd></div>`);
   const unknowns = song ? [...song.unknowns, ...(!["texture", "instrumentation", "vocals"].some(k => song.sonic[k].known) ? ["the sound of the recording"] : [])] : [];
   return `
     <section class="reading" aria-labelledby="song-reading">
@@ -1088,29 +1102,86 @@ function songReadingPanel(rec, song, personal, canonical, result) {
     </section>`;
 }
 
+// "What does this song make you feel?" Shown when the song can't be read. Choosing
+// feelings needs no network; words, if given, are read like an association.
+function feelingsForm(words = "") {
+  return `
+    <form class="song-feel" data-form="song-feel">
+      <fieldset>
+        <legend>What does this song make you feel?</legend>
+        <p class="fine">Pick as many as fit.</p>
+        <ul class="feel-chips" role="list">${FEELINGS.map(f => `
+          <li><label class="feel-chip"><input type="checkbox" name="feel" value="${esc(f.id)}"${songState.feelings.includes(f.id) ? " checked" : ""}><span>${esc(f.label)}</span></label></li>`).join("")}
+        </ul>
+      </fieldset>
+      <label for="feel-words">Or say it in a few words <span class="fine">(optional)</span></label>
+      <textarea id="feel-words" rows="2" maxlength="400" placeholder="Driving home after the last day of summer.">${esc(words)}</textarea>
+      <p class="fine">Your words are used for this match only and are never saved.</p>
+      <p class="feel-error" role="alert"></p>
+      <button class="btn" type="submit">Find a scent for this feeling</button>
+    </form>`;
+}
+
+async function findFeelingScent(form) {
+  const rec = songState.recording;
+  if (!rec || songState.busy) return;
+  const ids = [...form.querySelectorAll('input[name="feel"]:checked')].map(i => i.value);
+  const words = form.querySelector("textarea").value.trim();
+  if (!ids.length && !words) { form.querySelector(".feel-error").textContent = "Pick a feeling, or add a few words."; return; }
+  songState.feelings = ids;
+  setSongBusy(true);
+  const btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true; btn.textContent = "Finding it...";
+  try {
+    const matcherReady = loadSongCatalog();
+    matcherReady.catch(() => {});
+    if (words) {
+      try {
+        const { canonical, personal } = await MUSIC.interpretSong(rec.mbid, words);
+        songState.canonical = canonical; songState.personal = personal;
+      } catch (err) {
+        // The feelings still work without the words
+        if (!ids.length) { form.querySelector(".feel-error").textContent = `${say("music", err)} Pick a feeling instead, or try again in a moment.`; return; }
+        songState.personal = { status: "unavailable" };
+      }
+    } else songState.personal = null;
+    const context = document.getElementById("song-context");
+    if (context && words) context.value = words;
+    await renderSongScent(await matcherReady, chosenLens("song"), { focus: true });
+  } catch (err) {
+    form.querySelector(".feel-error").textContent = "The perfume list didn't load. Check your connection and try again.";
+  } finally {
+    setSongBusy(false);
+    if (btn.isConnected) { btn.disabled = false; btn.textContent = "Find a scent for this feeling"; }
+  }
+}
+
 async function renderSongScent(matcher, lensId, { focus = false } = {}) {
   const box = document.getElementById("song-scent");
   const rec = songState.recording;
   if (!box || !rec) return;
   const { canonical, personal: p } = songState;
   const song = canonical?.reading?.status === "interpreted" ? canonical.reading : null;
-  const personal = p?.status === "analyzed" ? p.analysis : null;
+  // The visitor's layer: a reading of their words, the feelings they chose, or both
+  const personal = withFeelings(p?.status === "analyzed" ? p.analysis : null, songState.feelings);
   const notes = [];
+  const alone = song ? (songState.feelings.length ? "the song and the feelings you chose" : "the song alone") : "the feelings you chose";
   if (songState.offline) notes.push("Our song readings aren't available right now, so this one comes from Sillage's own library.");
-  if (p && !personal) notes.push(p.status === "too_short" || p.status === "too_vague"
-    ? "Your words were a little short to read on their own, so this match uses the song alone. Add where you were or how it felt to bring them in."
-    : p.status === "not_a_memory" || p.status === "declined" ? "We couldn't read your words as a personal association, so this match uses the song alone."
-      : "We couldn't read your association just now, so this match uses the song alone.");
+  if (p && p.status !== "analyzed") notes.push(p.status === "too_short" || p.status === "too_vague"
+    ? `Your words were a little short to read on their own, so this match uses ${alone}. Add where you were or how it felt to bring them in.`
+    : p.status === "not_a_memory" || p.status === "declined" ? `We couldn't read your words as a personal association, so this match uses ${alone}.`
+      : `We couldn't read your words just now, so this match uses ${alone}.`);
 
   if (!song && !personal) {
     const unknown = canonical?.reading?.status === "insufficient_knowledge";
     box.innerHTML = `${notes.map(n => `<p class="reader-note" role="note">${esc(n)}</p>`).join("")}
-      <div class="pick-empty song-unknown">
-        <p><strong>${unknown ? `We don't know "${esc(rec.title)}" well enough to interpret it honestly.` : `We can't read "${esc(rec.title)}" right now.`}</strong></p>
-        <p>${unknown ? "Rather than guess from its title or genre, we'd like to hear from you. Tell us what the song means to you above, and we'll find a scent for that." : "We can't read this song right now, and it isn't in Sillage's library yet. Tell us what it means to you above, or try again in a moment."}</p>
+      <div class="song-unknown">
+        <h3 id="feel-title" tabindex="-1">${unknown ? `We don't know "${esc(rec.title)}" well enough to read it honestly.` : `We can't read "${esc(rec.title)}" right now.`}</h3>
+        <p>${unknown ? "Rather than guess from its title or genre, tell us how it feels to you." : "It isn't in Sillage's library yet. Tell us how it feels to you, or try again in a moment."}</p>
+        ${feelingsForm(document.getElementById("song-context")?.value.trim() || "")}
       </div>
-      ${unknown ? "" : `<div class="pick-actions"><button class="btn" data-act="song-retry">Try again</button></div>`}`;
-    document.getElementById("song-context")?.focus();
+      ${unknown ? "" : `<div class="pick-actions"><button class="text-link" data-act="song-retry">Try reading the song again</button></div>`}`;
+    if (focus) document.getElementById("feel-title")?.focus({ preventScroll: true });
     return;
   }
 
@@ -1126,7 +1197,7 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
   box.innerHTML = `
     ${notes.map(n => `<p class="reader-note" role="note">${esc(n)}</p>`).join("")}
     <section class="interpretation" aria-labelledby="song-title">
-      <p class="interp-kicker">Our interpretation${song && canonical?.source === "reviewed" ? " · reviewed" : ""}</p>
+      <p class="interp-kicker">${song ? (personal ? "Based on what's known about this song, and how it feels to you" : "Based on what's known about this song") : "Inspired by how this song feels to you"}${song && canonical?.source === "reviewed" ? " · reviewed" : ""}</p>
       <h3 id="song-title" tabindex="-1">${esc(song ? song.identity : `"${rec.title}", as you hear it`)}</h3>
       <p class="interp-lede">${esc(song ? song.interpretation : personal.reading)}${lens?.reading ? ` ${esc(lens.reading)}` : ""}</p>
       ${result.lensLimited && !(result.lens === "personal" && p) ? `<p class="reader-note" role="note">${esc(result.lensLimited)}</p>` : ""}
@@ -1148,15 +1219,16 @@ async function renderSongScent(matcher, lensId, { focus = false } = {}) {
       <p class="fine">The link between a song and a perfume is our interpretation. The notes are each perfume's own.</p>
     </section>
     <div class="pick-trio">
-      ${result.picks.map(pk => pickCard(pk.perfume, SONG_KICKER[pk.role] || "A match", songWhy(pk, rec, song, personal), SONG_ACCENT[pk.role] || "magenta")).join("")}
+      ${result.picks.map(pk => pickCard(pk.perfume, SONG_KICKER[pk.role] || "A match", songWhy(pk, rec, song, personal), SONG_ACCENT[pk.role] || "magenta", "", pk.percent)).join("")}
     </div>
+    <p class="fine pct-note">Each percentage shows how closely that perfume's profile matches our reading${song ? " of the song" : ""}${personal ? (song ? " and what it means to you" : " of how the song feels to you") : ""}. It's a guide, not a scientific measure.</p>
     ${songReadingPanel(rec, song, personal, canonical, result)}
     ${engineBreakdown(matcher.debug, result, matcher.catalog)}`;
   if (focus) { box.querySelector("#song-title")?.focus({ preventScroll: true }); box.scrollIntoView({ behavior: "smooth", block: "start" }); }
 }
 
 async function relensSong(lensId) {
-  if (!songState.canonical && !songState.personal) return;
+  if (!songState.canonical && !songState.personal && !songState.feelings.length) return;
   const matcher = await loadSongCatalog();
   await renderSongScent(matcher, lensId);
   const radio = document.querySelector(`input[name="lens-song"][value="${lensId}"]`);
@@ -1179,6 +1251,7 @@ main.addEventListener("submit", e => {
   if (form.dataset.form === "memory") findMemoryScent(form.querySelector("textarea").value);
   if (form.dataset.form === "music") searchMusic(form.querySelector("input").value.trim());
   if (form.dataset.form === "song-scent") findSongScent(form);
+  if (form.dataset.form === "song-feel") findFeelingScent(form);
 });
 
 main.addEventListener("click", e => {
@@ -1202,7 +1275,8 @@ main.addEventListener("click", e => {
   if (a === "song-new") {
     document.getElementById("song-match").innerHTML = "";
     songState.recording = songState.canonical = songState.personal = null;
-    setDeck({ busy: false, tones: null, line: "Search a song to see its details." });
+    songState.feelings = [];
+    setDeck({ busy: false, tones: null, line: "Search for a song to begin." });
     const input = document.getElementById("song");
     input.value = "";
     input.focus();
