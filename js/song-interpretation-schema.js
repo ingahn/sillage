@@ -20,6 +20,12 @@ import { EMOTIONS, TEXTURES, ATMOSPHERES, ACCORDS } from "./scent-scales.js";
 import { SENSORY_TARGETS, RELATIONS, str, num, bool, oneOf, list, obj, dedupe, checkSpec, toJsonSchema } from "./memory-analysis-schema.js";
 
 export const SCHEMA_VERSION = 2;
+
+// Subjects Sillage never uses to explain a perfume: suicide, self-harm, addiction, abuse
+// and violence. A reading may still name them in "What we know" (said with care); the
+// explanation beside a perfume leads with something else instead (js/app.js, songWhy).
+const SENSITIVE = /suicid|self[- ]?harm|self[- ]inflict|overdos|addict|\bdrugs?\b|\babus|assault|\brap(e|ed|ist)\b|\bmurder|\bkill(s|ed|ing)?\b|death wish|wish(es)? to die|want(s|ing)? to die|\ban ending\b|end(ing)? (it all|things|(his|her|their|one's|my|your) life)|oblivion/i;
+export const isSensitive = text => SENSITIVE.test(String(text || ""));
 export const INTERPRETATION_VERSION = "song-reading/2";
 export const SUPPORTED_SCHEMA_VERSIONS = [1, 2];
 export const SUPPORTED_INTERPRETATION_VERSIONS = ["song-reading/1", "song-reading/2"];

@@ -104,6 +104,10 @@ On the nine library songs the top pick lands between 52% and 78%. A reading buil
 
 Each pick leads with a different side of the song, by its role: the closest match with the song's overall feeling (or its documented emotional contrast), the feeling pick with its secondary emotions, the atmosphere pick with the world it builds, the story pick with its documented lyrical theme. Then it names that perfume's own notes and character. The three never repeat each other.
 
+- **A contrast** reads as two short labeled phrases: `"Hey Ya!" on the surface: bright, upbeat party anthem. Underneath: anxious doubt about a relationship kept up out of habit.` The reader is asked for phrases of ten words or fewer; a longer one is shortened at a comma.
+- **Sensitive subjects stay out of explanations.** A theme or contrast about suicide, self-harm, addiction, abuse or violence (`isSensitive` in `js/song-interpretation-schema.js`) is never used beside a perfume. The explanation uses the song's next theme or its feelings instead. The reading itself may still name the subject, with care, under "What we know, and what we think". Found in the live check of Dec 20, 2026 (Hurt, No Surprises).
+- **Themes** are asked for as phrases that read after "a song about".
+
 ## Lenses
 
 | Lens | Leads with |

@@ -10,6 +10,7 @@ import { SHOP } from "./shop.js";
 import * as MUSIC from "./music-client.js";
 import { FEELINGS, withFeelings } from "./song-feelings.js";
 import { embedsFor } from "./music-links.js";
+import { isSensitive } from "./song-interpretation-schema.js";
 import { LENSES, DEFAULT_LENS } from "./interpretation.js";
 import { requestAnalysis } from "./memory-client.js";
 import { canFallBack, localReaderSupported, judgeLocalReading } from "./memory-fallback.js";
@@ -1090,6 +1091,16 @@ async function findSongScent(form) {
 }
 
 const FEEL = e => FEEL_WORD[e] || e;
+// A reader's phrase, kept short for an explanation: no closing full stop, and past twelve
+// words it ends at the last comma, semicolon or "alongside" that keeps it whole
+function brief(text, max = 12) {
+  const s = String(text || "").trim().replace(/[.;,]+$/, "");
+  const words = s.split(/\s+/);
+  if (words.length <= max) return s;
+  const head = words.slice(0, max + 1).join(" ");
+  const cut = Math.max(head.lastIndexOf(","), head.lastIndexOf(";"), head.lastIndexOf(" alongside"), head.lastIndexOf(" while"));
+  return cut > 20 ? s.slice(0, cut) : s;
+}
 // Why a perfume answers this song. Each pick leads with a different side of the song (its
 // overall feeling, its emotion, its world or its story, by the pick's role), then names that
 // perfume's own notes and character, so the three explanations never repeat each other.
@@ -1101,8 +1112,12 @@ function songWhy(pick, rec, song, personal) {
   if (of("narratives").length) { const w = of("narratives")[0].word; phrases.push(`the shape of ${/^[aeiou]/i.test(w) ? "an" : "a"} ${w} story`); }
   const layer = song || personal;
   const feel = [...new Set([layer.primary_emotion.emotion, ...layer.secondary_emotions.filter(e => e.confidence >= .4).map(e => e.emotion)])].map(FEEL);
-  const contrast = song?.emotional_contrast?.known ? song.emotional_contrast : null;
-  const story = song?.lyrical_themes?.[0]?.theme || song?.themes.find(x => x.confidence >= .4)?.theme;
+  // Suicide, self-harm, addiction, abuse and violence are never used to sell a perfume:
+  // a contrast or story that names them gives way to the song's feelings or another theme
+  const ec = song?.emotional_contrast;
+  const contrast = ec?.known && ec.surface && ec.undercurrent && !isSensitive(`${ec.surface} ${ec.undercurrent}`) ? ec : null;
+  const story = [...(song?.lyrical_themes || []), ...(song?.themes || []).filter(x => x.confidence >= .4)]
+    .map(x => x.theme).find(x => x && !isSensitive(x));
   const air = layer.target.atmospheres.filter(x => x.confidence >= .3).map(x => WORDS_FOR[x.dimension] || x.dimension);
   const lower = x => x.charAt(0).toLowerCase() + x.slice(1);
   const chosen = personal?.feelings?.map(id => FEELINGS.find(f => f.id === id)?.label.toLowerCase()).filter(Boolean) || [];
@@ -1110,7 +1125,7 @@ function songWhy(pick, rec, song, personal) {
   if (pick.role === "emotional") lead = `The feeling comes first: ${list(feel.slice(1, 3).length ? feel.slice(1, 3) : feel.slice(0, 1))}${!song && chosen.length ? `, as you said it feels` : ""}.`;
   else if (pick.role === "atmospheric") lead = air.length ? `The world ${t} builds: ${list(air.slice(0, 2))}.` : (song ? `The air around ${t}, more than its story.` : `The same feeling, read as a place rather than a mood.`);
   else if (pick.role === "narrative") lead = story ? `The story underneath: ${lower(story)}.` : `What ${t} is about, as we read it.`;
-  else if (song) lead = contrast ? `${t} is ${lower(contrast.surface.replace(/\.$/, ""))} on the surface and ${lower(contrast.undercurrent.replace(/\.$/, ""))} underneath.` : `${t} reads as ${list(feel.slice(0, 2))}${story ? `, a song about ${lower(story)}` : ""}.`;
+  else if (song) lead = contrast ? `${t} on the surface: ${lower(brief(contrast.surface))}. Underneath: ${lower(brief(contrast.undercurrent))}.` : `${t} reads as ${list(feel.slice(0, 2))}${story ? `, a song about ${lower(story)}` : ""}.`;
   else lead = chosen.length ? `For you, ${t} feels like ${list(chosen)}.` : `What ${t} means to you reads as ${feel[0]}.`;
   const verb = { overall: "answers it with", emotional: "carries that with", atmospheric: "holds that air with", narrative: "follows it with" }[pick.role] || "answers it with";
   return `${lead} ${name} ${verb} ${list(phrases.slice(0, 3))}.`;
