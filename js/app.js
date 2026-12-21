@@ -1,7 +1,8 @@
 // Sillage app: tab routing, quiz flow, results and the bottle loader.
 import "../css/style.css";
 import perfumeData from "../data/perfumes.json";
-import { noteSketch, NOTE_MAP } from "./sketches.js";
+import { sketch, noteSketch, NOTE_MAP } from "./sketches.js";
+import { NOTE_GALLERY } from "./note-gallery.js";
 import { lily, bottle } from "./brand.js";
 import { findMatches, cap } from "./matcher.js";
 import { PHOTO, QUESTIONS, buildAnswers, VIBE_WORDS } from "./quiz.js";
@@ -163,7 +164,7 @@ function home() {
         <ul class="note-grid">
           ${showcase.map(n => `<li><span class="note-tile">${noteSketch(n)}</span>${esc(n)}</li>`).join("")}
         </ul>
-        <p class="library-line">A browsable scent library, with filters by note family, is still being built. <a href="#/library">See what's planned</a></p>
+        <p class="library-line"><a href="#/notes">See every sketch</a>. A browsable scent library, with filters by note family, is still being built. <a href="#/library">See what's planned</a></p>
       </div>
     </section>
 
@@ -194,6 +195,41 @@ function underConstruction({ photo, alt, caption, title, body, list }) {
       </div>
     </section>
     <div class="stripes pink" aria-hidden="true"></div>`;
+}
+
+// Every note gets a sketch: the illustrated gallery (UX.F). No search, filters or
+// perfume browsing yet: those wait for Nadia's approval of a data source.
+function noteDetail(n) {
+  return `
+          <p class="nd-kicker">This sketch</p>
+          <div class="nd-art">${sketch(n.key, "", "nd-sketch")}</div>
+          <h2 id="nd-title">${esc(n.label)}</h2>
+          ${n.accord ? `<p class="nd-accord">Usually an accord: a scent impression a perfumer builds, not a single natural ingredient.</p>` : ""}
+          <p>In Sillage's collection it stands for ${n.notes.length === 1 ? "" : `${n.notes.length} notes: `}${esc(n.notes.join(", "))}.</p>`;
+}
+
+function notesPage() {
+  const first = NOTE_GALLERY.find(n => n.key === "rose") || NOTE_GALLERY[0];
+  return `
+    <section class="notes-hero" aria-labelledby="notes-page-title">
+      <div class="wrap">
+        <div>
+          <h1 id="notes-page-title" tabindex="-1">Every note gets a sketch.</h1>
+          <p class="lede">The drawings Sillage uses for the notes in its perfumes. Choose one to see which notes it stands for.</p>
+        </div>
+        <img class="notes-lily" src="assets/logos/lily-320.png" width="320" height="320" alt="">
+      </div>
+    </section>
+    <section class="notes-gallery">
+      <div class="wrap">
+        <ul class="ng-grid" role="list">${NOTE_GALLERY.map(n => `
+          <li><button class="ng-tile" data-act="note" data-key="${esc(n.key)}" aria-pressed="${n === first}" aria-controls="note-detail">
+            <span class="note-tile">${sketch(n.key)}</span><span class="ng-name">${esc(n.label)}</span></button></li>`).join("")}
+        </ul>
+        <aside class="note-detail" id="note-detail" aria-live="polite" aria-labelledby="nd-title">${noteDetail(first)}</aside>
+      </div>
+      <div class="wrap"><p class="fine notes-foot">Each drawing covers a family of related notes. A browsable scent library is still being built.</p></div>
+    </section>`;
 }
 
 const library = () => underConstruction({
@@ -377,6 +413,15 @@ main.addEventListener("click", e => {
   if (act.dataset.act === "next") next();
   if (act.dataset.act === "reload") location.reload();
   if (act.dataset.act === "back") { state.index--; renderQuiz(true); window.scrollTo({ top: 0 }); }
+  if (act.dataset.act === "note") {
+    const n = NOTE_GALLERY.find(x => x.key === act.dataset.key);
+    if (!n) return;
+    document.querySelectorAll('[data-act="note"]').forEach(b => b.setAttribute("aria-pressed", String(b === act)));
+    const box = document.getElementById("note-detail");
+    box.innerHTML = noteDetail(n);
+    if (matchMedia("(max-width: 860px)").matches) box.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+    return;
+  }
   if (act.dataset.act === "jump") {
     const card = document.getElementById(`card-${act.dataset.target}`);
     card?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
@@ -1597,6 +1642,7 @@ const routes = {
   "quiz": { tab: "quiz", title: "Find your scent", render: () => { state.index = 0; state.picks = {}; setTimeout(preloadNext); return quizScreen(); } },
   "results": { tab: "quiz", title: "Your matches", render: results },
   "library": { tab: "library", title: "Scent library", render: library },
+  "notes": { tab: "notes", title: "Fragrance notes", render: notesPage },
   "music": { tab: "music", title: "Music match", render: music },
   "memory": { tab: "memory", title: "Memory match", render: memoryPage },
   "about": { tab: "about", title: "About", render: about },

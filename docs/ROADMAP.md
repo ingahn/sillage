@@ -79,7 +79,7 @@ These hold for every phase:
 - Design studies 05 and 06, as one responsive layout for every source: the three picks at a glance, then a featured top match and expandable details. No product photos unless verified and permitted; no fake bottles. Music results carry the UX.C percentages.
 
 ### UX.F Fragrance notes
-- **Status:** to do. After UX.E.
+- **Status:** done (Dec 20, 2026), waiting for Nadia's review. New page `#/notes`, "Every note gets a sketch.": a grid of all 45 original drawings from `js/sketches.js` (labels in `js/note-gallery.js`, derived from `NOTE_MAP`), and a panel that shows the chosen drawing, the catalog notes it stands for, and, for amber, musk, leather and sea salt, that it is usually an accord rather than one ingredient. Linked from the homepage notes section and the footer, not the main navigation. Deliberately left out until Nadia approves a data source: search, family filters, smell descriptions and "Explore perfumes with this note". The library page stays honestly unfinished.
 - Design study 07 with Nadia's existing doodles. A note browser over the canonical catalog only after Nadia approves its data source and filters; otherwise the illustrated gallery only. The library stays honestly unfinished.
 
 ### UX.G About, secondary pages and final pass
