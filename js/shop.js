@@ -1217,6 +1217,22 @@ const SHOP = {
   "mancera-vanille-exclusive": {
     "url": "https://www.manceraparfums.com/en/gourmand/75-vanille-exclusive.html",
     "img": "https://www.manceraparfums.com/930-large_square/vanille-exclusive.jpg"
+  },
+  "prada-infusion-diris": {
+    "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+    "img": "https://www.prada-beauty.com/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-prada-master-catalog/default/dw1e942b86/images/pdp/Collections-Packshots-2027/MPL01370/Prada_Infusion_Iris_100ml_.jpg"
+  },
+  "lutens-iris-silver-mist": {
+    "url": "https://sergelutens.com/products/iris-silver-mist-eau-de-parfum-without-spray",
+    "img": "https://sergelutens.com/cdn/shop/files/SLPALAISROYAL-2026-IrisSilverMist-Graybackground_RVB_1x1_2000px_328298a8-ca75-4da7-b457-c19856b5c5ad.jpg?v=1797443822"
+  },
+  "lartisan-parfumeur-passage-denfer": {
+    "url": "https://www.artisanparfumeur.com/us/en_US/p/passage-d-enfer-eau-de-toilette-100ml--000000000065168700",
+    "img": "https://dynamic-assets.artisanparfumeur.com/is/image/puig/LA-COLLECTION_1650X1650_Passage-dEnfer_EDT_100ml_Bottle-NEW-PDP?version=80eb03e6736c491086508bc2f6c082b7a288b9a4"
+  },
+  "malle-iris-poudre": {
+    "url": "https://www.fredericmalle.com/product/19566/50168/parfums/iris-poudre/by-pierre-bourdon",
+    "img": "https://www.fredericmalle.com/media/images/products/630x615/fm_sku_H4F701_630x615_0.jpg"
   }
 };
 

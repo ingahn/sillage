@@ -218,6 +218,10 @@ const PROFILES = {
   "mancera-aoud-exclusif": { nick: "the spice market at night", smells: "a dark spice market, polished leather and burning oud wood" },
   "mancera-black-line": { nick: "the starry night", smells: "smoky wood, warm amber and leather under a cold, starry sky" },
   "mancera-vanille-exclusive": { nick: "the peach and cream afternoon", smells: "ripe white peaches with whipped cream in a sunny jasmine garden" },
+  "prada-infusion-diris": { nick: "the grey-morning iris", smells: "a clean cotton shirt on a pale, overcast morning" },
+  "lutens-iris-silver-mist": { nick: "the silver fog", smells: "frost on a window while the radiator ticks" },
+  "lartisan-parfumeur-passage-denfer": { nick: "the empty chapel", smells: "a cool stone church on a weekday afternoon, candles just blown out" },
+  "malle-iris-poudre": { nick: "the old photograph", smells: "a powder compact found in a coat pocket years later" },
 };
 
 export { PROFILES };

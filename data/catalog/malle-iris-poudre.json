@@ -1,0 +1,76 @@
+{
+  "id": "malle-iris-poudre",
+  "listOrder": 220,
+  "addedIn": "2026-12-melancholy",
+  "listing": {
+    "name": "Iris Poudre",
+    "brand": "Frédéric Malle",
+    "styles": ["floral"],
+    "vibes": ["elegant","clean"],
+    "occasions": ["work","event"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["aldehydes","iris","rose","tonka bean","white musk"],
+    "dislikeTags": ["vanilla","rose","musk"],
+    "blurb": "Sparkling aldehydes and powdery iris, softened by rose, tonka and white musk."
+  },
+  "card": {"nick":"the old photograph","smells":"a powder compact found in a coat pocket years later"},
+  "shop": {
+    "url": "https://www.fredericmalle.com/product/19566/50168/parfums/iris-poudre/by-pierre-bourdon",
+    "img": "https://www.fredericmalle.com/media/images/products/630x615/fm_sku_H4F701_630x615_0.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Frédéric Malle","status":"verified","sources":["src"]},
+    "name": {"value":"Iris Poudre","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Pierre Bourdon"],"status":"verified","sources":["src"]},
+    "notes": {"value":["aldehydes","iris","rose","tonka bean","white musk"],"status":"verified","sources":["src"]},
+    "accords": {"value":["floral aldehyde"],"status":"verified","sources":["src"]},
+    "officialDescription": {
+      "value": "A contemporary take on the great aldehydic florals: powdery iris with tonka and white musk, lit by aldehydes, with touches of rose and violet (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {"value":"https://www.fredericmalle.com/media/images/products/630x615/fm_sku_H4F701_630x615_0.jpg","status":"verified","sources":["src"]},
+    "productUrl": {"value":"https://www.fredericmalle.com/product/19566/50168/parfums/iris-poudre/by-pierre-bourdon","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":295,"currency":"USD","sizeMl":50,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.fredericmalle.com/product/19566/50168/parfums/iris-poudre/by-pierre-bourdon",
+      "title": "Frederic Malle Official | Iris Poudre | Pierre Bourdon",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.5,"sweetness":0.4,"density":0.5,"intensity":0.55,"airiness":0.5,"brightness":0.55,"freshness":0.3,"wetness":0.05},
+    "emotional": {"nostalgia":0.75,"longing":0.55,"comfort":0.5,"melancholy":0.45,"romance":0.45,"calm":0.4},
+    "olfactory": {"aldehydic":0.7,"floral":0.65,"musky":0.5,"rose":0.35,"gourmand":0.2},
+    "atmospheric": {"domestic":0.45,"wintry":0.3,"night":0.2},
+    "textural": {"powdery":0.8,"silky":0.55,"sparkling":0.45},
+    "narrative": {"homecoming":0.4,"farewell":0.35,"childhood":0.3},
+    "aesthetic": {"vintage":0.8,"romantic":0.5,"quiet-luxury":0.45},
+    "semanticDescription": "Fizzing aldehydes over a soft, buttery iris powder and a skin-warm musk. It smells like remembered elegance: a dressing table, an old coat, someone you miss.",
+    "palette": ["#e6d9d6","#a89aa6"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-melancholy",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes and description on www.fredericmalle.com (checked 2026-12-20)","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

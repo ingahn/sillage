@@ -1,0 +1,80 @@
+{
+  "id": "lartisan-parfumeur-passage-denfer",
+  "listOrder": 219,
+  "addedIn": "2026-12-melancholy",
+  "listing": {
+    "name": "Passage d'Enfer",
+    "brand": "L'Artisan Parfumeur",
+    "styles": ["woody","floral"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["everyday","work"],
+    "seasons": ["fall","winter"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["lily","incense","white musk"],
+    "dislikeTags": ["musk","smoky"],
+    "blurb": "Pale incense and lily over soft white musk: cool stone and quiet light."
+  },
+  "card": {"nick":"the empty chapel","smells":"a cool stone church on a weekday afternoon, candles just blown out"},
+  "shop": {
+    "url": "https://www.artisanparfumeur.com/us/en_US/p/passage-d-enfer-eau-de-toilette-100ml--000000000065168700",
+    "img": "https://dynamic-assets.artisanparfumeur.com/is/image/puig/LA-COLLECTION_1650X1650_Passage-dEnfer_EDT_100ml_Bottle-NEW-PDP?version=80eb03e6736c491086508bc2f6c082b7a288b9a4"
+  },
+  "facts": {
+    "brand": {"value":"L'Artisan Parfumeur","status":"verified","sources":["src"]},
+    "name": {"value":"Passage d'Enfer","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Toilette","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Olivia Giacobetti"],"status":"verified","sources":["src"]},
+    "notes": {"value":["lily","incense","white musk"],"status":"verified","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A nostalgic, fresh homage to the house's Parisian beginnings: cool cathedral walls and the trace of old rituals, built on incense, lily and white musk (summary).",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://dynamic-assets.artisanparfumeur.com/is/image/puig/LA-COLLECTION_1650X1650_Passage-dEnfer_EDT_100ml_Bottle-NEW-PDP?version=80eb03e6736c491086508bc2f6c082b7a288b9a4",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.artisanparfumeur.com/us/en_US/p/passage-d-enfer-eau-de-toilette-100ml--000000000065168700","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":225,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.artisanparfumeur.com/us/en_US/p/passage-d-enfer-eau-de-toilette-100ml--000000000065168700",
+      "title": "Passage d'Enfer Eau de Toilette 100ml | L'Artisan Parfumeur US",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.5,
+    "dimensions": {"temperature":0.35,"sweetness":0.2,"density":0.35,"intensity":0.4,"airiness":0.65,"brightness":0.45,"freshness":0.5,"wetness":0.15},
+    "emotional": {"calm":0.75,"solitude":0.65,"melancholy":0.55,"nostalgia":0.5,"longing":0.35,"mystery":0.35},
+    "olfactory": {"resinous":0.65,"musky":0.5,"floral":0.4,"white-floral":0.35,"smoky":0.35},
+    "atmospheric": {"wintry":0.35,"rainy":0.3,"urban":0.25},
+    "textural": {"mineral":0.55,"powdery":0.35,"silky":0.35},
+    "narrative": {"ritual":0.75,"sanctuary":0.7,"farewell":0.3},
+    "aesthetic": {"minimalist":0.65,"quiet-luxury":0.45,"dark-academia":0.35},
+    "semanticDescription": "Incense worn light: a thin, clean smoke with a white lily held at arm's length and musk like cool cloth. Hushed and a little sad, the calm after everyone has left.",
+    "palette": ["#d9d6cf","#7d7a74"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-melancholy",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes and description on www.artisanparfumeur.com (checked 2026-12-20)","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

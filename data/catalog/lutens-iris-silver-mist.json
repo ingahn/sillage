@@ -1,0 +1,80 @@
+{
+  "id": "lutens-iris-silver-mist",
+  "listOrder": 218,
+  "addedIn": "2026-12-melancholy",
+  "listing": {
+    "name": "Iris Silver Mist",
+    "brand": "Serge Lutens",
+    "styles": ["floral","woody"],
+    "vibes": ["elegant"],
+    "occasions": ["work","everyday"],
+    "seasons": ["fall","winter"],
+    "strength": "moderate",
+    "price": "luxury",
+    "notes": ["iris"],
+    "dislikeTags": [],
+    "blurb": "Cool, rooty iris, earthy and powdery, like silver light on a winter window."
+  },
+  "card": {"nick":"the silver fog","smells":"frost on a window while the radiator ticks"},
+  "shop": {
+    "url": "https://sergelutens.com/products/iris-silver-mist-eau-de-parfum-without-spray",
+    "img": "https://sergelutens.com/cdn/shop/files/SLPALAISROYAL-2026-IrisSilverMist-Graybackground_RVB_1x1_2000px_328298a8-ca75-4da7-b457-c19856b5c5ad.jpg?v=1797443822"
+  },
+  "facts": {
+    "brand": {"value":"Serge Lutens","status":"verified","sources":["src"]},
+    "name": {"value":"Iris Silver Mist","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":null,"status":"unknown","sources":[]},
+    "notes": {"value":["iris"],"status":"derived","sources":["src"]},
+    "accords": {"value":null,"status":"unknown","sources":[]},
+    "officialDescription": {
+      "value": "A powdery iris from the Palais Royal 'Flacons de table' line, inspired by iris root used to scent Tuscan linen cupboards (summary). The page lists no other notes.",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://sergelutens.com/cdn/shop/files/SLPALAISROYAL-2026-IrisSilverMist-Graybackground_RVB_1x1_2000px_328298a8-ca75-4da7-b457-c19856b5c5ad.jpg?v=1797443822",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://sergelutens.com/products/iris-silver-mist-eau-de-parfum-without-spray","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":395,"currency":"USD","sizeMl":75,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://sergelutens.com/products/iris-silver-mist-eau-de-parfum-without-spray",
+      "title": "Serge Lutens, Iris silver mist (FRAGRANCE)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.4,
+    "dimensions": {"temperature":0.2,"sweetness":0.15,"density":0.5,"intensity":0.6,"airiness":0.55,"brightness":0.35,"freshness":0.4,"wetness":0.3},
+    "emotional": {"melancholy":0.7,"solitude":0.7,"mystery":0.55,"calm":0.5,"longing":0.45,"nostalgia":0.35},
+    "olfactory": {"earthy":0.6,"floral":0.45,"woody":0.35,"musky":0.2},
+    "atmospheric": {"wintry":0.7,"rainy":0.5,"domestic":0.3},
+    "textural": {"powdery":0.75,"mineral":0.55,"silky":0.4},
+    "narrative": {"secret":0.45,"farewell":0.4,"sanctuary":0.4},
+    "aesthetic": {"minimalist":0.6,"quiet-luxury":0.55,"dark-academia":0.5,"gothic":0.25},
+    "semanticDescription": "Iris at its coldest: rooty, earthy and grey rather than pretty, with a powder that feels like fog more than makeup. Solitary and beautiful in a withheld way.",
+    "palette": ["#b8bcc4","#5c6068"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-melancholy",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes and description on sergelutens.com (checked 2026-12-20)","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}

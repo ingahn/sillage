@@ -1,0 +1,80 @@
+{
+  "id": "prada-infusion-diris",
+  "listOrder": 217,
+  "addedIn": "2026-12-melancholy",
+  "listing": {
+    "name": "Infusion d'Iris",
+    "brand": "Prada",
+    "styles": ["floral","woody"],
+    "vibes": ["clean","elegant"],
+    "occasions": ["work","everyday"],
+    "seasons": ["spring","fall"],
+    "strength": "light",
+    "price": "luxury",
+    "notes": ["iris pallida","neroli","mandarin","benzoin"],
+    "dislikeTags": ["citrus","smoky"],
+    "blurb": "Soft iris over a breath of neroli and mandarin, settling into a quiet benzoin warmth."
+  },
+  "card": {"nick":"the grey-morning iris","smells":"a clean cotton shirt on a pale, overcast morning"},
+  "shop": {
+    "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+    "img": "https://www.prada-beauty.com/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-prada-master-catalog/default/dw1e942b86/images/pdp/Collections-Packshots-2027/MPL01370/Prada_Infusion_Iris_100ml_.jpg"
+  },
+  "facts": {
+    "brand": {"value":"Prada","status":"verified","sources":["src"]},
+    "name": {"value":"Infusion d'Iris","status":"verified","sources":["src"]},
+    "concentration": {"value":"Eau de Parfum","status":"verified","sources":["src"]},
+    "releaseYear": {"value":null,"status":"unknown","sources":[]},
+    "perfumers": {"value":["Daniela Andrier"],"status":"derived","sources":["src"]},
+    "notes": {"value":["iris pallida","neroli","mandarin","benzoin"],"status":"verified","sources":["src"]},
+    "accords": {"value":["floral woody"],"status":"verified","sources":["src"]},
+    "officialDescription": {
+      "value": "A floral woody iris: iris pallida with fresh neroli and mandarin on top and a soft benzoin base (summary). The page credits the Les Infusions collection to Daniela Andrier.",
+      "status": "derived",
+      "sources": ["src"]
+    },
+    "productImage": {
+      "value": "https://www.prada-beauty.com/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-prada-master-catalog/default/dw1e942b86/images/pdp/Collections-Packshots-2027/MPL01370/Prada_Infusion_Iris_100ml_.jpg",
+      "status": "verified",
+      "sources": ["src"]
+    },
+    "productUrl": {"value":"https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html","status":"verified","sources":["src"]},
+    "retail": {
+      "value": {"amount":190,"currency":"USD","sizeMl":100,"checked":"2026-12-20"},
+      "status": "verified",
+      "sources": ["src"]
+    }
+  },
+  "sources": [
+    {
+      "id": "src",
+      "kind": "official-product-page",
+      "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+      "title": "Prada Beauty, Infusion D'Iris Eau de Parfum (US)",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "profile": {
+    "status": "draft",
+    "confidence": 0.55,
+    "dimensions": {"temperature":0.4,"sweetness":0.3,"density":0.3,"intensity":0.35,"airiness":0.7,"brightness":0.55,"freshness":0.55,"wetness":0.25},
+    "emotional": {"calm":0.7,"comfort":0.45,"melancholy":0.4,"solitude":0.4,"nostalgia":0.3,"longing":0.3},
+    "olfactory": {"floral":0.6,"citrus":0.3,"musky":0.3,"resinous":0.25,"woody":0.25},
+    "atmospheric": {"rainy":0.4,"urban":0.35,"domestic":0.3},
+    "textural": {"powdery":0.6,"silky":0.55},
+    "narrative": {"sanctuary":0.5,"daydream":0.4,"ritual":0.3},
+    "aesthetic": {"minimalist":0.75,"quiet-luxury":0.65},
+    "semanticDescription": "A pale, transparent iris with a little citrus light at the edges and a faint resin warmth underneath. Quiet, close and composed, like a grey morning indoors.",
+    "palette": ["#c9c6cf","#8a8f9c"],
+    "provenance": {
+      "method": "editorial-inference",
+      "author": "Claude (AI draft for Nadia Ingah to review)",
+      "batch": "2026-12-melancholy",
+      "createdAt": "2026-12-20",
+      "basis": ["official notes and description on www.prada-beauty.com (checked 2026-12-20)","editor's reading of the notes; not smelled"],
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "vocabularyVersion": "1.0.0"
+    }
+  }
+}
